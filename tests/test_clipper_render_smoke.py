@@ -11,6 +11,20 @@ import worker
 
 
 class ClipperRenderSmoke(unittest.TestCase):
+    def test_encoded_black_bars_are_detected(self):
+        if not shutil.which("ffmpeg"):
+            self.skipTest("ffmpeg unavailable")
+        with tempfile.TemporaryDirectory() as temp:
+            source = Path(temp) / "letterboxed.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
+                            "testsrc2=size=360x360:rate=24", "-vf", "pad=360:640:0:140:black",
+                            "-t", "5", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(source)],
+                           check=True, timeout=60)
+            w, h, x, y = clipper.active_picture(source, 0, 5, 360, 640, worker)
+            self.assertGreaterEqual(w, 350)
+            self.assertTrue(350 <= h <= 370)
+            self.assertTrue(130 <= y <= 150)
+
     def test_real_mp4_with_audio_and_captions(self):
         if not all(shutil.which(x) for x in ("ffmpeg", "ffprobe")):
             self.skipTest("ffmpeg/ffprobe unavailable")
