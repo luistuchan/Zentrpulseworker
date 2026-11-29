@@ -10795,9 +10795,12 @@
         "license": "creativeCommon"
       },
       "id": "cabf17de6fc52db7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.082066+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:53:27.279499+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "b3edf42eb5109466": {
       "title": "Clip highlight: 15 NBA Legends Share Their \"Welcome To The League\" Moment",
@@ -11599,9 +11602,12 @@
         "license": "creativeCommon"
       },
       "id": "02efd635e6e9eeae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-29T01:49:29.889715+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:53:26.020290+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "9ab3b294c92a64b2": {
       "title": "Clip highlight: TD3 Funniest Moments pt. 1",
@@ -11649,6 +11655,33 @@
       "video_sha256": "66774d3e2dff41fabdd5cad53ff991fa85781837592ecb90b23d495889b3bcec",
       "source_media_sha256": "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
       "completed_at": "2026-11-29T02:04:02.923298+00:00"
+    },
+    "829665e4eca036bd": {
+      "title": "PeerTube clip: Alaa Abu Diab: Stand-up comedy in Paris | علاء أبو دياب: ستاند-أب كوميدي في باريس",
+      "category": "clipper",
+      "content_type": "clipper",
+      "discovery_query": "stand up comedy",
+      "discovered_at": "2026-11-29T02:51:57.871184+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4",
+        "title": "Alaa Abu Diab: Stand-up comedy in Paris | علاء أبو دياب: ستاند-أب كوميدي في باريس",
+        "attribution_url": "https://video.megaphone.news/videos/watch/a2909ea9-735e-472e-b103-71cfeaf0cf35",
+        "creator": "Megaphone • ميغافون",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Public provider item-level rights metadata; verify before posting"
+      },
+      "id": "829665e4eca036bd",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-11-29T02:52:24.155429+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:52:24.219617+00:00",
+      "video_sha256": "d71732e45a2f3944e3bbb5c3919ec8937530e05699e28f48b55fcf3a814485ad",
+      "source_media_sha256": "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8",
+      "completed_at": "2026-11-29T02:53:25.999709+00:00"
     }
   },
   "budget": {
@@ -11657,20 +11690,36 @@
     "youtube": 18,
     "ai": 1
   },
-  "content_cycle_index": 2,
-  "content_batch": null,
+  "content_cycle_index": 1,
+  "content_batch": {
+    "category": "clipper",
+    "completed": 2,
+    "story_keys": [
+      "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
+      "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4"
+    ],
+    "media_hashes": [
+      "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
+      "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8"
+    ],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T02:31:39.996190+00:00",
+    "started_at": "2026-11-29T02:52:24.171469+00:00",
     "attempted_ids": [
-      "870cc1b83c178271",
-      "b3edf42eb5109466"
+      "829665e4eca036bd",
+      "02efd635e6e9eeae",
+      "cabf17de6fc52db7"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "829665e4eca036bd"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "870cc1b83c178271": 0,
-      "b3edf42eb5109466": 0
+      "829665e4eca036bd": 0,
+      "02efd635e6e9eeae": 0,
+      "cabf17de6fc52db7": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11678,12 +11727,9 @@
     "access_blocked_clip_hosts": [
       "youtube.com"
     ],
-    "categories_deferred": [
-      "clipper"
-    ],
-    "finished_at": "2026-11-29T02:31:42.200963+00:00",
-    "attempted": 2,
-    "completed": 0,
+    "finished_at": "2026-11-29T02:53:28.322874+00:00",
+    "attempted": 3,
+    "completed": 1,
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -11728,19 +11774,14 @@
       "started_at": "2026-11-29T02:04:05.590970+00:00",
       "message_id": 67,
       "completed_at": "2026-11-29T02:04:07.894087+00:00"
+    },
+    "935cc77cf6e811cf2e75be662fd0fbae0a8f663bfba0223fcb5277f65811fe82": {
+      "status": "DELIVERED",
+      "video_sha256": "d71732e45a2f3944e3bbb5c3919ec8937530e05699e28f48b55fcf3a814485ad",
+      "started_at": "2026-11-29T02:53:28.903303+00:00",
+      "message_id": 72,
+      "completed_at": "2026-11-29T02:53:31.624237+00:00"
     }
   },
-  "deferred_content_batches": {
-    "clipper": {
-      "category": "clipper",
-      "completed": 1,
-      "story_keys": [
-        "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4"
-      ],
-      "media_hashes": [
-        "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5"
-      ],
-      "source_urls": []
-    }
-  }
+  "deferred_content_batches": {}
 }
