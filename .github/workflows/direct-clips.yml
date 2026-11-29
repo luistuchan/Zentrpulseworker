@@ -23,6 +23,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
+      - name: Install free on-screen text detection
+        run: sudo apt-get update -qq && sudo apt-get install -y tesseract-ocr tesseract-ocr-ara tesseract-ocr-eng
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
