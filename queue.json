@@ -116,9 +116,9 @@
         ],
         "note": "Search matches do not establish popularity or permission to reuse footage."
       },
-      "source_pipeline_version": 3,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-18T08:29:01.018677+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
     },
     "9f0e6db268e93a0c": {
       "title": "Why Live ‘Unplugged’ Versions of Old Hits Keep Finding New Audiences - That Eric Alper",
@@ -1018,12 +1018,12 @@
       "status": "HOLD",
       "created_at": "2026-11-16T08:45:49.267204+00:00",
       "attempts": 2,
-      "source_pipeline_version": 3,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-18T08:31:19.949501+00:00",
       "youtube_signal": {
         "status": "not_checked"
       },
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
     },
     "a3752a6421556c74": {
       "title": "Rice Protein Senses Stinkbug Saliva Signal to Trigger Plant Defense - Nature World News",
@@ -3775,9 +3775,9 @@
       "status": "HOLD",
       "created_at": "2026-11-17T07:12:07.586133+00:00",
       "attempts": 1,
-      "source_pipeline_version": 2,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-18T08:22:16.068727+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d3dca8ca3a61add1": {
       "title": "$NVIDIA (NVDA.US)$ US President Donald Trump said on Monday (Nov 16) he would not mind seeing Jensen Huang reinstated as the chief executive officer of Nvidia. According to the Financial Times, Huang is considering a comeback as Nvidia’s CEO and - Moomoo",
@@ -5971,9 +5971,9 @@
       "status": "HOLD",
       "created_at": "2026-11-18T17:52:20.869985+00:00",
       "attempts": 1,
-      "source_pipeline_version": 3,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-20T09:47:23.286749+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4c42cd4faa309fbe": {
       "title": "40 Great Indie Songs From The 2010s That Defined A Generation And Its Soundtrack - That Eric Alper",
@@ -6005,9 +6005,9 @@
       "status": "HOLD",
       "created_at": "2026-11-18T17:52:20.994201+00:00",
       "attempts": 1,
-      "source_pipeline_version": 3,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-20T09:58:28.365870+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2485fcbd2ab72e8a": {
       "title": "Trump plans to meet separately with Putin on his China trip in addition to their 3-way talks with Xi - WBRC 6 News",
@@ -6132,9 +6132,9 @@
       "status": "HOLD",
       "created_at": "2026-11-19T02:11:09.951711+00:00",
       "attempts": 1,
-      "source_pipeline_version": 3,
+      "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-20T09:59:42.153274+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5f9b3d0f81a56b8d": {
       "title": "Hegseth unveils new US-Venezuela military deal",
@@ -11042,9 +11042,12 @@
         "license": "creativeCommon"
       },
       "id": "3624dffc3c56ce1a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.841259+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T01:49:37.252188+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "e8065b7906713e28": {
       "title": "Clip highlight: One of My Favorite \"Bernie Mac\" Jokes",
@@ -11515,10 +11518,114 @@
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:35.563241+00:00",
       "blocker": "Downloaded source has no original audio or video"
+    },
+    "f69f1bbb182a1ec8": {
+      "title": "Clip highlight: Ninja Defusing Streamers and They were Not Happy (MW3 Funny Moments)",
+      "category": "clipper",
+      "content_type": "clipper",
+      "source_video_id": "Tyqec5rX-vE",
+      "discovery_query": "funny streamer reaction",
+      "discovery_only": false,
+      "discovered_at": "2026-11-29T01:46:41.291146+00:00",
+      "views": 167403,
+      "media": {
+        "source_url": "https://www.youtube.com/watch?v=Tyqec5rX-vE",
+        "creator": "UnseeableNinja",
+        "license": "creativeCommon"
+      },
+      "id": "f69f1bbb182a1ec8",
+      "status": "QUEUED",
+      "created_at": "2026-11-29T01:49:29.776025+00:00",
+      "attempts": 0
+    },
+    "f909998287d53469": {
+      "title": "Clip highlight: [HIGHLIGHTS] Pelo Strem - Cuphead \"Don't deal with the Devil\"",
+      "category": "clipper",
+      "content_type": "clipper",
+      "source_video_id": "KuOxAuRjFfE",
+      "discovery_query": "gaming funny moments",
+      "discovery_only": false,
+      "discovered_at": "2026-11-29T01:46:41.291177+00:00",
+      "views": 21929996,
+      "media": {
+        "source_url": "https://www.youtube.com/watch?v=KuOxAuRjFfE",
+        "creator": "Sr Pelo",
+        "license": "creativeCommon"
+      },
+      "id": "f909998287d53469",
+      "status": "HOLD",
+      "created_at": "2026-11-29T01:49:29.827089+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T01:49:35.958017+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+    },
+    "02efd635e6e9eeae": {
+      "title": "Clip highlight: The Ultimate Baldi's Basics Meme Animations Compilation EXTENDED | PART 1",
+      "category": "clipper",
+      "content_type": "clipper",
+      "source_video_id": "sV6TN2fQzro",
+      "discovery_query": "gaming funny moments",
+      "discovery_only": false,
+      "discovered_at": "2026-11-29T01:46:41.291187+00:00",
+      "views": 997266,
+      "media": {
+        "source_url": "https://www.youtube.com/watch?v=sV6TN2fQzro",
+        "creator": "Golden Tuber Animations",
+        "license": "creativeCommon"
+      },
+      "id": "02efd635e6e9eeae",
+      "status": "QUEUED",
+      "created_at": "2026-11-29T01:49:29.889715+00:00",
+      "attempts": 0
+    },
+    "9ab3b294c92a64b2": {
+      "title": "Clip highlight: TD3 Funniest Moments pt. 1",
+      "category": "clipper",
+      "content_type": "clipper",
+      "source_video_id": "his0OTdPXYo",
+      "discovery_query": "funny podcast moment",
+      "discovery_only": false,
+      "discovered_at": "2026-11-29T01:46:41.291216+00:00",
+      "views": 124845,
+      "media": {
+        "source_url": "https://www.youtube.com/watch?v=his0OTdPXYo",
+        "creator": "TD3 Clips",
+        "license": "creativeCommon"
+      },
+      "id": "9ab3b294c92a64b2",
+      "status": "QUEUED",
+      "created_at": "2026-11-29T01:49:29.921361+00:00",
+      "attempts": 0
+    },
+    "16f421340642123a": {
+      "title": "PeerTube clip: Strong Bad Email #18 - Stand-Up",
+      "category": "clipper",
+      "content_type": "clipper",
+      "discovery_query": "comedy performance",
+      "discovered_at": "2026-11-29T01:48:02.909785+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
+        "title": "Strong Bad Email #18 - Stand-Up",
+        "attribution_url": "https://tube.sbcloud.cc/videos/watch/a42f1708-7e05-48c4-b492-99f092382cc3",
+        "creator": "sb",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Public provider item-level rights metadata; verify before posting"
+      },
+      "id": "16f421340642123a",
+      "status": "HOLD",
+      "created_at": "2026-11-29T01:49:30.244126+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T01:49:30.280559+00:00",
+      "blocker": "Clipper transcript timestamps/text are invalid"
     }
   },
   "budget": {
-    "day": "2026-11-27",
+    "day": "2026-11-28",
     "reset_timezone": "America/Los_Angeles",
     "youtube": 13
   },
@@ -11526,38 +11633,30 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-27T08:45:34.234454+00:00",
+    "started_at": "2026-11-29T01:49:30.257170+00:00",
     "attempted_ids": [
-      "bbf1ea5cce4f04eb",
-      "f935b77f974a63f7",
-      "9f932e36f005ad0d",
-      "ef05a9661abf779b",
-      "4f9d863427d41569",
-      "93c0c599aeec2d12",
-      "d26351968caf0ee3"
+      "16f421340642123a",
+      "f909998287d53469",
+      "3624dffc3c56ce1a"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "bbf1ea5cce4f04eb": 0,
-      "f935b77f974a63f7": 0,
-      "9f932e36f005ad0d": 0,
-      "ef05a9661abf779b": 0,
-      "4f9d863427d41569": 0,
-      "93c0c599aeec2d12": 0,
-      "d26351968caf0ee3": 0
+      "16f421340642123a": 0,
+      "f909998287d53469": 0,
+      "3624dffc3c56ce1a": 0
     },
     "clip_download_failures": {
-      "www.youtube.com": 2
+      "youtube.com": 2
     },
     "access_blocked_clip_hosts": [
-      "www.youtube.com"
+      "youtube.com"
     ],
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-11-27T08:45:38.264082+00:00",
-    "attempted": 7,
+    "finished_at": "2026-11-29T01:49:38.351145+00:00",
+    "attempted": 3,
     "completed": 0,
     "gemini_request_attempts": 0
   },
