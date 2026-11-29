@@ -1999,6 +1999,8 @@ def produce_batch(state, budget, target):
                         # Continue with distinct candidates within the existing run budget.
                         state['last_run']['clip_download_failures'] = dict(clip_download_failures)
                     if is_clip and clip_host and 'source requires access or refuses requests' in str(exc):
+                        clip_download_failures[clip_host] += 1
+                        state['last_run']['clip_download_failures'] = dict(clip_download_failures)
                         # Repeated access denials indicate a host-level obstacle for this runner.
                         # Preserve the remaining candidate budget for other providers.
                         if clip_download_failures[clip_host] >= 2:
