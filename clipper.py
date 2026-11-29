@@ -271,7 +271,7 @@ def transcript(entry, source, folder, seconds, source_hash, api):
     if supplied is not None:
         return validate_words(supplied, seconds, api), 'user-supplied; review against audio'
     cached = api.load(folder / 'transcript.json', {})
-    if cached.get('source_sha256') == source_hash:
+    if cached.get('source_sha256') == source_hash and cached.get('language_verified') == 'en':
         if isinstance(cached.get('words'), list):
             try:
                 return normalize_asr_words(cached['words'], seconds, api), cached.get('method', 'local ASR')
@@ -279,17 +279,21 @@ def transcript(entry, source, folder, seconds, source_hash, api):
                 pass
     try:
         from faster_whisper import WhisperModel
-        model = WhisperModel('base.en', device='cpu', compute_type='int8', cpu_threads=2,
+        model = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=2,
                              download_root=str(api.WORK / 'asr-models'))
-        segments, _ = model.transcribe(str(source), word_timestamps=True, vad_filter=True,
+        segments, info = model.transcribe(str(source), word_timestamps=True, vad_filter=True,
                                        beam_size=5, condition_on_previous_text=False)
+        if info.language != 'en' or info.language_probability < .70:
+            raise api.Hold('Source spoken language is not confidently English; select another clip')
         words = [{'start': w.start, 'end': w.end, 'word': w.word} for s in segments for w in (s.words or [])]
+    except api.Hold:
+        raise
     except Exception:
         raise api.Wait('Free local transcription unavailable; retry model download or supply timestamped transcript') from None
     words = normalize_asr_words(words, seconds, api)
     api.atomic_json(folder / 'transcript.json', {'source_sha256': source_hash, 'words': words,
-                                              'method': 'faster-whisper base.en CPU; estimated word timings'})
-    return words, 'faster-whisper base.en CPU; estimated word timings'
+                                              'language_verified': 'en', 'method': 'faster-whisper multilingual base CPU; English verified'})
+    return words, 'faster-whisper multilingual base CPU; English verified'
 
 
 def sentences(words):
@@ -484,12 +488,37 @@ def caption_file(words, start, end, path, api, creator=''):
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
+def active_picture(source, start, end, width, height, api):
+    """Find persistent encoded black borders, not merely the container dimensions."""
+    from collections import Counter
+    regions = []
+    for fraction in (.15, .5, .85):
+        offset = start + max(0, end-start-1) * fraction
+        try:
+            result = subprocess.run(['ffmpeg', '-v', 'info', '-ss', str(offset),
+                '-i', str(source), '-t', '0.8', '-an', '-vf',
+                'cropdetect=limit=24:round=2:reset=0', '-f', 'null', '-'],
+                capture_output=True, check=True, timeout=25)
+        except (OSError, subprocess.SubprocessError):
+            continue
+        matches = re.findall(r'crop=(\d+):(\d+):(\d+):(\d+)', result.stderr.decode(errors='replace'))
+        if matches:
+            regions.append(tuple(map(int, matches[-1])))
+    if len(regions) >= 2:
+        (w,h,x,y), count = Counter(regions).most_common(1)[0]
+        if count >= 2 and w >= width*.35 and h >= height*.35 and (w < width*.94 or h < height*.94):
+            return w,h,x,y
+    return width,height,0,0
+
+
 def render(source, words, start, end, shots, folder, output, api, creator=''):
     streams = api.probe(source)['streams']
     video = next(x for x in streams if x['codec_type'] == 'video')
     if not any(x['codec_type'] == 'audio' for x in streams):
         raise api.Hold('Clipper source must contain its original audio')
     width, height = video['width'], video['height']
+    active_w, active_h, active_x, active_y = active_picture(source, start, end, width, height, api)
+    has_borders = (active_w, active_h) != (width, height)
     parts = []
     watermark = folder / 'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent / 'assets' / 'pulse-watermark.png.b64').read_text().strip(), validate=True))
@@ -497,7 +526,19 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
         lo, hi = start + shot['start'], start + shot['end']
         subs, part = folder / f'clip-{i:03}.ass', folder / f'clip-{i:03}.mp4'
         caption_file(words, lo, hi, subs, api, creator)
-        if shot['centers']:
+        if has_borders:
+            # Crop encoded borders first, then fill portrait with the active image.
+            focus = shot.get('fallback_focus')
+            if shot['centers']:
+                mid = shot['centers'][len(shot['centers'])//2]
+                focus = (mid[1], mid[2])
+            x = (focus[0]-active_x)/active_w if focus else .5
+            y = (focus[1]-active_y)/active_h if focus else .5
+            graph = (f"[0:v]setpts=PTS-STARTPTS,crop={active_w}:{active_h}:{active_x}:{active_y},"
+                "scale=1080:1920:force_original_aspect_ratio=increase,"
+                f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
+                f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
+        elif shot['centers']:
             face_width = sorted(x[3] for x in shot['centers'])[len(shot['centers'])//2]
             cw = int(min(width, height * 9 / 16, max(height * 9 / 16 * .55, face_width * 4))) // 2 * 2
             ch = int(cw * 16 / 9) // 2 * 2
@@ -516,7 +557,7 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
             graph = ('[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,'
                 f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
                 f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
-        graph += (';[1:v]format=rgba,colorchannelmixer=aa=0.30[brand];'
+        graph += (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                   '[v][brand]overlay=72:130:repeatlast=1[marked];'
                   f'[marked]fps=30,subtitles={subs.as_posix()},format=yuv420p[out]')
         api.run(['ffmpeg','-v','error','-y','-ss',f'{lo:.3f}','-i',str(source),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
@@ -532,8 +573,12 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
              '-c','copy','-movflags','+faststart',str(partial)])
     quality = api.media_quality(partial, end-start)
     quality['layout'] = 'full-screen portrait crop; no blurred padding'
+    measured = active_picture(partial, 0, end-start, 1080, 1920, api)
+    if measured[0] < 1080*.94 or measured[1] < 1920*.94:
+        raise api.Hold('Output still contains persistent black borders; reject rather than deliver')
     quality['foreground_coverage'] = 1.0
-    quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 80px, 30% opacity'
+    quality['source_active_picture'] = [active_w, active_h, active_x, active_y]
+    quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
     partial.replace(output)
     return quality
 
