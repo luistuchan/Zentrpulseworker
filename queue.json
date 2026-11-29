@@ -10839,9 +10839,12 @@
         "license": "creativeCommon"
       },
       "id": "2c17261a3947a990",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.174044+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:58:37.421675+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "0dbfc16970f4a4b0": {
       "title": "Clip highlight: Jenna Julien Podcast funny moments",
@@ -11561,9 +11564,12 @@
         "license": "creativeCommon"
       },
       "id": "f69f1bbb182a1ec8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-29T01:49:29.776025+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:58:38.484969+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "f909998287d53469": {
       "title": "Clip highlight: [HIGHLIGHTS] Pelo Strem - Cuphead \"Don't deal with the Devil\"",
@@ -11690,36 +11696,20 @@
     "youtube": 18,
     "ai": 1
   },
-  "content_cycle_index": 1,
-  "content_batch": {
-    "category": "clipper",
-    "completed": 2,
-    "story_keys": [
-      "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
-      "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4"
-    ],
-    "media_hashes": [
-      "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
-      "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8"
-    ],
-    "source_urls": []
-  },
+  "content_cycle_index": 2,
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T02:52:24.171469+00:00",
+    "started_at": "2026-11-29T02:58:37.373391+00:00",
     "attempted_ids": [
-      "829665e4eca036bd",
-      "02efd635e6e9eeae",
-      "cabf17de6fc52db7"
+      "2c17261a3947a990",
+      "f69f1bbb182a1ec8"
     ],
-    "completed_ids": [
-      "829665e4eca036bd"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "829665e4eca036bd": 0,
-      "02efd635e6e9eeae": 0,
-      "cabf17de6fc52db7": 0
+      "2c17261a3947a990": 0,
+      "f69f1bbb182a1ec8": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11727,9 +11717,12 @@
     "access_blocked_clip_hosts": [
       "youtube.com"
     ],
-    "finished_at": "2026-11-29T02:53:28.322874+00:00",
-    "attempted": 3,
-    "completed": 1,
+    "categories_deferred": [
+      "clipper"
+    ],
+    "finished_at": "2026-11-29T02:58:39.516332+00:00",
+    "attempted": 2,
+    "completed": 0,
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -11783,5 +11776,19 @@
       "completed_at": "2026-11-29T02:53:31.624237+00:00"
     }
   },
-  "deferred_content_batches": {}
+  "deferred_content_batches": {
+    "clipper": {
+      "category": "clipper",
+      "completed": 2,
+      "story_keys": [
+        "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
+        "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4"
+      ],
+      "media_hashes": [
+        "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
+        "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8"
+      ],
+      "source_urls": []
+    }
+  }
 }
