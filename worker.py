@@ -35,7 +35,7 @@ OUTPUT = ROOT / 'output'
 WORK = ROOT / '.work'
 USER_AGENT = 'ZENTR-Pulse/3.0 (source-linked video drafts)'
 SCHEMA_VERSION = 3
-SOURCE_PIPELINE_VERSION = 4
+SOURCE_PIPELINE_VERSION = 5
 STOCK_PIPELINE_VERSION = 6
 SCRIPT_PIPELINE_VERSION = 3
 EXACT_FOOTAGE_REPLAN_VERSION = 2
@@ -372,7 +372,7 @@ def corroborating_urls(title):
     urls, hosts = [], set()
 
     def add(url, headline):
-        host = (urllib.parse.urlsplit(url).hostname or '').removeprefix('www.')
+        host = source_domain(url)
         words = set(re.findall(r'[a-z0-9]+', headline.lower()))
         overlap = words.intersection(x.lower() for x in terms)
         if url.startswith('https://') and host and host != 'news.google.com' and host not in hosts and len(overlap) >= min_overlap:
@@ -1619,7 +1619,7 @@ def reopen_source_holds(state):
     """Retry old retrieval failures once after this source-pipeline repair."""
     for job in state['jobs'].values():
         if (job['status'] == 'HOLD'
-                and str(job.get('blocker', '')).startswith('Need two readable source URLs')
+                and str(job.get('blocker', '')).startswith(('Need two readable source URLs', 'Need 2 readable source URL(s)', 'Need 1 readable source URL(s)'))
                 and job.get('source_pipeline_version', 0) < SOURCE_PIPELINE_VERSION):
             job.update(status='QUEUED', source_pipeline_version=SOURCE_PIPELINE_VERSION)
             job.pop('blocker', None)
@@ -1922,6 +1922,8 @@ def produce_batch(state, budget, target):
                 blocker = str(job.get('blocker', '')).lower()
                 is_clip = job.get('content_type') == 'clipper'
                 clip_host = urllib.parse.urlsplit(job.get('media', {}).get('source_url', '')).hostname if is_clip else None
+                if clip_host and (clip_host in ('youtube.com', 'www.youtube.com', 'youtu.be', 'm.youtube.com')):
+                    clip_host = 'youtube.com'
                 if clip_host and clip_host in blocked_clip_hosts:
                     continue
                 if is_clip and job['status'] == 'WAITING' and 'http 429' in blocker:
