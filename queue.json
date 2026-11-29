@@ -10773,9 +10773,12 @@
         "license": "creativeCommon"
       },
       "id": "870cc1b83c178271",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.020718+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:31:40.021320+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "cabf17de6fc52db7": {
       "title": "Clip highlight: I Stole Goals with Kaiser and made them Rage quit in blue lock rivals",
@@ -10811,9 +10814,12 @@
         "license": "creativeCommon"
       },
       "id": "b3edf42eb5109466",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.132808+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:31:41.120087+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "2c17261a3947a990": {
       "title": "Clip highlight: Pat McAfee Show Funny Moments Compilation",
@@ -11655,16 +11661,16 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T02:29:26.508364+00:00",
+    "started_at": "2026-11-29T02:31:39.996190+00:00",
     "attempted_ids": [
-      "c1191e87cbc32a17",
-      "c2ce03deb486584e"
+      "870cc1b83c178271",
+      "b3edf42eb5109466"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "c1191e87cbc32a17": 0,
-      "c2ce03deb486584e": 0
+      "870cc1b83c178271": 0,
+      "b3edf42eb5109466": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11675,7 +11681,7 @@
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-11-29T02:29:29.800197+00:00",
+    "finished_at": "2026-11-29T02:31:42.200963+00:00",
     "attempted": 2,
     "completed": 0,
     "gemini_request_attempts": 0
