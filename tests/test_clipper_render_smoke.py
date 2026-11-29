@@ -29,13 +29,15 @@ class ClipperRenderSmoke(unittest.TestCase):
                          "Here is a local clip test with real audio and captions".split())]
             start, end = 0.0, 5.0
             shots = [{"start": 0.0, "end": 5.0, "centers": [],
-                      "mode": "full_scene_blur", "speaker_track": None}]
+                      "mode": "portrait_crop", "speaker_track": None}]
             output = root / "output" / "video.mp4"
             quality = clipper.render(source, words, start, end, shots, root, output, worker)
             self.assertTrue(output.is_file())
             self.assertGreater(output.stat().st_size, 10000)
             self.assertEqual(quality["dimensions"], [1080, 1920])
             self.assertTrue(quality["audio"])
+            self.assertEqual(quality["foreground_coverage"], 1.0)
+            self.assertIn("no blurred padding", quality["layout"])
             self.assertEqual(quality["decode"], "passed")
 
 
