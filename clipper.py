@@ -83,10 +83,11 @@ def discover(budget, *, api, topics=(), warnings=None):
     import public_media
     # Broader archive searches avoid requiring three exact words in every result.
     # Keep entertainment-first queries and add reusable non-YouTube alternatives.
-    public_queries = list(dict.fromkeys(queries[:4] + ['gaming gameplay', 'comedy performance', 'funny animals', 'skateboarding tricks']))
+    public_queries = list(dict.fromkeys(queries[:4] + ['gaming gameplay', 'comedy performance', 'funny animals', 'skateboarding tricks', 'stand up comedy', 'funny animation', 'gameplay commentary', 'podcast interview']))
     for query in public_queries:
         try:
-            discovered = list(public_media.discover(query, api))[:6]
+            discovered = [item for item in public_media.discover(query, api)
+                          if item.get('provider') in ('PeerTube', 'Internet Archive')][:12]
         except (api.Hold, api.Wait) as exc:
             warnings.append('Public media discovery failed for ' + query + ': ' + type(exc).__name__)
             continue
