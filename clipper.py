@@ -540,7 +540,7 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
 def editorial_highlight(words, target, api, feedback, budget, folder, source_hash):
     ranked = choose_highlight(words, target, api, feedback, shortlist=True)
     _, start, end, chosen = ranked[0]
-    if budget is None or len(ranked) < 2 or os.getenv('FREE_TIER_CONFIRMED') != '1':
+    if os.getenv('PULSE_CLIPPER_GEMINI', '0') != '1' or budget is None or len(ranked) < 2 or os.getenv('FREE_TIER_CONFIRMED') != '1':
         return start, end, chosen, 'local heuristic'
     options = [{'id': i, 'start': a, 'end': b,
                 'transcript': ' '.join(w['word'] for w in chunk)[:1800]}
