@@ -238,6 +238,27 @@ def validate_words(words, seconds, api):
     return clean
 
 
+def normalize_asr_words(words, seconds, api):
+    """Normalize estimated ASR timing without inventing transcript text."""
+    clean = []
+    for word in words:
+        try:
+            start, end = float(word['start']), float(word['end'])
+            text = word['word'].strip()
+        except (KeyError, TypeError, ValueError, AttributeError):
+            continue
+        if not math.isfinite(start + end) or not text or len(text) > 100:
+            continue
+        if start > seconds + .1 or end < -.1 or end < start:
+            continue
+        start = max(0.0, start, clean[-1]['end'] if clean else 0.0)
+        end = min(seconds, max(end, start + .01))
+        if end <= start:
+            continue
+        clean.append({'start': start, 'end': end, 'word': text})
+    return validate_words(clean, seconds, api)
+
+
 def transcript(entry, source, folder, seconds, source_hash, api):
     supplied = entry.get('transcript_words')
     if supplied is None and entry.get('transcript_path'):
@@ -249,7 +270,11 @@ def transcript(entry, source, folder, seconds, source_hash, api):
         return validate_words(supplied, seconds, api), 'user-supplied; review against audio'
     cached = api.load(folder / 'transcript.json', {})
     if cached.get('source_sha256') == source_hash:
-        return validate_words(cached.get('words'), seconds, api), cached.get('method', 'local ASR')
+        if isinstance(cached.get('words'), list):
+            try:
+                return normalize_asr_words(cached['words'], seconds, api), cached.get('method', 'local ASR')
+            except api.Hold:
+                pass
     try:
         from faster_whisper import WhisperModel
         model = WhisperModel('base.en', device='cpu', compute_type='int8', cpu_threads=2,
@@ -259,7 +284,7 @@ def transcript(entry, source, folder, seconds, source_hash, api):
         words = [{'start': w.start, 'end': w.end, 'word': w.word} for s in segments for w in (s.words or [])]
     except Exception:
         raise api.Wait('Free local transcription unavailable; retry model download or supply timestamped transcript') from None
-    words = validate_words(words, seconds, api)
+    words = normalize_asr_words(words, seconds, api)
     api.atomic_json(folder / 'transcript.json', {'source_sha256': source_hash, 'words': words,
                                               'method': 'faster-whisper base.en CPU; estimated word timings'})
     return words, 'faster-whisper base.en CPU; estimated word timings'
