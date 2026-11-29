@@ -63,7 +63,11 @@ def archive(query, api):
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
             continue
-        for f in item.get('files',[]):
+        for f in sorted(item.get('files', []), key=lambda f: (
+                not bool(f.get('audio_codec') or f.get('audio')),
+                'sample' in str(f.get('name', '')).lower(),
+                'thumbnail' in str(f.get('name', '')).lower(),
+                f.get('source') != 'original')):
             name = f.get('name','')
             if not isinstance(name,str) or not name.lower().endswith(('.mp4','.webm')) or f.get('private') == 'true':
                 continue
@@ -76,7 +80,7 @@ def archive(query, api):
             yield {'provider':'Internet Archive','source_url':'https://archive.org/download/'+u.quote(ident,safe='')+'/'+u.quote(name,safe=''),
                    'title':str(meta.get('title',ident)),'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url}
-            break
+            # Keep alternate encodes available when one lacks original audio.
 
 
 def nasa(query, api):
@@ -217,7 +221,7 @@ def peertube(query, api):
 def discover(query, api):
     # Cache successful searches and empty results to avoid repeated free requests.
     for provider in (peertube, archive, pixabay_video, nasa, gov_library):
-        cache = api.WORK / 'public-media-v3' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+        cache = api.WORK / 'public-media-v4' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         old = api.load(cache,{})
         if old and time.time()-old.get('time',0)<86400:
             yield from old.get('items',[])
