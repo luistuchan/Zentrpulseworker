@@ -1662,7 +1662,7 @@ def process(entry, budget, target):
     if content_type == 'clipper':
         import clipper
         clipper.process(entry, target, api=__import__(__name__),
-                        feedback=review_guidance(entry, budget.state))
+                        feedback=review_guidance(entry, budget.state), budget=budget)
         return
     if content_type not in ('explainer', 'info', 'clip_commentary', 'news_update'):
         raise Hold('Unsupported content type')
@@ -2190,6 +2190,13 @@ def main():
                 continue
             state['jobs'][job_id] = {**item, 'id': job_id, 'status': 'QUEUED', 'created_at': now(), 'attempts': 0}
         reopen_source_holds(state)
+        # Retry previously downloaded clips once after the local ASR timing repair.
+        for job in state['jobs'].values():
+            if (job.get('content_type') == 'clipper' and job.get('status') == 'HOLD'
+                    and job.get('blocker') == 'Clipper transcript timestamps/text are invalid'
+                    and not job.get('asr_timing_repair_v1')):
+                job.update(status='QUEUED', attempts=0, asr_timing_repair_v1=True)
+                job.pop('blocker', None)
         reopen_script_holds(state)
         reopen_stock_holds(state)
         reopen_exact_footage_holds(state)
