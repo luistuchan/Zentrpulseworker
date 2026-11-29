@@ -11630,9 +11630,12 @@
         "license": "creativeCommon"
       },
       "id": "9ab3b294c92a64b2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-29T01:49:29.921361+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T07:59:32.800741+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "16f421340642123a": {
       "title": "PeerTube clip: Strong Bad Email #18 - Stand-Up",
@@ -11700,16 +11703,14 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T02:58:37.373391+00:00",
+    "started_at": "2026-11-29T07:59:32.775740+00:00",
     "attempted_ids": [
-      "2c17261a3947a990",
-      "f69f1bbb182a1ec8"
+      "9ab3b294c92a64b2"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "2c17261a3947a990": 0,
-      "f69f1bbb182a1ec8": 0
+      "9ab3b294c92a64b2": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11720,8 +11721,8 @@
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-11-29T02:58:39.516332+00:00",
-    "attempted": 2,
+    "finished_at": "2026-11-29T07:59:33.812678+00:00",
+    "attempted": 1,
     "completed": 0,
     "gemini_request_attempts": 0
   },
