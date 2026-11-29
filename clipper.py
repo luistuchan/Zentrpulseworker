@@ -455,7 +455,7 @@ def motion_expression(points, axis, limit):
     return expression
 
 
-def caption_file(words, start, end, path, api):
+def caption_file(words, start, end, path, api, creator=''):
     selected = [w for w in words if w['end'] > start and w['start'] < end]
     # Reuse the existing caption style but replace its estimated phrase timings.
     api.captions('caption style template', max(.1, end-start), path)
@@ -473,10 +473,14 @@ def caption_file(words, start, end, path, api):
         text = ' '.join(x['word'] for x in chunk).replace('\\', '').replace('{', '').replace('}', '').replace('\n', ' ')
         rows.append(f'Dialogue: 0,{api.ass_time(max(0.,chunk[0]["start"]-start))},'
                     f'{api.ass_time(min(end-start,chunk[-1]["end"]-start))},Default,,0,0,0,,{text}')
+    credit = ' '.join(str(creator or '').split())[:70].replace('\\', '').replace('{', '').replace('}', '')
+    if credit:
+        rows.append(f'Dialogue: 1,0:00:00.00,{api.ass_time(end-start)},Default,,0,0,0,,'
+                    + r'{\an7\pos(72,220)\fs32\bord2\shad0\alpha&H40&}' + 'Credit: ' + credit)
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
-def render(source, words, start, end, shots, folder, output, api):
+def render(source, words, start, end, shots, folder, output, api, creator=''):
     streams = api.probe(source)['streams']
     video = next(x for x in streams if x['codec_type'] == 'video')
     if not any(x['codec_type'] == 'audio' for x in streams):
@@ -486,7 +490,7 @@ def render(source, words, start, end, shots, folder, output, api):
     for i, shot in enumerate(shots):
         lo, hi = start + shot['start'], start + shot['end']
         subs, part = folder / f'clip-{i:03}.ass', folder / f'clip-{i:03}.mp4'
-        caption_file(words, lo, hi, subs, api)
+        caption_file(words, lo, hi, subs, api, creator)
         if shot['centers']:
             face_width = sorted(x[3] for x in shot['centers'])[len(shot['centers'])//2]
             cw = int(min(width, height * 9 / 16, max(height * 9 / 16 * .55, face_width * 4))) // 2 * 2
@@ -582,7 +586,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
     points = track_faces(source, start, end, api)
     shots = shot_plan(chosen, start, end, points)
     output = api.OUTPUT / entry['id'] / 'video.mp4'
-    quality = render(source, chosen, start, end, shots, folder, output, api)
+    quality = render(source, chosen, start, end, shots, folder, output, api, metadata.get('creator') or entry.get('media', {}).get('creator', ''))
     quality['caption_timing'] = method
     quality['requires_human_review'] += ['original transcript accuracy', 'excerpt context',
         'face tracking and active speaker (visual heuristic)', 'source attribution and reuse rights']
