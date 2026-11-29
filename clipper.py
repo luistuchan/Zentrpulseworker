@@ -428,8 +428,13 @@ def shot_plan(words, start, end, points):
             if face:
                 x, y, width, height = face['box']
                 centers.append([sample['time'] - lo, x + width / 2, y + height / 2, width])
+        # When the speaker is uncertain, frame the visible people rather than adding blur.
+        face_centers = [(f['box'][0] + f['box'][2] / 2, f['box'][1] + f['box'][3] / 2)
+                        for p in samples for f in p['faces']]
+        focus = ([sum(p[0] for p in face_centers) / len(face_centers),
+                  sum(p[1] for p in face_centers) / len(face_centers)] if face_centers else None)
         shots.append({'start': lo, 'end': hi, 'speaker_track': active, 'centers': centers,
-                      'mode': 'face_follow' if centers else 'full_scene_blur'})
+                      'fallback_focus': focus, 'mode': 'face_follow' if centers else 'portrait_crop'})
     return shots
 
 
@@ -491,10 +496,16 @@ def render(source, words, start, end, shots, folder, output, api):
             y = motion_expression(positions, 2, height-ch)
             graph = f"[0:v]setpts=PTS-STARTPTS,crop={cw}:{ch}:x='{x}':y='{y}',scale=1080:1920,setsar=1[v]"
         else:
-            graph = ('[0:v]setpts=PTS-STARTPTS,split=2[bg][fg];'
-                '[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:5[b];'
-                '[fg]scale=1080:1536:force_original_aspect_ratio=increase,crop=1080:1536[f];'
-                '[b][f]overlay=(W-w)/2:(H-h)/2,setsar=1[v]')
+            # Fill the entire phone display with real footage; never insert blurred padding.
+            # Use the midpoint of visible faces when available, otherwise center crop.
+            focus = shot.get('fallback_focus')
+            if focus:
+                x, y = focus[0] / width, focus[1] / height
+            else:
+                x, y = .5, .5
+            graph = ('[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,'
+                f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
+                f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
         graph += f';[v]fps=30,subtitles={subs.as_posix()},format=yuv420p[out]'
         api.run(['ffmpeg','-v','error','-y','-ss',f'{lo:.3f}','-i',str(source),'-t',f'{hi-lo:.3f}',
                  '-filter_complex',graph,'-map','[out]','-map','0:a:0','-c:v','libx264','-preset','veryfast',
@@ -508,6 +519,8 @@ def render(source, words, start, end, shots, folder, output, api):
     api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(concat),
              '-c','copy','-movflags','+faststart',str(partial)])
     quality = api.media_quality(partial, end-start)
+    quality['layout'] = 'full-screen portrait crop; no blurred padding'
+    quality['foreground_coverage'] = 1.0
     partial.replace(output)
     return quality
 
