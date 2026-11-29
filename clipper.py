@@ -488,6 +488,35 @@ def caption_file(words, start, end, path, api, creator=''):
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
+def check_embedded_subtitles(source, start, end, folder, api):
+    """Local visual gate for conflicting Arabic-script subtitles in English edits."""
+    import shutil
+    if not shutil.which('tesseract'):
+        raise api.Wait('Local subtitle detector unavailable; install OCR before production')
+    frame = folder / 'subtitle-check.png'
+    for fraction in (.08, .22, .36, .50, .64, .78, .92):
+        offset = start + (end-start)*fraction
+        api.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(offset), '-i', str(source),
+                 '-frames:v', '1', '-vf', 'scale=1280:-2', str(frame)], timeout=25)
+        try:
+            result = subprocess.run(['tesseract', str(frame), 'stdout', '-l', 'ara+eng',
+                                     '--psm', '11', 'tsv'], capture_output=True,
+                                    check=True, timeout=30)
+        except (OSError, subprocess.SubprocessError):
+            raise api.Wait('Local subtitle OCR failed; do not deliver unchecked clip') from None
+        for row in result.stdout.decode('utf-8', errors='replace').splitlines()[1:]:
+            fields = row.split('\t', 11)
+            if len(fields) != 12:
+                continue
+            try:
+                confidence = float(fields[10])
+            except ValueError:
+                continue
+            if confidence >= 45 and len(re.findall(r'[\u0621-\u064a\u0671-\u06d3]', fields[11])) >= 3:
+                raise api.Hold('Conflicting embedded non-English subtitles detected; select another source')
+    frame.unlink(missing_ok=True)
+
+
 def active_picture(source, start, end, width, height, api):
     """Find persistent encoded black borders, not merely the container dimensions."""
     from collections import Counter
@@ -637,6 +666,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
     start, end, chosen, selection = editorial_highlight(words, target, api, feedback, budget, folder, source_hash)
     if end - start < min(target * .75, seconds):
         raise api.Hold('Highlight too short for production target; try another source')
+    check_embedded_subtitles(source, start, end, folder, api)
     points = track_faces(source, start, end, api)
     shots = shot_plan(chosen, start, end, points)
     output = api.OUTPUT / entry['id'] / 'video.mp4'
