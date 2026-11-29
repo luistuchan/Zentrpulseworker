@@ -11064,9 +11064,12 @@
         "license": "creativeCommon"
       },
       "id": "e8065b7906713e28",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.881004+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:04:02.935088+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "5ac8cc550170d0e6": {
       "title": "Clip highlight: Sudigaali Sudheer Performance | Extra Jabardasth | 24th August 2018 | ETV Telugu",
@@ -11083,9 +11086,12 @@
         "license": "creativeCommon"
       },
       "id": "5ac8cc550170d0e6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.943491+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:04:04.101296+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "53487fb9a6d1b7f4": {
       "title": "Clip highlight: Bullet Bhaskar, Awesome Appi Performance | Extra Jabardasth | 27th September 2019    | ETV  Telugu",
@@ -11616,35 +11622,51 @@
         "rights_note": "Public provider item-level rights metadata; verify before posting"
       },
       "id": "16f421340642123a",
-      "status": "HOLD",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-11-29T01:49:30.244126+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
-      "last_attempt_at": "2026-11-29T01:49:30.280559+00:00",
-      "blocker": "Clipper transcript timestamps/text are invalid"
+      "last_attempt_at": "2026-11-29T02:03:46.918242+00:00",
+      "asr_timing_repair_v1": true,
+      "video_sha256": "66774d3e2dff41fabdd5cad53ff991fa85781837592ecb90b23d495889b3bcec",
+      "source_media_sha256": "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
+      "completed_at": "2026-11-29T02:04:02.923298+00:00"
     }
   },
   "budget": {
     "day": "2026-11-28",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 13
+    "youtube": 18,
+    "ai": 1
   },
-  "content_cycle_index": 2,
-  "content_batch": null,
+  "content_cycle_index": 1,
+  "content_batch": {
+    "category": "clipper",
+    "completed": 1,
+    "story_keys": [
+      "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4"
+    ],
+    "media_hashes": [
+      "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5"
+    ],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T01:49:30.257170+00:00",
+    "started_at": "2026-11-29T02:03:46.885869+00:00",
     "attempted_ids": [
       "16f421340642123a",
-      "f909998287d53469",
-      "3624dffc3c56ce1a"
+      "e8065b7906713e28",
+      "5ac8cc550170d0e6"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "16f421340642123a"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "16f421340642123a": 0,
-      "f909998287d53469": 0,
-      "3624dffc3c56ce1a": 0
+      "16f421340642123a": 1,
+      "e8065b7906713e28": 0,
+      "5ac8cc550170d0e6": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11652,13 +11674,10 @@
     "access_blocked_clip_hosts": [
       "youtube.com"
     ],
-    "categories_deferred": [
-      "clipper"
-    ],
-    "finished_at": "2026-11-29T01:49:38.351145+00:00",
+    "finished_at": "2026-11-29T02:04:05.058009+00:00",
     "attempted": 3,
-    "completed": 0,
-    "gemini_request_attempts": 0
+    "completed": 1,
+    "gemini_request_attempts": 1
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -11695,6 +11714,13 @@
       "started_at": "2026-11-24T09:24:26.303910+00:00",
       "message_id": 40,
       "completed_at": "2026-11-24T09:24:42.262857+00:00"
+    },
+    "d6832e28a67a428739660e8359f15af9049f73de93d55a62d9e228224f7300e3": {
+      "status": "DELIVERED",
+      "video_sha256": "66774d3e2dff41fabdd5cad53ff991fa85781837592ecb90b23d495889b3bcec",
+      "started_at": "2026-11-29T02:04:05.590970+00:00",
+      "message_id": 67,
+      "completed_at": "2026-11-29T02:04:07.894087+00:00"
     }
   },
   "deferred_content_batches": {}
