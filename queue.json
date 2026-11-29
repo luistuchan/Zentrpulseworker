@@ -11152,9 +11152,12 @@
         "license": "creativeCommon"
       },
       "id": "c1191e87cbc32a17",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.315869+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:29:26.531969+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "c2ce03deb486584e": {
       "title": "Clip highlight: Reggie Reg - Denzel Washington - Bad Boys Of Comedy\"",
@@ -11171,9 +11174,12 @@
         "license": "creativeCommon"
       },
       "id": "c2ce03deb486584e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.424460+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-11-29T02:29:28.285918+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "93c0c599aeec2d12": {
       "title": "Clip highlight: Reading Mean Comments About My Dogs",
@@ -11649,16 +11655,16 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T02:15:51.149145+00:00",
+    "started_at": "2026-11-29T02:29:26.508364+00:00",
     "attempted_ids": [
-      "53487fb9a6d1b7f4",
-      "fa24c9ef67431a0c"
+      "c1191e87cbc32a17",
+      "c2ce03deb486584e"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "53487fb9a6d1b7f4": 0,
-      "fa24c9ef67431a0c": 0
+      "c1191e87cbc32a17": 0,
+      "c2ce03deb486584e": 0
     },
     "clip_download_failures": {
       "youtube.com": 2
@@ -11669,7 +11675,7 @@
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-11-29T02:15:53.492100+00:00",
+    "finished_at": "2026-11-29T02:29:29.800197+00:00",
     "attempted": 2,
     "completed": 0,
     "gemini_request_attempts": 0
