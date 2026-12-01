@@ -107,7 +107,86 @@ def discover(budget, *, api, topics=(), warnings=None):
         leads.extend(public_media.publisher_leads(topics, api))
     except (api.Hold, api.Wait) as exc:
         warnings.append('Publisher discovery unavailable: ' + type(exc).__name__)
+    # Search the public web separately from the YouTube API and its quota.
+    leads.extend(web_video_leads(queries, api, warnings))
     return leads
+
+
+def web_video_leads(queries, api, warnings):
+    """Research-only Google Videos results, including explicit Facebook searches."""
+    from html.parser import HTMLParser
+
+    class ResultLinks(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.urls = []
+        def handle_starttag(self, tag, attrs):
+            if tag == 'a':
+                href = dict(attrs).get('href')
+                if href:
+                    self.urls.append(href)
+
+    seen = set()
+    hosts = ('facebook.com', 'fb.watch', 'instagram.com', 'tiktok.com',
+             'youtube.com', 'youtu.be', 'vimeo.com', 'dailymotion.com',
+             'dai.ly', 'twitch.tv', 'reddit.com')
+    searches = [(q, False) for q in queries[:3]]
+    searches += [(q, True) for q in queries[:3]]
+    for query, facebook_only in searches:
+        phrase = query + (' site:facebook.com' if facebook_only else '')
+        endpoint = 'https://www.google.com/search?' + urllib.parse.urlencode(
+            {'q': phrase, 'tbm': 'vid', 'hl': 'en'})
+        try:
+            raw, _, kind = api.http(endpoint, limit=2_000_000, retries=0)
+            if 'html' not in kind:
+                continue
+            parser = ResultLinks()
+            parser.feed(raw.decode('utf-8', errors='replace'))
+        except (api.Hold, api.Wait, ValueError, TypeError):
+            warnings.append('Google Videos unavailable for: ' + phrase)
+            continue
+        count = 0
+        for href in parser.urls:
+            try:
+                p = urllib.parse.urlsplit(href)
+                if p.path == '/url' and (not p.hostname or p.hostname == 'www.google.com'):
+                    params = urllib.parse.parse_qs(p.query)
+                    href = (params.get('q') or params.get('url') or [''])[0]
+                    p = urllib.parse.urlsplit(href)
+                host = p.hostname or ''
+                if p.scheme != 'https' or not host or p.username or p.password:
+                    continue
+                platform = next((h for h in hosts if host == h or host.endswith('.' + h)), '')
+                direct = p.path.lower().endswith(('.mp4', '.webm'))
+                if not platform and not direct:
+                    continue
+                if facebook_only and platform not in ('facebook.com', 'fb.watch'):
+                    continue
+                if platform and not (
+                        re.search(r'/(?:watch|videos?|reels?|shorts|clip|clips|status|p|comments|share/v)(?:/|$)', p.path)
+                        or platform in ('fb.watch', 'youtu.be', 'dai.ly')):
+                    continue
+                params = urllib.parse.parse_qs(p.query)
+                keep = [(k, params[k][0]) for k in ('v',) if k in params and platform in ('youtube.com', 'facebook.com')]
+                clean = urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(keep), ''))
+                if clean in seen:
+                    continue
+                seen.add(clean)
+                count += 1
+                yield {'title': 'Web video lead: ' + query + ' — ' + clean,
+                       'category': 'clipper', 'content_type': 'clipper',
+                       'discovery_query': phrase, 'discovered_at': api.now(),
+                       'discovery_only': True,
+                       'media': {'source_url': clean,
+                                 'provider': 'Facebook via Google' if platform in ('facebook.com', 'fb.watch') else 'Google Videos',
+                                 'license': 'unverified',
+                                 'rights_note': 'Public search lead; confirm reuse permission and access before production'}}
+                if count >= 10:
+                    break
+            except (ValueError, TypeError):
+                continue
+        if not count:
+            warnings.append('Google Videos returned no eligible links for: ' + phrase)
 
 
 def is_wikimedia(url):
