@@ -10754,9 +10754,12 @@
         "license": "creativeCommon"
       },
       "id": "64e6330b94ae1f9d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:30.988260+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:08.490627+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "870cc1b83c178271": {
       "title": "Clip highlight: GRANNY En VR Es Una LOCURA",
@@ -10861,9 +10864,12 @@
         "license": "creativeCommon"
       },
       "id": "0dbfc16970f4a4b0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.210940+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:10.807555+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "4754eea104fe350c": {
       "title": "Clip highlight: Funny Moments & Life Lessons with @Notanki_rutyo | Roaster, Vlogger ,Comedian | Podcast with Godhra",
@@ -10880,9 +10886,12 @@
         "license": "creativeCommon"
       },
       "id": "4754eea104fe350c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.283872+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:12.872573+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "049556bfd41a57a7": {
       "title": "Clip highlight: Marty and Michael Fully Actual | PODCAST BEST MOMENTS | Season 2 Episode 31",
@@ -10899,9 +10908,12 @@
         "license": "creativeCommon"
       },
       "id": "049556bfd41a57a7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.343785+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:15.795759+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "9f1c3dcd24dae7b6": {
       "title": "Clip highlight: Shark 🦈 tank   funniest moments   Jenna & Julien podcast",
@@ -10918,9 +10930,12 @@
         "license": "creativeCommon"
       },
       "id": "9f1c3dcd24dae7b6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.390606+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:16.818711+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "50a80a20ab04a2b8": {
       "title": "Clip highlight: Bitter Betty Podcast - @RenMakesStuff Funny moments PT 3",
@@ -11230,9 +11245,12 @@
         "license": "creativeCommon"
       },
       "id": "603181dca31f39a6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.517000+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:09.761155+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "1bdca34c635dd1f7": {
       "title": "Clip highlight: #Funny #Animals #Reaction | Motivational Animal Fun.",
@@ -11249,9 +11267,12 @@
         "license": "creativeCommon"
       },
       "id": "1bdca34c635dd1f7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.562971+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:11.882175+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "81b65a57ffceda52": {
       "title": "Clip highlight: Dogs And Cats Reaction To Food - Funny Animal Reaction - Try not to laugh challenge",
@@ -11268,9 +11289,12 @@
         "license": "creativeCommon"
       },
       "id": "81b65a57ffceda52",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.631448+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:13.748892+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "1286d8a131330f41": {
       "title": "Clip highlight: 😆 Pets Try On Snapchat Filter - Funny Pet Reaction 🤣Pets Tiktok Compilation",
@@ -11287,9 +11311,12 @@
         "license": "creativeCommon"
       },
       "id": "1286d8a131330f41",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.697039+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-01T07:28:14.770818+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "40ef52bea579cba3": {
       "title": "Clip highlight: AWW SO FUNNY😂😂 Super Dogs Reaction Videos@all Dogs",
@@ -11694,35 +11721,47 @@
     }
   },
   "budget": {
-    "day": "2026-11-28",
+    "day": "2026-11-30",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 18,
-    "ai": 1
+    "youtube": 13
   },
   "content_cycle_index": 2,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-11-29T07:59:32.775740+00:00",
+    "started_at": "2026-12-01T07:28:08.459720+00:00",
     "attempted_ids": [
-      "9ab3b294c92a64b2"
+      "64e6330b94ae1f9d",
+      "603181dca31f39a6",
+      "0dbfc16970f4a4b0",
+      "1bdca34c635dd1f7",
+      "4754eea104fe350c",
+      "81b65a57ffceda52",
+      "1286d8a131330f41",
+      "049556bfd41a57a7",
+      "9f1c3dcd24dae7b6"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "9ab3b294c92a64b2": 0
+      "64e6330b94ae1f9d": 0,
+      "603181dca31f39a6": 0,
+      "0dbfc16970f4a4b0": 0,
+      "1bdca34c635dd1f7": 0,
+      "4754eea104fe350c": 0,
+      "81b65a57ffceda52": 0,
+      "1286d8a131330f41": 0,
+      "049556bfd41a57a7": 0,
+      "9f1c3dcd24dae7b6": 0
     },
     "clip_download_failures": {
-      "youtube.com": 2
+      "youtube.com": 9
     },
-    "access_blocked_clip_hosts": [
-      "youtube.com"
-    ],
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-11-29T07:59:33.812678+00:00",
-    "attempted": 1,
+    "finished_at": "2026-12-01T07:28:17.878060+00:00",
+    "attempted": 9,
     "completed": 0,
     "gemini_request_attempts": 0
   },
