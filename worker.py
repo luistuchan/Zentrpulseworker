@@ -1854,7 +1854,7 @@ def produce_batch(state, budget, target):
                          'model': os.getenv('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
                          'ai_requests_by_candidate': {}}
     max_ready = max(1, min(3, int(os.getenv('MAX_JOBS_PER_RUN', '3'))))
-    max_attempts = max(1, min(12, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    max_attempts = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
     deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
     def priority(job):
         folder = WORK / job['id']
@@ -1991,21 +1991,14 @@ def produce_batch(state, budget, target):
                                 or 'http 429' in reason or 'quota' in reason or 'daily ' in reason)
                 except Hold as exc:
                     job.update(status='HOLD', blocker=str(exc))
-                    if is_clip and clip_host and 'source unavailable in both combined and split formats' in str(exc):
-                        clip_download_failures[clip_host] += 1
-                        # A missing or restricted individual video is not evidence
-                        # that every other video on the host is unavailable.
-                        # Explicit rate limits still block the host in the Wait handler.
-                        # Continue with distinct candidates within the existing run budget.
-                        state['last_run']['clip_download_failures'] = dict(clip_download_failures)
-                    if is_clip and clip_host and 'source requires access or refuses requests' in str(exc):
+                    if is_clip and clip_host and (
+                            'source unavailable in both combined and split formats' in str(exc)
+                            or 'source requires access or refuses requests' in str(exc)):
+                        # Count a failed candidate once, even when both messages occur.
+                        # Individual access failures must not suppress all other candidates.
+                        # Explicit rate limits are still handled by the Wait branch.
                         clip_download_failures[clip_host] += 1
                         state['last_run']['clip_download_failures'] = dict(clip_download_failures)
-                        # Repeated access denials indicate a host-level obstacle for this runner.
-                        # Preserve the remaining candidate budget for other providers.
-                        if clip_download_failures[clip_host] >= 2:
-                            blocked_clip_hosts.add(clip_host)
-                            state['last_run']['access_blocked_clip_hosts'] = sorted(blocked_clip_hosts)
                     stop = (str(exc).startswith(('Gemini model ', 'GEMINI_API_KEY missing',
                                                  'Confirm the API project is free-tier')))
                 except Exception as exc:
