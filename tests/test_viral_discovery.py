@@ -33,6 +33,15 @@ class API:
     def now(self):
         return '2026-11-17T00:00:00Z'
 
+    def http(self, url, limit=2000000, retries=0):
+        # Keep regression tests offline. Google returns no results unless
+        # a test explicitly supplies a search-result fixture.
+        assert urlsplit(url).hostname == 'www.google.com'
+        return b'<html></html>', url, 'text/html'
+
+    def public_url(self, url):
+        assert urlsplit(url).scheme == 'https'
+
     def json_http(self, url, retries=0):
         parsed = urlsplit(url)
         params = parse_qs(parsed.query)
@@ -90,6 +99,28 @@ class ViralDiscoveryTests(unittest.TestCase):
             with patch.object(api, 'json_http', side_effect=gta_response):
                 leads = clipper.discover(Budget(), api=api)
         self.assertEqual(leads[0]['title'], 'Clip highlight: GTA VI stream highlights')
+
+    def test_google_facebook_lead_requires_permission(self):
+        api = API()
+        page = b'<a href="https://www.facebook.com/watch/?v=123456">Clip</a>'
+        with patch.object(api, 'http', return_value=(page, 'https://www.google.com/search', 'text/html')):
+            leads = list(clipper.web_video_leads(['funny streamer'], api, []))
+        self.assertEqual(len(leads), 1)
+        self.assertTrue(leads[0]['discovery_only'])
+        self.assertEqual(leads[0]['media']['provider'], 'Facebook via Google')
+        with patch.dict(os.environ, {'PULSE_AUTHORIZED_VIDEO_URLS': '[]'}):
+            with patch.object(clipper.subprocess, 'run', side_effect=OSError):
+                clipper.promote_web_leads(leads, api, [])
+        self.assertTrue(leads[0]['discovery_only'])
+
+    def test_authorized_facebook_lead_enters_download_queue(self):
+        api = API()
+        url = 'https://www.facebook.com/watch/?v=123456'
+        leads = [{'discovery_only': True, 'media': {'source_url': url}}]
+        with patch.dict(os.environ, {'PULSE_AUTHORIZED_VIDEO_URLS': '["' + url + '"]'}):
+            clipper.promote_web_leads(leads, api, [])
+        self.assertFalse(leads[0]['discovery_only'])
+        self.assertTrue(leads[0]['media']['rights_confirmed'])
 
     def test_research_does_not_imply_reuse_permission(self):
         api = API()
