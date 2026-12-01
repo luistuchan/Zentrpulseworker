@@ -108,8 +108,108 @@ def discover(budget, *, api, topics=(), warnings=None):
     except (api.Hold, api.Wait) as exc:
         warnings.append('Publisher discovery unavailable: ' + type(exc).__name__)
     # Search the public web separately from the YouTube API and its quota.
-    leads.extend(web_video_leads(queries, api, warnings))
+    web_leads = list(web_video_leads(queries, api, warnings))
+    leads.extend(web_leads)
+    promote_web_leads(web_leads, api, warnings)
     return leads
+
+
+def promote_web_leads(leads, api, warnings):
+    """Check public metadata and queue eligible web discoveries without paid APIs.
+
+    A public URL alone does not establish permission. Explicitly authorized
+    URLs may be supplied by the operator; otherwise require a reusable license.
+    Never circumvent login, private-video, or rate-limit restrictions.
+    """
+    import public_media
+    authorized = set()
+    try:
+        supplied = json.loads(os.getenv('PULSE_AUTHORIZED_VIDEO_URLS', '[]'))
+        if isinstance(supplied, list):
+            authorized = {x for x in supplied if isinstance(x, str)}
+    except (ValueError, TypeError):
+        warnings.append('Invalid PULSE_AUTHORIZED_VIDEO_URLS JSON; ignoring')
+    checked = 0
+    promoted = 0
+    blocked_hosts = set()
+    # Give multiple platforms an opportunity before exhausting the probe budget.
+    groups = {}
+    for lead in leads:
+        media = lead.get('media', {})
+        url = media.get('source_url', '')
+        host = urllib.parse.urlsplit(url).hostname or ''
+        family = next((x for x in ('youtube.com', 'facebook.com', 'instagram.com',
+                      'tiktok.com', 'vimeo.com', 'dailymotion.com', 'reddit.com',
+                      'twitch.tv') if host == x or host.endswith('.' + x)), host)
+        groups.setdefault(family, []).append(lead)
+    ordered = []
+    while any(groups.values()):
+        for group in groups.values():
+            if group:
+                ordered.append(group.pop(0))
+    for lead in ordered:
+        media = lead['media']
+        url = media['source_url']
+        p = urllib.parse.urlsplit(url)
+        host = p.hostname or ''
+        if not host or host in blocked_hosts or is_wikimedia(url):
+            continue
+        try:
+            api.public_url(url)
+        except (api.Hold, api.Wait, ValueError, TypeError):
+            continue
+        if url in authorized:
+            media.update(rights_confirmed=True, license='user-authorized',
+                         rights_note='Operator explicitly authorized this exact video URL')
+            lead['discovery_only'] = False
+            promoted += 1
+            continue
+        if checked >= 10:
+            continue
+        # Direct media needs an explicit authorization or independent license.
+        if p.path.lower().endswith(('.mp4', '.webm')):
+            continue
+        checked += 1
+        try:
+            proc = subprocess.run(
+                [sys.executable, '-m', 'yt_dlp', '--ignore-config', '--no-playlist',
+                 '--skip-download', '--dump-single-json', '--no-warnings',
+                 '--socket-timeout', '8', '--retries', '0', '--', url],
+                timeout=15, check=True, capture_output=True)
+            info = json.loads(proc.stdout)
+        except subprocess.CalledProcessError as exc:
+            detail = (exc.stderr or b'').decode('utf-8', errors='replace').lower()
+            if '429' in detail or 'too many requests' in detail:
+                blocked_hosts.add(host)
+            continue
+        except (subprocess.TimeoutExpired, OSError, ValueError, TypeError):
+            continue
+        if not isinstance(info, dict) or info.get('is_live') or info.get('availability') in (
+                'private', 'premium_only', 'subscriber_only', 'needs_auth'):
+            continue
+        seconds = info.get('duration')
+        if not isinstance(seconds, (int, float)) or not 20 <= seconds <= 1200:
+            continue
+        lic = str(info.get('license') or '')
+        license_url = str(info.get('license_url') or '')
+        youtube = host in ('youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtu.be')
+        youtube_cc = youtube and ('creative commons attribution' in lic.lower()
+                                  or public_media.permitted_license(license_url))
+        if not (youtube_cc or public_media.permitted_license(lic)
+                or public_media.permitted_license(license_url)):
+            continue
+        if youtube:
+            media.update(license='creativeCommon', rights_note='Public extractor reports reusable license; recheck at download')
+        else:
+            media.update(license=license_url or lic, rights_confirmed=True,
+                         rights_note='Public extractor reports explicit reusable license; review before posting')
+        media['creator'] = str(info.get('uploader') or '')
+        lead['title'] = 'Web clip: ' + str(info.get('title') or lead['title'])
+        lead['views'] = int(info.get('view_count') or 0)
+        lead['discovery_only'] = False
+        promoted += 1
+    warnings.append('Web video eligibility: checked %d, queued %d; other links remain research-only' %
+                    (checked, promoted))
 
 
 def web_video_leads(queries, api, warnings):
@@ -223,7 +323,7 @@ def source_media(entry, folder, api):
     authorized_video_hosts = ('vimeo.com', 'dailymotion.com', 'dai.ly', 'twitch.tv', 'reddit.com')
     is_social = any(p.hostname == host or (p.hostname or '').endswith('.' + host)
                     for host in social_hosts + authorized_video_hosts)
-    if p.hostname in ('www.youtube.com', 'youtube.com', 'youtu.be') or is_social:
+    if p.hostname in ('www.youtube.com', 'youtube.com', 'm.youtube.com', 'youtu.be') or is_social:
         if is_social and (cc or media.get('rights_confirmed') is not True):
             raise api.Hold('Social clip requires explicit reuse authorization')
 
