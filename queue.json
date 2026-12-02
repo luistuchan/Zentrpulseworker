@@ -11333,9 +11333,12 @@
         "license": "creativeCommon"
       },
       "id": "40ef52bea579cba3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.746159+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-02T01:52:51.379399+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "a64d486b940d4323": {
       "title": "Clip highlight: funny animals | funny pets | funniest cat reactions | Footage No Copyright",
@@ -11352,9 +11355,12 @@
         "license": "creativeCommon"
       },
       "id": "a64d486b940d4323",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.810167+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-02T01:52:52.523700+00:00",
+      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
     },
     "80bdb03092b25941": {
       "title": "Clip highlight: Try not to laugh - Funny dogs 🐶 and cats  😻 reaction || Funny pets compilation 2021 || Animal Gags",
@@ -11721,7 +11727,7 @@
     }
   },
   "budget": {
-    "day": "2026-11-30",
+    "day": "2026-12-01",
     "reset_timezone": "America/Los_Angeles",
     "youtube": 13
   },
@@ -11729,39 +11735,25 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-01T07:28:08.459720+00:00",
+    "started_at": "2026-12-02T01:52:51.331603+00:00",
     "attempted_ids": [
-      "64e6330b94ae1f9d",
-      "603181dca31f39a6",
-      "0dbfc16970f4a4b0",
-      "1bdca34c635dd1f7",
-      "4754eea104fe350c",
-      "81b65a57ffceda52",
-      "1286d8a131330f41",
-      "049556bfd41a57a7",
-      "9f1c3dcd24dae7b6"
+      "40ef52bea579cba3",
+      "a64d486b940d4323"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "64e6330b94ae1f9d": 0,
-      "603181dca31f39a6": 0,
-      "0dbfc16970f4a4b0": 0,
-      "1bdca34c635dd1f7": 0,
-      "4754eea104fe350c": 0,
-      "81b65a57ffceda52": 0,
-      "1286d8a131330f41": 0,
-      "049556bfd41a57a7": 0,
-      "9f1c3dcd24dae7b6": 0
+      "40ef52bea579cba3": 0,
+      "a64d486b940d4323": 0
     },
     "clip_download_failures": {
-      "youtube.com": 9
+      "youtube.com": 2
     },
     "categories_deferred": [
       "clipper"
     ],
-    "finished_at": "2026-12-01T07:28:17.878060+00:00",
-    "attempted": 9,
+    "finished_at": "2026-12-02T01:52:53.689861+00:00",
+    "attempted": 2,
     "completed": 0,
     "gemini_request_attempts": 0
   },
