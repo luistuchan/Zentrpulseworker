@@ -1889,7 +1889,7 @@ def produce_batch(state, budget, target):
         host = urllib.parse.urlsplit(media.get('source_url', '')).hostname or ''
         text = (job.get('title', '') + ' ' + job.get('discovery_query', '')).lower()
         entertaining = bool(re.search(r'funny|comedy|streamer|gaming|gameplay|reaction|prank|hilarious|podcast|challenge|speedrun|esports|sketch', text))
-        return (0 if media.get('path') else 1 if host not in ('youtube.com','www.youtube.com','youtu.be') else 2,
+        return (0 if media.get('path') else 1 if media.get('provider') in ('PeerTube', 'Internet Archive') else 2 if host not in ('youtube.com','www.youtube.com','youtu.be','m.youtube.com') else 3,
                 -int(entertaining), -int(job.get('views', 0) or 0))
     pending = sorted(state['jobs'].values(), key=lambda job: (clip_rank(job), priority(job)))
     # Clipper jobs use local editing and remain eligible when AI is unavailable.
@@ -1924,7 +1924,7 @@ def produce_batch(state, budget, target):
                 clip_host = urllib.parse.urlsplit(job.get('media', {}).get('source_url', '')).hostname if is_clip else None
                 if clip_host and (clip_host in ('youtube.com', 'www.youtube.com', 'youtu.be', 'm.youtube.com')):
                     clip_host = 'youtube.com'
-                if clip_host and clip_host in blocked_clip_hosts:
+                if clip_host and (clip_host in blocked_clip_hosts or clip_download_failures[clip_host] >= 2):
                     continue
                 if is_clip and job['status'] == 'WAITING' and 'http 429' in blocker:
                     try:
