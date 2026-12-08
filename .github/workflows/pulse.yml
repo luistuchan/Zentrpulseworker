@@ -3,7 +3,7 @@ name: ZENTR Pulse Production
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:
