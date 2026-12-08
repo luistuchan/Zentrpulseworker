@@ -41,7 +41,7 @@ SCRIPT_PIPELINE_VERSION = 3
 EXACT_FOOTAGE_REPLAN_VERSION = 2
 CATEGORIES = {
     'movies': 'movie scene hidden clue explained',
-    'creators': 'streamer viral moment context explained',
+    'creators': 'creator economy platform trends independent creator business explained',
     'culture': 'internet viral phenomenon origin explained',
     'science': 'science discovery mechanism explained',
     'sports': 'sports unusual rule technique explained',
@@ -2234,6 +2234,7 @@ def main():
         budget, warnings = Budget(state), []
         footage = os.getenv('PULSE_GAMEPLAY_URL', '').strip()
         if footage:
+            raise Hold('Direct gameplay and streamer clip production are disabled by editorial policy')
             title = os.getenv('PULSE_GAMEPLAY_TITLE', '').strip()
             if args.retry or not title or os.getenv('PULSE_GAMEPLAY_RIGHTS') != 'true':
                 raise Hold('Gameplay intake requires a title and reuse confirmation, with retry_job empty')
