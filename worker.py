@@ -221,7 +221,10 @@ def source_text(url):
     if 'html' not in content_type and 'text/plain' not in content_type:
         raise Hold('Source is not readable HTML or text')
     parser = ArticleText()
-    parser.feed(raw.decode('utf-8', errors='replace'))
+    decoded = raw.decode('utf-8', errors='replace')
+    if decoded.count('\ufffd') > max(5, len(decoded) // 100) or '\x00' in decoded:
+        raise Hold('Source contains unreadable binary or corrupt text')
+    parser.feed(decoded)
     text = ' '.join(' '.join(parser.parts).split())[:24000]
     if len(text) < 600:
         raise Hold('Source text missing, too short, or blocked')
@@ -621,7 +624,7 @@ def validate_plan(plan, sources, target, min_sources=2):
             quote = item.get('quote', '')
             if not src or not isinstance(quote, str) or len(quote) < 20 or quote not in src['text']:
                 raise Hold('Evidence quote not found in fetched source')
-            domains.add(urllib.parse.urlsplit(src['url']).hostname.removeprefix('www.'))
+            domains.add(source_domain(src['url']))
         claim_map[claim['id']] = claim
     if len(domains) < min_sources:
         raise Hold('Insufficient evidence sources for this content type')
@@ -1479,6 +1482,29 @@ def render(plan, entry, folder, budget, target):
     entry['_used_stock'] = []
     entry['_stock_ai_start'] = budget.run_counts['ai']
     video_context = '\n'.join([entry.get('title', ''), *(scene['narration'] for scene in plan['scenes'])])
+    # Resolve all missing visual assets before spending time encoding any scene.
+    prepared = {}
+    for scene in plan['scenes']:
+        out = folder / (scene['id'] + '.mp4')
+        prior = load(folder / (scene['id'] + '.json'), {})
+        scene_key = hashlib.sha256(json.dumps({'scene': scene, 'assets': entry.get('assets', {}),
+                                              'audio': entry.get('audio', {}),
+                                              'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
+                                              if entry.get('audio', {}).get(scene['id']) else None,
+                                              'voice': os.getenv('TTS_VOICE', 'en-US-AndrewNeural'),
+                                              'layout_version': 9}, sort_keys=True).encode()).hexdigest()
+        prior_asset = prior.get('asset', {})
+        if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
+                and description_credit_allowed(prior_asset) and out.exists()
+                and prior.get('scene_key') == scene_key and prior.get('render_sha256') == digest(out)):
+            asset_id = prior_asset.get('id')
+            if asset_id is not None:
+                entry['_used_stock'].append('pixabay:' + str(asset_id) if prior_asset.get('provider') == 'Pixabay' else asset_id)
+            entry['_used_stock'].extend(x['id'] for x in prior_asset.get('additional_photos', []))
+            continue
+        _, seconds = narration(scene, folder, entry)
+        prepared[scene['id']] = select_asset({**scene, '_required_seconds': seconds,
+                                              '_video_context': video_context}, entry, folder, budget)
     for scene in plan['scenes']:
         out = folder / (scene['id'] + '.mp4')
         meta_path = folder / (scene['id'] + '.json')
@@ -1507,8 +1533,7 @@ def render(plan, entry, folder, budget, target):
                 entry.setdefault('_used_stock', []).append('pixabay:' + str(prior['asset']['id']))
             continue
         audio, seconds = narration(scene, folder, entry)
-        asset, metadata = select_asset({**scene, '_required_seconds': seconds, '_video_context': video_context},
-                                       entry, folder, budget)
+        asset, metadata = prepared[scene['id']]
         photos = [(asset, metadata)]
         if metadata.get('provider') == 'Pixabay photo':
             while seconds / len(photos) > 3:
@@ -1594,7 +1619,7 @@ def source_topic_match(title, source):
     terms = set(re.findall(r'[a-z0-9]+', title.rsplit(' - ', 1)[0].lower()))
     terms = {x for x in terms if len(x) > 2 and x not in SEARCH_STOPWORDS}
     words = set(re.findall(r'[a-z0-9]+', source.get('text', '').lower()))
-    return not terms or len(terms & words) >= min(3, len(terms))
+    return bool(terms) and len(terms & words) >= min(len(terms), max(3, (len(terms) * 2 + 2) // 3))
 
 
 def source_domain(url):
@@ -2287,17 +2312,8 @@ def main():
             if duplicate(item['title'], [x['title'] for x in state['jobs'].values()]):
                 continue
             state['jobs'][job_id] = {**item, 'id': job_id, 'status': 'QUEUED', 'created_at': now(), 'attempts': 0}
-        reopen_source_holds(state)
-        # Retry previously downloaded clips once after the local ASR timing repair.
-        for job in state['jobs'].values():
-            if (job.get('content_type') == 'clipper' and job.get('status') == 'HOLD'
-                    and job.get('blocker') == 'Clipper transcript timestamps/text are invalid'
-                    and not job.get('asr_timing_repair_v1')):
-                job.update(status='QUEUED', attempts=0, asr_timing_repair_v1=True)
-                job.pop('blocker', None)
-        reopen_script_holds(state)
-        reopen_stock_holds(state)
-        reopen_exact_footage_holds(state)
+        # Keep rejected candidates held; fresh discovery replaces them.
+        # Do not automatically recycle held scripts or unavailable footage.
         if budget.day_reset:
             # Do not carry yesterday's daily-quota WAITING state forever.
             # A fresh run can determine whether the upstream provider is ready.
