@@ -27,7 +27,7 @@ def fixture():
 
 
 class WorkerTests(unittest.TestCase):
-    def test_stalled_news_batch_allows_clipper_with_ai_cap_exhausted(self):
+    def test_stalled_news_batch_does_not_restore_excluded_clipper(self):
         news_batch = {'category': 'world_news', 'completed': 1, 'story_keys': ['prior-news']}
         state = {
             'content_batch': news_batch,
@@ -46,10 +46,17 @@ class WorkerTests(unittest.TestCase):
                 budget = w.Budget(state)
                 budget.counts['ai'] = 96
                 w.produce_batch(state, budget, 30)
-        self.assertEqual(state['last_run']['attempted_ids'], ['clip'])
+        self.assertEqual(state['last_run']['attempted_ids'], [])
         self.assertEqual(state['deferred_content_batches']['world_news'], news_batch)
         self.assertEqual(state['jobs']['news']['status'], 'WAITING')
-        process.assert_called_once()
+        process.assert_not_called()
+
+    def test_description_credit_policy(self):
+        meta = {'provider': 'Internet Archive', 'license_url': 'https://creativecommons.org/licenses/by/4.0/', 'creator': 'Example', 'source_url': 'https://example.org/video'}
+        self.assertTrue(w.description_credit_allowed(meta))
+        self.assertFalse(w.description_credit_allowed({**meta, 'requires_on_screen_credit': True}))
+        self.assertFalse(w.description_credit_allowed({'provider': 'unknown'}))
+        self.assertIn('Example', w.footage_credit_lines([meta])[0])
 
     def test_preflight_excludes_youtube_and_invalid_files_without_stopping(self):
         def clip(id, url, provider='PeerTube'):
@@ -165,19 +172,19 @@ class WorkerTests(unittest.TestCase):
     def test_stalled_rotation_moves_to_next_available_category(self):
         state = {'jobs': {
             'news': {'id': 'news', 'title': 'Fresh report', 'category': 'world_news', 'status': 'QUEUED'},
-            'clip': {'id': 'clip', 'title': 'Creator moment', 'category': 'clipper', 'status': 'QUEUED'}},
+            'clip': {'id': 'clip', 'title': 'Science discovery', 'category': 'science', 'status': 'QUEUED'}},
             'content_cycle_index': 0, 'content_batch': {'category': 'world_news', 'completed': 0,
             'story_keys': [], 'media_hashes': [], 'source_urls': []}}
         batch = w.current_batch(state, excluded={'world_news'})
-        self.assertEqual(batch['category'], 'clipper')
+        self.assertEqual(batch['category'], 'science')
 
     def test_other_topics_remain_in_rotation(self):
-        self.assertIn('clipper', w.CONTENT_CYCLE)
+        self.assertNotIn('clipper', w.CONTENT_CYCLE)
         self.assertIn('science', w.CONTENT_CYCLE)
         self.assertNotIn('true_events', w.CONTENT_CYCLE)
         self.assertNotIn('gaming', w.CONTENT_CYCLE)
         self.assertEqual(w.CONTENT_CYCLE.count('world_news'), 1)
-        self.assertEqual(len(w.CONTENT_CYCLE), 9)
+        self.assertEqual(len(w.CONTENT_CYCLE), 8)
         self.assertIn('president', w.CONTENT_CYCLE)
         self.assertEqual(w.BATCH_SIZE, 3)
 
