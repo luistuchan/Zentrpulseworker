@@ -9040,9 +9040,10 @@
         "license": "creativeCommon"
       },
       "id": "ab066103b5efd5c3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:10.901375+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "663d1d7e44397046": {
       "title": "Clip highlight: The war between Ukraine and Russia is entering a dangerous phase – large-scale humanitarian crisis",
@@ -9058,9 +9059,10 @@
         "license": "creativeCommon"
       },
       "id": "663d1d7e44397046",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:10.988074+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "7ae72a3ecf1d4207": {
       "title": "Clip highlight: GOOD NEWS: SENATE HEARING YESTERDAY ON CRYPTO.",
@@ -9076,9 +9078,10 @@
         "license": "creativeCommon"
       },
       "id": "7ae72a3ecf1d4207",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.036355+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "fb67a24d9dafd0da": {
       "title": "Clip highlight: The ‘Right to Food’ Revisited: The Cost of Living Crisis & the Coming Crash",
@@ -9094,9 +9097,10 @@
         "license": "creativeCommon"
       },
       "id": "fb67a24d9dafd0da",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.104494+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "2270b4030d5eb46d": {
       "title": "Clip highlight: Disaster for Russia: They lost 50,000 people for this Ukrainian city",
@@ -9112,9 +9116,10 @@
         "license": "creativeCommon"
       },
       "id": "2270b4030d5eb46d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.170023+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "bef17b27bd0392d2": {
       "title": "Clip highlight: Russia has lost almost all of its Kalibr-class submarines: Putin was defeated at sea",
@@ -9130,9 +9135,10 @@
         "license": "creativeCommon"
       },
       "id": "bef17b27bd0392d2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.249152+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "f5e0dae05bb5015d": {
       "title": "Clip highlight: US general called on US authorities to take risks for the sake of Ukraine",
@@ -9148,9 +9154,10 @@
         "license": "creativeCommon"
       },
       "id": "f5e0dae05bb5015d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.321370+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "c61b4d396e559d41": {
       "title": "Clip highlight: Ukraine launches more long-range drones than Russia for the first time",
@@ -9166,9 +9173,10 @@
         "license": "creativeCommon"
       },
       "id": "c61b4d396e559d41",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.389666+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "e4bd003644ba0534": {
       "title": "Clip highlight: \"This is exactly what Putin feared\": A US general explained how Ukraine built a new army",
@@ -9184,9 +9192,10 @@
         "license": "creativeCommon"
       },
       "id": "e4bd003644ba0534",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.472943+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "5741f4cda81dae43": {
       "title": "Clip highlight: Ukrainian drones disable Russian military airfields and choose vulnerable targets inside Russia",
@@ -9202,9 +9211,10 @@
         "license": "creativeCommon"
       },
       "id": "5741f4cda81dae43",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.561909+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "cdf7d0cf96906670": {
       "title": "Clip highlight: A precise strike by Ukrainian artillery: it is destroyed a North Korean type-75 MLRS",
@@ -9220,9 +9230,10 @@
         "license": "creativeCommon"
       },
       "id": "cdf7d0cf96906670",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.643719+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "c02ccc129f916733": {
       "title": "Clip highlight: Putin carries out a secret mobilization that is larger than in 2022; this leads to unrests",
@@ -9238,9 +9249,10 @@
         "license": "creativeCommon"
       },
       "id": "c02ccc129f916733",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.726911+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "843eb837dfb9acf4": {
       "title": "Miley Cyrus marries Maxx Morando in California ceremony",
@@ -9387,9 +9399,10 @@
         "license": "creativeCommon"
       },
       "id": "4ec45e1477a38363",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.167876+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "448ac4b1120bd5a3": {
       "title": "Clip highlight: Screw the Schedule! We're going over VtM V6 then MAYBE playing some Dune",
@@ -9405,9 +9418,10 @@
         "license": "creativeCommon"
       },
       "id": "448ac4b1120bd5a3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.262752+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "cbe613169c7f6f54": {
       "title": "Clip highlight: The Christmas Candle",
@@ -9423,9 +9437,10 @@
         "license": "creativeCommon"
       },
       "id": "cbe613169c7f6f54",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.305064+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "6c6326a0582fd01e": {
       "title": "Clip highlight: Why Prince Was Pure Genius",
@@ -9441,9 +9456,10 @@
         "license": "creativeCommon"
       },
       "id": "6c6326a0582fd01e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.355125+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "805235e97ce5a841": {
       "title": "Clip highlight: Charlton Heston: 5 Inspiring Facts!",
@@ -9459,9 +9475,10 @@
         "license": "creativeCommon"
       },
       "id": "805235e97ce5a841",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.412034+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "6d5b6440ef23d53c": {
       "title": "Clip highlight: A BEAUTIFUL DAY IN THE NEIGHBORHOOD (2019) | Reel vs Real People 😱 #truestory",
@@ -9477,9 +9494,10 @@
         "license": "creativeCommon"
       },
       "id": "6d5b6440ef23d53c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.504002+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "e8b20bcca7d4b94a": {
       "title": "Clip highlight: What Really Happened to Christopher Lambert?",
@@ -9495,9 +9513,10 @@
         "license": "creativeCommon"
       },
       "id": "e8b20bcca7d4b94a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.570604+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "20922b2cc3add99f": {
       "title": "Clip highlight: Paulina Kellogg Wright Davis | Wikipedia audio article",
@@ -9513,9 +9532,10 @@
         "license": "creativeCommon"
       },
       "id": "20922b2cc3add99f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.646642+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "99129146f6b55485": {
       "title": "Clip highlight: Everything You Need To Know About Charles Manson | Charles Manson Biography |",
@@ -9531,9 +9551,10 @@
         "license": "creativeCommon"
       },
       "id": "99129146f6b55485",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.744164+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "10a702fcfc0fe173": {
       "title": "Clip highlight: Partridge Family Bus: David Cassidy reveals the secret Joyride & Behind-the-Scenes Story",
@@ -9549,9 +9570,10 @@
         "license": "creativeCommon"
       },
       "id": "10a702fcfc0fe173",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.854228+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "bda9f5ed75ad117b": {
       "title": "Clip highlight: Remembering Jeff Porcaro - The Drumming Legend of Toto",
@@ -9567,9 +9589,10 @@
         "license": "creativeCommon"
       },
       "id": "bda9f5ed75ad117b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.928288+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "f6457a2ec6a5f32a": {
       "title": "Clip highlight: Pacemakers - What they don't tell you!  with Mrs. Susan Kasperski",
@@ -9585,9 +9608,10 @@
         "license": "creativeCommon"
       },
       "id": "f6457a2ec6a5f32a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.015399+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "027f927fc74e0128": {
       "title": "Clip highlight: The Queer History of the Rocky Horror Picture Show",
@@ -9603,9 +9627,10 @@
         "license": "creativeCommon"
       },
       "id": "027f927fc74e0128",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.090234+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "26ad0d8a23f7690e": {
       "title": "Clip highlight: DOE Refuses Cleanup of Santa Susana Lab~Californian's Pay With Their Lives!!! RANT #3",
@@ -9621,9 +9646,10 @@
         "license": "creativeCommon"
       },
       "id": "26ad0d8a23f7690e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.201303+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "e32c57879d333a3e": {
       "title": "Australia warns tech giants of multibillion-dollar fines for online ‘harm’",
@@ -9866,9 +9892,10 @@
         "license": "creativeCommon"
       },
       "id": "1cf57dca6078d633",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T07:24:30.599669+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "e8b3866baf3c6747": {
       "title": "Clip highlight: Don’t Wait for Tomorrow: Good Health Begins Today at Cell Health Clinic",
@@ -9884,9 +9911,10 @@
         "license": "creativeCommon"
       },
       "id": "e8b3866baf3c6747",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T07:24:30.701705+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "d77d808fe2f82a63": {
       "title": "Clip highlight: Man in racist homophobic #TikTok video at #InNOut Burger charged with hate crimes",
@@ -9974,9 +10002,10 @@
         "license": "creativeCommon"
       },
       "id": "b79f43c949cc89d8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.043060+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "54475911f815f538": {
       "title": "Clip highlight: U.S. Vietnam Soldier Describes War Crimes #history #vietnam #army",
@@ -9992,9 +10021,10 @@
         "license": "creativeCommon"
       },
       "id": "54475911f815f538",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.108748+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "f13a151de134d63c": {
       "title": "Clip highlight: Exonerated man fatally shot during traffic stop",
@@ -10010,9 +10040,10 @@
         "license": "creativeCommon"
       },
       "id": "f13a151de134d63c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.162596+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "57ff42e383460004": {
       "title": "Clip highlight: MPA 7 AM News Update | November 23, 2026",
@@ -10028,9 +10059,10 @@
         "license": "creativeCommon"
       },
       "id": "57ff42e383460004",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.513239+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "d5053836438db5a3": {
       "title": "Clip highlight: Hundreds Decry Violence | Against Rohingya Muslims | at Ottawa Protest",
@@ -10046,9 +10078,10 @@
         "license": "creativeCommon"
       },
       "id": "d5053836438db5a3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.638698+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "0f9407bcc61fafb7": {
       "title": "Clip highlight: Huge protest rally against atrocities on Rohingya Muslims #Kashmir",
@@ -10064,9 +10097,10 @@
         "license": "creativeCommon"
       },
       "id": "0f9407bcc61fafb7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.713764+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "0b3bbf521a81009f": {
       "title": "Clip highlight: The Nvidia Scandal Is Deeper Than You Think",
@@ -10082,9 +10116,10 @@
         "license": "creativeCommon"
       },
       "id": "0b3bbf521a81009f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.772000+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "80e03b0869ebf598": {
       "title": "Clip highlight: Nvidia Reinstates Jensen Huang as CEO—Stock Rockets 31% After Trump Backs Him",
@@ -10100,9 +10135,10 @@
         "license": "creativeCommon"
       },
       "id": "80e03b0869ebf598",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.852975+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "51a3f4696d583cfc": {
       "title": "Clip highlight: How China Crashed America's Biggest AI Chip Company",
@@ -10118,9 +10154,10 @@
         "license": "creativeCommon"
       },
       "id": "51a3f4696d583cfc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.919063+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "02f925e2ac6cc93e": {
       "title": "Clip highlight: Chimera l What are Chimera's l Biological words l Biology By Neha 🌻 #youtubeshorts #shorts #chimera",
@@ -10136,9 +10173,10 @@
         "license": "creativeCommon"
       },
       "id": "02f925e2ac6cc93e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:32:46.020450+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "57e7c00084557150": {
       "title": "Clip highlight: Qui sont Connor Storrie et Hudson Williams, les stars de la série \"Heated Rivalry\" ?",
@@ -10154,9 +10192,10 @@
         "license": "creativeCommon"
       },
       "id": "57e7c00084557150",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.090456+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "485975e38f4c5dcf": {
       "title": "Clip highlight: Finally broken and opening up | Heartstopper s2ep5",
@@ -10172,9 +10211,10 @@
         "license": "creativeCommon"
       },
       "id": "485975e38f4c5dcf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.166095+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "dd371426562af1c6": {
       "title": "Clip highlight: Clothing Makes Ilya Rozanov | Heated Rivalry",
@@ -10190,9 +10230,10 @@
         "license": "creativeCommon"
       },
       "id": "dd371426562af1c6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.236914+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "63a0c269b9a02aef": {
       "title": "Clip highlight: The Foot Touch: A Heated Rivalry Deep Dive",
@@ -10208,9 +10249,10 @@
         "license": "creativeCommon"
       },
       "id": "63a0c269b9a02aef",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.310314+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "6a6282980e41899e": {
       "title": "Clip highlight: Gay Man React to Netflix's *BOOTS* (Episodes 1, 2, & 3) *The Pink Marine* Book Adaptation | REACTION",
@@ -10952,9 +10994,10 @@
         "license": "creativeCommon"
       },
       "id": "50a80a20ab04a2b8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.438479+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "ac25f8a8d0508be2": {
       "title": "Clip highlight: Fishtank live season 3 winner Burt's funniest moments on Matan Evan's Podcast",
@@ -10971,9 +11014,10 @@
         "license": "creativeCommon"
       },
       "id": "ac25f8a8d0508be2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.559663+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "9981373fbdf2e901": {
       "title": "Clip highlight: Slop City Podcast Funniest Moment",
@@ -10990,9 +11034,10 @@
         "license": "creativeCommon"
       },
       "id": "9981373fbdf2e901",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.596481+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "5869e903dcbd81e8": {
       "title": "Clip highlight: Bitter Betty Podcast - Funny moments and behind the scenes",
@@ -11009,9 +11054,10 @@
         "license": "creativeCommon"
       },
       "id": "5869e903dcbd81e8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.646904+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "39bd03d06b88fc69": {
       "title": "Clip highlight: Joining random and interesting Podcasts on Roblox | Podcast Funny Moments, Talent show, Liver King",
@@ -11028,9 +11074,10 @@
         "license": "creativeCommon"
       },
       "id": "39bd03d06b88fc69",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.721665+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "d26351968caf0ee3": {
       "title": "Clip highlight: Food Fight! (Extended Version) | with The Swedish Chef | Muppisode | The Muppets",
@@ -11377,9 +11424,10 @@
         "license": "creativeCommon"
       },
       "id": "80bdb03092b25941",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.881780+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "16405d44c46c1beb": {
       "title": "Clip highlight: Funny Cats & Dogs reaction to Human Emoji's.",
@@ -11396,9 +11444,10 @@
         "license": "creativeCommon"
       },
       "id": "16405d44c46c1beb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.926370+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "401f87c9cd340623": {
       "title": "Clip highlight: FUNNY ANIMAL VIDEOS 2019 - FUNNY ANIMAL REACTIONS",
@@ -11415,9 +11464,10 @@
         "license": "creativeCommon"
       },
       "id": "401f87c9cd340623",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.973176+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "e4166c9aaa1edfbe": {
       "title": "Clip highlight: Dogs And Cats Reaction To Food - Funny Animal Reaction",
@@ -11434,9 +11484,10 @@
         "license": "creativeCommon"
       },
       "id": "e4166c9aaa1edfbe",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:33.024570+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "543362642de70b43": {
       "title": "Clip highlight: Cute Kittens Funny Reactions, Playful Friends & Adorable Feline Fun 😂🐱",
@@ -11453,9 +11504,10 @@
         "license": "creativeCommon"
       },
       "id": "543362642de70b43",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-27T08:45:33.083967+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
     },
     "bbf1ea5cce4f04eb": {
       "title": "Pixabay clip: video game, arcade game, computer game, gamer, gaming controller, electronic game, digital games, game boy, game character, game pad, games, game, mobile game, gameplay, play the game, gaming background, gaming chair, gaming computer, gaming machine, gaming mouse, gaming set up",
@@ -11724,37 +11776,74 @@
       "video_sha256": "d71732e45a2f3944e3bbb5c3919ec8937530e05699e28f48b55fcf3a814485ad",
       "source_media_sha256": "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8",
       "completed_at": "2026-11-29T02:53:25.999709+00:00"
+    },
+    "0617ebb4b99e358d": {
+      "title": "PeerTube clip: Joe Rogan Podcast | Content Warning",
+      "category": "clipper",
+      "content_type": "clipper",
+      "discovery_query": "funny podcast moment",
+      "discovered_at": "2026-12-08T03:29:16.218598+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://spook.tube/static/streaming-playlists/hls/73152f79-f1ac-42ef-9e4c-08158e01e30c/e910b685-75a6-40b3-b721-7b18e6876502-420-fragmented.mp4",
+        "title": "Joe Rogan Podcast | Content Warning",
+        "attribution_url": "https://spook.tube/videos/watch/73152f79-f1ac-42ef-9e4c-08158e01e30c",
+        "creator": "ONEcalledE",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Public provider item-level rights metadata; verify before posting"
+      },
+      "id": "0617ebb4b99e358d",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-12-08T03:36:00.812399+00:00",
+      "attempts": 1,
+      "source_check_at": "2026-12-08T03:36:00.814110+00:00",
+      "source_verified_at": "2026-12-08T03:36:02.362104+00:00",
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-08T03:36:02.436642+00:00",
+      "video_sha256": "28482923f00858ff89b496e42e951785f566d3c57dbed0a8e79985b9b1a0fbf0",
+      "source_media_sha256": "d8b79e9efba307f0af462c51285618009169fe463d363162d77e9888f10dcb8b",
+      "completed_at": "2026-12-08T03:36:32.490409+00:00"
     }
   },
   "budget": {
-    "day": "2026-12-01",
+    "day": "2026-12-07",
     "reset_timezone": "America/Los_Angeles",
     "youtube": 13
   },
   "content_cycle_index": 2,
-  "content_batch": null,
+  "content_batch": {
+    "category": "clipper",
+    "completed": 3,
+    "story_keys": [
+      "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
+      "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4",
+      "https://spook.tube/static/streaming-playlists/hls/73152f79-f1ac-42ef-9e4c-08158e01e30c/e910b685-75a6-40b3-b721-7b18e6876502-420-fragmented.mp4"
+    ],
+    "media_hashes": [
+      "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
+      "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8",
+      "d8b79e9efba307f0af462c51285618009169fe463d363162d77e9888f10dcb8b"
+    ],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-02T01:52:51.331603+00:00",
+    "started_at": "2026-12-08T03:36:02.386774+00:00",
     "attempted_ids": [
-      "40ef52bea579cba3",
-      "a64d486b940d4323"
+      "0617ebb4b99e358d"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "0617ebb4b99e358d"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "40ef52bea579cba3": 0,
-      "a64d486b940d4323": 0
+      "0617ebb4b99e358d": 0
     },
-    "clip_download_failures": {
-      "youtube.com": 2
-    },
-    "categories_deferred": [
-      "clipper"
-    ],
-    "finished_at": "2026-12-02T01:52:53.689861+00:00",
-    "attempted": 2,
-    "completed": 0,
+    "finished_at": "2026-12-08T03:36:32.507469+00:00",
+    "attempted": 1,
+    "completed": 1,
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -11806,21 +11895,14 @@
       "started_at": "2026-11-29T02:53:28.903303+00:00",
       "message_id": 72,
       "completed_at": "2026-11-29T02:53:31.624237+00:00"
+    },
+    "75cc6ab4d98a62ebfc0c222ac7ca4830c529ffcef86c0c33e6a99440c936213a": {
+      "status": "DELIVERED",
+      "video_sha256": "28482923f00858ff89b496e42e951785f566d3c57dbed0a8e79985b9b1a0fbf0",
+      "started_at": "2026-12-08T03:36:33.263522+00:00",
+      "message_id": 91,
+      "completed_at": "2026-12-08T03:36:36.452971+00:00"
     }
   },
-  "deferred_content_batches": {
-    "clipper": {
-      "category": "clipper",
-      "completed": 2,
-      "story_keys": [
-        "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
-        "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4"
-      ],
-      "media_hashes": [
-        "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
-        "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8"
-      ],
-      "source_urls": []
-    }
-  }
+  "deferred_content_batches": {}
 }
