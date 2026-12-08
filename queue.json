@@ -308,7 +308,7 @@
       },
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-20T23:46:02.134872+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "6832207212ec0e88": {
       "title": "New Genome Studies Revisit How Andes Hantavirus Spread on a Cruise Ship - Nature World News",
@@ -331,7 +331,7 @@
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-21T20:44:23.857937+00:00",
       "script_pipeline_version": 3,
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "15ed27b00a04aaa4": {
       "title": "The mystery of how hair knows where to grow may finally be solved - Science Daily",
@@ -1383,7 +1383,7 @@
         }
       },
       "stock_pipeline_version": 6,
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "3a44bdb665e0ff78": {
       "title": "Hair Relaxer Lawsuit Settlement | November 2026 Litigation Update - Lawsuit Information Center",
@@ -2640,7 +2640,7 @@
       "created_at": "2026-11-16T23:19:55.757715+00:00",
       "attempts": 1,
       "last_attempt_at": "2026-11-16T23:43:55.091954+00:00",
-      "blocker": "Clipper source could not be downloaded; supply local footage or another source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "71df9ccee3ea9cca": {
       "title": "Clip highlight: REACTING to FUNNY Animal Videos That Made Me Lose It 😂",
@@ -2662,7 +2662,7 @@
       "created_at": "2026-11-16T23:19:55.771627+00:00",
       "attempts": 1,
       "last_attempt_at": "2026-11-16T23:43:56.263219+00:00",
-      "blocker": "Clipper source could not be downloaded; supply local footage or another source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "5ab1391583fd9750": {
       "title": "Ukraine holds peace talks with US, Europe as conflict escalates",
@@ -2897,7 +2897,7 @@
       "attempts": 1,
       "source_pipeline_version": 2,
       "last_attempt_at": "2026-11-17T02:05:25.007393+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "ad2e5099df43ef4b": {
       "title": "UK seeks closer ties with EU after Brexit fail",
@@ -3355,7 +3355,7 @@
       "attempts": 2,
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-20T17:53:43.398398+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "4861c924d73d37f4": {
       "title": "Folk music - Performance, Characteristics, Traditions - Britannica",
@@ -3726,7 +3726,7 @@
       "attempts": 1,
       "source_pipeline_version": 2,
       "last_attempt_at": "2026-11-17T17:59:49.437378+00:00",
-      "blocker": "Editor rejected candidate: The candidate data contains only one valid source domain with enough usable textual evidence; the second source is an entirely unrelated animated movie review (Justice League Dark:"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "8b9587d3b1af2ce3": {
       "title": "Trump signs executive order renaming Lake Ontario to 'Lake America' - ABC News - Breaking News, Latest News and Videos",
@@ -4217,7 +4217,7 @@
       },
       "stock_pipeline_version": 6,
       "youtube_visual_discovery": [],
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "0945926769a2e28b": {
       "title": "Discover all the heavy metal bands nominated for the 2027 Grammy Awards - Chaoszine",
@@ -4808,7 +4808,7 @@
       "attempts": 1,
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-20T17:58:59.532575+00:00",
-      "blocker": "Script needs 6-28 scenes; received 3"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "19e66308dc50e524": {
       "title": "15 Songs Like Slayyyter’s “DANCE…” for Electroclash Fans - RouteNote",
@@ -5594,7 +5594,7 @@
       "attempts": 2,
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-21T20:44:58.366591+00:00",
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled",
+      "blocker": "Excluded by Pulse editorial category policy",
       "youtube_visual_discovery": [],
       "stock_reviews": {
         "9c2ea461547baa7d23c5ac8036c2a0643e8992e7304cf4ccd4884c6008ac1438": {
@@ -6447,7 +6447,7 @@
         }
       },
       "youtube_visual_discovery": [],
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "15beb66b0697d5a4": {
       "title": "Jaja Bojz unveil \"Mare\" and a new video from their punk - KarloBag.eu",
@@ -8296,7 +8296,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:32:46.064857+00:00",
-      "blocker": "Wikimedia disabled for Pulse"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2810c54490466ad7": {
       "title": "Why is the US Army detonating lead-rich explosives in Iowa?",
@@ -8457,7 +8457,7 @@
           "reason": "The footage shows someone typing on a computer keyboard, which relates to the cryptocurrency exchange and digital finance theme of the FTX scandal video."
         }
       },
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e7715d838068450b": {
       "title": "Mammalian Protein Recoding by ADAR Editing Is Rare but Conserved - Bioengineer.org",
@@ -8476,7 +8476,7 @@
       "source_pipeline_version": 3,
       "last_attempt_at": "2026-11-21T20:47:26.370759+00:00",
       "script_pipeline_version": 3,
-      "blocker": "Pulse format: original-audio highlights only; narrated stories disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "ad39e831c82176aa": {
       "title": "How The Ronettes Defined The Girl Group Sound And Changed Pop Music Forever - That Eric Alper",
@@ -8545,7 +8545,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:40:51.491156+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2d2bab3ae4fe33ec": {
       "title": "Clip highlight: The Shocking Truth About Weed Killer (Glyphosate) in Your Food! | Dr. Steven Gundry",
@@ -8566,7 +8566,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:40:53.957454+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "176997dde36fbd50": {
       "title": "Clip highlight: Why Glyphosate Isn't the Scariest Weed Killer Anymore! Paraquat and Diquat",
@@ -8587,7 +8587,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:40:56.128328+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "1fd861d9d2e518e8": {
       "title": "Clip highlight: The Effects of Glyphosate on Children and How to Reduce Exposure",
@@ -8608,7 +8608,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:40:58.315243+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "8a6288f104a8ad43": {
       "title": "Clip highlight: Is Glyphosate the Biggest Threat to YOUR Health?! Weed Killers and Diquat Exposed!",
@@ -8629,7 +8629,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:41:00.370865+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d48d92d977f13a50": {
       "title": "Clip highlight: Dr. Michael Antoniou on the Dangers of Glyphosate",
@@ -8650,7 +8650,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:41:02.374272+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e5ce75aa673f34a8": {
       "title": "Clip highlight: What Explains the Different Glyphosate Safety Conclusions?",
@@ -8671,7 +8671,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:41:04.498991+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d367d971bc82fe4e": {
       "title": "Clip highlight: Everything You Need To Know About Glyphosate",
@@ -8692,7 +8692,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:41:06.731761+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2d842fa500a780e9": {
       "title": "Clip highlight: Is Monsanto’s Roundup Pesticide Glyphosate Safe?",
@@ -8713,7 +8713,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T09:41:08.772823+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d200b1d9f859c8eb": {
       "title": "Clip highlight: Are Consumers of GMO Crops Exposed to Enough Glyphosate to Increase Cancer Risk?",
@@ -8734,7 +8734,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:22.452263+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "123d702afc66deea": {
       "title": "Clip highlight: Glyphosate kills. Let’s ban it.",
@@ -8755,7 +8755,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:23.577909+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "995a30ea58b04ec7": {
       "title": "Clip highlight: Top 10 Best Motown Girl Groups of All Time",
@@ -8776,7 +8776,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:24.737803+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "3bfd20eb7ddcccbd": {
       "title": "Clip highlight: 10 Motown Songs That Changed Music Forever (You Won't Believe #3)",
@@ -8797,7 +8797,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:25.805277+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "75fb1644d1f4d1b5": {
       "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
@@ -9043,7 +9043,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:10.901375+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "663d1d7e44397046": {
       "title": "Clip highlight: The war between Ukraine and Russia is entering a dangerous phase – large-scale humanitarian crisis",
@@ -9062,7 +9062,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:10.988074+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "7ae72a3ecf1d4207": {
       "title": "Clip highlight: GOOD NEWS: SENATE HEARING YESTERDAY ON CRYPTO.",
@@ -9081,7 +9081,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.036355+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "fb67a24d9dafd0da": {
       "title": "Clip highlight: The ‘Right to Food’ Revisited: The Cost of Living Crisis & the Coming Crash",
@@ -9100,7 +9100,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.104494+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2270b4030d5eb46d": {
       "title": "Clip highlight: Disaster for Russia: They lost 50,000 people for this Ukrainian city",
@@ -9119,7 +9119,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.170023+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "bef17b27bd0392d2": {
       "title": "Clip highlight: Russia has lost almost all of its Kalibr-class submarines: Putin was defeated at sea",
@@ -9138,7 +9138,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.249152+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f5e0dae05bb5015d": {
       "title": "Clip highlight: US general called on US authorities to take risks for the sake of Ukraine",
@@ -9157,7 +9157,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.321370+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "c61b4d396e559d41": {
       "title": "Clip highlight: Ukraine launches more long-range drones than Russia for the first time",
@@ -9176,7 +9176,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.389666+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e4bd003644ba0534": {
       "title": "Clip highlight: \"This is exactly what Putin feared\": A US general explained how Ukraine built a new army",
@@ -9195,7 +9195,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.472943+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "5741f4cda81dae43": {
       "title": "Clip highlight: Ukrainian drones disable Russian military airfields and choose vulnerable targets inside Russia",
@@ -9214,7 +9214,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.561909+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "cdf7d0cf96906670": {
       "title": "Clip highlight: A precise strike by Ukrainian artillery: it is destroyed a North Korean type-75 MLRS",
@@ -9233,7 +9233,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.643719+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "c02ccc129f916733": {
       "title": "Clip highlight: Putin carries out a secret mobilization that is larger than in 2022; this leads to unrests",
@@ -9252,7 +9252,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T22:48:11.726911+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "843eb837dfb9acf4": {
       "title": "Miley Cyrus marries Maxx Morando in California ceremony",
@@ -9402,7 +9402,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.167876+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "448ac4b1120bd5a3": {
       "title": "Clip highlight: Screw the Schedule! We're going over VtM V6 then MAYBE playing some Dune",
@@ -9421,7 +9421,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.262752+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "cbe613169c7f6f54": {
       "title": "Clip highlight: The Christmas Candle",
@@ -9440,7 +9440,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.305064+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "6c6326a0582fd01e": {
       "title": "Clip highlight: Why Prince Was Pure Genius",
@@ -9459,7 +9459,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.355125+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "805235e97ce5a841": {
       "title": "Clip highlight: Charlton Heston: 5 Inspiring Facts!",
@@ -9478,7 +9478,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.412034+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "6d5b6440ef23d53c": {
       "title": "Clip highlight: A BEAUTIFUL DAY IN THE NEIGHBORHOOD (2019) | Reel vs Real People 😱 #truestory",
@@ -9497,7 +9497,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.504002+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e8b20bcca7d4b94a": {
       "title": "Clip highlight: What Really Happened to Christopher Lambert?",
@@ -9516,7 +9516,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.570604+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "20922b2cc3add99f": {
       "title": "Clip highlight: Paulina Kellogg Wright Davis | Wikipedia audio article",
@@ -9535,7 +9535,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.646642+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "99129146f6b55485": {
       "title": "Clip highlight: Everything You Need To Know About Charles Manson | Charles Manson Biography |",
@@ -9554,7 +9554,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.744164+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "10a702fcfc0fe173": {
       "title": "Clip highlight: Partridge Family Bus: David Cassidy reveals the secret Joyride & Behind-the-Scenes Story",
@@ -9573,7 +9573,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.854228+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "bda9f5ed75ad117b": {
       "title": "Clip highlight: Remembering Jeff Porcaro - The Drumming Legend of Toto",
@@ -9592,7 +9592,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:07:59.928288+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f6457a2ec6a5f32a": {
       "title": "Clip highlight: Pacemakers - What they don't tell you!  with Mrs. Susan Kasperski",
@@ -9611,7 +9611,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.015399+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "027f927fc74e0128": {
       "title": "Clip highlight: The Queer History of the Rocky Horror Picture Show",
@@ -9630,7 +9630,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.090234+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "26ad0d8a23f7690e": {
       "title": "Clip highlight: DOE Refuses Cleanup of Santa Susana Lab~Californian's Pay With Their Lives!!! RANT #3",
@@ -9649,7 +9649,7 @@
       "status": "HOLD",
       "created_at": "2026-11-22T23:08:00.201303+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e32c57879d333a3e": {
       "title": "Australia warns tech giants of multibillion-dollar fines for online ‘harm’",
@@ -9895,7 +9895,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T07:24:30.599669+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e8b3866baf3c6747": {
       "title": "Clip highlight: Don’t Wait for Tomorrow: Good Health Begins Today at Cell Health Clinic",
@@ -9914,7 +9914,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T07:24:30.701705+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d77d808fe2f82a63": {
       "title": "Clip highlight: Man in racist homophobic #TikTok video at #InNOut Burger charged with hate crimes",
@@ -9935,7 +9935,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:20.074285+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "84c94237ad4d7ff3": {
       "title": "Watch: Moment troops raid home and capture Mexican drug lord",
@@ -10005,7 +10005,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.043060+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "54475911f815f538": {
       "title": "Clip highlight: U.S. Vietnam Soldier Describes War Crimes #history #vietnam #army",
@@ -10024,7 +10024,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.108748+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f13a151de134d63c": {
       "title": "Clip highlight: Exonerated man fatally shot during traffic stop",
@@ -10043,7 +10043,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:22:35.162596+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "57ff42e383460004": {
       "title": "Clip highlight: MPA 7 AM News Update | November 23, 2026",
@@ -10062,7 +10062,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.513239+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d5053836438db5a3": {
       "title": "Clip highlight: Hundreds Decry Violence | Against Rohingya Muslims | at Ottawa Protest",
@@ -10081,7 +10081,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.638698+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "0f9407bcc61fafb7": {
       "title": "Clip highlight: Huge protest rally against atrocities on Rohingya Muslims #Kashmir",
@@ -10100,7 +10100,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.713764+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "0b3bbf521a81009f": {
       "title": "Clip highlight: The Nvidia Scandal Is Deeper Than You Think",
@@ -10119,7 +10119,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.772000+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "80e03b0869ebf598": {
       "title": "Clip highlight: Nvidia Reinstates Jensen Huang as CEO—Stock Rockets 31% After Trump Backs Him",
@@ -10138,7 +10138,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.852975+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "51a3f4696d583cfc": {
       "title": "Clip highlight: How China Crashed America's Biggest AI Chip Company",
@@ -10157,7 +10157,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:45.919063+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "02f925e2ac6cc93e": {
       "title": "Clip highlight: Chimera l What are Chimera's l Biological words l Biology By Neha 🌻 #youtubeshorts #shorts #chimera",
@@ -10176,7 +10176,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:32:46.020450+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "57e7c00084557150": {
       "title": "Clip highlight: Qui sont Connor Storrie et Hudson Williams, les stars de la série \"Heated Rivalry\" ?",
@@ -10195,7 +10195,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.090456+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "485975e38f4c5dcf": {
       "title": "Clip highlight: Finally broken and opening up | Heartstopper s2ep5",
@@ -10214,7 +10214,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.166095+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "dd371426562af1c6": {
       "title": "Clip highlight: Clothing Makes Ilya Rozanov | Heated Rivalry",
@@ -10233,7 +10233,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.236914+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "63a0c269b9a02aef": {
       "title": "Clip highlight: The Foot Touch: A Heated Rivalry Deep Dive",
@@ -10252,7 +10252,7 @@
       "status": "HOLD",
       "created_at": "2026-11-24T09:40:51.310314+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "6a6282980e41899e": {
       "title": "Clip highlight: Gay Man React to Netflix's *BOOTS* (Episodes 1, 2, & 3) *The Pink Marine* Book Adaptation | REACTION",
@@ -10273,7 +10273,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:21.153127+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "12f79fa67101d7d8": {
       "title": "Clip highlight: I SHOCKED This YouTuber in a Spelling Bee...",
@@ -10295,7 +10295,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T10:07:13.891539+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "bf440c7236bcdf98": {
       "title": "Clip highlight: LIVE Destiny Election Stream | Funniest Cope Moments",
@@ -10317,7 +10317,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:51.769391+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "820bb86b2c404a7a": {
       "title": "Clip highlight: JayDaddy’s Brain Needs to Be STUDIED 😂",
@@ -10339,7 +10339,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:54.053964+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "00fdff16fa0b6347": {
       "title": "Clip highlight: Killing Tarkov STREAMER SQUADS *With Reactions*",
@@ -10361,7 +10361,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:37.972996+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "bd62f1de32c72c82": {
       "title": "Clip highlight: Killing Tarkov Streamers and Getting REPORTED *With Reactions*",
@@ -10383,7 +10383,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:39.123166+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "ce6d78f867e2e8d9": {
       "title": "Clip highlight: Reacting to Cursed Dinosaur Ai Content",
@@ -10405,7 +10405,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:40.164437+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "35cde2fdc49f6262": {
       "title": "Clip highlight: SSB PULLS UP ON RICE WHILE STREAMING !!! 😂😂😂",
@@ -10427,7 +10427,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:43.741629+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "06b633a4e6c21117": {
       "title": "Clip highlight: Abbas Sanu Software Update 😱 | Abbas Sanu Latest Pashto Video 2026",
@@ -10449,7 +10449,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:41.439028+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "13767baadb18d3f8": {
       "title": "Clip highlight: Kai Cenat Spawning out of Nowhere at Streamer university",
@@ -10471,7 +10471,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:16.652236+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "dd2475af00fa881d": {
       "title": "Clip highlight: Streamer University HILARIOUS Moments (Compilation) | Reaction",
@@ -10493,7 +10493,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:17.905816+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2250fce32de7dc40": {
       "title": "Clip highlight: Rakai Being The FUNNIEST Streamer for 10 mins straight | Reaction",
@@ -10515,7 +10515,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T03:54:19.014123+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f4b3b92688980b69": {
       "title": "Clip highlight: Cuffem Being The FUNNIEST Streamer For 12 Minutes | Reaction",
@@ -10537,7 +10537,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:42.518822+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "389435ade6c89a7b": {
       "title": "Clip highlight: NFL Best \"Ankle Breaking\" Jukes (PART 3)",
@@ -10559,7 +10559,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T10:07:15.846459+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "3574582629bb4e83": {
       "title": "Clip highlight: GOD LEVEL CAMPERS VS STREAMERS | PART 2 | FUNNY MOMENTS | PUBG MOBILE | Ft. Alpha, Carry, Gareebo...",
@@ -10581,7 +10581,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:47.579235+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "8e01995bde2a8214": {
       "title": "Clip highlight: When Taekook Can't Hide It Anymore",
@@ -10603,7 +10603,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:49.715402+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "69e25a79b52a1f89": {
       "title": "Clip highlight: INTHECLUTCH REACTS TO IShowSpeed Funniest Moments EVER",
@@ -10625,7 +10625,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:56.078211+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "77b5443a6621af40": {
       "title": "Clip highlight: Every Animatronic + Ankle Breaking = INSANITY..",
@@ -10647,7 +10647,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:02:58.762460+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "4ad5324e80d9bea7": {
       "title": "Clip highlight: Kaztro Solo Squad Best Moments | 4 Finger Claw Kill Montage | Kaztro Gaming",
@@ -10669,7 +10669,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:03:00.784347+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "9b832e63db3e95b4": {
       "title": "Clip highlight: The Art of Raging in Valorant",
@@ -10691,7 +10691,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:03:02.907527+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "1345524eef3c9cdd": {
       "title": "Clip highlight: My Favorite Northernlion Balatro Moment (with context)",
@@ -10713,7 +10713,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-24T16:03:05.195541+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d3a7eb505c9e7915": {
       "title": "Clip highlight: Betraying my Teammates with don Lorenzo in blue lock rivals",
@@ -10735,7 +10735,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:35.899363+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "51e689afd9645d40": {
       "title": "Clip highlight: Funny FILL IN THE BLANK game",
@@ -10757,7 +10757,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:34.724630+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "8ce92899b886cda9": {
       "title": "Clip highlight: Gaming Beaver Funny Montage #9",
@@ -10779,7 +10779,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-25T02:39:36.865311+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "64e6330b94ae1f9d": {
       "title": "Clip highlight: Kumpulan MOMEN KOCAK di MINECRAFT MODE MUSTAHIL !!",
@@ -10801,7 +10801,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:08.490627+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "870cc1b83c178271": {
       "title": "Clip highlight: GRANNY En VR Es Una LOCURA",
@@ -10823,7 +10823,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:31:40.021320+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "cabf17de6fc52db7": {
       "title": "Clip highlight: I Stole Goals with Kaiser and made them Rage quit in blue lock rivals",
@@ -10845,7 +10845,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:53:27.279499+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "b3edf42eb5109466": {
       "title": "Clip highlight: 15 NBA Legends Share Their \"Welcome To The League\" Moment",
@@ -10867,7 +10867,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:31:41.120087+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "2c17261a3947a990": {
       "title": "Clip highlight: Pat McAfee Show Funny Moments Compilation",
@@ -10889,7 +10889,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:58:37.421675+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "0dbfc16970f4a4b0": {
       "title": "Clip highlight: Jenna Julien Podcast funny moments",
@@ -10911,7 +10911,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:10.807555+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "4754eea104fe350c": {
       "title": "Clip highlight: Funny Moments & Life Lessons with @Notanki_rutyo | Roaster, Vlogger ,Comedian | Podcast with Godhra",
@@ -10933,7 +10933,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:12.872573+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "049556bfd41a57a7": {
       "title": "Clip highlight: Marty and Michael Fully Actual | PODCAST BEST MOMENTS | Season 2 Episode 31",
@@ -10955,7 +10955,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:15.795759+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "9f1c3dcd24dae7b6": {
       "title": "Clip highlight: Shark 🦈 tank   funniest moments   Jenna & Julien podcast",
@@ -10977,7 +10977,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:16.818711+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "50a80a20ab04a2b8": {
       "title": "Clip highlight: Bitter Betty Podcast - @RenMakesStuff Funny moments PT 3",
@@ -10997,7 +10997,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.438479+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "ac25f8a8d0508be2": {
       "title": "Clip highlight: Fishtank live season 3 winner Burt's funniest moments on Matan Evan's Podcast",
@@ -11017,7 +11017,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.559663+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "9981373fbdf2e901": {
       "title": "Clip highlight: Slop City Podcast Funniest Moment",
@@ -11037,7 +11037,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.596481+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "5869e903dcbd81e8": {
       "title": "Clip highlight: Bitter Betty Podcast - Funny moments and behind the scenes",
@@ -11057,7 +11057,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.646904+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "39bd03d06b88fc69": {
       "title": "Clip highlight: Joining random and interesting Podcasts on Roblox | Podcast Funny Moments, Talent show, Liver King",
@@ -11077,7 +11077,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:31.721665+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "d26351968caf0ee3": {
       "title": "Clip highlight: Food Fight! (Extended Version) | with The Swedish Chef | Muppisode | The Muppets",
@@ -11099,7 +11099,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:37.263075+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "3624dffc3c56ce1a": {
       "title": "Clip highlight: Chammak Chandra Performance | Extra Jabardasth | 25th January 2019   | ETV Telugu",
@@ -11121,7 +11121,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T01:49:37.252188+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e8065b7906713e28": {
       "title": "Clip highlight: One of My Favorite \"Bernie Mac\" Jokes",
@@ -11143,7 +11143,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:04:02.935088+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "5ac8cc550170d0e6": {
       "title": "Clip highlight: Sudigaali Sudheer Performance | Extra Jabardasth | 24th August 2018 | ETV Telugu",
@@ -11165,7 +11165,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:04:04.101296+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "53487fb9a6d1b7f4": {
       "title": "Clip highlight: Bullet Bhaskar, Awesome Appi Performance | Extra Jabardasth | 27th September 2019    | ETV  Telugu",
@@ -11187,7 +11187,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:15:51.180975+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "fa24c9ef67431a0c": {
       "title": "Clip highlight: George Lopez \"Mexican Relatives\" Latin Kings of Comedy Tour",
@@ -11209,7 +11209,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:15:52.382584+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "c1191e87cbc32a17": {
       "title": "Clip highlight: Avinash & Karthik Performance | Extra Jabardasth| 19th October 2018 | ETV Telugu",
@@ -11231,7 +11231,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:29:26.531969+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "c2ce03deb486584e": {
       "title": "Clip highlight: Reggie Reg - Denzel Washington - Bad Boys Of Comedy\"",
@@ -11253,7 +11253,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:29:28.285918+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "93c0c599aeec2d12": {
       "title": "Clip highlight: Reading Mean Comments About My Dogs",
@@ -11275,7 +11275,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:36.208166+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "603181dca31f39a6": {
       "title": "Clip highlight: Funny Dog Injection videos - Dog Injection Funny Compilation",
@@ -11297,7 +11297,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:09.761155+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "1bdca34c635dd1f7": {
       "title": "Clip highlight: #Funny #Animals #Reaction | Motivational Animal Fun.",
@@ -11319,7 +11319,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:11.882175+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "81b65a57ffceda52": {
       "title": "Clip highlight: Dogs And Cats Reaction To Food - Funny Animal Reaction - Try not to laugh challenge",
@@ -11341,7 +11341,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:13.748892+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "1286d8a131330f41": {
       "title": "Clip highlight: 😆 Pets Try On Snapchat Filter - Funny Pet Reaction 🤣Pets Tiktok Compilation",
@@ -11363,7 +11363,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-01T07:28:14.770818+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "40ef52bea579cba3": {
       "title": "Clip highlight: AWW SO FUNNY😂😂 Super Dogs Reaction Videos@all Dogs",
@@ -11385,7 +11385,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-02T01:52:51.379399+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "a64d486b940d4323": {
       "title": "Clip highlight: funny animals | funny pets | funniest cat reactions | Footage No Copyright",
@@ -11407,7 +11407,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-02T01:52:52.523700+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "80bdb03092b25941": {
       "title": "Clip highlight: Try not to laugh - Funny dogs 🐶 and cats  😻 reaction || Funny pets compilation 2021 || Animal Gags",
@@ -11427,7 +11427,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.881780+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "16405d44c46c1beb": {
       "title": "Clip highlight: Funny Cats & Dogs reaction to Human Emoji's.",
@@ -11447,7 +11447,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.926370+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "401f87c9cd340623": {
       "title": "Clip highlight: FUNNY ANIMAL VIDEOS 2019 - FUNNY ANIMAL REACTIONS",
@@ -11467,7 +11467,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:32.973176+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e4166c9aaa1edfbe": {
       "title": "Clip highlight: Dogs And Cats Reaction To Food - Funny Animal Reaction",
@@ -11487,7 +11487,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:33.024570+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "543362642de70b43": {
       "title": "Clip highlight: Cute Kittens Funny Reactions, Playful Friends & Adorable Feline Fun 😂🐱",
@@ -11507,7 +11507,7 @@
       "status": "HOLD",
       "created_at": "2026-11-27T08:45:33.083967+00:00",
       "attempts": 0,
-      "blocker": "YouTube is trend discovery only; automatic retrieval disabled"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "bbf1ea5cce4f04eb": {
       "title": "Pixabay clip: video game, arcade game, computer game, gamer, gaming controller, electronic game, digital games, game boy, game character, game pad, games, game, mobile game, gameplay, play the game, gaming background, gaming chair, gaming computer, gaming machine, gaming mouse, gaming set up",
@@ -11532,7 +11532,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:34.258163+00:00",
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f935b77f974a63f7": {
       "title": "Pixabay clip: stickman, dance, dancer, party, music, performance, cartoon, move, shimmy, humour, humor, comic, character, funny, jester, humorous, joke, silly, fun, comedy, clown, joker, salsa, gold, 3d",
@@ -11557,7 +11557,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:34.528256+00:00",
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "9f932e36f005ad0d": {
       "title": "Pixabay clip: cartoon, character, carlton, silly, dance, 3d, animated, toon, fun, funny, joke, comic, comedy, party, music, performance, disco, dancer, humor, happy, ridiculous, lol, goofy, humour",
@@ -11582,7 +11582,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:34.914263+00:00",
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "ef05a9661abf779b": {
       "title": "Pixabay clip: skateboard, skate park, tricks, skateboarding, skateboarder, skate, outdoor, extreme, park, lifestyle, dynamic, sports, youth, people, skatepark, fun, skating, jump, active, action, practice, activity, young, sneakers, kid, boy, male",
@@ -11607,7 +11607,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:35.340116+00:00",
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "4f9d863427d41569": {
       "title": "Pixabay clip: skateboard, park, skatepark, skate, rollerblades, inline skates, skating, sport, tricks, aggressive, skateboarding, skater, active, teenager, boy, outdoors",
@@ -11632,7 +11632,7 @@
       "attempts": 1,
       "source_pipeline_version": 4,
       "last_attempt_at": "2026-11-27T08:45:35.563241+00:00",
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f69f1bbb182a1ec8": {
       "title": "Clip highlight: Ninja Defusing Streamers and They were Not Happy (MW3 Funny Moments)",
@@ -11654,7 +11654,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:58:38.484969+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "f909998287d53469": {
       "title": "Clip highlight: [HIGHLIGHTS] Pelo Strem - Cuphead \"Don't deal with the Devil\"",
@@ -11676,7 +11676,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T01:49:35.958017+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "02efd635e6e9eeae": {
       "title": "Clip highlight: The Ultimate Baldi's Basics Meme Animations Compilation EXTENDED | PART 1",
@@ -11698,7 +11698,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T02:53:26.020290+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "9ab3b294c92a64b2": {
       "title": "Clip highlight: TD3 Funniest Moments pt. 1",
@@ -11720,7 +11720,7 @@
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-11-29T07:59:32.800741+00:00",
-      "blocker": "Clipper source unavailable in both combined and split formats; source requires access or refuses requests; try another authorized source"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "16f421340642123a": {
       "title": "PeerTube clip: Strong Bad Email #18 - Stand-Up",
@@ -11805,40 +11805,302 @@
       "video_sha256": "28482923f00858ff89b496e42e951785f566d3c57dbed0a8e79985b9b1a0fbf0",
       "source_media_sha256": "d8b79e9efba307f0af462c51285618009169fe463d363162d77e9888f10dcb8b",
       "completed_at": "2026-12-08T03:36:32.490409+00:00"
+    },
+    "4011576a68f76433": {
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T04:08:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:20:31.954378+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4011576a68f76433",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.029813+00:00",
+      "attempts": 0
+    },
+    "773d992fa757437d": {
+      "title": "Navi Pillay to receive Nobel Prize from committee in turmoil - Yahoo News Singapore",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WbWJCSm5FcGI4SXZSZGlNUC1QSGpuSF9Pb3k2TktXSTNhVVVzbVFXYVFydTJKWkZqalpYVkJncG9XX2ZOZHdIbEc3TndNR1ZCS0ZoWTZKQi1Pdk90N1AwNU9qNEFIWFpSbjM2RTEwbnlYTEhjN01INEVEZGI?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T03:03:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:42.529448+00:00",
+      "id": "773d992fa757437d",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.146589+00:00",
+      "attempts": 0
+    },
+    "16ee954d3e067869": {
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T04:00:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:20:32.057910+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "16ee954d3e067869",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.241534+00:00",
+      "attempts": 0
+    },
+    "b7e54c34b52c7423": {
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T03:26:32+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:20:32.139334+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b7e54c34b52c7423",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.314842+00:00",
+      "attempts": 0
+    },
+    "05db4cd8cc86cc8d": {
+      "title": "US President Donald Trump: If Fed hikes rates, I would respond unhappily - FXStreet",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFduOHJoWXJuYS1yVndKUWstWEZTeHl0MG1tV2tEVU1vcm9HblJQUU5xY2Y2cWhwakpRY1hCdU9LNFdEWUdneUsyaVd0RFZydlVaVVFFTjRiUlJRVHZaNmk1a19NaDN6Vk95OVhZOERKSHVKRDBPaVFwc18wU25acG52RWhmYXM0X1ZVLTc1NmRObVc4ZTBrUFllWHVjbld4N3NwU2dKR0RTenhIbGtrNWFrQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T01:39:54+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:43.470147+00:00",
+      "id": "05db4cd8cc86cc8d",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.419198+00:00",
+      "attempts": 0
+    },
+    "2fab39bb06e93ae1": {
+      "title": "Knicks Owner James Dolan Under Fire After New Donald Trump Ring Revelation - Yahoo Sports",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHd1b0xDWWo1NncxenpsVWNvOXBjNmk1M3pJUGRXSHNiVXJ5TjhSQ05IeW1RRVdsSzU2aS1OV2NmajFDM191dUFjbENiRXpfSXUyT0puRHpvOWE1VUQ2bjRzejR6cjI5YWJjbHNUbF9zdW1TY1BGei12VGpTODFtd3B1eF8tRERQN1d3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T01:18:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:42.813137+00:00",
+      "id": "2fab39bb06e93ae1",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.536161+00:00",
+      "attempts": 0
+    },
+    "1f85c911e8bd6bdf": {
+      "title": "\"I Was Today Years Old\": Fans Notice Hidden Clue In ‘Home Alone' That Reveals Why Kevin Got Left Behind - Yahoo Lifestyle Canada",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFWHlJTnpOc0kzT1VSaGNYSEk3UG91dVhLZHJwM3k3VmlnU1lEMXRVMlpRbmx1UkkyakV1NnpkRjhZYlQtU1ktTUlEc1VFNEdSS2M2WEJhOVUyUWNvaWZndHZtWm5HTXdXbF9nWkVuNmhGUWVtdWtwaA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-08T04:20:34.840899+00:00",
+      "id": "1f85c911e8bd6bdf",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.704845+00:00",
+      "attempts": 0
+    },
+    "a16ebb730860a6c0": {
+      "title": "What other secret is Declan hiding about Rupert in Rivals? Jilly Cooper’s book explains it - The Tab",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMGRleUZCOVpXX1hDZzc4eHBCN0JnMGh6N3gtZjBDZTBvRS1CZDZjbUJLY0RjZkdBQkxFTDQtUDJkR1N5cGFsVm5iY3RTc1UzTHJMbi0xNzR6M1FCWTVvdDYtMkVXcjN0emhHT1hReXdTaFRBZWY1RTktMkpQVWItTHNyRk5yUGJfRzVvVHNBUk1Qazh3VmZiSGc1Umh2NzM3VGJRSUZ4WTFBRVpQcFNwOThGNC1fZnd3T0FUc05sWUlweVh1aUNlcTl3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:20:34.988125+00:00",
+      "id": "a16ebb730860a6c0",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.838320+00:00",
+      "attempts": 0
+    },
+    "c9661b220f93408c": {
+      "title": "One in five cancers may share the same hidden weakness - Science Daily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jT3haMFJxNl9PSGRfWlljcTRTMG1saUN1WGI0VUsyVEVlRnYtU1p5Y0YzVGRIU0x5WGJBZTUwUFZtUUZUNTZiMHMzNi0wS3E5NTl1cVdDalBVUTdkSWRVSmtMaGoyQVRsXzRhQzhYbw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:20:36.588929+00:00",
+      "id": "c9661b220f93408c",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:44.939251+00:00",
+      "attempts": 0
+    },
+    "caea1d5875fac7ee": {
+      "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zaGdmd3FkUV9qVGtzdkxUeE13d3pCNVZ2ck5jYzd0dmxEMEFYS2pwQkVVbEcwYUVWQmVvZW1kZjVvdmQzWjhweVJJMmo3TlBpR3JZTndBNDQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:20:37.057084+00:00",
+      "id": "caea1d5875fac7ee",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.094216+00:00",
+      "attempts": 0
+    },
+    "00c9961015663274": {
+      "title": "Scientists discover a hidden way to control blood sugar without insulin - Science Daily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQ3hJaU9rdm1kSnF5bkRWUU5aY1FYeHdVOExJMGZySkt0bDgycWkyX0xEOWpGXy1YTlE0S2ZIQ3pqSWhsekJoZl91dkgtTlZRV1AzZF9faVZPOGZ0ZWl2LTBGenpzdjR0cDJOaWl4QQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:20:37.186957+00:00",
+      "id": "00c9961015663274",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.215446+00:00",
+      "attempts": 0
+    },
+    "7a6fce276f300808": {
+      "title": "A Guide to the Creator Economy (2026) - Shopify",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ST1dmdDhZc3JjTi1oWk9iN1lyYjR1VGhvWEI1T1NPNUNqd2cwcHpBaWFrQ0xOUGRyaFhVYU1YYlpKZWVWYVBGWHVIeENjaFV0cXdkaHRQdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:35.389505+00:00",
+      "id": "7a6fce276f300808",
+      "status": "WAITING",
+      "created_at": "2026-12-08T04:20:45.279454+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-08T04:20:46.050630+00:00",
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted"
+    },
+    "0711efc1a7dba391": {
+      "title": "Culture Calendar: The New Trend in Brand Marketing - Agency Reporter",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwRlNVRmx5MzhMZUh5TTBkelJPZUduMWdTYmlqMUpPekhpdWs2NF9TUGFSVEhENU1uR0dqc0hzMi1SSmdCbFVrZFQwNml1ZUxySHBMWUhabHhpMGdhSWxDdVEwVU5aMjdDQUg4Wg?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:35.488450+00:00",
+      "id": "0711efc1a7dba391",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.371815+00:00",
+      "attempts": 0
+    },
+    "adef5c9965129906": {
+      "title": "\"The Heat Of The Physical Activity Activated The Decaying Human Fluids\": This Woman Thought She Was Sharing A Relatable Story About Her Pilates Class, But Her Post Left The Internet In Shambles - BuzzFeed",
+      "category": "culture",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1UanlydUQ0MUNKX2NFRGUzUmFCcVlXYkYtb3l4dndITFBIeEM5SmV5WWg0amdkSFRsTnowTllJSi1KcWdyTGF3WHdTaXdyN1FMZ0xPWFVOWXVXZmY5N0JtM0tsZllOYmhQSXZrN1V5dFg4dw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:36.158231+00:00",
+      "id": "adef5c9965129906",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.626247+00:00",
+      "attempts": 0
+    },
+    "32839eaf71358833": {
+      "title": "K-Pop Dance Startup HiDirectors Raises $1.5M, Preps New Group - Digital Music News",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE14UWx2aVB6eWxTQ0FzYkdwSHpjZDFYUU1jZy1ET2MzZDhmbFRRY3lzMzBOa0xMdUFtOXl2M2E3SXVHOTZDZXJWVzhRYWNBMk11aWNZUGxXSGtsdUd2a3EwTlVTang3R2hfT2RtLURWdm5QY1ZUanBqXw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:38.916284+00:00",
+      "id": "32839eaf71358833",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.742608+00:00",
+      "attempts": 0
+    },
+    "cb3d49fdcb5d1707": {
+      "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Kb2ZQWVkxMU5PRURIak9vMkMzZWgtSnJKZHFIOW8yNzktdjdRNTZxWmVXV1VhQmk3bUFIU0NUa2d6SVRLLURPZzcySTkzWWt1ZHh5SGpqSWxIdklZOEVCY1BaRUpJVzV2eE5GUGw2Q1djN255QXc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:39.038458+00:00",
+      "id": "cb3d49fdcb5d1707",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.853508+00:00",
+      "attempts": 0
+    },
+    "501feaaedc8025ae": {
+      "title": "BABYMETAL Take Heavy Music Beyond Its Boundaries With ‘Metal Forth (Deluxe Edition)’ - That Eric Alper",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUU9OR0lGZEFiQXMxbnJEOTgtOF9FUy1iWElPR3djOTZIcUV1SnNVSHdqSVVXWm1vS1djNmNmMkYxQXpFOGR6OHVFZmJqelZpbm1VRl9YbEtkcFIzdFE4RVFCbnlxRy1OMTRvN0hTTENQeVZBRjZtTldVLUxJQVh3SDZtWUNnaVhWbEZKZGE4NTRHYk82dDlTSmtxNFdmbmdUUmF6QUVETHhTSG0xSFREZVI1X1Y5YTR2cm1INjA4cw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:20:39.181749+00:00",
+      "id": "501feaaedc8025ae",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:20:45.985723+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-07",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 18
+    "youtube": 18,
+    "ai": 3
   },
   "content_cycle_index": 1,
-  "content_batch": {
-    "category": "clipper",
-    "completed": 3,
-    "story_keys": [
-      "https://tube.sbcloud.cc/static/streaming-playlists/hls/a42f1708-7e05-48c4-b492-99f092382cc3/ea032ff9-5407-4af6-bbf2-954c980309d4-1080-fragmented.mp4",
-      "https://megaphone-vids.s3.eu-west-3.amazonaws.com/video.megaphone.news-playlists/hls/a2909ea9-735e-472e-b103-71cfeaf0cf35/13432ea7-0e2b-4a3d-9bca-3c4b45b73f44-1080-fragmented.mp4",
-      "https://spook.tube/static/streaming-playlists/hls/73152f79-f1ac-42ef-9e4c-08158e01e30c/e910b685-75a6-40b3-b721-7b18e6876502-420-fragmented.mp4"
-    ],
-    "media_hashes": [
-      "08fb6ce8c1dcb2ddb5e27a5859af7cc2d76685af7783428616638958e643beb5",
-      "ffeddf751b9888230fd1b4d345768af752df4d9b851d30d8c94a41185242beb8",
-      "d8b79e9efba307f0af462c51285618009169fe463d363162d77e9888f10dcb8b"
-    ],
-    "source_urls": []
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-08T03:53:36.886018+00:00",
-    "attempted_ids": [],
+    "started_at": "2026-12-08T04:20:46.001085+00:00",
+    "attempted_ids": [
+      "7a6fce276f300808"
+    ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "finished_at": "2026-12-08T03:53:36.936715+00:00",
-    "attempted": 0,
+    "ai_requests_by_candidate": {
+      "7a6fce276f300808": 3
+    },
+    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted",
+    "categories_deferred": [
+      "creators",
+      "science",
+      "movies",
+      "culture",
+      "president",
+      "music",
+      "world_news"
+    ],
+    "finished_at": "2026-12-08T04:21:04.762216+00:00",
+    "attempted": 1,
     "completed": 0,
-    "gemini_request_attempts": 0
+    "gemini_request_attempts": 3
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
