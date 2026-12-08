@@ -2092,6 +2092,70 @@ def enforce_pulse_format(state):
     state['content_cycle_index'] = CONTENT_CYCLE.index('clipper')
 
 
+def preflight_sources(state, warnings, *, api, source_loader=None):
+    """Stage unverified leads separately; only validated original-audio files enter production."""
+    if source_loader is None:
+        import clipper
+        source_loader = clipper.source_media
+    candidates = []
+    for job in state['jobs'].values():
+        if job.get('content_type') != 'clipper' or job.get('status') not in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING'):
+            continue
+        media = job.get('media', {})
+        url = media.get('source_url', '')
+        host = urllib.parse.urlsplit(url).hostname or ''
+        if not media.get('path') and (host == 'youtu.be' or host == 'youtube.com' or host.endswith('.youtube.com')):
+            job.update(status='HOLD', blocker='YouTube is trend discovery only; automatic retrieval disabled')
+            continue
+        direct = urllib.parse.urlsplit(url).path.lower().endswith(('.mp4', '.webm', '.mkv'))
+        allowed = bool(media.get('path')) or (
+            direct and media.get('rights_confirmed') is True and bool(media.get('rights_note')))
+        if not allowed:
+            job.update(status='HOLD', blocker='Automatic production requires an authorized direct media file')
+            continue
+        if job['status'] == 'WAITING':
+            continue
+        job['status'] = 'SOURCE_PENDING'
+        candidates.append(job)
+    candidates.sort(key=lambda j: (
+        not (WORK / j['id'] / 'source.json').is_file(),
+        j.get('source_check_at', ''), j['id']))
+    limit = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    checked = ready = 0
+    blocked_hosts = set()
+    deadline = time.monotonic() + 300
+    for job in candidates:
+        if checked >= limit or ready >= 3 or time.monotonic() >= deadline:
+            break
+        host = urllib.parse.urlsplit(job.get('media', {}).get('source_url', '')).hostname or ''
+        if host in blocked_hosts:
+            continue
+        checked += 1
+        job['source_check_at'] = now()
+        folder = WORK / job['id']
+        folder.mkdir(parents=True, exist_ok=True)
+        try:
+            path, _ = source_loader(job, folder, api)
+            kinds = {stream.get('codec_type') for stream in api.probe(path).get('streams', [])}
+            if not {'audio', 'video'} <= kinds or not 20 <= api.duration(path) <= 1200:
+                raise Hold('Source preflight requires original audio/video and 20-1200 seconds')
+            if path.stat().st_size > 250_000_000:
+                raise Hold('Source preflight exceeded size limit')
+            job.update(status='QUEUED', source_verified_at=now())
+            job.pop('blocker', None)
+            ready += 1
+        except Wait as exc:
+            job['blocker'] = 'Source preflight temporarily unavailable: ' + str(exc)
+            if host and '429' in str(exc):
+                blocked_hosts.add(host)
+        except Hold as exc:
+            job.update(status='HOLD', blocker='Source preflight rejected: ' + str(exc))
+        except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+            job.update(status='HOLD', blocker='Source preflight failed: ' + type(exc).__name__)
+        atomic_json(STATE / 'queue.json', state)
+    warnings.append(f'Source preflight: {checked} checked, {ready} ready for production; unverified leads remain pending.')
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--discover', action='store_true')
@@ -2224,14 +2288,7 @@ def main():
                 retry.pop('blocker', None)
                 shutil.rmtree(WORK / args.retry, ignore_errors=True)
         enforce_pulse_format(state)
-        # YouTube is discovery-only; never send its URLs to automatic retrieval.
-        for job in state['jobs'].values():
-            if job.get('content_type') != 'clipper' or job.get('status') not in ('QUEUED', 'WAITING', 'PRODUCING'):
-                continue
-            media = job.get('media', {})
-            host = urllib.parse.urlsplit(media.get('source_url', '')).hostname or ''
-            if not media.get('path') and (host == 'youtu.be' or host == 'youtube.com' or host.endswith('.youtube.com')):
-                job.update(status='HOLD', blocker='YouTube is trend discovery only; automatic retrieval disabled')
+        preflight_sources(state, warnings, api=__import__(__name__))
         atomic_json(STATE / 'queue.json', state)
         target = int(os.getenv('TARGET_SECONDS', '30'))
         if not 20 <= target <= 70:
