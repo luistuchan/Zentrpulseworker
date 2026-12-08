@@ -1237,6 +1237,34 @@ def select_youtube_visual(scene, entry, folder, budget):
     return None
 
 
+def description_credit_allowed(meta):
+    if meta.get('requires_on_screen_credit') or meta.get('attribution_placement') == 'on_screen':
+        return False
+    provider = meta.get('provider', '')
+    license_text = str(meta.get('license_url', '')) + ' ' + str(meta.get('license', ''))
+    if provider == 'local':
+        return meta.get('rights_confirmed') is True and meta.get('description_credit_allowed') is True
+    if provider in ('Pexels', 'Pixabay', 'Pixabay photo'):
+        return True
+    if provider == 'NASA':
+        return 'public domain' in license_text.lower()
+    return bool(re.search(r'creativecommons\\.org/(?:licenses/by/[1-4]\\.0|publicdomain/(?:zero|mark)/1\\.0)(?:/|\\s|$)', license_text, re.I))
+
+
+def footage_credit_lines(assets):
+    lines = []
+    for asset in assets:
+        for meta in [asset, *asset.get('additional_photos', [])]:
+            line = ' | '.join(str(x) for x in (
+                meta.get('title'), meta.get('creator'), meta.get('provider'),
+                meta.get('url') or meta.get('source_url') or meta.get('path'),
+                meta.get('license_url') or meta.get('license'),
+                'Edited for this video') if x)
+            if line not in lines:
+                lines.append(line)
+    return lines
+
+
 def select_asset(scene, entry, folder, budget):
     manifest = entry.get('assets', {}).get(scene['id'])
     if manifest:
@@ -1245,7 +1273,10 @@ def select_asset(scene, entry, folder, budget):
         path = local_file(manifest['path'])
         if manifest.get('sha256') != digest(path):
             raise Hold('Local asset changed or missing SHA256 confirmation')
-        return path, {'provider': 'local', **manifest}
+        metadata = {'provider': 'local', **manifest}
+        if not description_credit_allowed(metadata):
+            raise Hold('Local footage requires explicit description-only attribution permission')
+        return path, metadata
     if scene['requires_exact_footage']:
         raise Hold('Exact footage required for ' + scene['id'] + '; provide scene-matched local footage')
     import public_media
@@ -1253,12 +1284,16 @@ def select_asset(scene, entry, folder, budget):
     # fallbacks. A provider outage must not prevent another provider working.
     errors = []
     for provider in (select_stock_video,
-                     lambda s, e, f, b: public_media.select(s, e, f, b, __import__(__name__)),
-                     select_youtube_visual):
+                     lambda s, e, f, b: public_media.select(s, e, f, b, __import__(__name__))):
         try:
             asset = provider(scene, entry, folder, budget)
             if asset:
-                return asset
+                path, metadata = asset
+                if not description_credit_allowed(metadata):
+                    raise Hold('Footage license does not establish description-only attribution')
+                if not path.is_file() or not any(x.get('codec_type') == 'video' for x in probe(path).get('streams', [])):
+                    raise Hold('Footage preflight failed: no readable video stream')
+                return path, metadata
         except Wait as exc:
             reason = str(exc).lower()
             if any(x in reason for x in ('ai allowance', 'ai request', 'gemini', 'stock footage review', 'candidate reached')):
@@ -1268,7 +1303,7 @@ def select_asset(scene, entry, folder, budget):
             errors.append(exc)
     if entry.get('content_type') == 'news_update':
         photo = select_news_photo(scene, entry, folder, budget)
-        if photo:
+        if photo and description_credit_allowed(photo[1]):
             return photo
     raise Hold('All available video providers exhausted for ' + scene['id'] +
                (': ' + str(errors[-1]) if errors else ''))
@@ -1452,11 +1487,11 @@ def render(plan, entry, folder, budget, target):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('TTS_VOICE', 'en-US-AndrewNeural'),
-                                              'layout_version': 8}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': 9}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
         reviewed_photo = prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed')
-        if (reviewed_photo and out.exists() and prior.get('scene_key') == scene_key
+        if (reviewed_photo and description_credit_allowed(prior_asset) and out.exists() and prior.get('scene_key') == scene_key
                 and prior.get('render_sha256') == digest(out)):
             parts.append(out)
             total += prior['duration']
@@ -1745,7 +1780,8 @@ def process(entry, budget, target):
     entry['edit_analysis'] = analysis
     atomic_json(result.parent / 'review.json', review)
     (result.parent / 'caption.txt').write_text(plan['title'] + '\n\n' + plan['description'] + '\n\nSources:\n'
-                                             + '\n'.join(x['url'] for x in sources))
+                                             + '\n'.join(x['url'] for x in sources)
+                                             + '\n\nFootage credits:\n' + '\n'.join(footage_credit_lines(assets)))
     entry['status'] = 'REVIEW_REQUIRED'
     entry['video_sha256'] = review['video_sha256']
     entry['completed_at'] = now()
