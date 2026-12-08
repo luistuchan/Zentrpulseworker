@@ -2224,6 +2224,14 @@ def main():
                 retry.pop('blocker', None)
                 shutil.rmtree(WORK / args.retry, ignore_errors=True)
         enforce_pulse_format(state)
+        # YouTube is discovery-only; never send its URLs to automatic retrieval.
+        for job in state['jobs'].values():
+            if job.get('content_type') != 'clipper' or job.get('status') not in ('QUEUED', 'WAITING', 'PRODUCING'):
+                continue
+            media = job.get('media', {})
+            host = urllib.parse.urlsplit(media.get('source_url', '')).hostname or ''
+            if not media.get('path') and (host == 'youtu.be' or host == 'youtube.com' or host.endswith('.youtube.com')):
+                job.update(status='HOLD', blocker='YouTube is trend discovery only; automatic retrieval disabled')
         atomic_json(STATE / 'queue.json', state)
         target = int(os.getenv('TARGET_SECONDS', '30'))
         if not 20 <= target <= 70:
