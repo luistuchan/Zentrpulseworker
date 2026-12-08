@@ -56,7 +56,7 @@ NEWS_OFF_TOPIC = re.compile(
     r'\b(golf|golfers?|DP World Tour|PGA|LPGA|ATP|WTA|NBA|NFL|NHL|MLB|'
     r'Fortnite|Minecraft|Call of Duty|box office|movie trailer|album review|'
     r'concert tickets|horoscope|World of Warcraft)\b', re.I)
-CONTENT_CYCLE = ('world_news', 'clipper', 'creators', 'science', 'movies', 'culture',
+CONTENT_CYCLE = ('world_news', 'creators', 'science', 'movies', 'culture',
                  'sports', 'president', 'music')
 BATCH_SIZE = 3
 STOPWORDS = set('the a an and or of on in at is to for with this that video footage'.split())
@@ -1785,9 +1785,6 @@ def report(state, warnings):
         lines.append('Production paused: ' + run['pause_reason'])
     lines += ['', 'This run: **' + outcome + '**',
               'Attempts this run: ' + str(len(state.get('last_run', {}).get('attempted_ids', [])))]
-    if not any(job_category(j) == 'clipper' and j['status'] in ('QUEUED', 'WAITING', 'PRODUCING')
-               for j in state['jobs'].values()):
-        warnings.append('Clipper has no eligible source videos in the queue; see the source discovery results.')
     lines += ['', *warnings]
     (OUTPUT / 'status.md').write_text('\n'.join(lines) + '\n')
     atomic_json(OUTPUT / 'status.json', {'generated_at': now(), 'warnings': warnings,
@@ -1825,7 +1822,7 @@ def story_key(job):
 
 
 def current_batch(state, excluded=()):
-    excluded = set(excluded) | {'gaming', 'true_events'}
+    excluded = set(excluded) | {'gaming', 'true_events', 'clipper'}
     batch = state.get('content_batch')
     if batch and batch.get('completed', 0) < BATCH_SIZE and batch.get('category') not in excluded:
         return batch
@@ -2084,19 +2081,17 @@ def produce_supplied_gameplay(state, budget, title, url):
 
 
 def enforce_pulse_format(state):
-    """Keep prior drafts for audit but never auto-produce narrated stories."""
-    import clipper
+    """Retire streamer clips without deleting history or completed drafts."""
+    excluded = {'clipper', 'gaming', 'true_events'}
     for job in state['jobs'].values():
-        if job.get('content_type') == 'clipper' and clipper.is_wikimedia(job.get('media', {}).get('source_url', '')) and job.get('status') in ('QUEUED','WAITING','PRODUCING'):
-            job.update(status='HOLD', blocker='Wikimedia disabled for Pulse')
-        if job.get('content_type') != 'clipper' and job.get('status') in ('QUEUED','WAITING','PRODUCING'):
-            job.update(status='HOLD', blocker='Pulse format: original-audio highlights only; narrated stories disabled')
+        if (job_category(job) in excluded or job.get('content_type') == 'clipper') and job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING', 'HOLD', 'FAILED'):
+            job.update(status='HOLD', blocker='Excluded by Pulse editorial category policy')
     batch = state.get('content_batch')
-    if batch and batch.get('category') != 'clipper':
+    if batch and batch.get('category') in excluded:
         state['content_batch'] = None
     state['deferred_content_batches'] = {
-        k:v for k,v in state.get('deferred_content_batches',{}).items() if k == 'clipper'}
-    state['content_cycle_index'] = CONTENT_CYCLE.index('clipper')
+        k:v for k,v in state.get('deferred_content_batches',{}).items() if k not in excluded}
+    state['content_cycle_index'] = state.get('content_cycle_index', 0) % len(CONTENT_CYCLE)
 
 
 def preflight_sources(state, warnings, *, api, source_loader=None):
@@ -2216,14 +2211,9 @@ def main():
             raise Hold('queue.json must be an array')
         if args.discover:
             try:
-                leads, errors = [], []  # Pulse is footage-first, not news-story-first.
+                leads, errors = discover(30, existing_titles=[j['title'] for j in state['jobs'].values()])
             except (Hold, Wait) as exc:
                 leads, errors = [], ['publisher feeds: ' + str(exc)]
-            try:
-                import clipper
-                leads += clipper.discover(budget, api=__import__(__name__), topics=leads, warnings=errors)
-            except (Hold, Wait) as exc:
-                errors.append('clipper: ' + str(exc))
             warnings += ['Discovery unavailable: ' + x for x in errors]
             atomic_json(OUTPUT / 'research' / 'leads.json', leads)
             viral = [x for x in leads if x.get('content_type') == 'clipper']
@@ -2242,7 +2232,7 @@ def main():
             # Viral discovery is unrestricted, but unlicensed leads are research only.
             # They remain in output/research/leads.json for rights review and must not
             # consume production attempts or Gemini quota.
-            queue += [lead for lead in leads if lead.get('content_type') == 'clipper' and not lead.get('discovery_only')]
+            queue += [lead for lead in leads if lead.get('category') in CONTENT_CYCLE and not lead.get('discovery_only')]
         for item in queue:
             if not isinstance(item, dict) or not isinstance(item.get('title'), str):
                 warnings.append('Skipped malformed queue entry')
@@ -2300,7 +2290,7 @@ def main():
                 retry.pop('blocker', None)
                 shutil.rmtree(WORK / args.retry, ignore_errors=True)
         enforce_pulse_format(state)
-        preflight_sources(state, warnings, api=__import__(__name__))
+        # Streamer source preflight is disabled; each narrated draft validates its own media.
         atomic_json(STATE / 'queue.json', state)
         target = int(os.getenv('TARGET_SECONDS', '30'))
         if not 20 <= target <= 70:
