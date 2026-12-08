@@ -88,7 +88,7 @@ class ViralDiscoveryTests(unittest.TestCase):
             clipper.source_media(leads[1], None, api)
         self.assertEqual(leads[0]['media']['creator'], 'Creator One')
 
-    def test_gta_vi_stream_is_kept_as_a_lead(self):
+    def test_gta_vi_stream_is_excluded(self):
         api = API()
         fetch = api.json_http
 
@@ -101,7 +101,8 @@ class ViralDiscoveryTests(unittest.TestCase):
         with patch.dict(os.environ, {'YOUTUBE_API_KEY': 'test-api-key'}):
             with patch.object(api, 'json_http', side_effect=gta_response):
                 leads = clipper.discover(Budget(), api=api)
-        self.assertEqual(leads[0]['title'], 'Clip highlight: GTA VI stream highlights')
+        self.assertFalse(any('GTA VI' in lead['title'] for lead in leads))
+        self.assertTrue(any('Funny pets' in lead['title'] for lead in leads))
 
     def test_google_facebook_lead_requires_permission(self):
         api = API()
