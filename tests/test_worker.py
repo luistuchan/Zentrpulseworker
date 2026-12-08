@@ -174,7 +174,10 @@ class WorkerTests(unittest.TestCase):
     def test_other_topics_remain_in_rotation(self):
         self.assertIn('clipper', w.CONTENT_CYCLE)
         self.assertIn('science', w.CONTENT_CYCLE)
-        self.assertIn('true_events', w.CONTENT_CYCLE)
+        self.assertNotIn('true_events', w.CONTENT_CYCLE)
+        self.assertNotIn('gaming', w.CONTENT_CYCLE)
+        self.assertEqual(w.CONTENT_CYCLE.count('world_news'), 1)
+        self.assertEqual(len(w.CONTENT_CYCLE), 9)
         self.assertIn('president', w.CONTENT_CYCLE)
         self.assertEqual(w.BATCH_SIZE, 3)
 
