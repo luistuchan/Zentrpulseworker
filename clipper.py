@@ -69,14 +69,14 @@ def discover(budget, *, api, topics=(), warnings=None):
                 leads.append({'title': 'Clip highlight: ' + snippet.get('title', video_id),
                               'category': 'clipper', 'content_type': 'clipper',
                               'source_video_id': video_id, 'discovery_query': candidates[video_id],
-                              'discovery_only': not reusable,
+                              'discovery_only': True,  # YouTube is trend research, never automatic footage.
                               'discovered_at': api.now(),
                               'views': int(video.get('statistics', {}).get('viewCount', 0)),
                               'media': {'source_url': 'https://www.youtube.com/watch?v=' + video_id,
                                         'creator': snippet.get('channelTitle', ''),
                                         'license': 'creativeCommon' if reusable else 'standardYouTube'}})
-    if not any(not lead['discovery_only'] for lead in leads):
-        warnings.append('YouTube returned no verified reusable video leads for the selected topics')
+    if leads:
+        warnings.append('YouTube results retained for trend research only; no automatic downloads')
 
     seen = set()
     # Additional public video libraries; no new paid key or AI calls.
@@ -157,6 +157,8 @@ def promote_web_leads(leads, api, warnings):
         try:
             api.public_url(url)
         except (api.Hold, api.Wait, ValueError, TypeError):
+            continue
+        if host == 'youtu.be' or host == 'youtube.com' or host.endswith('.youtube.com'):
             continue
         if url in authorized:
             media.update(rights_confirmed=True, license='user-authorized',
@@ -308,6 +310,9 @@ def source_media(entry, folder, api):
             raise api.Hold('Clipper local source changed or SHA256 confirmation missing')
         return path, {'provider': 'local', 'rights_note': media['rights_note']}
     url = media.get('source_url', '')
+    host = urllib.parse.urlsplit(url).hostname or ''
+    if host == 'youtu.be' or host == 'youtube.com' or host.endswith('.youtube.com'):
+        raise api.Hold('YouTube is trend discovery only; automatic retrieval disabled')
     if is_wikimedia(url):
         raise api.Hold('Wikimedia sources disabled for ZENTR Pulse')
     api.public_url(url)
