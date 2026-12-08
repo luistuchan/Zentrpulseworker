@@ -51,6 +51,45 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(state['jobs']['news']['status'], 'WAITING')
         process.assert_called_once()
 
+    def test_preflight_excludes_youtube_and_invalid_files_without_stopping(self):
+        def clip(id, url, provider='PeerTube'):
+            return {'id': id, 'title': id, 'content_type': 'clipper',
+                    'category': 'clipper', 'status': 'QUEUED',
+                    'media': {'source_url': url, 'provider': provider,
+                              'rights_confirmed': True, 'rights_note': 'Reusable test source'}}
+        state = {'jobs': {
+            'a': clip('a', 'https://www.youtube.com/watch?v=example'),
+            'b': clip('b', 'https://one.example/no-audio.mp4'),
+            'c': clip('c', 'https://two.example/ready.mp4'),
+            'd': clip('d', 'https://three.example/blocked.mp4'),
+            'e': clip('e', 'https://four.example/ready.mp4'),
+            'f': clip('f', 'https://www.facebook.com/watch?v=example'),
+        }}
+        checked = []
+        def loader(job, folder, api):
+            checked.append(job['id'])
+            if job['id'] == 'd':
+                raise w.Wait('HTTP 429')
+            path = folder / 'source.mp4'
+            path.write_bytes(b'test')
+            return path, {}
+        def probe(path):
+            return {'streams': [{'codec_type': 'video'}] +
+                    ([] if path.parent.name == 'b' else [{'codec_type': 'audio'}])}
+        warnings = []
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with patch.object(w, 'WORK', root), patch.object(w, 'STATE', root), \
+                    patch.object(w, 'probe', side_effect=probe), patch.object(w, 'duration', return_value=60):
+                w.preflight_sources(state, warnings, api=w, source_loader=loader)
+        self.assertEqual(checked, ['b', 'c', 'd', 'e'])
+        self.assertEqual(state['jobs']['a']['status'], 'HOLD')
+        self.assertEqual(state['jobs']['b']['status'], 'HOLD')
+        self.assertEqual(state['jobs']['c']['status'], 'QUEUED')
+        self.assertEqual(state['jobs']['d']['status'], 'SOURCE_PENDING')
+        self.assertEqual(state['jobs']['e']['status'], 'QUEUED')
+        self.assertEqual(state['jobs']['f']['status'], 'HOLD')
+
     def test_valid_plan(self):
         plan, sources = fixture()
         self.assertIs(w.validate_plan(plan, sources, 20), plan)
