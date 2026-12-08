@@ -1248,7 +1248,7 @@ def description_credit_allowed(meta):
         return True
     if provider == 'NASA':
         return 'public domain' in license_text.lower()
-    return bool(re.search(r'creativecommons\\.org/(?:licenses/by/[1-4]\\.0|publicdomain/(?:zero|mark)/1\\.0)(?:/|\\s|$)', license_text, re.I))
+    return bool(re.search(r'creativecommons\.org/(?:licenses/by/[1-4]\.0|publicdomain/(?:zero|mark)/1\.0)(?:/|\s|$)', license_text, re.I))
 
 
 def footage_credit_lines(assets):
