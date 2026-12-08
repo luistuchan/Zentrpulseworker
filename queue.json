@@ -11942,9 +11942,9 @@
       "id": "c9661b220f93408c",
       "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-08T04:23:41.032047+00:00",
+      "last_attempt_at": "2026-12-08T04:39:53.673905+00:00",
       "stock_reviews": {
         "dcd7f826cf7a9fd6332e13976cf9c40cc8025762cbad86b88ca4d7fc66078d1d": {
           "matches": false,
@@ -12009,6 +12009,62 @@
         "867092f69b1c9c16aee1689ce7f033ece792050fdbb0108555ec32960f23d5dc": {
           "matches": false,
           "reason": "This is a landscape view of a beach and lagoon, which is unrelated to scientific research and medical discoveries."
+        },
+        "6006a12581c17a4cb55d10887a1cd6abbcd6fa11d86e2b5b7cdb51e84b59cd3a": {
+          "matches": false,
+          "reason": "The footage shows a close-up of a music control board/MIDI controller, which is completely unrelated to cancer research, genetics, or cellular biology."
+        },
+        "8e9b5dc068e6c3cfd0cabdbc258310dc4ae5d3b56b9babaa09fe3494a6fb0677": {
+          "matches": false,
+          "reason": "The footage shows a Korg nanoKONTROL2 music device, which is completely unrelated to the topic of cancer mutations and genomic research."
+        },
+        "ba22b686d4cf4c7bc8beb57b4c8685d781cc34f45ee5689e04eb08ff11309e15": {
+          "matches": true,
+          "reason": "The abstract network and node visualization effectively illustrates cellular structures, DNA reorganization, and molecular biology concepts mentioned in the video."
+        },
+        "3da1ce37801b4da26c0d279ced4c975e49a79e32fdf9412decc70f75067699b8": {
+          "matches": false,
+          "reason": "The shot of small blurred objects moving across a surface is generic and bears no meaningful connection to genetic research or cancer biology."
+        },
+        "3c54e8597166da399ba1301db535206dca42e708cdc2518c77c20f0968bd2983": {
+          "matches": false,
+          "reason": "A scenic landscape view of a wooden dock by a lake is completely unrelated to the medical and scientific topic of cancer mutations."
+        },
+        "cdab8cdc1faf3db30ec33d23fd68ceb49b16b6605ab25597bc4cb5199e21d158": {
+          "matches": false,
+          "reason": "An abandoned brick structure does not relate to microscopic cellular processes, DNA, or cancer treatments."
+        },
+        "13e018adb04c147a251b7d275ea01925513e3416fb1d223cd8bff4c1ccc941dd": {
+          "matches": false,
+          "reason": "The footage shows computer network server cables, which is irrelevant to cancer biology, DNA, and medical research."
+        },
+        "e3a4194d579081fe769dfa558e01b3dd5ae0ef3907d9d9a54d4277fee5a497c5": {
+          "matches": false,
+          "reason": "The footage shows an industrial or mining landscape under a cloudy sky, which is unrelated to the topic of cancer mutations and genomics."
+        },
+        "34b27b4bdc1085b346af48207edccf2baf67a4fb5225e42e333e206dff7fdad5": {
+          "matches": false,
+          "reason": "The abstract purple glowing tunnel animation resembles generic sci-fi digital visuals rather than cellular or molecular biology processes related to cancer research."
+        },
+        "9a383b9e2c127ef5ca3b2b48256de000c9ad094979380f17f4baf518192a3f3a": {
+          "matches": false,
+          "reason": "The footage shows computer network server hardware and cables, which has no meaningful connection to cancer research or genetics."
+        },
+        "26aedeed6214f07c99c5229fb9e6366617143152bf65240ae0e0e45bcb861384": {
+          "matches": true,
+          "reason": "Scientists discussing medical research in a laboratory setting, suitable as B-roll for cancer research."
+        },
+        "41cb79e2a5d476286c8599199d2cb5423cecc8f43cf5fa2cc73cdf04ab2a3f75": {
+          "matches": false,
+          "reason": "Unrelated footage of a person reading paperwork on a wooden floor."
+        },
+        "cbc66cf0dc751afe4ff566d34830e772fa8946f59a36bf8d94c339bea7e15f67": {
+          "matches": false,
+          "reason": "Corporate business meeting showing prominent tablet brand logo, not relevant to cancer biology."
+        },
+        "ffbf31e81e7fe4bfc62ea04237f957704ed3c4248754b35535e4d4eba1c10b3a": {
+          "matches": true,
+          "reason": "Close-up of a scientist in blue gloves working with a microscope and Petri dish, directly relevant to medical and cancer research."
         }
       },
       "blocker": "Stock footage review allowance reached for this draft; saved progress"
@@ -12306,14 +12362,152 @@
       "status": "QUEUED",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
       "attempts": 0
+    },
+    "38240a4c5a47e58b": {
+      "title": "The Nigerian girls filming their way back to school",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T01:52:11+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:39:43.552693+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "38240a4c5a47e58b",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:52.899363+00:00",
+      "attempts": 0
+    },
+    "7afc017af4f777ab": {
+      "title": "Trump Signs Order Authorizing Bridger’s Canada-Wyoming Crude Pipeline - EnergyNow",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1ZXdEx0V1RPaUxCeXY0WmMwSGxUbmpYOXdkbWg3MkMwSGpObGhHN0hFWFdKMzZhUENEdG9IV1BKZTh2RnR2QWNRVjlIVWd0cW0yTXFxVG9wRWNPUzhJSDFKUjFRcHViZ1hia0RiQjZucHZBSXlXRG1ZdVhqa1Zfb2lXRzJsQi1DeXBkWWlDWlZESWJIOC1icGJmcXA4YWc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-07T23:37:01+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:39:52.728758+00:00",
+      "id": "7afc017af4f777ab",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:52.987040+00:00",
+      "attempts": 0
+    },
+    "71ac660aadda04c3": {
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T01:44:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:39:43.636573+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "71ac660aadda04c3",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.068716+00:00",
+      "attempts": 0
+    },
+    "ea10c0114d9a834d": {
+      "title": "German parties back unified candidate in state vote to block far-right AfD",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T01:27:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:39:43.718249+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ea10c0114d9a834d",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.145483+00:00",
+      "attempts": 0
+    },
+    "1c5946fd4b51b656": {
+      "title": "The Knicks Are Giving President Trump Two Special Gifts During White House Visit - Yahoo Sports",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTEzXzVnVl9XSEIxbXFRTFYzcldCYkxheTJSTmJfdW9GaHNwTjRwbUFIdUctS1VoTlMzUkpYTm5vWTdMbGNfbnRHV1hNVzdUVlB2OXptVllNLXFyUEc3T2JGaFZPRkMwZkhQSkFFcUNyMmhBcmJOSk5XQWFnaDZqZTFOUTh0aUNyUVVBUHl2aw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-07T22:16:03+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:39:51.510138+00:00",
+      "id": "1c5946fd4b51b656",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.241370+00:00",
+      "attempts": 0
+    },
+    "5be60288842dad66": {
+      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekNRQktTaGFzcTREY2pobG8wZXlXallJeTdnSGhCeDA3MTlrdDRTQ3dhY0dlb0htVDQ4RlBhRDVWbDNmYVpMUUZGZlVOaFNtM0VzckZrYmtzbld5SzVBb2xvTHFRcGNrVUpzYmpZQ0FfUGJqWUc1bXlzbURCd2F1Uk85SHkxZzNqNW82WU1EbDlvTGNxcXNUbzlVZmYwTlFOSTlSa3J2SkctOXVnbUlnVDdJczJBTVNWMTNOTzNRONIBvwFBVV95cUxNekNRQktTaGFzcTREY2pobG8wZXlXallJeTdnSGhCeDA3MTlrdDRTQ3dhY0dlb0htVDQ4RlBhRDVWbDNmYVpMUUZGZlVOaFNtM0VzckZrYmtzbld5SzVBb2xvTHFRcGNrVUpzYmpZQ0FfUGJqWUc1bXlzbURCd2F1Uk85SHkxZzNqNW82WU1EbDlvTGNxcXNUbzlVZmYwTlFOSTlSa3J2SkctOXVnbUlnVDdJczJBTVNWMTNOTzNROA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-07T21:30:35+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:39:50.259661+00:00",
+      "id": "5be60288842dad66",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.333076+00:00",
+      "attempts": 0
+    },
+    "0d04126aa421732a": {
+      "title": "Human cells may use radio-like oscillations to control which genes switch on - Medical Xpress",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWG5hZEw5YlFUdDUweXlzTlhvekZVb0p5U0V1emIxa0NINm50Z0ZSNmF2VDVPT2V4Xy1KWUVkVExKWjFZM25HZzVlZ2RaTW9oUVFEMFFfT2tYNTdQZFdRdWl3bnN0VDU2aU5vcndKNU9zaEZDT0dORUpCZ2ZkZi1WMllCZWlDQTg?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:39:47.211946+00:00",
+      "id": "0d04126aa421732a",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.430399+00:00",
+      "attempts": 0
+    },
+    "f8afcbd73d153658": {
+      "title": "How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUVNlbFpJZll0LTRXTElVT1l3NFBmRFpDczRJTzcwYUNXU0FsQS1jMG1ibnJ1ZWNtY2tjZ3R3MUljT1ZrREhKY1djaUFUQ3h0NHZrS21FMmlWdlk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:39:47.630173+00:00",
+      "id": "f8afcbd73d153658",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.511870+00:00",
+      "attempts": 0
+    },
+    "0b218719b2d7b598": {
+      "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPeEFnRTFhQkZoTF9HYzE5b3JPcll5MVdGdTdqeldZYmlza1o1eTA2NEotWjc0Y1gtOXZEbkp5RmhuN1BHaFQ1b2tMaXEzb1pDVWQzUHBrTjFicmtndUZhczBScVJ3eEV6bVIyM0hWT3dyQ3lqdDBsMnZDb3dHZElkQ005XzBQVXA1LVRsR2NrcGFWT1E1NUFyMjF6anlpYjlXNXBHOHBBUzZsNFlsdzBGaThDNEhuUHl6cmpTYXFCU2FJOV9qaW03Q1ZXTE4wUUNQdlJ3Z2F3RHltaUZzTVlQd3Y3aklsTW1kUFlqckQyZllsN29aNGJOYlNzbHpxUWd5eHBCdFpoWkIxNWNnRy1tUWNWdzVPWnd6NnlpSlVpYUJWbVRjdDU1X1hUWlg3c05IZWFnWFRSekY2bGJpeGJjU0tR0gHHAkFVX3lxTE0tUVFQZzV2dkw2YjNUUzB4TmFsdmE2Uld4cGlJQkRXX2JyV0oyZXdwSzR0OUFDM3IyRVVWeWhBSGE2aktxMEJ3Z0hEREhob1hNT1EtSzU1OUdMUjdNZFpHRTdkV1p5RDUwUUY5azJHNmFtMUdmaUZDalA4Rm1XdTBOU1pDLUVXb2dGTmVFeTZId3M3cFdmdVRkS0xLNlNQRGVrWGVwVDduZjluMm8xd3pBN2dSZmktTmRQNGRaVFVhWU1vODA5V3hLaWVQMEo5SjFsTlVLOHhDY3FaXzUydzY0azlkMUI1NkpLNm04cWpOZEVoVy1TbTkzdmZQNEFqb0hrUlpmbXBEQkRMejdDQUUzbnlzTG1UWmNmR19MOHM0T1hGN0ROc2pCUlRfR3pFc3p5TmwwTjJmYmlybzNHdzFCN2lWc0RFbw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:39:47.770335+00:00",
+      "id": "0b218719b2d7b598",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:39:53.635201+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-07",
     "reset_timezone": "America/Los_Angeles",
     "youtube": 18,
-    "ai": 17,
-    "pixabay": 5
+    "ai": 22,
+    "pixabay": 9
   },
   "content_cycle_index": 2,
   "content_batch": {
@@ -12325,27 +12519,20 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-08T04:22:52.286356+00:00",
+    "started_at": "2026-12-08T04:39:53.648493+00:00",
     "attempted_ids": [
-      "0711efc1a7dba391",
-      "7a6fce276f300808",
       "c9661b220f93408c"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "0711efc1a7dba391": 3,
-      "7a6fce276f300808": 3,
-      "c9661b220f93408c": 8
+      "c9661b220f93408c": 5
     },
-    "categories_deferred": [
-      "creators"
-    ],
     "pause_reason": "Finish saved draft first: Stock footage review allowance reached for this draft; saved progress",
-    "finished_at": "2026-12-08T04:24:27.760864+00:00",
-    "attempted": 3,
+    "finished_at": "2026-12-08T04:40:26.528856+00:00",
+    "attempted": 1,
     "completed": 0,
-    "gemini_request_attempts": 14
+    "gemini_request_attempts": 5
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
