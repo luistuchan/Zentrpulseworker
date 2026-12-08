@@ -11810,9 +11810,9 @@
   "budget": {
     "day": "2026-12-07",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 13
+    "youtube": 18
   },
-  "content_cycle_index": 2,
+  "content_cycle_index": 1,
   "content_batch": {
     "category": "clipper",
     "completed": 3,
@@ -11830,20 +11830,14 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-08T03:36:02.386774+00:00",
-    "attempted_ids": [
-      "0617ebb4b99e358d"
-    ],
-    "completed_ids": [
-      "0617ebb4b99e358d"
-    ],
+    "started_at": "2026-12-08T03:53:36.886018+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "0617ebb4b99e358d": 0
-    },
-    "finished_at": "2026-12-08T03:36:32.507469+00:00",
-    "attempted": 1,
-    "completed": 1,
+    "ai_requests_by_candidate": {},
+    "finished_at": "2026-12-08T03:53:36.936715+00:00",
+    "attempted": 0,
+    "completed": 0,
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
