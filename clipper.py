@@ -16,12 +16,19 @@ import subprocess
 import urllib.parse
 
 
+GAMEPLAY = re.compile(r'\b(gameplay|gaming|speedruns?|esports?|walkthrough|let.s play|minecraft|fortnite|roblox|call of duty|gta|league of legends|valorant|counter.strike)\b', re.I)
+
+def editorial_allowed(entry):
+    media = entry.get('media', {})
+    return not GAMEPLAY.search(' '.join(str(v or '') for v in (entry.get('title'), entry.get('discovery_query'), media.get('title'), media.get('description'))))
+
+
 def discover(budget, *, api, topics=(), warnings=None):
     """Find footage for today's leads, with a separate reuse-filtered YouTube search."""
     warnings = [] if warnings is None else warnings
     custom = os.getenv('CLIPPER_SEARCH_QUERY', '').strip()
     queries = [custom] if custom else []
-    queries += ['funny streamer reaction', 'gaming funny moments', 'funny podcast moment',
+    queries += ['funny streamer reaction', 'funny podcast moment',
                 'comedy sketch', 'funny pets reaction']
     queries = list(dict.fromkeys(queries))[:6]
 
@@ -83,7 +90,7 @@ def discover(budget, *, api, topics=(), warnings=None):
     import public_media
     # Broader archive searches avoid requiring three exact words in every result.
     # Keep entertainment-first queries and add reusable non-YouTube alternatives.
-    public_queries = list(dict.fromkeys(queries[:4] + ['gaming gameplay', 'comedy performance', 'funny animals', 'skateboarding tricks', 'stand up comedy', 'funny animation', 'gameplay commentary', 'podcast interview']))
+    public_queries = list(dict.fromkeys(queries[:4] + ['comedy performance', 'funny animals', 'skateboarding tricks', 'stand up comedy', 'funny animation', 'podcast interview']))
     for query in public_queries:
         try:
             discovered = [item for item in public_media.discover(query, api)
@@ -111,7 +118,7 @@ def discover(budget, *, api, topics=(), warnings=None):
     web_leads = list(web_video_leads(queries, api, warnings))
     leads.extend(web_leads)
     promote_web_leads(web_leads, api, warnings)
-    return leads
+    return [lead for lead in leads if editorial_allowed(lead)]
 
 
 def promote_web_leads(leads, api, warnings):
@@ -665,10 +672,7 @@ def caption_file(words, start, end, path, api, creator=''):
         text = ' '.join(x['word'] for x in chunk).replace('\\', '').replace('{', '').replace('}', '').replace('\n', ' ')
         rows.append(f'Dialogue: 0,{api.ass_time(max(0.,chunk[0]["start"]-start))},'
                     f'{api.ass_time(min(end-start,chunk[-1]["end"]-start))},Default,,0,0,0,,{text}')
-    credit = ' '.join(str(creator or '').split())[:70].replace('\\', '').replace('{', '').replace('}', '')
-    if credit:
-        rows.append(f'Dialogue: 1,0:00:00.00,{api.ass_time(end-start)},Default,,0,0,0,,'
-                    + r'{\an7\pos(72,220)\fs32\bord2\shad0\alpha&H40&}' + 'Credit: ' + credit)
+    # Attribution is preserved in the accompanying caption, not burned into the video.
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
@@ -832,6 +836,8 @@ def editorial_highlight(words, target, api, feedback, budget, folder, source_has
 
 
 def process(entry, target, *, api, feedback=(), budget=None):
+    if not editorial_allowed(entry):
+        raise api.Hold('Generic gameplay is excluded from Pulse editorial production')
     folder = api.WORK / entry['id']
     folder.mkdir(parents=True, exist_ok=True)
     source, metadata = source_media(entry, folder, api)
@@ -852,6 +858,8 @@ def process(entry, target, *, api, feedback=(), budget=None):
         raise api.Hold('Highlight too short for production target; try another source')
     check_embedded_subtitles(source, start, end, folder, api)
     points = track_faces(source, start, end, api)
+    if not points:
+        raise api.Hold('Creator highlight requires visible human presence; reject faceless gameplay or static footage')
     shots = shot_plan(chosen, start, end, points)
     output = api.OUTPUT / entry['id'] / 'video.mp4'
     quality = render(source, chosen, start, end, shots, folder, output, api, metadata.get('creator') or entry.get('media', {}).get('creator', ''))
