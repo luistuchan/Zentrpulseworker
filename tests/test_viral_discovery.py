@@ -82,7 +82,10 @@ class ViralDiscoveryTests(unittest.TestCase):
         self.assertTrue(any(q.get('videoLicense') == ['creativeCommon'] for q in api.searches))
         self.assertEqual(leads[0]['source_video_id'], 'abcdefghijk')
         self.assertTrue(leads[0]['discovery_only'])
-        self.assertFalse(leads[1]['discovery_only'])
+        # Even CC-labelled YouTube clips are research-only under the download policy.
+        self.assertTrue(leads[1]['discovery_only'])
+        with self.assertRaisesRegex(API.Hold, 'trend discovery only'):
+            clipper.source_media(leads[1], None, api)
         self.assertEqual(leads[0]['media']['creator'], 'Creator One')
 
     def test_gta_vi_stream_is_kept_as_a_lead(self):
