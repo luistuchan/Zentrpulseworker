@@ -27,7 +27,7 @@ def main():
             w.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i',
                    'sine=frequency=440:sample_rate=48000:duration=3.4', str(audio)])
             entry['assets'][sid] = {'path': asset.name, 'sha256': w.digest(asset), 'rights_confirmed': True,
-                                    'matches_scene': True, 'rights_note': 'Synthetic offline test fixture'}
+                                    'matches_scene': True, 'description_credit_allowed': True, 'rights_note': 'Synthetic offline test fixture'}
             entry['audio'][sid] = audio.name
             scenes.append({'id': sid, 'narration': 'Synthetic test captions stay visible until this scene ends.',
                            'requires_exact_footage': True})
