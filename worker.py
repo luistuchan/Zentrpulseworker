@@ -45,8 +45,6 @@ CATEGORIES = {
     'culture': 'internet viral phenomenon origin explained',
     'science': 'science discovery mechanism explained',
     'sports': 'sports unusual rule technique explained',
-    'true_events': 'unusual true event investigation explained',
-    'gaming': 'game hidden mechanic discovery explained',
     'music': 'music performance production detail explained',
     'world_news': 'world news major developments -opinion -editorial',
     'president': 'US president latest news -polls -campaign -fundraising -opinion',
@@ -59,7 +57,7 @@ NEWS_OFF_TOPIC = re.compile(
     r'Fortnite|Minecraft|Call of Duty|box office|movie trailer|album review|'
     r'concert tickets|horoscope|World of Warcraft)\b', re.I)
 CONTENT_CYCLE = ('world_news', 'clipper', 'creators', 'science', 'movies', 'culture',
-                 'world_news', 'gaming', 'sports', 'president', 'true_events', 'music')
+                 'sports', 'president', 'music')
 BATCH_SIZE = 3
 STOPWORDS = set('the a an and or of on in at is to for with this that video footage'.split())
 SEARCH_STOPWORDS = STOPWORDS | set('''who what when where why how does do did has have had
@@ -778,6 +776,10 @@ def generate_plan(entry, sources, target, budget, folder):
     if data['content_type'] == 'news_update' and entry.get('category') == 'world_news':
         prompt += ('\nCATEGORY: world_news. The U.S. president is NOT required. '
                    'Report the supplied world development neutrally, if adequately supported.')
+    if data['content_type'] == 'news_update':
+        prompt += '\nEDIT STYLE: sober professional newsroom pacing, stable framing, no reaction zooms or exaggerated effects.'
+    elif data['category'] == 'science':
+        prompt += '\nEDIT STYLE: clear explanatory visual sequence, mechanism demonstrations and relevant diagrams or licensed footage; no streamer-style effects.'
     guidance = review_guidance(entry, budget.state)
     if guidance:
         prompt += '\nHuman review guidance from similar drafts:\n' + '\n'.join(guidance)
@@ -1823,6 +1825,7 @@ def story_key(job):
 
 
 def current_batch(state, excluded=()):
+    excluded = set(excluded) | {'gaming', 'true_events'}
     batch = state.get('content_batch')
     if batch and batch.get('completed', 0) < BATCH_SIZE and batch.get('category') not in excluded:
         return batch
@@ -1888,9 +1891,13 @@ def produce_batch(state, budget, target):
         media = job.get('media', {})
         host = urllib.parse.urlsplit(media.get('source_url', '')).hostname or ''
         text = (job.get('title', '') + ' ' + job.get('discovery_query', '')).lower()
-        entertaining = bool(re.search(r'funny|comedy|streamer|gaming|gameplay|reaction|prank|hilarious|podcast|challenge|speedrun|esports|sketch', text))
+        entertaining = bool(re.search(r'funny|comedy|streamer|reaction|prank|hilarious|podcast|challenge|sketch', text))
         return (0 if media.get('path') else 1 if media.get('provider') in ('PeerTube', 'Internet Archive') else 2 if host not in ('youtube.com','www.youtube.com','youtu.be','m.youtube.com') else 3,
                 -int(entertaining), -int(job.get('views', 0) or 0))
+    import clipper
+    for job in state['jobs'].values():
+        if job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING') and (job_category(job) in ('gaming', 'true_events') or (job.get('content_type') == 'clipper' and not clipper.editorial_allowed(job))):
+            job.update(status='HOLD', blocker='Excluded by Pulse editorial category policy')
     pending = sorted(state['jobs'].values(), key=lambda job: (clip_rank(job), priority(job)))
     # Clipper jobs use local editing and remain eligible when AI is unavailable.
     ai_cap = int(os.getenv('MAX_AI_CALLS', '96'))
@@ -2100,6 +2107,10 @@ def preflight_sources(state, warnings, *, api, source_loader=None):
     candidates = []
     for job in state['jobs'].values():
         if job.get('content_type') != 'clipper' or job.get('status') not in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING'):
+            continue
+        import clipper
+        if not clipper.editorial_allowed(job):
+            job.update(status='HOLD', blocker='Generic gameplay excluded by Pulse editorial policy')
             continue
         media = job.get('media', {})
         url = media.get('source_url', '')
