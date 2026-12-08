@@ -2113,7 +2113,8 @@ def preflight_sources(state, warnings, *, api, source_loader=None):
         if not allowed:
             job.update(status='HOLD', blocker='Automatic production requires an authorized direct media file')
             continue
-        if job['status'] == 'WAITING':
+        if job['status'] == 'WAITING' and '429' in str(job.get('blocker', '')):
+            job['status'] = 'SOURCE_PENDING'
             continue
         job['status'] = 'SOURCE_PENDING'
         candidates.append(job)
@@ -2125,7 +2126,7 @@ def preflight_sources(state, warnings, *, api, source_loader=None):
     blocked_hosts = set()
     deadline = time.monotonic() + 300
     for job in candidates:
-        if checked >= limit or ready >= 3 or time.monotonic() >= deadline:
+        if checked >= limit or ready >= 6 or time.monotonic() >= deadline:
             break
         host = urllib.parse.urlsplit(job.get('media', {}).get('source_url', '')).hostname or ''
         if host in blocked_hosts:
