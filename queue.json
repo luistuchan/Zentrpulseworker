@@ -11940,9 +11940,78 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:36.588929+00:00",
       "id": "c9661b220f93408c",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-08T04:23:41.032047+00:00",
+      "stock_reviews": {
+        "dcd7f826cf7a9fd6332e13976cf9c40cc8025762cbad86b88ca4d7fc66078d1d": {
+          "matches": false,
+          "reason": "Shows a coughing man, which is generic and unrelated to molecular cancer mechanisms and protein mutations."
+        },
+        "13e5327a0c955f587ce7575e55329498d84f0606f700280159abbbcf941a5f1a": {
+          "matches": false,
+          "reason": "Shows a hermit crab on the beach, which is completely irrelevant to the video topic about cancer and genome organization."
+        },
+        "c428770d084dbd90f53d6d46dee861ca5fd56068a0c999ac87713aa1cf477762": {
+          "matches": true,
+          "reason": "Depicts microscopic cellular or biological structures, serving as appropriate B-roll for a video discussing cancer, cells, and DNA."
+        },
+        "c5d1153c0e8cd8a216ed99077c784ae5704a7ed5b6a8712858852b784d0e70d8": {
+          "matches": false,
+          "reason": "Shows a burning cigarette, which is a generic and clichéd representation of cancer not specifically relevant to the discussed molecular mechanisms."
+        },
+        "a3d6ca8b4066e9654fa52e54b495a9e16150fcb4ef9e48a224012a95eee7a410": {
+          "matches": false,
+          "reason": "Hands typing on a smartphone are completely unrelated to cancer research and protein complexes."
+        },
+        "f01513d43e969155d0abc20350b4cefb494e8afbe144b9ce676800b1cb6b3a35": {
+          "matches": false,
+          "reason": "Wasps crawling on a nest are generic nature footage and do not relate to molecular biology or cancer."
+        },
+        "fc1681392646288ea7487d12545052f745a5ef8a1c0e2e648daad20f5a38daea": {
+          "matches": false,
+          "reason": "A wasp nest outdoors is unrelated to cell biology, DNA, or cancer research."
+        },
+        "f92fa9b6182fa5b2f22f752f2c39d1034fdb920f7c3a08ff78afb768f5dbab10": {
+          "matches": false,
+          "reason": "A telecommunications tower under a cloudy sky is generic tech/landscape footage with no connection to medical science."
+        },
+        "7d92917159d7e81d13f25dffa98f5ccd73a0e6185d291b21bd5be3027c7a3adc": {
+          "matches": false,
+          "reason": "Generic footage of someone browsing a smartphone app store, unrelated to cancer research or genetics."
+        },
+        "c4e8f446377ba2eb5c14af465bbbe024b20d99b989e24a89b1fe942958c11539": {
+          "matches": false,
+          "reason": "Generic smartphone use footage showing a person sitting outdoors, unrelated to the video topic."
+        },
+        "c6d8c9ee1b9a865b09ca324daa22280a55ff2c236faf424ece5d64bd2b349024": {
+          "matches": false,
+          "reason": "Close-up of a finger tapping a smartphone screen, lacking relevance to scientific research or cancer genetics."
+        },
+        "07d41291867a9531bf6a24364c0f02ce592a72dc6dc393a71a3b0c3a0b54f24b": {
+          "matches": true,
+          "reason": "Footage of a scientist in a laboratory working with Petri dishes and equipment, directly related to cancer research and scientific study."
+        },
+        "3647ed4326f6b447e7f3bb47e5bbd72882e0e9d78491ea102844f88f4ee08c8d": {
+          "matches": false,
+          "reason": "This is a scenic beach sunset video and has no meaningful relation to cancer research, molecular biology, or protein complexes."
+        },
+        "1422d348b9fbbd4f63cb308d137af155c665edab778fa6b94028f0772cb05650": {
+          "matches": false,
+          "reason": "This is footage of ocean waves and breakwaters, which is generic and unrelated to the video topic about cancer and genome research."
+        },
+        "14798edccdb880ccd7ceaeafd1586c6c5737a7670a8a9b7993d278e1df12db22": {
+          "matches": false,
+          "reason": "This shows a simple glass of water, which is completely irrelevant to the topic of human cancer cells and genetic mutations."
+        },
+        "867092f69b1c9c16aee1689ce7f033ece792050fdbb0108555ec32960f23d5dc": {
+          "matches": false,
+          "reason": "This is a landscape view of a beach and lagoon, which is unrelated to scientific research and medical discoveries."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "caea1d5875fac7ee": {
       "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
@@ -11987,10 +12056,10 @@
       "id": "7a6fce276f300808",
       "status": "WAITING",
       "created_at": "2026-12-08T04:20:45.279454+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-08T04:20:46.050630+00:00",
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted"
+      "last_attempt_at": "2026-12-08T04:23:16.897683+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "0711efc1a7dba391": {
       "title": "Culture Calendar: The New Trend in Brand Marketing - Agency Reporter",
@@ -12003,9 +12072,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:35.488450+00:00",
       "id": "0711efc1a7dba391",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:20:45.371815+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-08T04:22:52.320628+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "adef5c9965129906": {
       "title": "\"The Heat Of The Physical Activity Activated The Decaying Human Fluids\": This Woman Thought She Was Sharing A Relatable Story About Her Pilates Class, But Her Post Left The Internet In Shambles - BuzzFeed",
@@ -12066,41 +12138,214 @@
       "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.985723+00:00",
       "attempts": 0
+    },
+    "8e7e28c10830820b": {
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T02:51:36+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:22:40.969899+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8e7e28c10830820b",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.250483+00:00",
+      "attempts": 0
+    },
+    "3150181c6f14f781": {
+      "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T00:38:07+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:48.245530+00:00",
+      "id": "3150181c6f14f781",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.387695+00:00",
+      "attempts": 0
+    },
+    "b83ff6b11f0037b1": {
+      "title": "Australian police arrest citizen accused of spying for China",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T02:29:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:22:41.043541+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b83ff6b11f0037b1",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.459431+00:00",
+      "attempts": 0
+    },
+    "734696054820c1dc": {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T02:14:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-08T04:22:41.103818+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "734696054820c1dc",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.516164+00:00",
+      "attempts": 0
+    },
+    "30b86058f94a2c8f": {
+      "title": "Trump threatens troop, Ukraine cuts if US govt shuts down - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2doemFGRy0zOXF3YV9uUzd4OWlIcVh4Vi1tbDRmY21na3hXSlNCRF9KOWNrdDNwS2pvNjNpb2NSMkZ0S3N1ZTdteWRxZFR0Z1hqTFhQdHpCM3dZMXlLMVViTllpT3hVbXpXMnRRczl4QzRaNlotUkpXSDVCMWxXUzNVczV0dw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-08T00:03:14+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:48.437140+00:00",
+      "id": "30b86058f94a2c8f",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.593355+00:00",
+      "attempts": 0
+    },
+    "bd63049f8ee61c7f": {
+      "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzM4SXpFZThfUU5SNVRHekZVaWRLV01HUHZ0YmtxSHIwdkJkd3RjWDlUWVoyZHZsNmpFYy1kUjNxX3BsTkZFNElCY2RaZFRkM3FGeEZzT1FxeHY2eWJSaWxGZlVCc19OZUE1NmJyMURfdUhRNEpWaXJkSENWV1dGRklOYllpUVJjTUZvTzdYWkRxaWdyVUNBNnoyV2NFSGdXQUV6Tk53dEhjUlU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-07T23:40:48+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:49.914325+00:00",
+      "id": "bd63049f8ee61c7f",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.684206+00:00",
+      "attempts": 0
+    },
+    "4999b3da7a6d6dcc": {
+      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy - Science Daily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qSlU5NUQteFFuYm1vZkZDRlcwNjdtTTRab2k5d3FzU0sydzFiNGRPZHVQQ3ZKTDhrUUttbWdzTmJDWDFrMTVJekx1S3NrUDFRdk5Bb2J4TndNVHh6ZGJ1QlJTN0ZwcmhENnRRbmw0Yw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:22:45.819252+00:00",
+      "id": "4999b3da7a6d6dcc",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.794225+00:00",
+      "attempts": 0
+    },
+    "8de4a86ed5a99ce3": {
+      "title": "Scientists uncover hidden way to regulate blood sugar without insulin - BGNES",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjd2Z0dFNFFld1lVTHZyT013czByaUowTk0wRVVvVnkzRVRIZWRPdnA3QmlTamtDcDd0R1B6WEJsTmZjaHRqQm80Nnl6cEdfc1oxTWlFZjNrVXdSTmtOZ2Zwb1ZnMFdzaU9MOS04NnVKQ3dhZUhyUTRsV0VkWEQzZnN1aS05ZjhQZk91R0JOY29pSnpuNmZDWjVnRDdsSEk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-08T04:22:45.911910+00:00",
+      "id": "8de4a86ed5a99ce3",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:51.885233+00:00",
+      "attempts": 0
+    },
+    "87220e532308cea4": {
+      "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YQXBCd054b3NRZnktQlNzNXhkaUg5ejZVemtXaHIyRC12b3pQNVM0OUlBcm1tUEY3MDFwTzhHckp1aWNiVkplQWFaNzBYOFNURWdnM0tjcE5reVFkUEpneEIzOXpwZDdrYkJXbTY0aV9DcE13b1J6TkMydw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:45.184584+00:00",
+      "id": "87220e532308cea4",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:52.009113+00:00",
+      "attempts": 0
+    },
+    "f54ac3be4bc9d998": {
+      "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy - 아시아경제",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFByZloyN2l2MmFZWE5fX2ZLN0RqRGs3Zm9Dd1I5d2xKRl9vRFpwRUtVcVJWNjZFQ05fcDNCaVRoVDNjTWg4RXNWNjB0ejlNdG15dnhiSTFZVXVmc3A3bWIwcUpSTXg4N3Q2NjBQYmFELUI?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:47.461513+00:00",
+      "id": "f54ac3be4bc9d998",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:52.155782+00:00",
+      "attempts": 0
+    },
+    "51cacd6044bf299f": {
+      "title": "Fred again.. Brings His Live Show To India For The First Time With Three Major Concerts - That Eric Alper",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGhEakN4dFVyQnphNVdBX2JBQWtoSE9rS1h3NkgzVjlraDVUR2hUVEgzUGFBczFZdW1KdGZXdk9uaUJVdVN0X2M5b2pwNWRGUUdJaFBwazFUWGhfdFU1RWFEZnhhY0F2NUFicExoV0dONXFzQ3ZGY2U2eTJzTUFhNFVSRnEzVFRwQXFWc2JQTno3YU5TcFVoSHdxNXBYbVpTVnlxZGEteTFyNHZFUnVqT1dublptd1o2aWNhVXpyQ1dVOXNvM3c?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-08T04:22:47.587521+00:00",
+      "id": "51cacd6044bf299f",
+      "status": "QUEUED",
+      "created_at": "2026-12-08T04:22:52.272139+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-07",
     "reset_timezone": "America/Los_Angeles",
     "youtube": 18,
-    "ai": 3
+    "ai": 17,
+    "pixabay": 5
   },
-  "content_cycle_index": 1,
-  "content_batch": null,
+  "content_cycle_index": 2,
+  "content_batch": {
+    "category": "science",
+    "completed": 0,
+    "story_keys": [],
+    "media_hashes": [],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-08T04:20:46.001085+00:00",
+    "started_at": "2026-12-08T04:22:52.286356+00:00",
     "attempted_ids": [
-      "7a6fce276f300808"
+      "0711efc1a7dba391",
+      "7a6fce276f300808",
+      "c9661b220f93408c"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "7a6fce276f300808": 3
+      "0711efc1a7dba391": 3,
+      "7a6fce276f300808": 3,
+      "c9661b220f93408c": 8
     },
-    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted",
     "categories_deferred": [
-      "creators",
-      "science",
-      "movies",
-      "culture",
-      "president",
-      "music",
-      "world_news"
+      "creators"
     ],
-    "finished_at": "2026-12-08T04:21:04.762216+00:00",
-    "attempted": 1,
+    "pause_reason": "Finish saved draft first: Stock footage review allowance reached for this draft; saved progress",
+    "finished_at": "2026-12-08T04:24:27.760864+00:00",
+    "attempted": 3,
     "completed": 0,
-    "gemini_request_attempts": 3
+    "gemini_request_attempts": 14
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
