@@ -871,7 +871,7 @@ def narration(scene, folder, entry):
     meta_path = folder / (scene['id'] + '.audio.json')
     supplied = entry.get('audio', {}).get(scene['id'])
     key = hashlib.sha256(json.dumps({'text': scene['narration'],
-        'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'), 'supplied': supplied, 'speech_style_version': 2,
+        'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'), 'supplied': supplied, 'speech_style_version': 2,
         'source_hash': digest(local_file(supplied)) if supplied else None}, sort_keys=True).encode()).hexdigest()
     cached = load(meta_path, {})
     if path.exists() and cached.get('key') != key:
@@ -881,7 +881,7 @@ def narration(scene, folder, entry):
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(original), '-vn', '-ar', '48000', '-ac', '1', str(path)])
     elif not path.exists():
         temp = path.with_name(scene['id'] + '.partial.mp3')
-        asyncio.run(speech(scene['narration'], temp, os.getenv('TTS_VOICE', 'en-US-GuyNeural')))
+        asyncio.run(speech(scene['narration'], temp, os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural')))
         duration(temp)
         temp.replace(path)
     seconds = duration(path)
@@ -1499,7 +1499,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'),
+                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
                                               'layout_version': 10}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
@@ -1520,7 +1520,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'),
+                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
                                               'layout_version': 10}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
