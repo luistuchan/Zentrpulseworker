@@ -11818,9 +11818,10 @@
       "discovered_at": "2026-12-08T04:20:31.954378+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4011576a68f76433",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.029813+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "773d992fa757437d": {
       "title": "Navi Pillay to receive Nobel Prize from committee in turmoil - Yahoo News Singapore",
@@ -11833,9 +11834,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:42.529448+00:00",
       "id": "773d992fa757437d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.146589+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "16ee954d3e067869": {
       "title": "Brazilian scientists discover world’s largest tropical marine forest",
@@ -11849,9 +11851,10 @@
       "discovered_at": "2026-12-08T04:20:32.057910+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "16ee954d3e067869",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.241534+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b7e54c34b52c7423": {
       "title": "UK to enforce under-16 social media ban from May 2027",
@@ -11865,9 +11868,10 @@
       "discovered_at": "2026-12-08T04:20:32.139334+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b7e54c34b52c7423",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.314842+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "05db4cd8cc86cc8d": {
       "title": "US President Donald Trump: If Fed hikes rates, I would respond unhappily - FXStreet",
@@ -11880,9 +11884,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:43.470147+00:00",
       "id": "05db4cd8cc86cc8d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.419198+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2fab39bb06e93ae1": {
       "title": "Knicks Owner James Dolan Under Fire After New Donald Trump Ring Revelation - Yahoo Sports",
@@ -11895,9 +11900,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:42.813137+00:00",
       "id": "2fab39bb06e93ae1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.536161+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1f85c911e8bd6bdf": {
       "title": "\"I Was Today Years Old\": Fans Notice Hidden Clue In ‘Home Alone' That Reveals Why Kevin Got Left Behind - Yahoo Lifestyle Canada",
@@ -12080,9 +12086,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.057084+00:00",
       "id": "caea1d5875fac7ee",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.094216+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:06:33.444698+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "00c9961015663274": {
       "title": "Scientists discover a hidden way to control blood sugar without insulin - Science Daily",
@@ -12095,9 +12104,94 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.186957+00:00",
       "id": "00c9961015663274",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.215446+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:06:41.430282+00:00",
+      "stock_reviews": {
+        "2a824af4fcc35d6a9d3f965f37f76e31cfd5625f5eaa72ec3f2eb83f5901238e": {
+          "matches": true,
+          "reason": "Shows cellular or tissue level animation relevant to biological processes and blood sugar regulation."
+        },
+        "d0f31f5a4979e91074ef397bb92b8d668598f76910f423904ceaf12a257d2645": {
+          "matches": true,
+          "reason": "Depicts blood flow and circulation inside a vessel, fitting the context of blood components and glucose transport."
+        },
+        "fce578a2bad4d06210fef73ffa0f4af87a50e76013d330a7e6a5baffdb403bf9": {
+          "matches": true,
+          "reason": "Displays laboratory diagnostic equipment and data monitoring, appropriate for scientific research related to health tests."
+        },
+        "313529bec691fbaa3f89707a5229b1a9ced72cbe35e7ae9ebe694af8b3577ee6": {
+          "matches": true,
+          "reason": "Shows a medical checkup and health monitoring, which relates to the clinical relevance of diabetes and blood sugar management."
+        },
+        "92c317b90e89fd038a757ddb4d010d81bb406ec90a9368cd0cf05912a8c3b1bd": {
+          "matches": true,
+          "reason": "The footage shows a person exercising in a gym, which directly relates to the video's focus on muscle contraction and glucose removal during exercise."
+        },
+        "f5bd7df5364e7a6a1b83843cc4b3f013d9429ae8596e8b9cf60ae840cab5dc57": {
+          "matches": true,
+          "reason": "The footage features weight training in a gym setting, illustrating muscle use relevant to the topic of blood sugar control through skeletal tissue activity."
+        },
+        "455fc624ca8d6ae5bb798125d07a6d75e9266f61a405789bc0613bba65eeca25": {
+          "matches": false,
+          "reason": "The footage is dark, blurry, and unclear, making it too ambiguous to meaningfully illustrate the video's topic."
+        },
+        "adbe73e3d6829e58460cde029f2a16b67bcb535bcf5933079a72744d02dc8bcc": {
+          "matches": true,
+          "reason": "The footage shows a person performing squats in a gym, effectively illustrating exercise and muscle contraction related to glucose clearance."
+        },
+        "d38eea747b77a255be1a8c5e7b33811a357ad52a59796bd503b77abb12bd835e": {
+          "matches": true,
+          "reason": "The frame shows a muscular individual in a gym setting, which directly relates to muscle tissue and exercise mentioned in the video."
+        },
+        "0c8dcba98edc89017dec7d0c1feb82f86c8bc19730534fa1f66336e63de8f6fe": {
+          "matches": false,
+          "reason": "The frame shows a generic person in a white shirt against a plain background, which does not meaningfully relate to the video topic."
+        },
+        "aac99a24468158bb181342fe65addf85babdfad556bc17f641e69d260bc46e2f": {
+          "matches": false,
+          "reason": "The frame shows a woman in swimwear against a plain background, which is unrelated to the scientific discovery about muscles and blood sugar."
+        },
+        "38a8c4b28f1573eaf4da7c09f4e79f9a9ce39336fde7dd241086498f71a4ebb2": {
+          "matches": true,
+          "reason": "The frame shows a muscular physique in a gym, effectively illustrating skeletal muscle tissue and exercise mentioned in the video script."
+        },
+        "dc186176e4d5f283abdf4ca07d50759f6bcb70cd7631d1f041f97b360601844c": {
+          "matches": true,
+          "reason": "Shows walking shadows on the pavement, which relates to muscle movement and exercise during the video script."
+        },
+        "bd45000c3d5696bfbc2c913eb5b8740be1743dbfcec800b42f4b55dbddf946a5": {
+          "matches": true,
+          "reason": "Shows a group of people running outdoors, directly illustrating exercise and muscle activity mentioned in the video."
+        },
+        "7a1715d7f50f5145417fe71d623226f65368f0890e98d8ba653b5417cdf274df": {
+          "matches": true,
+          "reason": "Displays runners on a road, fitting the theme of exercise and muscle glucose uptake."
+        },
+        "c083624e8a1a7dace8f92323a79b47806295c3483704b627a27a719e64f47983": {
+          "matches": true,
+          "reason": "Shows feet walking in sneakers, which corresponds to physical activity and muscle movement discussed in the video."
+        },
+        "238fa0d5f5fcd3a6cc3df09d56f7edee0463cb5492a2b87473a3dfb9130bb764": {
+          "matches": true,
+          "reason": "Scientists discussing data on a tablet fits the theme of scientific discovery regarding blood sugar mechanisms."
+        },
+        "2fbc712ffda6e51de6514ddf7a5d0b7d56b8d7f27179c46f5794ded5b1892861": {
+          "matches": true,
+          "reason": "A laboratory setting with petri dishes relates well to scientific research into diabetes and glucose pathways."
+        },
+        "0832c0e6866a37c093c177f7a8fab18632ebc9aa550b7fd41212a1ef6449f8dc": {
+          "matches": true,
+          "reason": "A close-up of a scientist using a microscope directly illustrates scientific experimentation and medical research."
+        },
+        "3b50b3a90d6938a27b64ae68f3f188d86aff0991ddead722a19f8e624cdcf35a": {
+          "matches": false,
+          "reason": "An aerial view of a desert canyon is completely unrelated to the topic of scientific discoveries and blood sugar control."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "7a6fce276f300808": {
       "title": "A Guide to the Creator Economy (2026) - Shopify",
@@ -12207,9 +12301,10 @@
       "discovered_at": "2026-12-08T04:22:40.969899+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8e7e28c10830820b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.250483+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3150181c6f14f781": {
       "title": "Trump threatens removal of US troops from around the world if government shuts down - ABC News - Breaking News, Latest News and Videos",
@@ -12222,9 +12317,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:48.245530+00:00",
       "id": "3150181c6f14f781",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.387695+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b83ff6b11f0037b1": {
       "title": "Australian police arrest citizen accused of spying for China",
@@ -12238,9 +12334,10 @@
       "discovered_at": "2026-12-08T04:22:41.043541+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b83ff6b11f0037b1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.459431+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "734696054820c1dc": {
       "title": "Reports of up to 100 killed in southern Somalia",
@@ -12254,9 +12351,10 @@
       "discovered_at": "2026-12-08T04:22:41.103818+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "734696054820c1dc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.516164+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "30b86058f94a2c8f": {
       "title": "Trump threatens troop, Ukraine cuts if US govt shuts down - AFP.com",
@@ -12269,9 +12367,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:48.437140+00:00",
       "id": "30b86058f94a2c8f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.593355+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bd63049f8ee61c7f": {
       "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch - PBS",
@@ -12284,9 +12383,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:49.914325+00:00",
       "id": "bd63049f8ee61c7f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.684206+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4999b3da7a6d6dcc": {
       "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy - Science Daily",
@@ -12299,9 +12399,113 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.819252+00:00",
       "id": "4999b3da7a6d6dcc",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-08T04:22:51.794225+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:07:56.837274+00:00",
+      "stock_reviews": {
+        "2a623b8bc63af4e5f53c0bbf307930898c6f76baf55587b139337790f9016d8c": {
+          "matches": false,
+          "reason": "Shows metal grinding with sparks, which is unrelated to solar power research and physics."
+        },
+        "da9efb60bf642165832e347f3c08c2c12e3c1cb288aabaa2f437b51164f22baf": {
+          "matches": false,
+          "reason": "Shows a dark silhouette of a structure or tree against the sky, not relevant to solar power or material science."
+        },
+        "935ea74751d27d0e9c66c3dc3b6719d2e26d314c1b4e48411df604768d56f15e": {
+          "matches": true,
+          "reason": "Shows an electronic testing setup with wiring and power units, fitting the scientific research and electrical charge theme."
+        },
+        "cd9570cddbacf93b66d3cc9e228d4fc07f3e9318db9c1f4fcb27080432a6674f": {
+          "matches": false,
+          "reason": "Shows a campfire outdoors at night, which is unrelated to scientific solar cell research."
+        },
+        "55c2994fb551b645156d07bfca90328ca69b78a9c8635e79db0805b87ddbcaa5": {
+          "matches": true,
+          "reason": "Shows a scientist working in a lab with laser equipment, fitting the scientific research context of the video."
+        },
+        "4ff191c1e3e7d5b3d37d073bd4cb797af98664e0565c1fc04f3233a746ff8d5f": {
+          "matches": true,
+          "reason": "Depicts researchers discussing findings in a laboratory setting, aligning well with the Oxford solar study topic."
+        },
+        "3f1c17b4a260db45f56318d1ed9a36ca66f0d010ab5136f722a993c2ed8197ed": {
+          "matches": true,
+          "reason": "Shows automated laboratory testing equipment, relevant to material testing and scientific research."
+        },
+        "074d5ab7f75f06cbcc2fd2f86cd443bd7f9d8787235dfac62cd0a853a9c3fa27": {
+          "matches": true,
+          "reason": "Features a scientist working with test tubes in a laboratory, appropriately illustrating scientific experimentation."
+        },
+        "37cf0466bbddcc46cf50a81849eb2f611cf6e0022281be177afc8a8aa75fb114": {
+          "matches": false,
+          "reason": "Shows a coffee cup, flowers, and snacks on a wooden table, which is completely unrelated to solar energy or scientific research."
+        },
+        "026aa8e47dd1ff13c9d19c65815ff1d30603aed10d4d2bb4dedf87355df8eb96": {
+          "matches": true,
+          "reason": "Abstract technological footage with glowing circuits that fits well as B-roll for advanced science and electronics topics."
+        },
+        "1b3566c67540f21a75209468f2fec0f73422e8f2a32519d815c0183b4ab27d43": {
+          "matches": true,
+          "reason": "Shows computer hardware and a motherboard, fitting the technology and electronic engineering themes of the video."
+        },
+        "5679550d22ff62fa17b1737cb05b27df77f5225ddd94eb2bff12034d3513e823": {
+          "matches": true,
+          "reason": "Displays electronic components and microchips, which visually aligns with themes of advanced scientific materials and technology."
+        },
+        "92eb2821321662d389b31e6e6637d3be592cddd2b4ce4690b1cfc5508b4426ec": {
+          "matches": true,
+          "reason": "The shot of water and organic matter represents natural energy systems related to solar and power generation concepts."
+        },
+        "5178d3a6a7d76d686541c8ecbef0d099d8a1b92419397069bcb91b8bab50179f": {
+          "matches": true,
+          "reason": "Shows wind turbines and industrial infrastructure, meaningfully related to renewable energy and power generation."
+        },
+        "685d4accfc1ac5bac1d8686d4586a67fbddc1bc18486bb1f8632ec37aab0d3de": {
+          "matches": true,
+          "reason": "Shows renewable energy infrastructure and industrial tanks, fitting the broader context of power and clean energy technologies."
+        },
+        "295eb2cf4dc1d2d6b5c2d5082eab0fda19dbf012c8baf83ff2249f607d0992f5": {
+          "matches": true,
+          "reason": "Aerial view of industrial tanks and facilities related to energy production and storage."
+        },
+        "2b0bf7ac7f709d70d065d2ee915528537aa6e0f7b9a0dadf0af2ab078af50e1d": {
+          "matches": true,
+          "reason": "The circuit board visualizes electronics and charge management, aligning with the topic of solar energy technology."
+        },
+        "7056599d2609ed374603ecf1bdaab5dd1e4f6f767a903b7826622a307d87ad9f": {
+          "matches": true,
+          "reason": "The electronic circuit components and hardware visually relate to electrical charge storage and power tech discussed in the video."
+        },
+        "a9acd0359621c5fb538c3c79d08c1364d9848e21e12eecce11b4aace25569321": {
+          "matches": true,
+          "reason": "This close-up of a circuit board represents microelectronics and hardware, fitting the context of electrical charges and power generation."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "2b28c6ce98198c1a066d59a646bc43dc09b87515ab7cf61d9982916ffc900cf9",
+        "duration_seconds": 27.63,
+        "cut_times": [
+          3.165039,
+          7.581055,
+          21.093034
+        ]
+      },
+      "video_sha256": "2b28c6ce98198c1a066d59a646bc43dc09b87515ab7cf61d9982916ffc900cf9",
+      "completed_at": "2026-12-10T12:09:22.595033+00:00",
+      "source_story_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+      ],
+      "rendered_pixabay_creators": [
+        "Activedia",
+        "Art-Production",
+        "Juras2021",
+        "Stdudioray",
+        "Tolmachev_Alexander",
+        "adege",
+        "don89gfx",
+        "umablognot"
+      ]
     },
     "8de4a86ed5a99ce3": {
       "title": "Scientists uncover hidden way to regulate blood sugar without insulin - BGNES",
@@ -12314,9 +12518,94 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:09:22.613087+00:00",
+      "stock_reviews": {
+        "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
+          "matches": true,
+          "reason": "Shows a microscopic biological or cellular process that visually relates to the bloodstream and muscle absorption topic."
+        },
+        "9f0e12d56a3db61e1602cea26eaeb302655de62e4543439fa1c795af05f1ebac": {
+          "matches": true,
+          "reason": "Depicts red blood cells flowing through a blood vessel, which is relevant to blood sugar and glucose transport in the bloodstream."
+        },
+        "939c15539a5dd027f9fd77d988929fc4298a263b4bdc24eef8682dd0a785003e": {
+          "matches": true,
+          "reason": "Shows medical and laboratory testing equipment, relevant to clinical research and diabetes treatment discoveries."
+        },
+        "4d3f957a57dd237f0accf5c85034bb87d145ebc59712daf8171e26f9db403e9d": {
+          "matches": true,
+          "reason": "Depicts a patient undergoing a medical checkup, fitting the clinical and medical context of blood sugar regulation and diabetes treatments."
+        },
+        "3e7ab1a26d7d51ce7c8a78c3b16c2dbdbc58bc9da87f355e437588399c3a7aac": {
+          "matches": true,
+          "reason": "Scientists discussing research findings directly relates to the discovery of a new biological pathway."
+        },
+        "47c8a66b30ed957df171a310827a95ea2b26952a07f3fc9cfd23003f15a549a8": {
+          "matches": true,
+          "reason": "Laboratory equipment processing samples fits well with medical research and diabetes treatment development."
+        },
+        "100889e9099084ab9d6998b153ed600f4a36e0cff591f33c705978ebecf60fba": {
+          "matches": true,
+          "reason": "A scientist handling petri dishes in a lab illustrates biological research and medical discoveries."
+        },
+        "65ec6be0c8552e82d070dbda9599c87d08fcf3d7f6f4cea1976d2134e4d59da1": {
+          "matches": true,
+          "reason": "Blood and sample collection tubes in a laboratory setting connect directly to blood sugar and medical testing research."
+        },
+        "af0bc3086f8210bec696d23922573476b6f9ed3c727c6a3c99e6acfd1d94826f": {
+          "matches": true,
+          "reason": "Shows skeletal muscle exercise in a gym setting, which relates well to the video topic about skeletal muscle glucose clearing."
+        },
+        "9b258ed5309196a6cab3af064974f08de94d0aec8f8f552dd44d60163754616b": {
+          "matches": true,
+          "reason": "Depicts physical training targeting skeletal muscle, relevant to the context of skeletal muscle metabolism."
+        },
+        "69791d8c25c45523e9a43ee618a793fc2e89dd11714c33da779eb483f41cff81": {
+          "matches": false,
+          "reason": "Abstract water reflections are generic and unrelated to the topic of blood sugar regulation and muscle biology."
+        },
+        "56b31aef0f52455df91e92d3d4b8928cbcd571ba3efa445cb2e301ba6279f65e": {
+          "matches": false,
+          "reason": "Blurry, dark silhouette footage of a person standing in a doorway is generic and does not meaningfully relate to the scientific topic."
+        },
+        "be5d6fbc5c104939ee0b87e6c0cc1b632743f2336d9d0417103514ba295854aa": {
+          "matches": true,
+          "reason": "The footage shows a person walking in a forest, which relates to physical activity and skeletal muscle function mentioned in the video context."
+        },
+        "1c529117b2cfea9e250194d33dc38b5bb7be20bdbfe396275e4ee3398afbea2b": {
+          "matches": true,
+          "reason": "The clip shows medical equipment handling blood and transport mechanisms, which aligns well with the biological pathway and diabetes treatment context."
+        },
+        "6bf0ccbd872a2b33ba16c5ce05c1635fe215c34fa7c999d03e902196a88672cc": {
+          "matches": false,
+          "reason": "The footage of a pier and stormy sea is generic and unrelated to blood sugar regulation or medical discoveries."
+        },
+        "eff0d2ce7f7d080cb1ccb719c9d6e2cd723f925d4a5e015e02f4ada0759bcae7": {
+          "matches": true,
+          "reason": "A thoughtful person fits well as a conceptual B-roll illustrating scientific inquiry and discovery related to the medical breakthrough."
+        },
+        "af09f2abc9bc09929375ffe7a5484694575afe8b27053b481d05b1529c8be731": {
+          "matches": true,
+          "reason": "The shot of various pills and medications relates well to the video's topic about new diabetes treatments and medicines."
+        },
+        "af1b0d0d7cd7bf7589d8782fc02e88b6e7a72b27e445130859c1358369724260": {
+          "matches": true,
+          "reason": "Factory production of capsules aligns with the discussion of widely prescribed medicines and medical treatments."
+        },
+        "3ed453c012b92880e657855840ca9f33661ad14e4b050916a85de85a4c45c9f5": {
+          "matches": true,
+          "reason": "A person sitting outdoors while holding a medicine bottle fits the context of individuals dealing with health conditions like diabetes."
+        },
+        "92cbf1c512c132814d5281eb2daa6203b8b898e1369ac6e3c60d7a18318ca7ed": {
+          "matches": true,
+          "reason": "A person holding a pill bottle outdoors relates to managing health conditions discussed in the video topic."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -12329,9 +12618,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:45.184584+00:00",
       "id": "87220e532308cea4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.009113+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:10:21.944557+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "f54ac3be4bc9d998": {
       "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy - 아시아경제",
@@ -12375,9 +12667,10 @@
       "discovered_at": "2026-12-08T04:39:43.552693+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "38240a4c5a47e58b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:52.899363+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7afc017af4f777ab": {
       "title": "Trump Signs Order Authorizing Bridger’s Canada-Wyoming Crude Pipeline - EnergyNow",
@@ -12390,9 +12683,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:52.728758+00:00",
       "id": "7afc017af4f777ab",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:52.987040+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "71ac660aadda04c3": {
       "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
@@ -12406,9 +12700,10 @@
       "discovered_at": "2026-12-08T04:39:43.636573+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "71ac660aadda04c3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.068716+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ea10c0114d9a834d": {
       "title": "German parties back unified candidate in state vote to block far-right AfD",
@@ -12422,9 +12717,10 @@
       "discovered_at": "2026-12-08T04:39:43.718249+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ea10c0114d9a834d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.145483+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1c5946fd4b51b656": {
       "title": "The Knicks Are Giving President Trump Two Special Gifts During White House Visit - Yahoo Sports",
@@ -12437,9 +12733,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:51.510138+00:00",
       "id": "1c5946fd4b51b656",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.241370+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5be60288842dad66": {
       "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - PBS",
@@ -12452,9 +12749,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:39:50.259661+00:00",
       "id": "5be60288842dad66",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.333076+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0d04126aa421732a": {
       "title": "Human cells may use radio-like oscillations to control which genes switch on - Medical Xpress",
@@ -12467,9 +12765,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.211946+00:00",
       "id": "0d04126aa421732a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:39:53.430399+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:11:04.748560+00:00",
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "f8afcbd73d153658": {
       "title": "How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline",
@@ -12500,39 +12801,270 @@
       "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 0
+    },
+    "6961ab548be2e3d3": {
+      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T11:49:09+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:06:21.081880+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6961ab548be2e3d3",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:31.974012+00:00",
+      "attempts": 0
+    },
+    "a24a7fceefafe9d3": {
+      "title": "House Passes Stock Trading Ban for All 3 Branches - Technology Org",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTlxZ1V0RWlvM05uQTc4Y002MzlRUzl5aVZvclNFR0ZhajNyM2dtR25IZm8wM2Q1Y3RHWk5qbWtralVvQ0tZRmc3Qk1DT2FBbkkzT2dkZW1EaENTYktZdHd6OWFsY2lyVXhpd3djejN1WFBCbzhUUGllcEtFbFlMV3JHUHRpQ0duYXhQblppZ1U5VDdENC1HNUd1RXgwQ1k?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T10:10:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:29.222966+00:00",
+      "id": "a24a7fceefafe9d3",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.050032+00:00",
+      "attempts": 0
+    },
+    "41ad6dff176ab348": {
+      "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T11:48:51+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:06:21.154985+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "41ad6dff176ab348",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.121014+00:00",
+      "attempts": 0
+    },
+    "db1fd46372c0926b": {
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T11:32:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:06:18.982457+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "db1fd46372c0926b",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.194911+00:00",
+      "attempts": 0
+    },
+    "c772db1fb5ba22bc": {
+      "title": "Trump Threatens to Withdraw Troops from Europe and Cut Off Aid to Ukraine: What We Know - www.unian.info",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNnlKZFQxMTR3d1ZPbkdrcXd2TUN4R3NUXzRqamVSOUlaV0xDU3JmM2tVeEVCM2poVjF2N1RzSENaTVRUVlF2bmpRUWNjN0JjcDdnQzF2NmxNeDJlMGdpYWk5Ty1uWDFIR2h4Y0puLUVpMXpQV1FMaHozYXppOTdNeG5uNHI2eFdpbWQ0bEVLak1UZDFJMDZZanNTZHN0MlN4Wnc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T07:43:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:30.511305+00:00",
+      "id": "c772db1fb5ba22bc",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.310262+00:00",
+      "attempts": 0
+    },
+    "51f2107f79f3459f": {
+      "title": "Trump praises Syrians’ ‘resilience and perseverance’ in letter to Sharaa | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZklJNEFMUjU1SXgxUGh5anIwVkRDSjlfQUc5MFNFT2NaQUJBX01oUWotZlNDb193ZTlXcFhlMGZpc2hRU25vbGNhM3VPWW55TzkwNDhWMGUzaDFaOFBpNUpnekVrWkhkeThkMkd4cHNvbDRiZldoRXk2ZWhHZnNvXzJlZm53ZmY4eUFabUJQTFRyUUxYTWROZXhpb0RXTll0RlN0QUh3V1JmcmZ5?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T06:15:18+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:31.410496+00:00",
+      "id": "51f2107f79f3459f",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.432264+00:00",
+      "attempts": 0
+    },
+    "d7edbc8ed07a1a32": {
+      "title": "The Hidden Meaning Behind the Color Red in 'The Sixth Sense,' Explained by M. Night Shyamalan - Parade Magazine",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kcFp4ZVBDRWdZLVFGUW14X096RFJYUVU0Mlk4OG1SbG1LTFlZWUllTzJUMVVCeUplT3B2OURxNFREYTFTT1FwVEJWSFAyX2JQSVg4QzhKalJOZEVtSGFKckhZSTR3bTJFbWliVjdjclNWaWUt?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-10T12:06:23.092550+00:00",
+      "id": "d7edbc8ed07a1a32",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.548323+00:00",
+      "attempts": 0
+    },
+    "e45cf63b1711a21d": {
+      "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXBYc2syZVZrMDRZYnlIcjdfbWxWcElPRS1LYWYyRmE1dnhkbjhEa3VXSTVQWVFyZ2VNS0FyRVJOa2QzR3QzWFdnVV9MRTNIN2w3Q1huVVU5eElKOXg4X1d4VUV3dTNoNFZxMHJBc2xBSGFseG56YzFUYzhycGJJSlFDTzlVNU9QSjdJZFFLQnBKUUNKTDlVT2x2eEtfQXdVS0Z5dGJrVzBjMFk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-10T12:06:27.271733+00:00",
+      "id": "e45cf63b1711a21d",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.653243+00:00",
+      "attempts": 0
+    },
+    "2eaf715f2f305a4a": {
+      "title": "Why Mechanism Matters and How LPC is Shaping the Next Generation in Brain Health and Healthspan - WholeFoods Magazine",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXNzUW0yMEVJTWk3OVc2c3BlcTRkRHFXQU9FWUJOaU9jaElOV2paSlp4QUhjVUdYeTJOVTFWeXFLdnRSOXg2OGlxSFNRY0dKdmU4LVhrdFNQYTZKT25pd3dpWFZGZzlJRFU4WEZrSWZ6TG1YZXhRM1luU05Wd0FET0Ywb2U4YlNuODhvd3F0Ty1wMmNRWi13bEl0Ry1KRG95Y3hyWVJ3a2dzVHl3ajB1MXVOOWZUX3hJZnM0a1IyWjEwNTZtb1dWV2VTMzJpM2M3Z3ZQWERWRE5TUExjdFE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-10T12:06:25.096786+00:00",
+      "id": "2eaf715f2f305a4a",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.780366+00:00",
+      "attempts": 0
+    },
+    "90965ba205a1552c": {
+      "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUlmYTNOTlltSjdzd094QjRZZnp0bjhJc1I0ZFpocmZyRHdyR3FLNW5WdENhU3FfUVZTTEVrRkRRMEgwbXd5TVdvZXgwYjhPVlFKdEkzMlUyYnpnQlZ6ZFRHbEVOOV9lYm5qT19JUUh5OGtWcDRrX19Xd1R5SEJoRw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-10T12:06:26.178656+00:00",
+      "id": "90965ba205a1552c",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:32.895424+00:00",
+      "attempts": 0
+    },
+    "3271aa76bcebf83f": {
+      "title": "GTA 6 Is More Than a Game: How Players and Creators Sustain Blockbuster Popularity - InsightTrendsWorld",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxORnd4ZnF5cEpJWkY3cFMxOFVvVTNlX19MTkhWektFcHFsWE4tZDlLMFY3dm84SmVlYUR4RS1hMEs3OUxZM1JkclB6OWdEYkFoakRLZ3V1VDkzX0Y5Q05jNEN5SzQtUGVhRFp2YjdoVXRtV0NyVXh2NlMtRzlWV1BqY0R0Q2N3ZGhPMXZ1dEVIU29WWGExQld0Yy1CVU9FVTlsRkpMTXIyaGttaWgwU0N1eDE1VUpwNW5tS29Wa2J3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:23.565613+00:00",
+      "id": "3271aa76bcebf83f",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:33.006543+00:00",
+      "attempts": 0
+    },
+    "ae46e29a32a57ae5": {
+      "title": "The Next Cost Curve in Biology: Predictions Meet Petri Dishes - CSIS | Center for Strategic and International Studies",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnRvS3hIWGNyQnhsaTI2YzN2TUQ0U2hHNnJmN0wyYm9nV3BXNXlHN19zNnpLaThRX1Z3cEwtbXlIcDJpcU1wMVk0bmRyTGp2RmpzM2syQ2pvR1doN2Z6S0tIb0FkbFdhTmZ1NjNCU2c0Yk1HcHlwZ3VoQ3FFRURJZUI2WWdibDBiSzJF?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:24.516307+00:00",
+      "id": "ae46e29a32a57ae5",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:33.134416+00:00",
+      "attempts": 0
+    },
+    "99a6f9750e7cda9d": {
+      "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa1FFWTlGUUZkYVZSU2l1aUlBUS1fZktNbFlnUlFLOW1jenliaXY0SWJXOWY4M2poajZ5MncxQnlNZ3JLOHlBTE9QYnBPQ0p0VVpHNHctQ20zMFBqMUN5c3hyZzU4RGk0MzFUNnV2a2RyVk8yU1FxZEVua2dBTG8tVWdwekJuVzZGb1MyX205VUkzRXl1LUFIZzktOGpKdnc4TEFDaHJFTTBqWWNSSTRnZTVialpxSGg3NHJfSzMzaXZ5d9IBwgFBVV95cUxOa1FFWTlGUUZkYVZSU2l1aUlBUS1fZktNbFlnUlFLOW1jenliaXY0SWJXOWY4M2poajZ5MncxQnlNZ3JLOHlBTE9QYnBPQ0p0VVpHNHctQ20zMFBqMUN5c3hyZzU4RGk0MzFUNnV2a2RyVk8yU1FxZEVua2dBTG8tVWdwekJuVzZGb1MyX205VUkzRXl1LUFIZzktOGpKdnc4TEFDaHJFTTBqWWNSSTRnZTVialpxSGg3NHJfSzMzaXZ5dw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:27.160057+00:00",
+      "id": "99a6f9750e7cda9d",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:33.230657+00:00",
+      "attempts": 0
+    },
+    "a00988d6635ff933": {
+      "title": "Peacock Feathers, Chimes and 30 Rock: How the Set of NBC’s Live 100th-Anniversary Celebration Honors the Network’s Legacy (Exclusive Photos) - The Hollywood Reporter",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnA1ZGVlRFdtcmlzX1NiNkVqcDZWRU9hTUE1TW1rRXpKS1BhTV9CMU83Z1FibzgxZVZDYjFCQ2NhRW1RY19tVjItYlpwQUJxWGZXY3R6U1dzU3Mtbjk5V2k0ZEZKTk5HOHpFZXdoUHFCTkhRQ0Y2eVBjRDRtbHhYUjFsb3lqTEFkdG1uVVAwdjZPc2NwNlM1Nk52cjdDNkF1M0x3cHBjNzdDV0E1djI0aDJGRS00Zjda?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:06:27.632941+00:00",
+      "id": "a00988d6635ff933",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:06:33.393742+00:00",
+      "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-07",
+    "day": "2026-12-10",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 18,
-    "ai": 22,
-    "pixabay": 9
+    "ai": 32,
+    "pixabay": 19
   },
   "content_cycle_index": 2,
   "content_batch": {
     "category": "science",
-    "completed": 0,
-    "story_keys": [],
+    "completed": 1,
+    "story_keys": [
+      "oxford scientists discover a material that breaks a fundamental rule of solar energy"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-08T04:39:53.648493+00:00",
+    "started_at": "2026-12-10T12:06:33.408310+00:00",
     "attempted_ids": [
-      "c9661b220f93408c"
+      "caea1d5875fac7ee",
+      "00c9961015663274",
+      "4999b3da7a6d6dcc",
+      "8de4a86ed5a99ce3",
+      "87220e532308cea4",
+      "0d04126aa421732a"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "4999b3da7a6d6dcc"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "c9661b220f93408c": 5
+      "caea1d5875fac7ee": 3,
+      "00c9961015663274": 8,
+      "4999b3da7a6d6dcc": 8,
+      "8de4a86ed5a99ce3": 9,
+      "87220e532308cea4": 3,
+      "0d04126aa421732a": 1
     },
-    "pause_reason": "Finish saved draft first: Stock footage review allowance reached for this draft; saved progress",
-    "finished_at": "2026-12-08T04:40:26.528856+00:00",
-    "attempted": 1,
-    "completed": 0,
-    "gemini_request_attempts": 5
+    "deferred_draft_ids": [
+      "8de4a86ed5a99ce3"
+    ],
+    "pause_reason": "Per-run AI allowance reached; job saved for the next run",
+    "finished_at": "2026-12-10T12:11:38.082476+00:00",
+    "attempted": 6,
+    "completed": 1,
+    "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -12590,6 +13122,13 @@
       "started_at": "2026-12-08T03:36:33.263522+00:00",
       "message_id": 91,
       "completed_at": "2026-12-08T03:36:36.452971+00:00"
+    },
+    "667b9c19b231e810b4773b8717699edebe037bb52c6a65ccb93bc7ec1574d7f7": {
+      "status": "DELIVERED",
+      "video_sha256": "2b28c6ce98198c1a066d59a646bc43dc09b87515ab7cf61d9982916ffc900cf9",
+      "started_at": "2026-12-10T12:11:38.921108+00:00",
+      "message_id": 105,
+      "completed_at": "2026-12-10T12:11:42.920380+00:00"
     }
   },
   "deferred_content_batches": {}
