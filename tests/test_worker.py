@@ -242,8 +242,16 @@ class WorkerTests(unittest.TestCase):
             w.captions('First {danger} \\ then the last words remain visible.', 5.25, path)
             rows = [x for x in path.read_text().splitlines() if x.startswith('Dialogue')]
             self.assertIn('0:00:05.25', rows[-1])
-            self.assertNotIn('{', '\n'.join(rows))
-            self.assertNotIn('\\', '\n'.join(rows))
+            joined = '\n'.join(rows)
+            gold = r'{\c&H00D7FF&}'
+            white = r'{\c&HFFFFFF&}'
+            self.assertEqual(joined.count(gold), len(rows))
+            self.assertEqual(joined.count(white), len(rows))
+            clean = joined.replace(gold, '').replace(white, '')
+            self.assertNotIn('{', clean)
+            self.assertNotIn('}', clean)
+            self.assertNotIn('\\', clean)
+            self.assertIn('visible.', rows[-1])
 
     def test_atomic_state_and_corruption(self):
         with tempfile.TemporaryDirectory() as temp:
