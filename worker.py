@@ -1940,7 +1940,7 @@ def produce_batch(state, budget, target):
         )
         # Rank remaining work, not just age: the closest draft gets first claim on requests.
         remaining = max(0, len(load(folder / 'plan.json', {}).get('scenes', [])) - progress) if has_plan else 99
-        return (int(quota_wait), -int(approved_plan), -int(progress > 0), remaining, -progress, -int(has_plan), -int(verified),
+        return (int(quota_wait), int(job.get('status') == 'WAITING' and 'saved progress' in blocker), -int(approved_plan), -int(progress > 0), remaining, -progress, -int(has_plan), -int(verified),
                 -int(trusted_lead), -min(supplied, 2),
                 job.get('last_attempt_at', job.get('created_at', '')))
     def clip_rank(job):
@@ -2080,13 +2080,13 @@ def produce_batch(state, budget, target):
                 if stop:
                     state['last_run']['pause_reason'] = job['blocker']
                     break
-                # If a partially rendered draft can resume, do not start a second
-                # AI-heavy draft in this run simply because its local cap was reached.
+                # A candidate-local review limit is not a global quota failure.
+                # Keep its cached media for a later run, but try other eligible stories.
                 if (job['status'] == 'WAITING' and job.get('content_type') != 'clipper'
-                        and 'saved progress' in str(job.get('blocker', '')).lower()
-                        and any((WORK / job['id']).glob('s[0-9][0-9].mp4'))):
-                    state['last_run']['pause_reason'] = 'Finish saved draft first: ' + job['blocker']
-                    break
+                        and 'saved progress' in str(job.get('blocker', '')).lower()):
+                    state['last_run'].setdefault('deferred_draft_ids', []).append(job['id'])
+                    atomic_json(STATE / 'queue.json', state)
+                    continue
 
         if len(completed) > completed_before or state['last_run'].get('pause_reason'):
             break
