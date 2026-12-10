@@ -12783,9 +12783,90 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:18:56.205111+00:00",
+      "stock_reviews": {
+        "75675529af6c04c56524c98bf09f4a30d6b230236876f879ae6601448ed5bea2": {
+          "matches": true,
+          "reason": "The frame shows a patient on a stretcher with an ECG readout, directly relating to the video topic of sudden cardiac arrest and arrhythmias."
+        },
+        "c4ec876ccea6b252fefad5ff8d2349cc3b17b64245e97d39f9110d43e8b237cc": {
+          "matches": true,
+          "reason": "The frame shows an ECG machine printing out heart activity readouts, meaningfully related to cardiac monitoring and arrhythmias discussed in the video."
+        },
+        "2e0ae7e693d04b92476a301589bc9a96b2397bfc73b6fa7637e338ed54b9be6c": {
+          "matches": true,
+          "reason": "The frame displays a medical patient monitor showing vital signs and heart rate, relevant to cardiac disorders and monitoring."
+        },
+        "c149d40e24df5a51dda1675cec915c60b3f130f573270367e82094cbfbede3ce": {
+          "matches": true,
+          "reason": "The frame depicts an ECG diagnostic screen displaying cardiac waveforms, fitting the medical context of heart rhythm analysis."
+        },
+        "ad84940463e3f2db48059cfa609c96b5f8539aca7600c4015055462e8fa60879": {
+          "matches": true,
+          "reason": "The abstract molecular network animation is visually relevant to scientific topics such as cellular channels and molecular biology discussed in the video."
+        },
+        "ea147443b1c88841c0997ae8b987101c1d82d57f60c4367798638e342a8844c4": {
+          "matches": false,
+          "reason": "Shows children in a classroom holding a physical molecule model, which is generic stock footage and does not appropriately fit the scientific medical context."
+        },
+        "32d8b678529fc436bca6dfbf0950dcc002467e9fefe348e3f2353d80f6037b03": {
+          "matches": false,
+          "reason": "Depicts a serene wooden dock overlooking a lake with trees, which is completely unrelated to the medical and scientific topic of RyR2 channels and cardiac arrest."
+        },
+        "9243ccdbcc1ef2c91612d7c09da605d51504cd9ef7d3f9c2e6ee96688ac23f61": {
+          "matches": false,
+          "reason": "Shows an underwater view of a shipwreck with fish, which is completely irrelevant to the video's topic about cardiac channels and pharmacology."
+        },
+        "6d1a5178c653aa2d1435a89c9adbc1f67b7af2f7896ca62004aaa336bc8daeb6": {
+          "matches": true,
+          "reason": "Shows physical exertion and exercise, which directly connects to the stress and heart conditions discussed in the video topic."
+        },
+        "a8a062e977e8472ea4875688e312e4e6438ab018746452d93f22ec370beba5b9": {
+          "matches": false,
+          "reason": "Horses running in the snow are generic and unrelated to the mechanism of cardiac inhibitors."
+        },
+        "2b5b870c77bddeab2cd6f884c9d9fd5a4ed46658466d77b24cf6eecfff4e6374": {
+          "matches": false,
+          "reason": "An aerial view of a beach and ocean waves is unrelated to cardiac calcium channels or exercise stress."
+        },
+        "96089a4f65d514fec3f892ee028bfda460c6c9e68c8535f19cde4302711be872": {
+          "matches": true,
+          "reason": "Depicts a person running across a bridge, illustrating exercise and physical exertion relevant to the video's theme of stress-induced cardiac events."
+        },
+        "16cd179d114b56c3dfdfd4d1a9bd3460d40ac8bc8730279c1475fd941ed58eb7": {
+          "matches": true,
+          "reason": "The scientist working with laboratory equipment and petri dishes effectively illustrates scientific testing and research related to the development of small molecule compounds."
+        },
+        "d37fb7745b3f735a61c604057004fb74d9e03466287b94c53926e4c782988cd4": {
+          "matches": true,
+          "reason": "Pouring chemicals in a lab setting is a relevant B-roll visual supporting the discussion of pharmaceutical testing and compounds."
+        },
+        "1c3790fc6cf2426fa53d4a5988eeedd447a376457f375bbc38c21171a8c1b045": {
+          "matches": true,
+          "reason": "Laboratory work involving glassware and chemicals is contextually relevant to testing and investigating pharmaceutical agents."
+        },
+        "6459c8aec2ff56bcbfa227cbaafa7ea3b26bc0e09eeda4155026ed84387ce935": {
+          "matches": true,
+          "reason": "A laboratory setting with chemical flasks and scientific apparatus aligns well with the video topic of medical testing and chemical compounds."
+        },
+        "c4c90076fff9bba57c2c8985e8ddf132c060f6f63537cc84a5c03decfccaa15c": {
+          "matches": true,
+          "reason": "The frame shows blood sample vials and laboratory testing, which is relevant to scientific research and medical testing regarding heart conditions and drug development."
+        },
+        "31a7c54eb148e2864f3c9def65be18ecd4e92e4835da994a53a00cf462f24af2": {
+          "matches": true,
+          "reason": "The candidate depicts laboratory equipment processing biological samples, fitting the scientific research topic of testing Ryanozole."
+        },
+        "01d8d368678565f13843e99ebb264c1b591d902670d0a8f6173ba7a80289d3d1": {
+          "matches": true,
+          "reason": "The shot shows a researcher handling multi-well plates and laboratory equipment, representing scientific testing and procedures related to pharmaceutical development."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -12798,9 +12879,78 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:20:24.058091+00:00",
+      "stock_reviews": {
+        "8c46a049f217b89960f944be342bb8b589866bcc9f040a6fce3eb9d1d89668f2": {
+          "matches": true,
+          "reason": "Shows ground-level footage of people walking, illustrating natural human movement and bionic leg usage."
+        },
+        "47521d16eb9d025c9fd33babc26ea335018547070ac2a4982ab56f01591d82a1": {
+          "matches": false,
+          "reason": "Unrelated close-up of a tree-lined dirt path."
+        },
+        "1547c442880b0e9f6697707ae8c63a0de95fceaaa3fa1e36bdc2f55c2deecb7e": {
+          "matches": true,
+          "reason": "Close-up of walking feet and shoes, relevant to human movement and bionic leg discussion."
+        },
+        "5f8f802112a07e85c2bc0b76644995612204ad111af802ea8917a625f33f5bcf": {
+          "matches": false,
+          "reason": "Irrelevant macro shot of a wooden stick on the ground."
+        },
+        "f25d18fa8e43aa1dc88de96d148259ca21fd7cb4414b83d025b1601db9c70fb1": {
+          "matches": true,
+          "reason": "Shows a technician or student working with machinery and device prototyping, fitting the context of building a bionic leg."
+        },
+        "dc2ab3ad9aec60c8dbee7ed0b8e43596466c2b8f82aa277c3a6cfdc6053cc93b": {
+          "matches": true,
+          "reason": "Shows a researcher working in a laboratory setting, relating to the development and testing of the bionic system."
+        },
+        "f02efd4f76294691984003fc5665c797bf7ecd804836ad9510d7bb251f2fc6e5": {
+          "matches": true,
+          "reason": "Shows a young researcher writing equations on a glass board, illustrating the engineering and technical development of the project."
+        },
+        "218b157402ecbe60ac6c2945c574351bc479fb78aa20835515abfa3fc600f481": {
+          "matches": true,
+          "reason": "Shows a researcher working on a computer in a lab, relating to the machine learning and data analysis aspects of the project."
+        },
+        "3c5f87953b205abf6e0c0b14e858cbe0739f02871dd58a7e8f230faa0e3190cc": {
+          "matches": true,
+          "reason": "The frame shows a printed circuit board and electronic components, which relates well to the custom hardware and machine learning aspects of the bionic leg project."
+        },
+        "7eb30c550ae1279e361cef8f8a9153ef339799f828cfc36483bb214d1a8094e8": {
+          "matches": false,
+          "reason": "A butterfly on a plant is completely unrelated to the topic of brain-controlled bionic legs and affordable medical technology."
+        },
+        "02f8aba67fa0d82ee7e314871e86a428d9807e9add553df8449c04fb7f12a731": {
+          "matches": false,
+          "reason": "A butterfly feeding on a flower in a field is generic nature footage that has no meaningful connection to the video topic."
+        },
+        "524b4be9afe35f634db591ea6ccf559d5d94e5ef03ba550b09a8bc0ed55aa733": {
+          "matches": false,
+          "reason": "A close-up of a snail is irrelevant to the story about teenagers developing an advanced bionic leg system."
+        },
+        "e8646e305c0b6503d96881d4d661660252e63d8b1e306cb4a8defeafa6bf626b": {
+          "matches": true,
+          "reason": "The clip shows an advanced manufacturing and engineering process suitable as broll for building a high-tech medical device."
+        },
+        "b89d9ddee3ea54f2aeeea64a7afc10985024e7f0f0a91336a52cd9a3cc254347": {
+          "matches": false,
+          "reason": "The footage shows generic nature scenery and is unrelated to the bionic leg video topic."
+        },
+        "80c00e3a184cd5acaf073f15217f908656e01dd757f7afeb28db41b147d56a26": {
+          "matches": false,
+          "reason": "The scene shows someone laying pavement stones manually, which is unrelated to advanced bionic engineering or EEG technology."
+        },
+        "c8671e9b1c52f62b6ba4b049d21019aff491eb66e7bc8632d8738e5f6779ef6f": {
+          "matches": true,
+          "reason": "The clip shows a medical or clinical setting examining a patient's knee, which is relevant to bionic leg technology and medical testing."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -12936,9 +13086,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:21:35.452826+00:00",
+      "blocker": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -12951,9 +13104,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:26.178656+00:00",
       "id": "90965ba205a1552c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.895424+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:21:44.290352+00:00",
+      "blocker": "Script length outside target range: 51 words; need 54-90 for 30 seconds"
     },
     "3271aa76bcebf83f": {
       "title": "GTA 6 Is More Than a Game: How Players and Creators Sustain Blockbuster Popularity - InsightTrendsWorld",
@@ -12981,9 +13137,50 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-10T12:21:54.660917+00:00",
+      "stock_reviews": {
+        "7f3deca84fa368ea569de24351f8c363c71e96301af970b7666258defce64c1d": {
+          "matches": true,
+          "reason": "The frame shows scientists discussing biological research in a laboratory setting, which fits the topic of the video."
+        },
+        "58ec9563c2b6db42f59a393c76d017b5977e3774a7e203ab75f41564dde8a400": {
+          "matches": true,
+          "reason": "The frame shows automated laboratory equipment processing samples, directly relating to the video's focus on experimental validation and lab infrastructure."
+        },
+        "928ad2006551d28ef2e8546eb1fcabc5202cb2466fa5f459ec0e15f33d1e3db2": {
+          "matches": true,
+          "reason": "The frame depicts a researcher handling Petri dishes in a laboratory, fitting the theme of biological experimentation mentioned in the video title and context."
+        },
+        "0f3dfa5cd18d6a96cc088d85e992b4fd51b2b5d76a1c0e28716136106f47b669": {
+          "matches": true,
+          "reason": "The frame shows blood collection tubes and laboratory work, aligning well with biological research and physical lab workflows."
+        },
+        "8eba56e72bfa287d7692731c4a14424a08aa2f769cd1ec128209a848ab665750": {
+          "matches": true,
+          "reason": "The frame shows researchers in a laboratory performing experiments with equipment and taking notes, which directly illustrates the physical laboratory infrastructure and experimental validation discussed in the video."
+        },
+        "a303a64e217c250c5d3db10bcb58307acd84a54a2715cfdf1074e01559c57b33": {
+          "matches": true,
+          "reason": "The keyboard shot represents computer work and computational analysis of biological data."
+        },
+        "2f040459d06d0da8d5f84892086147e58b3b791a21b477773e18e192fec27419": {
+          "matches": true,
+          "reason": "Typing on a computer keyboard illustrates the computational and modeling aspects of AI research."
+        },
+        "dc5e405d6cf7703e4e3232d10951a9a40174ff72451b911a5dd72fe3217ac69e": {
+          "matches": true,
+          "reason": "Hands typing on a keyboard relate to data analysis, coding, and running advanced computational models."
+        },
+        "f8a2dc64cfc168c92da7c2726e970aa71679e828c3cdd20ea5b8cc50f7ecc876": {
+          "matches": true,
+          "reason": "A laptop keyboard and screen depict the tools used for AI and bioinformatics processing."
+        }
+      },
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -13014,13 +13211,181 @@
       "status": "QUEUED",
       "created_at": "2026-12-10T12:06:33.393742+00:00",
       "attempts": 0
+    },
+    "5f395ae519e72744": {
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T12:14:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:18:42.087568+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5f395ae519e72744",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.162653+00:00",
+      "attempts": 0
+    },
+    "e24b64cdde86696c": {
+      "title": "US vice president says he will consider 2028 presidential run in new year - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlJITFQ4VG9CSUxkU1Z0SVlOOVhaTDNWZy1sQ2NKYUxNN1ZuLWNqUWR0aWVvVk9kM2xGM3hjTjE0NXEtMWVYZW5qRnlvTzBLZVZaRmN0MWlBeWRmREJONmY4YzdWa2NiV2dBbWxHNlBWYkEwbWFGelN3ZUl2dXp0blJpaUtaOU1xUjJrVThBOHNTc0Q2NTUtRkQ3QUJMNjFIVFk4eFdTMGhZOXozbmhhZQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T05:38:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:52.031723+00:00",
+      "id": "e24b64cdde86696c",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.268662+00:00",
+      "attempts": 0
+    },
+    "a267e5f562acf8af": {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T11:25:53+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:18:41.123676+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a267e5f562acf8af",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.355089+00:00",
+      "attempts": 0
+    },
+    "895d4a044db01a0c": {
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T11:20:41+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-10T12:18:40.762463+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "895d4a044db01a0c",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.435854+00:00",
+      "attempts": 0
+    },
+    "8ffa71e9ece5cdf6": {
+      "title": "US House votes to block lawmaker’s latest effort to impeach Trump - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUhCYy1Zdnd5SXpPWldmcHVxQ3FueUVsZDFqYWRlcHlZck1IWThzQnYwT1R3aEtDaldnYkRzaG1jc0ZYLURvdWlLckFwV0FlcXgtRXNsSWNtbWxyZXlsd0RmcnhGenI5Y0w5WmhqOXNIc2xaYnd1d1RHaWNqcUVrZGEycjVleVdVMUJaNUZlVzJ2NDJLaEV1X0w1M3ZhZng3Z3ktWTNR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T05:35:56+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:52.766988+00:00",
+      "id": "8ffa71e9ece5cdf6",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.528301+00:00",
+      "attempts": 0
+    },
+    "9d0f62f04e17d821": {
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T03:21:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:51.733886+00:00",
+      "id": "9d0f62f04e17d821",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.627372+00:00",
+      "attempts": 0
+    },
+    "b244af4586a2a378": {
+      "title": "Weak magnetic fields trigger visible changes in frog tadpoles - EurekAlert!",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZk1QSGE4RDNBdEhsaWhaSzhPV2Jxd1VmcUFrc1ZFVS1Nd2t1Wmw0ZGVpcGllTVBwVkYyVWhRWHNmREdoTmE2TVktWS1FZ0hMN0R6RERSMWN1VGot?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:47.783590+00:00",
+      "id": "b244af4586a2a378",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.713132+00:00",
+      "attempts": 0
+    },
+    "b9a7a8bb6c1095e0": {
+      "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12eHVBSDdrUlAzMGViUWxWNENyRmFWaVZLdGJZd0VmQzNjNHJSaTNabjM0NUo1SWN6Q2NjNEJGVktGYmxuekNydVVENEtCb3Bf?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:47.854984+00:00",
+      "id": "b9a7a8bb6c1095e0",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.780706+00:00",
+      "attempts": 0
+    },
+    "6ce5638131c68849": {
+      "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hV2lXMldvZXBiQ0VYUDFqQnRreGowQ05vODdzVjhQX3pSaVEzdlpESzhWdFdMVGk0d1Y5UnFfSmJ6NzBDeWlqSGNkd3QtVFFTOTRwUDZn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:48.074000+00:00",
+      "id": "6ce5638131c68849",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.873928+00:00",
+      "attempts": 0
+    },
+    "f8a8c7e5bdd39bec": {
+      "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkdIakNTMlA4UEpmRVJCYVlObURPaEJ0VTVtTDUwWnZwNkJCX2lnbnd2QWRwRmpRRmZ4cnB3ZlRRalBPaVFXWlJBZTdqMFpseWNmdzVHNHBHQzhlT2p6TGpGeFFBSkRrbmtfM2FTY2RuTnFTM3hiUURyTXVLSm1OODYzTC1MY2VpWGpXWE5YVmVSV1Y2NUxJTC1mdlhLV184X1F4N2hqUUgtb2pYU1Q0UENmbmxKdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:50.871087+00:00",
+      "id": "f8a8c7e5bdd39bec",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:55.992026+00:00",
+      "attempts": 0
+    },
+    "13624010b1453f64": {
+      "title": "Korea's PHANTOM OF THE OPERA Producer Says the Country Needs Three or Four More 1,500-Seat Musical Theaters - NewsBreak: Local News & Alerts",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbVd3TnFjc1Q4NGpQakVWNVpwZWpSOTNFa1ZXR3l6aTBhalY4OUpldDROUnhGbGY3WDlFelp5VmhUNkNFNnBRd2hfZWMxY05ZWmdmYXl2bEFSWmt1QUxQM2tDM3JacmZOTTdOS1I0T1VYVnVPYWlWS09NNlQxa251Q0xCT2JKV094SEx4UkhheWNGeTlzSkRxd05HakhkczBhajN1MVVrZjM4enBtUk4wR2tFLUpaMzhiVEtNeGY2alQydzRXUXh3S3ozNGVOdEQxREhXVlNJRmNpMVMtLUZWaGgwOUEwUVFuYjF6Q01GSmtWSGxJRTEwbEFSd2EwTkVZ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-10T12:18:51.155098+00:00",
+      "id": "13624010b1453f64",
+      "status": "QUEUED",
+      "created_at": "2026-12-10T12:18:56.152461+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-10",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 32,
-    "pixabay": 19
+    "ai": 61,
+    "pixabay": 36
   },
   "content_cycle_index": 2,
   "content_batch": {
@@ -13036,35 +13401,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-10T12:06:33.408310+00:00",
+    "started_at": "2026-12-10T12:18:56.167891+00:00",
     "attempted_ids": [
-      "caea1d5875fac7ee",
-      "00c9961015663274",
-      "4999b3da7a6d6dcc",
-      "8de4a86ed5a99ce3",
-      "87220e532308cea4",
-      "0d04126aa421732a"
+      "f8afcbd73d153658",
+      "0b218719b2d7b598",
+      "2eaf715f2f305a4a",
+      "90965ba205a1552c",
+      "ae46e29a32a57ae5"
     ],
-    "completed_ids": [
-      "4999b3da7a6d6dcc"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "caea1d5875fac7ee": 3,
-      "00c9961015663274": 8,
-      "4999b3da7a6d6dcc": 8,
-      "8de4a86ed5a99ce3": 9,
-      "87220e532308cea4": 3,
-      "0d04126aa421732a": 1
+      "f8afcbd73d153658": 9,
+      "0b218719b2d7b598": 7,
+      "2eaf715f2f305a4a": 3,
+      "90965ba205a1552c": 3,
+      "ae46e29a32a57ae5": 7
     },
-    "deferred_draft_ids": [
-      "8de4a86ed5a99ce3"
-    ],
-    "pause_reason": "Per-run AI allowance reached; job saved for the next run",
-    "finished_at": "2026-12-10T12:11:38.082476+00:00",
-    "attempted": 6,
-    "completed": 1,
-    "gemini_request_attempts": 32
+    "pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
+    "finished_at": "2026-12-10T12:22:19.294526+00:00",
+    "attempted": 5,
+    "completed": 0,
+    "gemini_request_attempts": 29
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
