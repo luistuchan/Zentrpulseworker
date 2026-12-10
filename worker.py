@@ -855,7 +855,7 @@ async def speech(text, path, voice):
     for attempt in range(3):
         try:
             path.unlink(missing_ok=True)
-            await edge_tts.Communicate(text, voice, rate='+8%', pitch='+0Hz').save(str(path))
+            await edge_tts.Communicate(text, voice, rate='+0%', pitch='+0Hz').save(str(path))
             if path.is_file() and path.stat().st_size > 1024:
                 return
         except Exception:
@@ -871,7 +871,7 @@ def narration(scene, folder, entry):
     meta_path = folder / (scene['id'] + '.audio.json')
     supplied = entry.get('audio', {}).get(scene['id'])
     key = hashlib.sha256(json.dumps({'text': scene['narration'],
-        'voice': os.getenv('TTS_VOICE', 'en-US-AndrewNeural'), 'supplied': supplied,
+        'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'), 'supplied': supplied, 'speech_style_version': 2,
         'source_hash': digest(local_file(supplied)) if supplied else None}, sort_keys=True).encode()).hexdigest()
     cached = load(meta_path, {})
     if path.exists() and cached.get('key') != key:
@@ -881,7 +881,7 @@ def narration(scene, folder, entry):
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(original), '-vn', '-ar', '48000', '-ac', '1', str(path)])
     elif not path.exists():
         temp = path.with_name(scene['id'] + '.partial.mp3')
-        asyncio.run(speech(scene['narration'], temp, os.getenv('TTS_VOICE', 'en-US-AndrewNeural')))
+        asyncio.run(speech(scene['narration'], temp, os.getenv('TTS_VOICE', 'en-US-GuyNeural')))
         duration(temp)
         temp.replace(path)
     seconds = duration(path)
@@ -1392,7 +1392,7 @@ PlayResY: 1920
 WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Sans,64,&H00FFFFFF,&H0000FFFF,&H00202020,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,145,145,380,1
+Style: Default,DejaVu Sans,76,&H00FFFFFF,&H0000D7FF,&H00101010,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,2,110,110,380,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
@@ -1400,7 +1400,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     for i, chunk in enumerate(chunks):
         end = seconds if i == len(chunks) - 1 else start + seconds * len(chunk.split()) / len(words)
         safe = chunk.replace('\\', '').replace('{', '').replace('}', '').replace('\n', ' ')
-        rows.append(f'Dialogue: 0,{ass_time(start)},{ass_time(end)},Default,,0,0,0,,{safe}')
+        tokens = safe.split()
+        for j in range(len(tokens)):
+            lo = start + (end-start)*j/len(tokens)
+            hi = start + (end-start)*(j+1)/len(tokens)
+            styled = ' '.join(r'{\c&H00D7FF&}' + word + r'{\c&HFFFFFF&}' if k == j else word
+                              for k, word in enumerate(tokens))
+            rows.append(f'Dialogue: 0,{ass_time(lo)},{ass_time(hi)},Default,,0,0,0,,{styled}')
         start = end
     path.write_text(header + '\n'.join(rows) + '\n')
 
@@ -1479,6 +1485,8 @@ def render(plan, entry, folder, budget, target):
     if not shutil.which('ffmpeg') or not shutil.which('ffprobe'):
         raise Hold('FFmpeg/ffprobe missing')
     parts, asset_log, total = [], [], 0.
+    watermark = folder / 'pulse-watermark.png'
+    watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent / 'assets' / 'pulse-watermark.png.b64').read_text().strip(), validate=True))
     entry['_used_stock'] = []
     entry['_stock_ai_start'] = budget.run_counts['ai']
     video_context = '\n'.join([entry.get('title', ''), *(scene['narration'] for scene in plan['scenes'])])
@@ -1491,8 +1499,8 @@ def render(plan, entry, folder, budget, target):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('TTS_VOICE', 'en-US-AndrewNeural'),
-                                              'layout_version': 9}, sort_keys=True).encode()).hexdigest()
+                                              'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'),
+                                              'layout_version': 10}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
                 and description_credit_allowed(prior_asset) and out.exists()
@@ -1512,8 +1520,8 @@ def render(plan, entry, folder, budget, target):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('TTS_VOICE', 'en-US-AndrewNeural'),
-                                              'layout_version': 9}, sort_keys=True).encode()).hexdigest()
+                                              'voice': os.getenv('TTS_VOICE', 'en-US-GuyNeural'),
+                                              'layout_version': 10}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
         reviewed_photo = prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed')
@@ -1572,10 +1580,12 @@ def render(plan, entry, folder, budget, target):
         height = 1920
         focus = ((.5, .5) if len(photos) > 1 else face_crop_focus(asset, offset + seconds / 2))
         graph = (large_foreground(height, focus) +
-                 f';[framed]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
+                 ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+                 '[framed][brand]overlay=72:130:repeatlast=1[marked];'
+                 f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
         # Safe generated paths only appear in the FFmpeg filter expression.
         visual_input = (['-loop', '1', '-framerate', '30'] if is_photo else ['-ss', str(offset)])
-        run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio),
+        run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
              '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
              '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
              '-ac', '2', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-movflags', '+faststart', str(out)])
@@ -1608,6 +1618,7 @@ def render(plan, entry, folder, budget, target):
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(concat),
          '-c', 'copy', '-movflags', '+faststart', str(tmp)])
     quality = media_quality(tmp, target)
+    quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
     tmp.replace(result)
     run(['ffmpeg', '-v', 'error', '-y', '-i', str(result), '-vf', 'thumbnail,scale=270:480',
          '-frames:v', '1', str(result.parent / 'preview.jpg')])
