@@ -12765,12 +12765,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.211946+00:00",
       "id": "0d04126aa421732a",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.430399+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:11:04.748560+00:00",
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "last_attempt_at": "2026-12-11T00:39:20.246974+00:00",
+      "blocker": "Script length outside target range: 37 words; need 54-90 for 30 seconds"
     },
     "f8afcbd73d153658": {
       "title": "How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline",
@@ -13316,9 +13316,82 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.783590+00:00",
       "id": "b244af4586a2a378",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.713132+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-11T00:39:32.842363+00:00",
+      "stock_reviews": {
+        "4cc479a6af8846da8283474a9b897e8e02d6fe7687eda01a67da2fb0470f4fc7": {
+          "matches": false,
+          "reason": "Generic footage of tall grass, unrelated to the specific topic of magnetic fields and frog tadpoles."
+        },
+        "22cf24bb441d92add4d784a318b8cbcefe77db408d01ea8d94936eb663e16785": {
+          "matches": false,
+          "reason": "Generic aerial shot of a sunflower field, unrelated to the topic."
+        },
+        "3c7fa47a188c8823ef3642a19bde55b7a2e2fd33575d871323e9b7ead2b33172": {
+          "matches": false,
+          "reason": "Generic close-up shot of wheat stalks, unrelated to frog tadpoles or magnetic fields."
+        },
+        "8421e80ebd229355b1e809e8581364d87c9f124d00d9067098352d28d0285420": {
+          "matches": false,
+          "reason": "Generic shot of a field of red poppies, unrelated to the video topic."
+        },
+        "2e23e98ae8da5091cedbeec27a9e6da7c5567fc5ffc5c8442c984ee5b6be79cb": {
+          "matches": true,
+          "reason": "The frame depicts a laboratory setting with a scientist performing research, which fits the general context of scientific experiments regarding tadpoles and magnetic fields."
+        },
+        "c62a28ee814f4ed21acf422ab0297b5303f1748125dfdc1084dd3354989ef0fb": {
+          "matches": true,
+          "reason": "The scientist writing formulas and quantum models on a glass board aligns well with the topic of mapping reactions using quantum models."
+        },
+        "16510514552158b7ac2fb34415ab9d0f92a7da6d1009b5dcf7dac5c523485a4a": {
+          "matches": true,
+          "reason": "The researcher in a lab coat reviewing data on a tablet is relevant to scientific research and data analysis mentioned in the video context."
+        },
+        "247d5fe9f78a5e88a8f88c04badfebf53b114e80533795287ffd6dc1f9170b89": {
+          "matches": true,
+          "reason": "The researcher typing on a computer in a laboratory environment is an acceptable general B-roll shot representing scientific study."
+        },
+        "e2bccf38c7a9be8b2bfb031a9d111d04e4a9240ddc2576baa549909963f76c68": {
+          "matches": true,
+          "reason": "Shows a laboratory setting with scientific equipment and lasers, fitting the research theme of the video."
+        },
+        "ab3c8e6c075177f292b4317e0993fede54fab004f39b3efdeb6fe47bb3e49121": {
+          "matches": true,
+          "reason": "Depicts a researcher operating technical laboratory equipment, suitable as B-roll for scientific discovery."
+        },
+        "fa354b43683e5368d6acca421400cbb6e1d0c84018b4e11a6ffb481d34ae5699": {
+          "matches": false,
+          "reason": "Shows a generic office or study space with people working on laptops, which is too generic and unrelated to the specific topic."
+        },
+        "f9df159da3d65eb094badb0df11470407b74980365f8942ee4d66f84c098e627": {
+          "matches": true,
+          "reason": "The frame shows frog tadpoles in water, which directly relates to the video topic about tadpoles and magnetic fields."
+        },
+        "03c2c0e92fc5de908c2f210a20826d041d5b1d8b936e100e56892639feaccb2b": {
+          "matches": false,
+          "reason": "The frame shows a water lily in a pond, which is generic nature footage and lacks any specific connection to frog tadpoles."
+        },
+        "5bad8dba8d35783b1050a283d367afc0707c6f4c5c909de9eeae85c4508f7e62": {
+          "matches": true,
+          "reason": "The frame clearly shows multiple tadpoles swimming, matching the subject matter of the video."
+        },
+        "a14ba177d83b6e2acc54e2af117777688d323c0a082f46dcecf09553b2bfbb4d": {
+          "matches": true,
+          "reason": "The frame shows tadpoles in shallow water, which is relevant and illustrative B-roll for the video topic."
+        },
+        "5adda9db2b19ace2b77d71c5fce5ab5efb34107316c41390ba643e644a956bc7": {
+          "matches": true,
+          "reason": "The shot depicts aquatic animals in laboratory or research tanks, which meaningfully relates to biological research on aquatic organisms like tadpoles."
+        },
+        "e7a4ed940ae346333cc5d17919024dda774b9342a7d67bbcd0e5dd10ba9917b7": {
+          "matches": false,
+          "reason": "The shot shows a dark, creepy hand with liquid dripping off it, which is unrelated to scientific research on frog tadpoles and magnetic fields."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "b9a7a8bb6c1095e0": {
       "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
@@ -13331,9 +13404,70 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.854984+00:00",
       "id": "b9a7a8bb6c1095e0",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-11T00:40:12.331705+00:00",
+      "stock_reviews": {
+        "67dcf9608f17987fbebb521734bd3af58e0d20e8059835477055af27d89af18c": {
+          "matches": true,
+          "reason": "Shows a laptop screen with terminal or system output, fitting the concept of a sandboxed terminal environment."
+        },
+        "6e4b7218edc7763c1bf3d40dcc090f11efef479e864d21a3aff6ce609438e31f": {
+          "matches": true,
+          "reason": "Displays code on a screen, which relates to AI coding and technical scientific tasks."
+        },
+        "5b940a8431bd422e42f0bee941c1451b697784cc3598de02e8e0dba2d0ad641c": {
+          "matches": true,
+          "reason": "Features terminal monitoring and data processing dashboards that align with terminal-based scientific tasks."
+        },
+        "cd4a6cad1a814aff60d8a29c83c1b2122e43d2adc013121feb316a3f61aaecd4": {
+          "matches": true,
+          "reason": "Shows a system test interface (MemTest86) processing data and checking status, fitting technical evaluation and rigorous testing concepts."
+        },
+        "2a62f74e58a801b3e354f188f4ee2afc25a7241cb1300576640b2033961842a7": {
+          "matches": true,
+          "reason": "The shot displays code on a terminal screen, which is directly relevant to the topic of terminal-based AI science tasks and coding."
+        },
+        "048d5a35988ae4921d33643b33ad06f6336756fa9b780084b12b564958262695": {
+          "matches": true,
+          "reason": "The shot shows a laptop screen displaying code and a text editor, fitting well as B-roll for terminal and programming tasks."
+        },
+        "760b4c2726df4670a52bad819087fd628ef1f61cf16e3d21b31e998001960c7f": {
+          "matches": false,
+          "reason": "Generic close-up of a hand using a smartphone, unrelated to terminal research or computing tasks."
+        },
+        "03f8496b6a784bcf4476df385805a792ce05f387c1d759136d896cf84a51e486": {
+          "matches": false,
+          "reason": "Generic close-up of hands typing on a mobile phone, not relevant to sandboxed terminal tasks or scientific AI research."
+        },
+        "a671827cac32d9db6d27d545d561cafce085597be4c86dc7cf3ef0a4533fbea3": {
+          "matches": true,
+          "reason": "Shows hands typing on a keyboard, effectively illustrating coding, interacting with terminals, or running computational science tasks."
+        },
+        "83364ab81a9e7370d3a3d6bd1b31d3e0a37fc04c0d79afae1b2fb7e977bc02b5": {
+          "matches": true,
+          "reason": "Shows a candle shaped like the number zero, which visually links to the mention of absolute zero score for incomplete work."
+        },
+        "6a77ef160097f9064eff0646f7f0052ddc2528eff2b9928b39b074ad5db4cacb": {
+          "matches": false,
+          "reason": "Shows a laptop on fire, which is overly dramatic and misleading regarding AI scientific benchmarking."
+        },
+        "e517cfc5cc839ef8c154d6b8020bca1aec43db7970e172d5590fae666f987671": {
+          "matches": false,
+          "reason": "Shows a hand interacting with a tablet or device, too generic and does not capture the scientific research or coding context."
+        },
+        "ddb62ebdfb80e736b60ce1bcbd936e7b2b174a9769f67a7f25af819b12f0a23e": {
+          "matches": true,
+          "reason": "Shows a person working at a desk with a computer and monitors, appropriately representing someone doing computational work or coding."
+        },
+        "e1ff1d403d7c793f6cdb573914c51cd9e004b9102cf910be841c67e7c3562848": {
+          "matches": false,
+          "reason": "Shows a person with sci-fi digital overlays, which feels too dramatic and artificial for a technical analysis video."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -13346,9 +13480,58 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:48.074000+00:00",
       "id": "6ce5638131c68849",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-11T00:41:22.958482+00:00",
+      "stock_reviews": {
+        "36abeafaef8032f6eb36c74b54229cbb0ee651ac2182fb86d6ea4cfcce73ba99": {
+          "matches": true,
+          "reason": "The shot depicts advanced microchip or semiconductor-related technology, which directly connects to the overall topic of semiconductor manufacturing."
+        },
+        "bae8a8e05d304d0b4e29bc5c6aa307780c530f763d4e7c493d0f4247a82271e4": {
+          "matches": false,
+          "reason": "The shot shows coffee, tea, and flowers, which is completely unrelated to semiconductor manufacturing or scientific research."
+        },
+        "8fbdd9577f99d94da521b4bc95d10218f816210d85814acb6aa3f218aa609c2b": {
+          "matches": false,
+          "reason": "The shot shows a church interior or similar room, which is completely unrelated to the topic of semiconductors and microchips."
+        },
+        "5a89c124af960d68a11f152991666a98caa7cfb68bea5c6eb78bc202d7b0b8f0": {
+          "matches": true,
+          "reason": "The frame depicts a chemistry or physics laboratory setting, which is meaningfully related to the video topic of semiconductor crystal research."
+        },
+        "f591958f5f2f744365799dd81c4907a60fd39c7e5ffff812e2b1b9a4fe8b6c26": {
+          "matches": true,
+          "reason": "The frame shows a laboratory setting with scientific equipment and data visualizations, fitting the context of research and development."
+        },
+        "515f10403783f40f3b8528a99b386800b0e99975c0b92fbcdd4dd118a114f901": {
+          "matches": true,
+          "reason": "The frame shows scientists in lab coats discussing data on a tablet, which fits the overall topic of scientific research and breakthrough."
+        },
+        "2b2af5ddedd8c972b1c3b2bdeaaaccb21b835f52777611db9e21bc36862afa7c": {
+          "matches": true,
+          "reason": "The frame shows automated laboratory equipment processing samples, aligning well with the manufacturing and chemical experimentation theme of the video."
+        },
+        "7b4c71a3486aa50c834c6389f53494b1b3cd8d44f310b80f1663a3e4c5d8bb40": {
+          "matches": true,
+          "reason": "The frame depicts a microchip or semiconductor component mounted on a circuit board, which is directly relevant to the video topic of microchips and semiconductor devices."
+        },
+        "fe1e169d85f23d077f2b5d45ce62edf0727d649d87938ad63f2996d801795917": {
+          "matches": false,
+          "reason": "The frame shows a makeshift electronic or robotic assembly with wires and sensors, which is generic and not meaningfully related to semiconductor manufacturing or crystal alignment."
+        },
+        "8aca3efcacfb87e06852204ea92d304f865d5a38696b2ed76b7fe570dc337a8f": {
+          "matches": false,
+          "reason": "The frame shows an internal optical viewfinder or mechanical view, which lacks a clear connection to the specific topic of advanced semiconductor films and chemistry."
+        },
+        "ea4fcc034914157c8018691cb57c36cb72cce94b25daf9aebbbed25f3e271794": {
+          "matches": false,
+          "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -13379,13 +13562,231 @@
       "status": "QUEUED",
       "created_at": "2026-12-10T12:18:56.152461+00:00",
       "attempts": 0
+    },
+    "eb129eddc128e9d5": {
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T00:11:25+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:39:04.186417+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb129eddc128e9d5",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.269651+00:00",
+      "attempts": 0
+    },
+    "42f93abdd0236016": {
+      "title": "Trump congratulates incoming Israeli Prime Minister Eisenkot on formation of new government: Report - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDV6LVg4TGRQQzZlVVJDeEVhNmtDX0NDUXM3NTlMTDM0RW92S01LNU5neVdQSXNuYlRJYWtzV3YyMEM3aFVpWFZMWDdwSjZzMmw5RVM4dlp4M0ItRGE0LXp5VTV5eE12ZEhYS19HRGliZV9aakRfSG9RNTJXdkRYclZsVkxWYlpNQXdUWF9VMUhZQklscXYtQjFtcDlJa183MVJqRVpFY0xKYndiTldTN1I0cnk4N1FuWU4tZUVXRUV3RE1SQVllWGhFOFp1d1AtWmc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T22:46:42+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:39:17.120992+00:00",
+      "id": "42f93abdd0236016",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.403390+00:00",
+      "attempts": 0
+    },
+    "c086823d42c9c8b7": {
+      "title": "Kenya’s femicide crisis: When home is no longer safe",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T00:05:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:39:07.151765+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c086823d42c9c8b7",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.472494+00:00",
+      "attempts": 0
+    },
+    "de722d3b48b9e756": {
+      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:39:07.246729+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "de722d3b48b9e756",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.565854+00:00",
+      "attempts": 0
+    },
+    "cac3d22d357bf3b6": {
+      "title": "'A huge geopolitical mistake': U.S. senators defend military ties with Canada | CBC News - CBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1dPQkc3ajF3eTdTVW5ZaEVmUkVwNmVqTEtrSzZpY1RWR1ZZbWRkUVBwOV9sbnYzYU5qVk96c2p4MS1sY3Z5N3MtMHpXWnAyWDk4VE1MQVNPY1hKNlFEVjF0MWtTTmpmV2JjUUlZV1d2eHB4TlFucjd1cUExeDdvYW5mWGo0cm5hV1JR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T22:16:15+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:39:19.041376+00:00",
+      "id": "cac3d22d357bf3b6",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.675745+00:00",
+      "attempts": 0
+    },
+    "1064ca4993bd021d": {
+      "title": "EXCLUSIVE: Trump orders tougher vetting of US visa applicants, targeting extremism and fraud - Fox News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXgycnZOREZLRDRQSkliUW93b3RtTmU2Z1VOUVl0TmgwQkM5MEdrTGYxbFJERjcwdU5GMTk0STlhSWlQS2tDcFR0VmlwQmxWQ3hFTGMtd3FqMkVjSXFseGhHbHZHZ09hRnktM1pPX0g1Qy10eXBESmRSdXJNb09PWU0zeHNfeUV3ZGZoWUFFR3Qyd2ZtUmpiVzZZUDhzZmtmSExZeVdLSHh5eUtPQVVKdmZMeWFBY3PSAbwBQVVfeXFMTTFjZmRrSVlENVJVa21reF9FM1FrRDhlcXdMTHNHZFVYdEFva3RuMjVLeHdBaUs5WVZJYkRMVXJOLUtRTkJGRm1yaGpXWVVyRGZIODFrZ3BVRmlrQWNIVE5GNmM3YXJILXFIVTRVckxxMDg3ZW0yeDdVX2YtR2dNRE5nc0F6MkJ4cjJoeTZIaEotTVBfMVNPdmNCSERRNUtTTDRGcEo0cVZDVkcyRmdhb2FVS3diT1BhSF96Tno?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T21:00:14+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:39:16.529274+00:00",
+      "id": "1064ca4993bd021d",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.800442+00:00",
+      "attempts": 0
+    },
+    "4be373e6c969b387": {
+      "title": "New protein discovery helps solve maternal DNA inheritance mystery - News-Medical",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUNFX1p6YVFKZE1tNUhyeDEzclpCMUU4QkpwYUdnTG9MRkdEVGh4REhZMG9LUDRTazZOY3ZkbUQzQzVDNFBIYTl4T2ktdk05bjMzdW5LV1dqcGlObDBzOU8wMlJFYXA0LWEtMVZNOXBQZ0NTMzMxZ2RDeVFic0ROd25DdDdENkYyM2g2Smp4SEZ2ZDlTQTdRS3dDZk9pZVAxQ0tvSFZ1T1VoQXNwQ0hpN1gtaDQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-11T00:39:11.668319+00:00",
+      "id": "4be373e6c969b387",
+      "status": "WAITING",
+      "created_at": "2026-12-11T00:39:19.899605+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 5,
+      "last_attempt_at": "2026-12-11T00:42:30.733440+00:00",
+      "stock_reviews": {
+        "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
+          "matches": false,
+          "reason": "An empty chair on a beach at sunset is generic and unrelated to mitochondrial DNA inheritance."
+        },
+        "501317886257d6df80f7c79b1d57a118b1c16d712ad6daced5e598b427aa3dbf": {
+          "matches": false,
+          "reason": "A close-up of a dewy spiderweb is irrelevant to the scientific discovery of the Hotaru protein."
+        },
+        "b8509b203446cc4db11b2de2854a7a3f861e8ca396b395f9e2a7b36c0f691e5a": {
+          "matches": true,
+          "reason": "A thoughtful woman's face can serve as illustrative B-roll for a narrative about maternal DNA inheritance and solving a medical mystery."
+        },
+        "4d36b86f1b1edf0c0b54dd850b3a2feef0d36afddd4c2dcad662a0b32acab9a7": {
+          "matches": false,
+          "reason": "A spider on a web is unrelated to cellular biology and genetics."
+        },
+        "c7fd3859fa7f211aa3314853cb86606f71c8c20fe47b4e450520fe3b44cb6f5f": {
+          "matches": true,
+          "reason": "The frame depicts a scientist in a laboratory setting examining a flask with a glowing green liquid, which meaningfully relates to biological research and discoveries."
+        },
+        "b6399716d50b6cbd16b903eecc34578bd44b024b9651885166344a4c697037e3": {
+          "matches": true,
+          "reason": "The frame shows laboratory work with petri dishes and scientific equipment, aligning well with the genetics and protein discovery research topic."
+        },
+        "c93fe94e6f9887f5bf53212c07a9e74a0f34f54a6416090ef70ca0f22724d4fa": {
+          "matches": true,
+          "reason": "The scene displays researchers conducting laboratory measurements and taking notes, suitable as B-roll for scientific studies."
+        },
+        "4dd9ab0000bcf196ac494c3f10ac4c5350495f7bed8ce9c810aec73832aa7307": {
+          "matches": true,
+          "reason": "The video shows a close-up of a microscope stage being adjusted, directly relating to the microscopic examination and discovery context of the video."
+        },
+        "f1047f83c03d3c85d7323ef5c446bebd36a14c9a3adef42f176fbeca72ae14ac": {
+          "matches": true,
+          "reason": "Shows glowing elements and insects in a dark setting, visually representing the firefly theme and microscopic context."
+        },
+        "86a3e2b5d084dee3f67bdc3ea9fa7d726c9829d56ca290dd0ea0b885352d989e": {
+          "matches": false,
+          "reason": "Depicts a glowing tree in an open landscape, which is unrelated to mitochondrial DNA or microscopic protein discovery."
+        },
+        "93a3c25973ff31552fb2c2954a37eadbd5bccd836371d110181a34f7ee8ff2b1": {
+          "matches": false,
+          "reason": "Shows abstract rippling blue and purple textures resembling water or foil, lacking clear relevance to the topic."
+        },
+        "a7d054aa2a565172775b1fb77d78060a212c658894d5a2345870de027ed99c67": {
+          "matches": false,
+          "reason": "Features an abstract futuristic sci-fi tunnel with purple lighting, which is generic and unrelated to the video topic."
+        },
+        "dce30b796da4791695925cee1996302373df10faee1d6c6b8be2ecdc633252fe": {
+          "matches": true,
+          "reason": "The frame shows a scientific microscope being adjusted, which relates well to the video topic of a scientific protein discovery."
+        },
+        "1111a7f7434f4337f4cfd43f1f6663b178812914a49dec27f8724f9ee6aa7d9b": {
+          "matches": false,
+          "reason": "The frame shows generic field flowers and grass, which lacks a meaningful connection to the scientific genetic discovery topic."
+        },
+        "56cfef11292bfc79a72f4992e73dd16f9c6c73c79151e8d8788961a16d1f74a8": {
+          "matches": false,
+          "reason": "The frame shows children riding toys outdoors, which is completely unrelated to the video topic of maternal DNA inheritance and protein discovery."
+        }
+      },
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
+    },
+    "79568fb378aa7c6f": {
+      "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcV85YXJ5a3l5N1JxRmg0VEc0LVlBdDRwVkVyMFBPT1hMQ0V5c28xUERXN29qU18xcUt2ME9sZnVaalB6aGtlUWpfcEZodTZtOGx6Q0E4UTdiU2hVeEJ6Wk1yZ0VMaTJzLVlOVlN6cW9QVmpjX2pQVHFKVnNGZUVpWDhWM2FNdFQ1VFR3SkRR?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-11T00:39:12.990312+00:00",
+      "id": "79568fb378aa7c6f",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:19.989582+00:00",
+      "attempts": 0
+    },
+    "76bbd454c7cb8319": {
+      "title": "Scientists Identify Two Distinct Tectonic Stress Regimes in Vrancea - The Romania Journal",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ0tQNDBZaENkOGtnSmdUTEZRVEYtSll3eVVWY3VhbE9xWXhReXhKWWlJbFZuSG5Dc2JFUXlsU0x3N2tJaXJRWlBIN0d6NGVHb2pocVVFNWgyWG95YjIxdkYzU3ZkZ1lvdG9vUGgwSmtJZ2pvWk84S0EtREY2QmdkcUc5RnZEd0lPdHZjVGdPcVNJVVhDVVNmdGkxdzYtNXZzNGFPWUVkT2dwWVNVY1h5bElScXdvakpHdnA0MHVSa3NmenfSAcMBQVVfeXFMTkNLUDQwWWhDZDhrZ0pnVExGUVRGLUpZd3lVVmN1YWxPcVl4UXl4SllpSWxWbkhuQ3NiRVF5bFNMdzdrSWlyUVpQSDdHejRlR29qaHFVRTVoMlhveWIyMXZGM1N2ZGdZb3Rvb1BoMEprSWdqb1pPOEtBLURGNkJnZHFHOUZ2RHdJT3R2Y1RnT3FTSVVYQ1VTZnRpMXc2LTV2czRhT1lFZE9ncFlTVWNYeWxJUnF3b2pKR3ZwNDB1UmtzZnp3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:39:12.593506+00:00",
+      "id": "76bbd454c7cb8319",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:20.096528+00:00",
+      "attempts": 0
+    },
+    "593be881b4040e0f": {
+      "title": "“I have zero qualms about the performance\" MSI Katana 15 HX review - MusicRadar",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUFueGp6eXBNVnVFOVhMZ0hTb0VzSzlhZUxkc1h6Q2tacEZ1ZGNUWXV0VXFLM3AzdHk4ZkhWOG9hc2pucl9Qd3V2cW9uS29icWZtb3dEejMzQzdnX201ZnN4ZFFwVk1MQklqV0stS0JhRFVrUTRJQmcxNlg0STVBZEtRZGVkUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:39:14.158921+00:00",
+      "id": "593be881b4040e0f",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:39:20.191757+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-10",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 61,
-    "pixabay": 36
+    "ai": 93,
+    "pixabay": 58
   },
   "content_cycle_index": 2,
   "content_batch": {
@@ -13401,28 +13802,32 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-10T12:18:56.167891+00:00",
+    "started_at": "2026-12-11T00:39:20.208065+00:00",
     "attempted_ids": [
-      "f8afcbd73d153658",
-      "0b218719b2d7b598",
-      "2eaf715f2f305a4a",
-      "90965ba205a1552c",
-      "ae46e29a32a57ae5"
+      "0d04126aa421732a",
+      "b244af4586a2a378",
+      "b9a7a8bb6c1095e0",
+      "6ce5638131c68849",
+      "4be373e6c969b387"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "f8afcbd73d153658": 9,
-      "0b218719b2d7b598": 7,
-      "2eaf715f2f305a4a": 3,
-      "90965ba205a1552c": 3,
-      "ae46e29a32a57ae5": 7
+      "0d04126aa421732a": 3,
+      "b244af4586a2a378": 8,
+      "b9a7a8bb6c1095e0": 8,
+      "6ce5638131c68849": 6,
+      "4be373e6c969b387": 7
     },
-    "pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
-    "finished_at": "2026-12-10T12:22:19.294526+00:00",
+    "deferred_draft_ids": [
+      "b244af4586a2a378",
+      "b9a7a8bb6c1095e0"
+    ],
+    "pause_reason": "Per-run AI allowance reached; job saved for the next run",
+    "finished_at": "2026-12-11T00:43:05.849095+00:00",
     "attempted": 5,
     "completed": 0,
-    "gemini_request_attempts": 29
+    "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
