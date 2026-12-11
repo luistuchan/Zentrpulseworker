@@ -13669,9 +13669,9 @@
       "id": "4be373e6c969b387",
       "status": "WAITING",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-11T00:42:30.733440+00:00",
+      "last_attempt_at": "2026-12-11T00:45:12.793311+00:00",
       "stock_reviews": {
         "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
           "matches": false,
@@ -13732,9 +13732,57 @@
         "56cfef11292bfc79a72f4992e73dd16f9c6c73c79151e8d8788961a16d1f74a8": {
           "matches": false,
           "reason": "The frame shows children riding toys outdoors, which is completely unrelated to the video topic of maternal DNA inheritance and protein discovery."
+        },
+        "56e917260578d9cf834f135baa62c49ea311e65ef7788a1e8fe3e1c9fa880137": {
+          "matches": false,
+          "reason": "The fried egg is irrelevant B-roll as the video is about mitochondrial DNA inheritance and a newly discovered protein."
+        },
+        "4740d7ff16eb26c3ab85cfd62a5887966f2ecd9664363d861c32ab9419b3e874": {
+          "matches": false,
+          "reason": "An uncooked egg on a pan does not meaningfully relate to the topic of mitochondrial DNA and maternal inheritance."
+        },
+        "13ab6eda78c0852aeab3758b1a97f66bdb021419c3e471953b5eac9dab7fa369": {
+          "matches": false,
+          "reason": "Footage of a raw egg is generic cooking imagery and unrelated to genetic research or DNA destruction mechanisms."
+        },
+        "222816ac21c67f15b7e6f1d28764464bda64813271489bc09954c11e0e31c27a": {
+          "matches": false,
+          "reason": "This frame shows a raw egg yolk, which has no connection to the biological or microscopic concepts discussed in the video."
+        },
+        "5f4ee18999d5e360b0395ea1631b50898a3c9fd6f5c72b7826ead6f177a69ae8": {
+          "matches": false,
+          "reason": "The frame shows a generic social media like counter graphic, which is unrelated to the scientific discovery of maternal DNA inheritance and the Hotaru protein."
+        },
+        "e6cd6dbb4e4d314cd68eecdfa22ca7e1d0f72fd8d21c910737d106d5e4488067": {
+          "matches": false,
+          "reason": "The frame shows a generic portrait of a man, which has no contextual connection to the scientific video topic about mitochondrial DNA and proteins."
+        },
+        "f33b7b1c6118aec49586acb12463a6669ecc9350744cbd5d6efbaa529fd294b4": {
+          "matches": false,
+          "reason": "The frame features a dramatic person portrait in a vintage setting, which does not relate to scientific research or maternal DNA inheritance."
+        },
+        "3b8d69ae25c6f0d5b406c99b44426c6ca7b2e11943c9b97698ab9feb0e97c8da": {
+          "matches": false,
+          "reason": "The frame shows a man in a suit against a green screen, which is unrelated to the biological topic and genetic discovery discussed in the video."
+        },
+        "79a717db5793433858698513e3fe2adf2fdca1301112cfa060ebdc59266a284e": {
+          "matches": false,
+          "reason": "The frame shows a bicycle against a city backdrop, which is completely unrelated to maternal DNA inheritance or protein discovery."
+        },
+        "d3dba02c41e50bfc36e02353572bc4766741051cf9c019f4a7f87fc1ae22aad2": {
+          "matches": false,
+          "reason": "The frame shows raw meat being prepared, which does not meaningfully connect to genetic research or mitochondrial DNA."
+        },
+        "3bf8e6e061c66c89dd1ebb46b21b221f530ab6dc16fcc7a6d9677ea6fa806735": {
+          "matches": false,
+          "reason": "The frame shows a small campfire in a forest, which does not relate to the biological topic of maternal DNA inheritance."
+        },
+        "3edc9336724d0d37b5dfd78db87b00dcfbc31525bfeb342403fd46c6407aa859": {
+          "matches": false,
+          "reason": "The frame shows a peacock displaying its feathers, which has no connection to the protein named Hotaru or genetic inheritance."
         }
       },
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -13780,13 +13828,151 @@
       "status": "QUEUED",
       "created_at": "2026-12-11T00:39:20.191757+00:00",
       "attempts": 0
+    },
+    "5b6b55f7a19b2fd2": {
+      "title": "Raging floods deluge parts of northeast Afghanistan",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T23:47:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:45:00.464715+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5b6b55f7a19b2fd2",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:11.990740+00:00",
+      "attempts": 0
+    },
+    "9ef4f2d6d1f87570": {
+      "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBLWZTU0JwT1kyelY2NUgxMl8yOGFEVXRjLWEzVkZpdF9hTHQzRS0yWWlfSm5RdFotUVpCWlduWVBlelVfd0dheTU4YW5OWk0zSkFhNkN3SnpDS1dYcGE1VVJKNV9FV3lDZmE5OXBuVlpTcTdNdUtYbWoxaFN3UQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T19:38:24+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:08.413546+00:00",
+      "id": "9ef4f2d6d1f87570",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.066275+00:00",
+      "attempts": 0
+    },
+    "a81f1589f89a4381": {
+      "title": "Trump awarded honorary FBI agent title despite felony convictions",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T23:39:32+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:45:00.551944+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a81f1589f89a4381",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.150861+00:00",
+      "attempts": 0
+    },
+    "91b35609d68f950a": {
+      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T23:07:06+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T00:45:00.627747+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "91b35609d68f950a",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.223599+00:00",
+      "attempts": 0
+    },
+    "b2d20e8e4fb5abed": {
+      "title": "Eisenkot sworn in as Israel's 15th ; Trump hints at further strikes on Iran TV7 Israel News 10 Dec. - TV7 Israel News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE13eURUZm5CZ3dzajFYcFZqaDhqWTJsZXlwc01senV4UTA5aTVlRThuUDhxbmZ0SDJwTUZyaVlOMG44amlnZEp3S05LcXc1cE53UDFNMnh5SGdtSno2cEdrWFloY29ZeXRXTVVPWldQTlNnYWREdWRR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T19:32:42+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:10.897426+00:00",
+      "id": "b2d20e8e4fb5abed",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.360682+00:00",
+      "attempts": 0
+    },
+    "e61c255e02569328": {
+      "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlNScFcySlpHNUd6eE91dk1kSV83RUI2WVU2b29DTkF5bFpvM2plM2loMWtsUG45ODQ4cEI0dFl3X191eUdxQU1YRmxza0VsVFFiMWZfVmpMZXNTSXQ3Y214RDN6N2JYTVY5WEVmbElUNzFTeG9ja044TzJGaV9mZllmZTY3Z251YmR1NDNIS084SVhzdVFHTE10MmxhbjFnc0REUmNoWE01cXJaQ2FCZQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T19:00:12+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:08.238568+00:00",
+      "id": "e61c255e02569328",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.467506+00:00",
+      "attempts": 0
+    },
+    "f624bf7515d1073e": {
+      "title": "An Australian art teacher spent nearly a year experimenting with 3D printing and traditional photography; - The Times of India",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogNBVV95cUxNU1QzQVAzWWhzajNSQll3dHFXYnFkOVYtdHpWRk9aT1JSWUxsYzhnM05NNUtLNl9FdTU2OC0tMVhRWmNMcXl1NVRFRWJSSTRnTmtneENkTTVhRlpsa3B6dmV0RVJnMTNUOTdTUEx4dnBVaUhLREJUTnpNbmZfRmFlc3ZHTTdHNGVTVFBSTXBhaFhtWnBTRWk2a2E2R2N1WlVmZ0VydjIyaXlYcHZwMWowbEg2a0tjRHBpNlJ0UnFSVzRTUUw5dXJYcFh6S2VkTHZVd0NuTHI3SFNpT2hMcFdUQzFLVVJBOVNGTWtVMDV3MFlLVlc0T0R4UlkxYktGcTlMWHhjbGthUDlRelY1M1dHNHVFcWt5czNkazZpMC1qOE9LLTJ1X2M0RGtkbFV2aG1uTTNJcjZsVm16TzhBN3NhOV9jdEc4R0M3LWtLQk13SWZKMTFFcVh2Ul9mZEI1NXNVRTBHZ2ZHOUFITDVlNUFWRi1mT2ZOR1paY1N3ZFdTV1RtVFo3b0RUbEZVSjNNQWxzXzVsZHJZTVZpVC1faGpvaEd30gGnA0FVX3lxTE5kU0NuRXBBUlVsOU1hWFdFTF9fRkRnTEhsSmc0Q0s4RFU4T25qc0hhMzZRVFlDQXJLMTNWNXY2STJ0V1p1NnFscVVET3lnYTNPZDJhejM4aENRTEpUSThDODVZTkswOUN1VWJOU29YdDQyR0JjUjc0TmwzMWFFd3lHSGwzd3d2b2lfYTlnVWhqOUtsenNrV1d0UmNfWFhmQ2tucUhFdkFFV0JiZ3l0am51RGhZcmRONk1mNmxCN015cmRVYldPbFhQSHRrd3U4MU5KaUtRY2VSMUpUWDQyQzZDRjdNZFRIOUU4QlZIRVpSNnh3M2tBb1d1NlhiRGRxcGxCUDE0MGFWZWhqcVJ1T0wxNE9ySk9rTDhpUEFac29XZUxfZFgxa05wMnJxUzZxeHlRU3JCMzJPNTNDNXdqbnlwZjFtd3pJdG9YVktzVHh6MWs0SC1BdVdMYjJZU2o1ZzZfTF9Vck1JVElreGZhY2VnWEQyRnpjWU93eXdVM2lmdUJsalZ4VVI1NjV4cjNJZk5qeHJ5TmdjNVhkNjdGLUxLTXQtMDdCUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:05.608877+00:00",
+      "id": "f624bf7515d1073e",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.611257+00:00",
+      "attempts": 0
+    },
+    "ce8c2a9b3fb025cc": {
+      "title": "Keto diets may trigger weight loss for all the wrong reasons - Science Daily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE95WThtOVd1RjUzMk9VMWpRZmxuXzByOWxCR3hwMUlnd3dFbk16a19md3RiaFFzNWxNcHIyQWdMVEVRcXdybVBsUFhHanZ6ZklOMktKOHFoRGNzSFhCaDNiU0VpRTVBQV9sck5DWkl4VQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:05.709722+00:00",
+      "id": "ce8c2a9b3fb025cc",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.708069+00:00",
+      "attempts": 0
+    },
+    "e72a60abc5dc2ae5": {
+      "title": "biomarker - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZkpCMnhyaDUwVlhzSGJtUzRPeDJMRmotR0JVSVVIWVFkRWpDeldxQmxXV08tSEw5YVpIRjA1NldWRDIxVlJzbGpGY1pYREprTHQxNE9Xbw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T00:45:05.741654+00:00",
+      "id": "e72a60abc5dc2ae5",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T00:45:12.738568+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-10",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 93,
-    "pixabay": 58
+    "ai": 96,
+    "pixabay": 60
   },
   "content_cycle_index": 2,
   "content_batch": {
@@ -13802,32 +13988,20 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-11T00:39:20.208065+00:00",
+    "started_at": "2026-12-11T00:45:12.754800+00:00",
     "attempted_ids": [
-      "0d04126aa421732a",
-      "b244af4586a2a378",
-      "b9a7a8bb6c1095e0",
-      "6ce5638131c68849",
       "4be373e6c969b387"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "0d04126aa421732a": 3,
-      "b244af4586a2a378": 8,
-      "b9a7a8bb6c1095e0": 8,
-      "6ce5638131c68849": 6,
-      "4be373e6c969b387": 7
+      "4be373e6c969b387": 3
     },
-    "deferred_draft_ids": [
-      "b244af4586a2a378",
-      "b9a7a8bb6c1095e0"
-    ],
-    "pause_reason": "Per-run AI allowance reached; job saved for the next run",
-    "finished_at": "2026-12-11T00:43:05.849095+00:00",
-    "attempted": 5,
+    "pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "finished_at": "2026-12-11T00:45:52.817375+00:00",
+    "attempted": 1,
     "completed": 0,
-    "gemini_request_attempts": 32
+    "gemini_request_attempts": 3
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
