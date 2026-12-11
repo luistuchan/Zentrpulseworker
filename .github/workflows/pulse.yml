@@ -38,7 +38,20 @@ jobs:
         with:
           fetch-depth: 1
       - name: Install free on-screen text detection
-        run: sudo apt-get update -qq && sudo apt-get install -y tesseract-ocr tesseract-ocr-ara tesseract-ocr-eng
+        timeout-minutes: 5
+        run: |
+          set -e
+          if command -v tesseract >/dev/null && tesseract --list-langs 2>/dev/null | grep -qx ara && tesseract --list-langs 2>/dev/null | grep -qx eng; then
+            exit 0
+          fi
+          for attempt in 1 2 3; do
+            if sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq && sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y tesseract-ocr tesseract-ocr-ara tesseract-ocr-eng && tesseract --list-langs 2>/dev/null | grep -qx ara && tesseract --list-langs 2>/dev/null | grep -qx eng; then
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::OCR setup failed after bounded retries; quality checks cannot safely proceed."
+          exit 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
