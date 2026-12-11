@@ -11948,9 +11948,9 @@
       "id": "c9661b220f93408c",
       "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
-      "attempts": 2,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-08T04:39:53.673905+00:00",
+      "attempts": 3,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-11T05:03:49.097003+00:00",
       "stock_reviews": {
         "dcd7f826cf7a9fd6332e13976cf9c40cc8025762cbad86b88ca4d7fc66078d1d": {
           "matches": false,
@@ -12073,7 +12073,7 @@
           "reason": "Close-up of a scientist in blue gloves working with a microscope and Petri dish, directly relevant to medical and cancer research."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "caea1d5875fac7ee": {
       "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
@@ -12520,9 +12520,9 @@
       "id": "8de4a86ed5a99ce3",
       "status": "WAITING",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:09:22.613087+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-11T05:04:04.902298+00:00",
       "stock_reviews": {
         "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
           "matches": true,
@@ -12605,7 +12605,7 @@
           "reason": "A person holding a pill bottle outdoors relates to managing health conditions discussed in the video topic."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -13318,9 +13318,9 @@
       "id": "b244af4586a2a378",
       "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.713132+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-11T00:39:32.842363+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-11T05:03:51.487315+00:00",
       "stock_reviews": {
         "4cc479a6af8846da8283474a9b897e8e02d6fe7687eda01a67da2fb0470f4fc7": {
           "matches": false,
@@ -13391,7 +13391,7 @@
           "reason": "The shot shows a dark, creepy hand with liquid dripping off it, which is unrelated to scientific research on frog tadpoles and magnetic fields."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "b9a7a8bb6c1095e0": {
       "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
@@ -13406,9 +13406,9 @@
       "id": "b9a7a8bb6c1095e0",
       "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-11T00:40:12.331705+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-11T05:03:59.029433+00:00",
       "stock_reviews": {
         "67dcf9608f17987fbebb521734bd3af58e0d20e8059835477055af27d89af18c": {
           "matches": true,
@@ -13467,7 +13467,7 @@
           "reason": "Shows a person with sci-fi digital overlays, which feels too dramatic and artificial for a technical analysis video."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -14089,23 +14089,142 @@
       "status": "QUEUED",
       "created_at": "2026-12-11T02:26:03.117731+00:00",
       "attempts": 0
+    },
+    "c5eb096928803663": {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T04:44:15+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T05:03:31.514817+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c5eb096928803663",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.317089+00:00",
+      "attempts": 0
+    },
+    "7fbb68a0690aa434": {
+      "title": "AI-manipulated videos falsely shared as US president's response to killing of Chinese chef - Yahoo",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTm42MUhBQkJBWWhQcmVuVWxqXzNJZnpLT1hZUDJ5czJxejhkRGRFcVRhbkpnc2hQWG5sT3JPemRaT2lVQlBDWjB5bUw0RllERmdnVW9kVV9xNm9nV3Q4T1A2X28tWWpNTFBIQlN0dVpKYUxsVU1zQkFWTVh0TFl6VmZ6MGtoSm5ZQTJR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T04:51:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T05:03:47.810271+00:00",
+      "id": "7fbb68a0690aa434",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.456692+00:00",
+      "attempts": 0
+    },
+    "c58ebb00c2c4c070": {
+      "title": "Will the US government shut down? Here’s what to know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T04:26:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T05:03:34.702049+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c58ebb00c2c4c070",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.541058+00:00",
+      "attempts": 0
+    },
+    "a173f28cd79276c1": {
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T04:22:31+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T05:03:31.194289+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a173f28cd79276c1",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.663019+00:00",
+      "attempts": 0
+    },
+    "35852e23c63db3ad": {
+      "title": "Indonesia's Parliament to Appoint New Vice President on Friday, Official Says - U.S. News & World Report",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMW84Z0RQMy03LVNsQVhVMFA2NTNYbkZBWjZJUl9yUl8yRjZQcmxPRUVpakNjdDM3aEkxVlpIV0IxeEtQdmJ6M0FycEhtNWlFdkNvYTFMQUxEc21EU0F2YXBqMDBGd01jRl9RNER6b2VsVW1HWTh6bnZ2TjZvdnNqNFRhLXlWeldtZkhoRVV6blRIS1h0aXJxT2QxSmNwVlNacV9vblRaelFhZnhJRWsyVHZEelhWNl9UNkZrYXhBWGtydnVxRTU5cw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:32:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T05:03:47.520892+00:00",
+      "id": "35852e23c63db3ad",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.807243+00:00",
+      "attempts": 0
+    },
+    "b04faf97e5cb17fc": {
+      "title": "Boxing-Trump signs boxing overhaul bill backed by UFC's White - Yahoo Sports",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEJCMGlDUVBsX3BZX1cwSEFxTDVxTVAyRGpCTlpMMlpQY21QTXhHSUs2V3ZMb1YtZGhHcVYtSUVUMkl0dTU0a1JBZFpIcDZZVDJWNXNWWDRvSzNnOVVWQ09QRmJxZVprdjFjVnJTcmVWQ3ZKbFBQeXI1ZWFGeWZfOUhucFhyUWNrdVNxZnFaMWdFZWR5?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T05:03:48.239106+00:00",
+      "id": "b04faf97e5cb17fc",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:48.920591+00:00",
+      "attempts": 0
+    },
+    "421db2485944a785": {
+      "title": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’ - The New York Times",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbV9Va2w3VUY3UC1lVzcyYkNKX1JBdEVkMDREckRMdXpiVktIM3ZLUzNKQU5kQTlBZzB3M3RVdUJOYl9WcnlNdkI0cUEwNEFFLUtfN1lFUjVSa1Y2cl9EQ2NjY3Vzb3dkaG5hLXFZVnlVOFNWMGxlS1JLaGlKSEphU2tzXzc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T05:03:42.152966+00:00",
+      "id": "421db2485944a785",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T05:03:49.039749+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-10",
     "reset_timezone": "America/Los_Angeles",
     "ai": 96,
-    "pixabay": 60
+    "pixabay": 61
   },
   "content_cycle_index": 2,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-11T02:26:03.136992+00:00",
-    "attempted_ids": [],
+    "started_at": "2026-12-11T05:03:49.058425+00:00",
+    "attempted_ids": [
+      "c9661b220f93408c",
+      "b244af4586a2a378",
+      "b9a7a8bb6c1095e0",
+      "8de4a86ed5a99ce3"
+    ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
+    "ai_requests_by_candidate": {
+      "c9661b220f93408c": 0,
+      "b244af4586a2a378": 0,
+      "b9a7a8bb6c1095e0": 0,
+      "8de4a86ed5a99ce3": 0
+    },
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "categories_deferred": [
       "science",
       "movies",
@@ -14115,8 +14234,8 @@
       "world_news",
       "creators"
     ],
-    "finished_at": "2026-12-11T02:26:03.212039+00:00",
-    "attempted": 0,
+    "finished_at": "2026-12-11T05:04:15.031081+00:00",
+    "attempted": 4,
     "completed": 0,
     "gemini_request_attempts": 0
   },
