@@ -35,7 +35,7 @@ OUTPUT = ROOT / 'output'
 WORK = ROOT / '.work'
 USER_AGENT = 'ZENTR-Pulse/3.0 (source-linked video drafts)'
 SCHEMA_VERSION = 3
-SOURCE_PIPELINE_VERSION = 5
+SOURCE_PIPELINE_VERSION = 6
 STOCK_PIPELINE_VERSION = 6
 SCRIPT_PIPELINE_VERSION = 3
 EXACT_FOOTAGE_REPLAN_VERSION = 2
@@ -369,7 +369,7 @@ def corroborating_urls(title):
                               if x.lower() not in SEARCH_STOPWORDS and len(x) > 2))[:7]
     if len(terms) < 2:
         return []
-    min_overlap = min(3, len(terms))
+    min_overlap = min(len(terms), max(3, (len(terms) * 3 + 3) // 4))
     urls, hosts = [], set()
 
     def add(url, headline):
@@ -1626,11 +1626,23 @@ def render(plan, entry, folder, budget, target):
 
 
 def source_topic_match(title, source):
-    # Cheap relevance screen before editorial AI; not factual verification.
-    terms = set(re.findall(r'[a-z0-9]+', title.rsplit(' - ', 1)[0].lower()))
-    terms = {x for x in terms if len(x) > 2 and x not in SEARCH_STOPWORDS}
-    words = set(re.findall(r'[a-z0-9]+', source.get('text', '').lower()))
-    return bool(terms) and len(terms & words) >= min(len(terms), max(3, (len(terms) * 2 + 2) // 3))
+    # Require concentrated headline evidence, not words scattered across navigation.
+    terms = {x for x in normalized(title.rsplit(' - ', 1)[0]).split()
+             if len(x) > 2 and x not in SEARCH_STOPWORDS}
+    raw = source.get('text', '')
+    if not isinstance(raw, str) or len(raw) < 600 or '\x00' in raw:
+        return False
+    if raw.count('\ufffd') > max(5, len(raw) // 100):
+        return False
+    if sum(c.isprintable() or c.isspace() for c in raw) < .98 * len(raw):
+        return False
+    words = normalized(raw).split()
+    if not terms or len(words) < 80:
+        return False
+    required = min(len(terms), max(3, (len(terms) * 3 + 3) // 4))
+    # Overlapping windows keep related entities and event terms together.
+    return any(len(terms.intersection(words[i:i + 120])) >= required
+               for i in range(0, min(len(words), 1800), 60))
 
 
 def source_domain(url):
@@ -1692,7 +1704,8 @@ def reopen_source_holds(state):
     """Retry old retrieval failures once after this source-pipeline repair."""
     for job in state['jobs'].values():
         if (job['status'] == 'HOLD'
-                and str(job.get('blocker', '')).startswith(('Need two readable source URLs', 'Need 2 readable source URL(s)', 'Need 1 readable source URL(s)'))
+                and str(job.get('blocker', '')).startswith(('Need two readable source URLs', 'Need 2 readable source URL(s)', 'Need 1 readable source URL(s)', 'Editor rejected candidate:'))
+                and (job.get('content_type') != 'news_update' or news_is_fresh(job.get('source_published_at')))
                 and job.get('source_pipeline_version', 0) < SOURCE_PIPELINE_VERSION):
             job.update(status='QUEUED', source_pipeline_version=SOURCE_PIPELINE_VERSION)
             job.pop('blocker', None)
