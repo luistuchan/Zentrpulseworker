@@ -2040,8 +2040,11 @@ def produce_batch(state, budget, target):
                 if job.get('attempts', 0) >= 5:
                     job.update(status='HOLD', blocker='Candidate retry limit reached; deliberate retry required')
                     continue
+                # Cached approved drafts can finish without new AI requests.
                 if ai_unavailable and job.get('content_type') != 'clipper':
-                    continue
+                    cached = load(WORK / job['id'] / 'critique.json', {}) or {}
+                    if cached.get('pass') is not True or cached.get('issues'):
+                        continue
                 blocker = str(job.get('blocker', '')).lower()
                 is_clip = job.get('content_type') == 'clipper'
                 clip_host = urllib.parse.urlsplit(job.get('media', {}).get('source_url', '')).hostname if is_clip else None
@@ -2109,9 +2112,13 @@ def produce_batch(state, budget, target):
                     elif gemini_outage:
                         ai_unavailable = True
                         state['last_run']['ai_pause_reason'] = job['blocker']
+                    elif not is_clip and ('per-run ai allowance' in reason or 'ai request cap' in reason
+                                          or 'http 429' in reason or 'quota' in reason):
+                        ai_unavailable = True
+                        state['last_run']['ai_pause_reason'] = job['blocker']
+                        stop = False
                     else:
-                        stop = ('per-run ai allowance' in reason or 'ai request cap' in reason
-                                or 'http 429' in reason or 'quota' in reason or 'daily ' in reason)
+                        stop = False
                 except Hold as exc:
                     job.update(status='HOLD', blocker=str(exc))
                     if is_clip and clip_host and (
