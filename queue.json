@@ -13966,6 +13966,129 @@
       "status": "QUEUED",
       "created_at": "2026-12-11T00:45:12.738568+00:00",
       "attempts": 0
+    },
+    "758ea734c33db53a": {
+      "title": "US lawmakers blast Nvidia CEO after classified hearing",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:50:51+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T02:25:47.725961+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "758ea734c33db53a",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.258100+00:00",
+      "attempts": 0
+    },
+    "41fff6e2f88a626f": {
+      "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pOTFNekFMVERhNmwtZmI2T0NYLUxHdmlhQW16Tm4wMU5hMndRSDRQMHVXS2IySGpLVkdteEREaC1mTkxUSW55aW8zcUx3VE05Qi1CQXZ4MFhUTlV6ZklHZjJONGlBTXppUS1rQkFHVF9tWHdwNUE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:40:38+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T02:25:57.594568+00:00",
+      "id": "41fff6e2f88a626f",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.409150+00:00",
+      "attempts": 0
+    },
+    "960468c3f4d08b35": {
+      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:42:30+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T02:25:47.833426+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "960468c3f4d08b35",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.513399+00:00",
+      "attempts": 0
+    },
+    "3642025b2888e5d4": {
+      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T01:34:40+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-11T02:25:47.956485+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3642025b2888e5d4",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.632090+00:00",
+      "attempts": 0
+    },
+    "a3a83012e79c23cb": {
+      "title": "Trump Congratulates Israel's New PM Eisenkot - U.S. News & World Report",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTNrbmQ2MnF6X2pNeU41T1lOcUpwUVc2VTh3WjEtTUxhM2c1U01mQ1hMRHAyd0JDQkFoZDZNZmgzWlhTbUpEUUhRVGI5NVBVcTJSNlYxdGNVWWdMRGxjZlE3LUptUWpDVWhCbG9yMG1nc2FZNzhGV1Q1MFNqTFZSSEpPajRYOWVNbkJRVHA5WDdHaDJ0VDRibmVEdm9zQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T00:06:06+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T02:25:57.717210+00:00",
+      "id": "a3a83012e79c23cb",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.746504+00:00",
+      "attempts": 0
+    },
+    "5b6f5454e707466e": {
+      "title": "President Trump is now an FBI Special Agent. What does that mean? - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NalRmRFQxbVJMZ0NiOUNEeS1jblRON0otbXhTMnpQODVoNUJqdzUwQmh2dUFfV0dCb2oxTC1FbmV2ZXQwc1BMVlFUYWtvSmNGUzgwQ1laaG4?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-10T18:59:39+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T02:25:57.430629+00:00",
+      "id": "5b6f5454e707466e",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.859598+00:00",
+      "attempts": 0
+    },
+    "6019ce377893fef5": {
+      "title": "Harvard Researchers Identify Potential Sperm Reservoir in Fallopian Tube - cwibc.co.id",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lTFJaTTN1RFp3Ynp6M1VxSWktMVNHLVV5MGhwWU41Y0NjUmRvenU1YkprOFVUQlZxRW1QV1dXQ2JpMVBHbzFWMHhjUDBpajR1bVJfOTk5cFlkRkM3SzFRdW13NVlCOTQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T02:25:54.607577+00:00",
+      "id": "6019ce377893fef5",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:02.994453+00:00",
+      "attempts": 0
+    },
+    "3a1183a0d7846f0d": {
+      "title": "Meet MW:MEU: Five Virtual K-Pop Idols on a Dreamlike Musical Journey - kpoppost",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FYjdiUV9NLW9kREdCUk5vdjFaTGp1MVdnZ3Z2aTdkU1RiXzE0VG1YTVBYM0NNZTRpNHpnVUtTZEtzVGtrUFBIU296UDVVRndjbzhCWlpxdmVJS2tSTHpOQXBkYlVTbXRsd3JrZU5yWDVWeC1NMUd2Tw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-11T02:25:56.715099+00:00",
+      "id": "3a1183a0d7846f0d",
+      "status": "QUEUED",
+      "created_at": "2026-12-11T02:26:03.117731+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -13975,33 +14098,27 @@
     "pixabay": 60
   },
   "content_cycle_index": 2,
-  "content_batch": {
-    "category": "science",
-    "completed": 1,
-    "story_keys": [
-      "oxford scientists discover a material that breaks a fundamental rule of solar energy"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
-    ]
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-11T00:45:12.754800+00:00",
-    "attempted_ids": [
-      "4be373e6c969b387"
-    ],
+    "started_at": "2026-12-11T02:26:03.136992+00:00",
+    "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "4be373e6c969b387": 3
-    },
-    "pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "finished_at": "2026-12-11T00:45:52.817375+00:00",
-    "attempted": 1,
+    "ai_requests_by_candidate": {},
+    "categories_deferred": [
+      "science",
+      "movies",
+      "culture",
+      "president",
+      "music",
+      "world_news",
+      "creators"
+    ],
+    "finished_at": "2026-12-11T02:26:03.212039+00:00",
+    "attempted": 0,
     "completed": 0,
-    "gemini_request_attempts": 3
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -14068,5 +14185,17 @@
       "completed_at": "2026-12-10T12:11:42.920380+00:00"
     }
   },
-  "deferred_content_batches": {}
+  "deferred_content_batches": {
+    "science": {
+      "category": "science",
+      "completed": 1,
+      "story_keys": [
+        "oxford scientists discover a material that breaks a fundamental rule of solar energy"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+      ]
+    }
+  }
 }
