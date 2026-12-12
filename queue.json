@@ -1396,12 +1396,12 @@
       "headline_score": 0,
       "discovered_at": "2026-11-16T10:36:11.187561+00:00",
       "id": "3a44bdb665e0ff78",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-11-16T10:36:13.793151+00:00",
       "attempts": 1,
       "source_pipeline_version": 2,
       "last_attempt_at": "2026-11-17T23:09:44.388363+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "4203fb43629a358c": {
       "title": "Earth's fiery birth may have created hundreds of oceans' worth of water - Science Daily",
@@ -1451,7 +1451,7 @@
       "headline_score": 0,
       "discovered_at": "2026-11-16T10:36:12.396048+00:00",
       "id": "5c2fc0b7929fbd7e",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-11-16T10:36:13.824771+00:00",
       "attempts": 2,
       "source_pipeline_version": 4,
@@ -1515,7 +1515,7 @@
           "reason": "The shot of hands using a modern video game controller is relevant to the video game topic."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "1dc34d956ddca456": {
       "title": "Virtual creators team with HYBE unit NEWEPICBASE to release single and YouTube series - Chosunbiz",
@@ -11948,9 +11948,9 @@
       "id": "c9661b220f93408c",
       "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-11T05:03:49.097003+00:00",
+      "last_attempt_at": "2026-12-12T20:54:13.968755+00:00",
       "stock_reviews": {
         "dcd7f826cf7a9fd6332e13976cf9c40cc8025762cbad86b88ca4d7fc66078d1d": {
           "matches": false,
@@ -12071,9 +12071,61 @@
         "ffbf31e81e7fe4bfc62ea04237f957704ed3c4248754b35535e4d4eba1c10b3a": {
           "matches": true,
           "reason": "Close-up of a scientist in blue gloves working with a microscope and Petri dish, directly relevant to medical and cancer research."
+        },
+        "5dbccf104b7b1b0cec6371422949066e8da2c673219abd2faf2ebd104501e077": {
+          "matches": true,
+          "reason": "Laboratory equipment processing samples relates to medical research and cancer treatment discovery."
+        },
+        "2a0532b9c271b37887fb563de4916ae58a418313531339acb886aeadd39a3e04": {
+          "matches": true,
+          "reason": "A laboratory setting with a researcher handling blood samples fits the context of cancer research and diagnostics."
+        },
+        "efe47dccf1897a3d3b05e9d94bd82535e66dc6b272e79d08f855bc58514a6143": {
+          "matches": true,
+          "reason": "Blood sample vials in a lab setting are relevant to cancer research and medical discoveries."
+        },
+        "999bf493c9a58d81714260e5dabcf4e0aaa245a7f9ed0f6f98b71b6b86a21c44": {
+          "matches": true,
+          "reason": "Shows microscopic cell structure and cellular biology, which visually relates well to the topic of cancer cells and cell nuclei."
+        },
+        "3fae0f2c2315e33b7695cf398e7016a026b3c1e79595d17921db95374bd7e757": {
+          "matches": false,
+          "reason": "Shows solar panels under a cloudy sky, which is completely unrelated to cancer research or cellular biology."
+        },
+        "f3a4a13646e6d9d29aa485d540a7bb8c441b27d3c8cf4ff805596954b20be79d": {
+          "matches": false,
+          "reason": "Shows wasps on a nest, which is completely unrelated to the video topic about cancer and cell biology."
+        },
+        "0854a2407fccb1665601069c0d26f38b4c4f3ca8b601f6074ec173ccb9ecf184": {
+          "matches": false,
+          "reason": "A spiderweb is unrelated to cancer biology or genomic structures."
+        },
+        "1f42a6792f5cbbf7da69f25580f91c65969d7a800396592f73b26d928473d29b": {
+          "matches": true,
+          "reason": "A person looking thoughtful or concerned fits the human impact context of cancer research."
+        },
+        "77c4e3eaf60861d690c9dbdd0209d23350696e00f50367094bfb62d5e6040fe4": {
+          "matches": false,
+          "reason": "A spider on a web is unrelated to cellular biology or cancer research."
+        },
+        "7851ba6cfc7fce0c0fd8312c20cf0559427b66c864684a7d56f0bb3d8c65d613": {
+          "matches": false,
+          "reason": "Shows a generic computer keyboard, which is unrelated to the topic of cancer research, DNA, and protein complexes."
+        },
+        "e15d8b740862f0574586a93bb17287fbfdbe16d307b3aff53687ee1450d27f26": {
+          "matches": false,
+          "reason": "Shows hands typing on a keyboard, lacking any meaningful connection to molecular biology or cancer research."
+        },
+        "ec0b1f72f046af40766a690634c8116df8da22b4c5ddee2b040bd432ccedb6bf": {
+          "matches": false,
+          "reason": "Shows generic typing on a keyboard, which is completely irrelevant to the video context about genetic mutations and cancer."
+        },
+        "50b814247c98ffb74e4be551f0dddd955929cf89bf499d3db2f9ef9cb2883a63": {
+          "matches": true,
+          "reason": "The image shows a scientist examining a microscope slide in a laboratory, which is a relevant and fitting B-roll visual for a scientific discovery about cancer mutations and protein complexes."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "caea1d5875fac7ee": {
       "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
@@ -12086,12 +12138,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.057084+00:00",
       "id": "caea1d5875fac7ee",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.094216+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-10T12:06:33.444698+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "00c9961015663274": {
       "title": "Scientists discover a hidden way to control blood sugar without insulin - Science Daily",
@@ -12104,11 +12156,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.186957+00:00",
       "id": "00c9961015663274",
-      "status": "HOLD",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:20:45.215446+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:06:41.430282+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T20:57:29.460151+00:00",
       "stock_reviews": {
         "2a824af4fcc35d6a9d3f965f37f76e31cfd5625f5eaa72ec3f2eb83f5901238e": {
           "matches": true,
@@ -12189,9 +12241,26 @@
         "3b50b3a90d6938a27b64ae68f3f188d86aff0991ddead722a19f8e624cdcf35a": {
           "matches": false,
           "reason": "An aerial view of a desert canyon is completely unrelated to the topic of scientific discoveries and blood sugar control."
+        },
+        "787aae320f88275dc5761758674da9d9ee95b184f1561369e3012c2a590da105": {
+          "matches": true,
+          "reason": "The frame shows a person exercising in a gym, effectively illustrating skeletal muscle activity and the video's theme of muscle health."
+        },
+        "9327bdbc2e91fe314be4961953310ddfff2faa3b63381666b402c612ae5c46fe": {
+          "matches": true,
+          "reason": "The frame depicts physical exercise with muscle engagement, relating well to the video's focus on skeletal muscles."
+        },
+        "3ed3c83f9a6541dc1707063aabe715cb6a7feb0434b34a251548674d93c9867e": {
+          "matches": false,
+          "reason": "The frame is too blurry and ambiguous, failing to meaningfully relate to the topic of muscles or blood sugar regulation."
+        },
+        "560d01007f268089fd48200d956cb874ab3a56a765a2f18a9a9e08f626d820f0": {
+          "matches": true,
+          "reason": "The frame shows a person working out with battle ropes, clearly illustrating muscle use and physical activity relevant to the video topic."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "7a6fce276f300808": {
       "title": "A Guide to the Creator Economy (2026) - Shopify",
@@ -12520,9 +12589,9 @@
       "id": "8de4a86ed5a99ce3",
       "status": "WAITING",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-11T05:04:04.902298+00:00",
+      "last_attempt_at": "2026-12-12T20:57:03.612742+00:00",
       "stock_reviews": {
         "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
           "matches": true,
@@ -12603,9 +12672,37 @@
         "92cbf1c512c132814d5281eb2daa6203b8b898e1369ac6e3c60d7a18318ca7ed": {
           "matches": true,
           "reason": "A person holding a pill bottle outdoors relates to managing health conditions discussed in the video topic."
+        },
+        "31edba174209c205be3574489d4f9d594de8527609d1146952bd25905e87becc": {
+          "matches": true,
+          "reason": "The image shows a scientist working with a microscope and a Petri dish in a laboratory setting, which directly illustrates the scientific research topic about discovering a new blood sugar regulation mechanism."
+        },
+        "450c74744a995a203450727e1f48ccac93855ba856a349ad78f9fcc0c5cfe2ff": {
+          "matches": true,
+          "reason": "The video discusses human skeletal muscle absorbing glucose and regulating blood sugar, and this frame shows a person engaging in intense physical exercise using skeletal muscles, which is relevant context for muscle metabolism."
+        },
+        "0564a9c80f950f2c8ee54951f5ad87053704e209fe2495157295af2a2d8b7fe5": {
+          "matches": true,
+          "reason": "The image shows a human skeletal system graphic, which is directly relevant to the video topic discussing human skeletal muscle and its role in regulating blood sugar without insulin."
+        },
+        "7111c44679b820a9d9178791e50317157fcfe4e32ec2e66af76fa2bf590c5d6d": {
+          "matches": false,
+          "reason": "The image shows a close-up of an audio tape deck control panel, which is completely unrelated to scientific research on blood sugar regulation or diabetes treatment."
+        },
+        "4a70692ce1385f6496b57f5e73b88491e3d84efe2d150c5cf584ba67d6440c2d": {
+          "matches": false,
+          "reason": "The image shows a vintage reel-to-reel audio tape recorder, which is unrelated to the video topic about blood sugar regulation and biological pathways."
+        },
+        "57a8e3993148037f354bdddccff511e58797a8c0310ad5d5f18a6f058f311624": {
+          "matches": false,
+          "reason": "The image shows an audio receiver and headphones in monochrome, which is irrelevant to scientific discoveries concerning insulin and blood sugar."
+        },
+        "c9984fbff9344b71cceecf4b7c889eabf97852399250ccec282cb07bc6fb240b": {
+          "matches": false,
+          "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -12618,12 +12715,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:45.184584+00:00",
       "id": "87220e532308cea4",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:52.009113+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-10T12:10:21.944557+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "f54ac3be4bc9d998": {
       "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy - 아시아경제",
@@ -12765,12 +12862,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.211946+00:00",
       "id": "0d04126aa421732a",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.430399+00:00",
       "attempts": 2,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-11T00:39:20.246974+00:00",
-      "blocker": "Script length outside target range: 37 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 37 words; need 54-90 for 30 seconds"
     },
     "f8afcbd73d153658": {
       "title": "How Ryanozole Selectively Inhibits Cardiac RyR2 Channels - Scientific Frontline",
@@ -12783,7 +12880,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
@@ -12866,7 +12963,7 @@
           "reason": "The shot shows a researcher handling multi-well plates and laboratory equipment, representing scientific testing and procedures related to pharmaceutical development."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -12879,7 +12976,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
@@ -12950,7 +13047,7 @@
           "reason": "The clip shows a medical or clinical setting examining a patient's knee, which is relevant to bionic leg technology and medical testing."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -12964,9 +13061,10 @@
       "discovered_at": "2026-12-10T12:06:21.081880+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6961ab548be2e3d3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:31.974012+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a24a7fceefafe9d3": {
       "title": "House Passes Stock Trading Ban for All 3 Branches - Technology Org",
@@ -12979,9 +13077,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:29.222966+00:00",
       "id": "a24a7fceefafe9d3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.050032+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "41ad6dff176ab348": {
       "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
@@ -12995,9 +13094,10 @@
       "discovered_at": "2026-12-10T12:06:21.154985+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "41ad6dff176ab348",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.121014+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "db1fd46372c0926b": {
       "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -13011,9 +13111,10 @@
       "discovered_at": "2026-12-10T12:06:18.982457+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "db1fd46372c0926b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.194911+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c772db1fb5ba22bc": {
       "title": "Trump Threatens to Withdraw Troops from Europe and Cut Off Aid to Ukraine: What We Know - www.unian.info",
@@ -13026,9 +13127,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:30.511305+00:00",
       "id": "c772db1fb5ba22bc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.310262+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "51f2107f79f3459f": {
       "title": "Trump praises Syrians’ ‘resilience and perseverance’ in letter to Sharaa | America News - Yeni Safak English",
@@ -13041,9 +13143,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:31.410496+00:00",
       "id": "51f2107f79f3459f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.432264+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d7edbc8ed07a1a32": {
       "title": "The Hidden Meaning Behind the Color Red in 'The Sixth Sense,' Explained by M. Night Shyamalan - Parade Magazine",
@@ -13086,12 +13189,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-10T12:21:35.452826+00:00",
-      "blocker": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -13104,12 +13207,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:26.178656+00:00",
       "id": "90965ba205a1552c",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.895424+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-10T12:21:44.290352+00:00",
-      "blocker": "Script length outside target range: 51 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 51 words; need 54-90 for 30 seconds"
     },
     "3271aa76bcebf83f": {
       "title": "GTA 6 Is More Than a Game: How Players and Creators Sustain Blockbuster Popularity - InsightTrendsWorld",
@@ -13137,11 +13240,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:21:54.660917+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T20:54:37.322712+00:00",
       "stock_reviews": {
         "7f3deca84fa368ea569de24351f8c363c71e96301af970b7666258defce64c1d": {
           "matches": true,
@@ -13178,9 +13281,37 @@
         "f8a2dc64cfc168c92da7c2726e970aa71679e828c3cdd20ea5b8cc50f7ecc876": {
           "matches": true,
           "reason": "A laptop keyboard and screen depict the tools used for AI and bioinformatics processing."
+        },
+        "c5b109cfdc9138e08c2e22d2f73271fa12ce39d7afba86b178abd29ff4006730": {
+          "matches": true,
+          "reason": "The frame shows a scientist handling a petri dish under a microscope, which directly illustrates the physical laboratory infrastructure and experimental validation discussed in the video topic."
+        },
+        "a68cf6d2a0fe56adc8b47466cedc3e4803859be3594258871c24e5157527546e": {
+          "matches": true,
+          "reason": "The frame shows source code on a screen, which visually represents advanced computational models and genetic data analysis discussed in the video."
+        },
+        "f82e7e621cbea0f860038e5d49145b1cbad5f08d2410d2a425e07352a57435de": {
+          "matches": true,
+          "reason": "The frame displays programming code on a laptop screen, effectively illustrating the AI and computational aspects of biological research."
+        },
+        "0bda9e1559ec3afd7885ea230056a6950e2b9ae86b2ccace372318a1bb59b01c": {
+          "matches": true,
+          "reason": "The frame displays a terminal or system monitoring interface, representing data processing and computational analysis relevant to genomics."
+        },
+        "3517dce65fc6c7997462391ebd734e575ad427943034b9bebc00bf085dadc04f": {
+          "matches": true,
+          "reason": "The frame shows C++ code on a dark screen, serving as an appropriate abstract visual for computational models in biology."
+        },
+        "816f1f1fdf5f33630ad545cd1c1fb5baf7258596d392d9edf91415219592feb0": {
+          "matches": true,
+          "reason": "The frame shows hands typing on a computer keyboard, which conceptually aligns with the video's focus on advanced computational models, data analysis, and AI in biological research."
+        },
+        "1c5eeac6a9b1f6dc37ad200cde95bc619990d34e59e2ccc242274995ee79b0a9": {
+          "matches": true,
+          "reason": "The abstract technological visual of blue-lit circuits and modular blocks effectively represents advanced computing, data processing, and AI models like AlphaGenome discussed in the video context."
         }
       },
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -13224,9 +13355,10 @@
       "discovered_at": "2026-12-10T12:18:42.087568+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5f395ae519e72744",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.162653+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e24b64cdde86696c": {
       "title": "US vice president says he will consider 2028 presidential run in new year - Anadolu Ajansı",
@@ -13239,9 +13371,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:52.031723+00:00",
       "id": "e24b64cdde86696c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.268662+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a267e5f562acf8af": {
       "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
@@ -13255,9 +13388,10 @@
       "discovered_at": "2026-12-10T12:18:41.123676+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a267e5f562acf8af",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.355089+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "895d4a044db01a0c": {
       "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -13271,9 +13405,10 @@
       "discovered_at": "2026-12-10T12:18:40.762463+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "895d4a044db01a0c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.435854+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8ffa71e9ece5cdf6": {
       "title": "US House votes to block lawmaker’s latest effort to impeach Trump - Anadolu Ajansı",
@@ -13286,9 +13421,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:52.766988+00:00",
       "id": "8ffa71e9ece5cdf6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.528301+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9d0f62f04e17d821": {
       "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
@@ -13301,9 +13437,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:51.733886+00:00",
       "id": "9d0f62f04e17d821",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.627372+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b244af4586a2a378": {
       "title": "Weak magnetic fields trigger visible changes in frog tadpoles - EurekAlert!",
@@ -13318,9 +13455,9 @@
       "id": "b244af4586a2a378",
       "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.713132+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-11T05:03:51.487315+00:00",
+      "last_attempt_at": "2026-12-12T20:55:31.020766+00:00",
       "stock_reviews": {
         "4cc479a6af8846da8283474a9b897e8e02d6fe7687eda01a67da2fb0470f4fc7": {
           "matches": false,
@@ -13389,9 +13526,61 @@
         "e7a4ed940ae346333cc5d17919024dda774b9342a7d67bbcd0e5dd10ba9917b7": {
           "matches": false,
           "reason": "The shot shows a dark, creepy hand with liquid dripping off it, which is unrelated to scientific research on frog tadpoles and magnetic fields."
+        },
+        "fb075cd33411c33bfe8fd05a79a927c24141d37ab3061f2e330b0cead948b5c5": {
+          "matches": true,
+          "reason": "The frame depicts scientific lab work and experimentation, which relates well to the research theme of the video."
+        },
+        "5c68c58ea42e247e17ba49167649d7a9ef50f86c1dd5e31a8d7772c01b1f2b6b": {
+          "matches": true,
+          "reason": "Scientists discussing data on a tablet fits the context of researchers studying and mapping animal reactions."
+        },
+        "0e52e0c686322b9764231512d5435558ac3c4ffae78b1dcc2743a3246f9a69d8": {
+          "matches": true,
+          "reason": "A scientist working with test tubes in a laboratory setting effectively illustrates the biological and chemical research discussed."
+        },
+        "5978149ecbc9475139966c96c1b5f892873f0f344a2b1d9b435cb88141f6e4cf": {
+          "matches": true,
+          "reason": "The frame shows a scientist in a laboratory setting conducting research, which is directly relevant to the video topic about scientific discoveries regarding magnetic fields and tadpoles."
+        },
+        "fd2ec967785c6b051223a9fedce7146b6048b783341579613ab60a90bb3af37f": {
+          "matches": true,
+          "reason": "The frame shows a frog tadpole, which directly illustrates the subject of the video about magnetic field effects on tadpoles."
+        },
+        "641cc5105fa72dd59a9890703e539dd522cece647e7ec20209d9e28058f656ab": {
+          "matches": false,
+          "reason": "The frame shows people working in an office setting, which is generic and unrelated to the topic of magnetic fields and frog tadpoles."
+        },
+        "30758ea330700c6ba805b5e4d218e2ff533bbc1fbf69ee10a2bce6092e010ad0": {
+          "matches": false,
+          "reason": "The frame depicts video editing or monitoring equipment in a dark room, which does not relate to scientific research on tadpoles and quantum effects."
+        },
+        "086d2543609ba1ed026b4979efa30b4d5c5fca41bb25939ccc6e289f25d51104": {
+          "matches": false,
+          "reason": "The frame shows a close-up of a hand using a tablet, which is generic B-roll and does not connect to the video topic."
+        },
+        "ffe21d6103d84be14a3f6bfedccf04fc0bb1e6ac5a10193e7e6c62ee172cbfe2": {
+          "matches": false,
+          "reason": "The frame depicts a person working at a computer desk from behind, which is generic footage unrelated to biological experiments or quantum models."
+        },
+        "17ba7a6ffd551c4d02434adb8fcc5130b60b3bf1267b72860c5b79e17165b0b9": {
+          "matches": false,
+          "reason": "The frame shows a generic office worker looking at a laptop with financial charts, which is completely unrelated to scientific research on frog tadpoles and magnetic fields."
+        },
+        "e3640ef7872432d7463cb3120ae26649029fbb8b0b77a8ac2c9b0d2ec7b1b583": {
+          "matches": false,
+          "reason": "The frame depicts a man working at a desk with stock charts on his screen, which is irrelevant to the topic of biological responses in tadpoles."
+        },
+        "198de9667dc2e1a45305a8e3dfd47d29870c25d8a7bbbbf10185c80ed1a6fab8": {
+          "matches": false,
+          "reason": "The frame focuses on a man looking at a laptop in an office setting, offering no meaningful connection to the video topic about tadpoles and magnetic fields."
+        },
+        "df78a0c19d35f941efbb3795cbb16e2d3e7eaa1ab4dae61d5b68920ffd59b2a7": {
+          "matches": false,
+          "reason": "The frame shows someone reviewing charts and taking notes, which does not relate to the biological and quantum research described in the video."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "b9a7a8bb6c1095e0": {
       "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
@@ -13404,11 +13593,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.854984+00:00",
       "id": "b9a7a8bb6c1095e0",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-11T05:03:59.029433+00:00",
+      "last_attempt_at": "2026-12-12T20:55:51.616115+00:00",
       "stock_reviews": {
         "67dcf9608f17987fbebb521734bd3af58e0d20e8059835477055af27d89af18c": {
           "matches": true,
@@ -13465,9 +13654,37 @@
         "e1ff1d403d7c793f6cdb573914c51cd9e004b9102cf910be841c67e7c3562848": {
           "matches": false,
           "reason": "Shows a person with sci-fi digital overlays, which feels too dramatic and artificial for a technical analysis video."
+        },
+        "1886277c02ee734fb4c5cb2a29ee188fb43492cdf68295d4301c7226c843ef18": {
+          "matches": true,
+          "reason": "The frame shows a person working at a computer terminal with code on the screen, which directly relates to AI models performing tasks inside a sandboxed terminal in the video context."
+        },
+        "d90a1e3b966a74c0be5314c41e2c735fc99bb4eefd65fd4da0d55dcefcb480b9": {
+          "matches": true,
+          "reason": "Shows a keyboard, which relates well to the video topic of terminal-based AI tasks and coding."
+        },
+        "a9e79e09c138ff1a1004f87d6a3bffd40412dc3d28bf5476e3872ffab2e1e4bd": {
+          "matches": true,
+          "reason": "Shows a hand typing on a keyboard, fitting the context of running AI models in a terminal."
+        },
+        "c68b7265ff52dd82d04c1e352ba9ec4f835993c25fce442eb85e72bfbc925d02": {
+          "matches": true,
+          "reason": "The frame shows a scientist working with a microscope and Petri dish, which relates well to scientific research and experimentation."
+        },
+        "edec34634b9222d2c43e93d7647329e1151cbf389072b045e1dfab79f5bad896": {
+          "matches": true,
+          "reason": "The frame depicts a researcher writing equations and mathematical formulas on a glass board, directly fitting the theme of rigorous mathematical and scientific analysis."
+        },
+        "e2c45a7e12ebcf3443249edf34228ae749a46408770546a090c8f7351a90cfe5": {
+          "matches": true,
+          "reason": "The frame shows an automated robotic lab setup, symbolizing advanced technology and automated terminal tasks in science."
+        },
+        "dc0d0d7052e93841eb16a3f5889866350a7aab980531b999d776af450ba11ad9": {
+          "matches": false,
+          "reason": "The frame displays glowing jellyfish tanks in an aquarium setting, which is generic and unrelated to AI scientific research or terminal-based tasks."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -13480,7 +13697,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:48.074000+00:00",
       "id": "6ce5638131c68849",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
@@ -13531,7 +13748,7 @@
           "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -13669,9 +13886,9 @@
       "id": "4be373e6c969b387",
       "status": "WAITING",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
-      "attempts": 2,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-11T00:45:12.793311+00:00",
+      "attempts": 3,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T20:56:34.627835+00:00",
       "stock_reviews": {
         "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
           "matches": false,
@@ -13780,9 +13997,37 @@
         "3edc9336724d0d37b5dfd78db87b00dcfbc31525bfeb342403fd46c6407aa859": {
           "matches": false,
           "reason": "The frame shows a peacock displaying its feathers, which has no connection to the protein named Hotaru or genetic inheritance."
+        },
+        "b38683026a042b76524b0343f4d382ca24d532312f6ba9b47c6c3ac8d44cb143": {
+          "matches": true,
+          "reason": "Shows microscopic glowing dots resembling the firefly-like Hotaru protein mentioned in the video context."
+        },
+        "7b08f755fd8935752a7c13c4e87903b631d0ec11cf82be1a3ad61ead45429e38": {
+          "matches": true,
+          "reason": "Shows laboratory equipment performing automated processing, which is relevant to genetic research and protein discovery."
+        },
+        "965c9e27391127dcbbe0634192404cc0b27338811a5144f9752f58658c2b82d5": {
+          "matches": true,
+          "reason": "The frame shows a scientist using a microscope and a petri dish, which directly relates to the genetic research and microscopic discoveries discussed in the video topic."
+        },
+        "1fa9aa66a4eb601f1ee0dbcdfa6f78bff5e2c9bff3718b39cc26518b364224ff": {
+          "matches": false,
+          "reason": "The image shows raw bacon frying in a pan, which has no connection to mitochondrial DNA inheritance or biological research."
+        },
+        "a63ea89e7cd65e334aa4cee0119700fc463bbaf8e3a1e0487d1b014a6e43d9d5": {
+          "matches": false,
+          "reason": "The image shows a hamburger patty grilling, which is completely unrelated to the topic of maternal DNA inheritance and protein discovery."
+        },
+        "4495a96155d5fad30f6a61ff3e6248a77777e85a5bd17d63a722bd17da7d1a54": {
+          "matches": false,
+          "reason": "The frame shows a man looking at a calculator, which is unrelated to the scientific discovery of the Hotaru protein, genetics, or mitochondrial DNA inheritance."
+        },
+        "781e8edd8dec48a1da07ee0eb393bd7c6c044dd406aa02a9697e58c378d99e95": {
+          "matches": false,
+          "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -13856,9 +14101,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:45:08.413546+00:00",
       "id": "9ef4f2d6d1f87570",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:12.066275+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a81f1589f89a4381": {
       "title": "Trump awarded honorary FBI agent title despite felony convictions",
@@ -13903,9 +14149,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:45:10.897426+00:00",
       "id": "b2d20e8e4fb5abed",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:12.360682+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e61c255e02569328": {
       "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid - PBS",
@@ -13918,9 +14165,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:45:08.238568+00:00",
       "id": "e61c255e02569328",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:12.467506+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f624bf7515d1073e": {
       "title": "An Australian art teacher spent nearly a year experimenting with 3D printing and traditional photography; - The Times of India",
@@ -14056,9 +14304,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T02:25:57.430629+00:00",
       "id": "5b6f5454e707466e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.859598+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6019ce377893fef5": {
       "title": "Harvard Researchers Identify Potential Sperm Reservoir in Fallopian Tube - cwibc.co.id",
@@ -14197,34 +14446,259 @@
       "status": "QUEUED",
       "created_at": "2026-12-11T05:03:49.039749+00:00",
       "attempts": 0
+    },
+    "22ff19087c67453a": {
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:28:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T20:54:00.168836+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "22ff19087c67453a",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.364119+00:00",
+      "attempts": 0
+    },
+    "c3ff3ff7a4afaf7c": {
+      "title": "Trump signs bill that keeps the government open and averts shutdown - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T18:53:16+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:08.460319+00:00",
+      "id": "c3ff3ff7a4afaf7c",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.458498+00:00",
+      "attempts": 0
+    },
+    "8e284d1195ec3c35": {
+      "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:08:25+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T20:54:00.263694+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8e284d1195ec3c35",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.549856+00:00",
+      "attempts": 0
+    },
+    "d3e429bd9c2b5283": {
+      "title": "Paris protesters demand French news channel CNews be taken off air",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:40:31+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T20:54:00.352185+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d3e429bd9c2b5283",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.636851+00:00",
+      "attempts": 0
+    },
+    "a1494e4020965dd4": {
+      "title": "Adam Ball Named New Vice President of EPCOT - WDW News Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtWkFfbUlMM1Y4SlNhTWwxUkpnNENCcUdhSlNfWWVmd3hGbVMzLXppSjFLU2dTdmJwdHI1Y2hlM2FDUEdlSl9oQkpvQURVRXBraC1qXzd1dU03Tmd1bEpvZ01ObC1FVnFGbXlJcTQ4dHRwVlZJekFrY3RR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T18:15:24+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:11.752103+00:00",
+      "id": "a1494e4020965dd4",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.712602+00:00",
+      "attempts": 0
+    },
+    "09a573911871b380": {
+      "title": "Trump To Have Final Word As US Signals India Trade Deal Could Be Unveiled At G20 - NDTV Profit",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU9sTVQ3b0xWcHNTMWxWaWp5djhYeEJha3ZDVFpjXzhDQ20yaXZFeGt6bVhlc1RjSThwOVE1OVZELUpwRlpOU2M5Z2VvM29Sc1JtdzlSUGZXUmtiTFBVUFZFQXJiYjkxNFZjUFpydW4zQ3NJRVNURjdmLTNlVmFDbXdJZ3hZMC15eG9mY21Kd1M3Yy1wdHVrUGhtUzdmczFoWXJGMFBiUEZCcGxfWWxoSTNsY2Uzc0dsRER2VUloYw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T17:07:38+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:11.666490+00:00",
+      "id": "09a573911871b380",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.831884+00:00",
+      "attempts": 0
+    },
+    "481d676ce02c74f7": {
+      "title": "Why do we remember some ordinary moments but forget others? Scientists discover a hidden brain mechanism - The Times of India",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQdGlaUldpTmtDRmhXRXdZMXhYQ0kyWVB4ek1qOFVVTGJzLW1fZXhpT1U2QTRFRHdVQ0l1MHQzeV9PdWdjWEZSdmhQMUQ2U09HR0pjcDgtZEp3aWJkaHJGdUUwdzBfczlmX3hySTJSZDVpaEpPWDJTU0tnZkxoX2lrbGVTb2lzX1BhZHlyRzhROGR1TThOVnM3QmFKWW95c3JCRExUUHo2ZlJRb1RVZkhCYWFqOFlPV1FKQjVqUzBRLUFDY042RHVONTJOSG1Td3Q4cl9uQ2FTcVBIaTlvOWhLSTRGcUsxSGJOS2dGa2dZN2xsU0lCTF80NnNkdFVkc0JESU5QWW9KLVpvNEhFM1FwMFVhQWw4cjV6WS1heWVpZlJZazUzU2JTaDkzUEpvYVdwa3ZvVVg4MmlaeGRxdzc3Q1JWZkV5bmJBMTdvV2FWbUtLNmtrTjNvS043Y2pmRkoz0gHmAkFVX3lxTE9PRnVMdE1FbVdaSjJmMXozYWJQRTE4RXRybTFFZktxcVBlUWZ6MERiVWZ1NWJaMEVkRm5rR2lvQlFZeFZiMGNXTVZuTm4tblhOa0lNZW5Xb1J5ekoteEh0LVRoRVpScGgxNGRjUjJHZ3JOMkFyc0tYSHZSYTZxeU1hYkEzVG90WGgtVDEzX05LX05ELUxVSU92TFI4WDRVRmhMak1nOHB1RnNJaThTVUdiYmtzMlM5N1dkenZGbGVrbmE1M1BTMk50ZGdxeXVMUVJLRXVKVXdrRVBGczViaXlUd1NJQTQ2eTB2WFdibzQwRTNGcW16UHgwVkd0SmZjTWNnNHBmSXg5Nld1YVdxM1h4VC1SV1N2eVBNT2RvdUZ5N0loS1g1VG1kYnBkYUQ5R3RHbnM0OUpUQ3FIdjNmOGZJdTZyYVI2bVVUMkJiZENFNXJmczN0bV9Ma0VrNnNTMUotVkhpYXc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-12T20:54:04.674757+00:00",
+      "id": "481d676ce02c74f7",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:12.977600+00:00",
+      "attempts": 0
+    },
+    "7d9411c2cebf763b": {
+      "title": "Every Time Pennywise Was Hidden In The Background Of The 'It' Movies - Ranker",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYlI4c016U3VyT0lvS2FmOE9pS1h0dnFlRXpfWFpWYzMwX3kzVXM0OGhLLU9raGtMSExNUGlDVzg4eFlVWlA4X3Rxb3d0QUFYQjFWaW5ZLUlfdVUwYnpDeGI2UGEtYS1HUm1nNVZYeHE5aXdNdUJqTnVVVHlJMFJMYXBlVTd6UlFQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-12T20:54:02.592630+00:00",
+      "id": "7d9411c2cebf763b",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.070534+00:00",
+      "attempts": 0
+    },
+    "b6015593ab7d655c": {
+      "title": "New Materials Science Center to spark discovery through cross-discipline research - UC Santa Cruz - News",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSXc4dmtHWTB2TmNjQWkwc2htSG5ia2pJcl9CQnhuZ1o3eUJhTWxXaU5zQ0E1cm1hc180R1VRanFGTHBjTVFycVV3TmFvZkdtQ2lGLVQwZEtXVU1TQ0lDT0owS0JCZw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-12T20:54:04.061299+00:00",
+      "id": "b6015593ab7d655c",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.194389+00:00",
+      "attempts": 0
+    },
+    "8424bf6f06aef5cd": {
+      "title": "Scientists discover a hidden immune switch that could shut down gut inflammation - Science Daily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VYVJ3aUpJcFY0a0tCY3ZNbEtnTGxxS1JjRmNBdlZid0tWS2oyc0FIWTRHT3VYaHRob3o0RndLRWpzd3E5RWdqVVdnbGgzUVNUVEFOYmR4M1d6X0NFekhyV3poWDRxTkJjZzd6QVg5Yw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-12T20:54:05.378893+00:00",
+      "id": "8424bf6f06aef5cd",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.310202+00:00",
+      "attempts": 0
+    },
+    "62571d2216504a16": {
+      "title": "#TSRTech—MrBeast just launched a clipping business on @whop that allows anyone to earn money by posting videos for some of the world’s biggest brands. Clipping is the process of taking highlights from longer videos, turning them into short-form clips, an - Instagram",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wRkhIVS1oWTRpM0RvTlhCNFcwMXdQcGVDYVB2V3N0b1dfZ19EWDhNc0dRN1ZVczh3UFdLZEtJVXJCRDlrenY4X1JXZXM1NjhGd2c?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:03.193316+00:00",
+      "id": "62571d2216504a16",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.582585+00:00",
+      "attempts": 0
+    },
+    "8f1dd291330a0cb7": {
+      "title": "Where to Watch Broadway Online: The Theater Lover’s Guide to Streaming - Broadway Direct",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFpvRnN2RFV1YjVsTl9ycW5rdk44emxiUUdhYllCNkFfeElFQTByblM1QmMzVDI2STlzOTEyamVaeV9Jcndpem1ZM2Y3VWdNXzhwOExhTXZBOGdxRW1EU3pST0lZTnRScFBUc0lMWkUzVTNTeFA2VndvRUY3TExXME92bnNfZW5SaVBBamVGanRNT21aNnhSZGhvbXo?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:06.959066+00:00",
+      "id": "8f1dd291330a0cb7",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.690457+00:00",
+      "attempts": 0
+    },
+    "8bfc4437aa6e5ab9": {
+      "title": "Patti LaBelle to Perform at Miramar Cultural Center - NewsBreak: Local News & Alerts",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkZBWUFRX2pJWU9RbVRfb21hR3lIb1k2Y0M5VTBsZmctM3ZXNlh3SVczXzhqS0UwT19kUWJ5eXo4WEZFVHdJQWNiUW9zc3lhSExEYWxuZlltOENvSzVUTk1BSFJBX1NvcnJQeEl0MUhpN1NBYmFZUDlyRFJUMzl4QnZiWjJCSHhZVVNDOFc4U3NlY2FpQWVhcTQwRWFiRmtBTUR1RG1RWU0xaHc5Ui1GMFRGcUNQQQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:07.818209+00:00",
+      "id": "8bfc4437aa6e5ab9",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.795280+00:00",
+      "attempts": 0
+    },
+    "a32845891d965d35": {
+      "title": "‘Absolute disgrace’ fume Scots as major Christmas musical cancelled last-minute - The Scottish Sun",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWpKLTNpY1ZvbU92bGdmNGw2OW51Tjd2bTZ4cE1nb1pLcUw1NTFaY1J0TktubGhUcWZrLXVlamRjdEpaQ2MzU2E0MGNBeXhIMWFfZENBOEJITXkyVkNtUmgtcGFvenFmT0RMREE3aXpnWXpsTzlnWlJTOWc4QWlDWUt0SThvc2tmd1dKNUtBaEtvMk55RDlMS2NR?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T20:54:08.030525+00:00",
+      "id": "a32845891d965d35",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T20:54:13.912558+00:00",
+      "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-10",
+    "day": "2026-12-12",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 96,
-    "pixabay": 61
+    "pixabay": 49,
+    "ai": 32
   },
   "content_cycle_index": 2,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-11T05:03:49.058425+00:00",
+    "started_at": "2026-12-12T20:54:13.930630+00:00",
     "attempted_ids": [
       "c9661b220f93408c",
+      "ae46e29a32a57ae5",
       "b244af4586a2a378",
       "b9a7a8bb6c1095e0",
-      "8de4a86ed5a99ce3"
+      "4be373e6c969b387",
+      "8de4a86ed5a99ce3",
+      "00c9961015663274"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "c9661b220f93408c": 0,
-      "b244af4586a2a378": 0,
-      "b9a7a8bb6c1095e0": 0,
-      "8de4a86ed5a99ce3": 0
+      "c9661b220f93408c": 5,
+      "ae46e29a32a57ae5": 4,
+      "b244af4586a2a378": 5,
+      "b9a7a8bb6c1095e0": 3,
+      "4be373e6c969b387": 5,
+      "8de4a86ed5a99ce3": 5,
+      "00c9961015663274": 5
     },
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "deferred_draft_ids": [
+      "c9661b220f93408c",
+      "b244af4586a2a378",
+      "4be373e6c969b387",
+      "8de4a86ed5a99ce3"
+    ],
+    "ai_pause_reason": "Per-run AI allowance reached; job saved for the next run",
     "categories_deferred": [
       "science",
       "movies",
@@ -14234,10 +14708,10 @@
       "world_news",
       "creators"
     ],
-    "finished_at": "2026-12-11T05:04:15.031081+00:00",
-    "attempted": 4,
+    "finished_at": "2026-12-12T20:57:46.778396+00:00",
+    "attempted": 7,
     "completed": 0,
-    "gemini_request_attempts": 0
+    "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
