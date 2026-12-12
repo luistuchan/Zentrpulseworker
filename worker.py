@@ -803,6 +803,9 @@ def generate_plan(entry, sources, target, budget, folder):
                'distinct real-world actions with readily available stock. Avoid abstract concepts, '
                'specific historical footage and vague scenery. Keep each scene short. '
                'Write the complete narration first and count its words before splitting into scenes.')
+    prior_error = entry.get('recovery_reason')
+    if prior_error:
+        prompt += '\nCorrect this previous production failure: ' + str(prior_error)[:500] + '\nKeep each shot under 5 seconds and verify every evidence quote verbatim.'
     request_start = budget.run_counts['ai']
     for attempt in range(3):
         plan = ai(prompt, budget, response_schema=schema,
@@ -2379,6 +2382,26 @@ def main():
             state['jobs'][job_id] = {**item, 'id': job_id, 'status': 'QUEUED', 'created_at': now(), 'attempts': 0}
         # Keep rejected candidates held; fresh discovery replaces them.
         # Do not automatically recycle held scripts or unavailable footage.
+        # Per-run limits reset on every invocation; daily quotas retain their cooldown.
+        for job in state['jobs'].values():
+            reason = str(job.get('blocker', '')).lower()
+            if job.get('status') == 'WAITING' and 'per-run ai allowance' in reason:
+                job.update(status='QUEUED')
+                job.pop('blocker', None)
+            if job.get('status') == 'HOLD' and job.get('attempts', 0) < 5 and any(
+                    reason.startswith(prefix) for prefix in (
+                        'script length outside target range:', 'script needs ',
+                        'evidence quote not found in fetched source',
+                        'visual quality gate: a shot exceeds',
+                        'need 1 readable source url', 'need 2 readable source url')):
+                if job.get('content_type') == 'news_update' and not news_is_fresh(job.get('source_published_at')):
+                    continue
+                job['recovery_reason'] = job.get('blocker', '')
+                job.update(status='QUEUED')
+                job.pop('blocker', None)
+                folder = WORK / job['id']
+                for name in ('plan.json', 'critique.json', 'editorial-repair-v1.json', 'illustrative-replan-v2.json'):
+                    (folder / name).unlink(missing_ok=True)
         if budget.day_reset:
             # Do not carry yesterday's daily-quota WAITING state forever.
             # A fresh run can determine whether the upstream provider is ready.
