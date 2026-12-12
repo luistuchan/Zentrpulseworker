@@ -11955,9 +11955,66 @@
       "headline_score": 2,
       "discovered_at": "2026-12-08T04:20:34.840899+00:00",
       "id": "1f85c911e8bd6bdf",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.704845+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:57:13.115021+00:00",
+      "stock_reviews": {
+        "7ded7cea27502adead914cb7c3a0eaa25969bcb5770069ccbde7b41116ceef77": {
+          "matches": true,
+          "reason": "The laptop displaying a travel booking website relates to the video's theme of travel documents, airline tickets, and the logistics of family trips in Home Alone."
+        },
+        "f2d739db4c0fe39eccca52e27f4b02c607f15b1d374bcdd756b0c1dcf9364018": {
+          "matches": true,
+          "reason": "The film strip graphic serves as a fitting general B-roll element for discussing a scene and clues within a classic movie."
+        },
+        "fa741a94f77c9c5482107c7289466ab27af1378e6c4ef34f4e741321995234d7": {
+          "matches": false,
+          "reason": "The animated projector graphic is too generic and illustrative of film projection rather than the specific Home Alone movie analysis."
+        },
+        "7b6a97c69ecec4feb68d36a058d33dc3f6ce67487ab5f01b16f559a4173f8db5": {
+          "matches": false,
+          "reason": "The abstract film leader is too dark and obscure, lacking clear contextual connection to the video topic."
+        },
+        "b7ae972d22ef294c184df2b17a4c432d32ec58d739326685fc888351fdec5c40": {
+          "matches": false,
+          "reason": "The simplistic animated projector graphic is too generic and irrelevant to the specific plot details of Home Alone."
+        },
+        "cfd568541c2ce02a328a9a9e070e94669f95285df8268b5410a0117527097e18": {
+          "matches": false,
+          "reason": "Shows a driver on a dirt road, which is unrelated to the Home Alone movie plot about travel documents and plane tickets."
+        },
+        "26282aeb454ebf2a3a7d12f1adf861e6c230fc56135d237946f94fdd43b7f922": {
+          "matches": false,
+          "reason": "Shows someone in a room preparing food, but it lacks any meaningful connection to the specific Home Alone storyline."
+        },
+        "27f69cefb42e2e4feee60062212b0118e4692f2b3972321a736b0d793a190a72": {
+          "matches": true,
+          "reason": "Shows someone washing dishes in a kitchen, which relates to the kitchen commotion and cleanup scene mentioned in the video context."
+        },
+        "824ce47192b53707682293dd6efcbe14b33eae412ac34cd3e115d1ae32e2aa57": {
+          "matches": false,
+          "reason": "Shows a video game interior scene, which is completely irrelevant to the Home Alone movie discussion."
+        },
+        "3cb9354618b42f24be41231aeb9bbf09bde91057b3c834604d396701d7398313": {
+          "matches": true,
+          "reason": "The frame shows a person standing next to a trash can, which illustrates the scene where Peter McCallister inadvertently threw his plane ticket into the trash as described in the video context."
+        },
+        "3d4347878a0b234ec9d5a2a182c70b8a94cb377fc703dad01368e0a383e21125": {
+          "matches": false,
+          "reason": "The VCR-mode overlay is not meaningfully related to the Home Alone plot or missing ticket theme."
+        },
+        "e6833713c5d4132e7df2e60a9e686666e89cc5018af2045458f67f6df4859f8b": {
+          "matches": true,
+          "reason": "The airport terminal setting visually supports the travel and check-in aspect of the Home Alone storyline."
+        },
+        "f887726e206fc2b338a4df2bae5054f3e201b4ef1d703533e92cd5929dc51257": {
+          "matches": true,
+          "reason": "The moving walkway in an airport terminal is relevant B-roll depicting travel and airport scenes."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "a16ebb730860a6c0": {
       "title": "What other secret is Declan hiding about Rupert in Rivals? Jilly Cooper’s book explains it - The Tab",
@@ -11970,9 +12027,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:34.988125+00:00",
       "id": "a16ebb730860a6c0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.838320+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:59:47.261964+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "c9661b220f93408c": {
       "title": "One in five cancers may share the same hidden weakness - Science Daily",
@@ -12193,13 +12253,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.057084+00:00",
       "id": "caea1d5875fac7ee",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.094216+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-12T21:24:29.847341+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "00c9961015663274": {
       "title": "Scientists discover a hidden way to control blood sugar without insulin - Science Daily",
@@ -12720,7 +12779,7 @@
       "created_at": "2026-12-08T04:22:51.885233+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:57:03.612742+00:00",
+      "last_attempt_at": "2026-12-12T22:00:49.487763+00:00",
       "stock_reviews": {
         "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
           "matches": true,
@@ -12831,7 +12890,7 @@
           "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -12844,13 +12903,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:45.184584+00:00",
       "id": "87220e532308cea4",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:52.009113+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-12T21:24:38.440496+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "f54ac3be4bc9d998": {
       "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy - 아시아경제",
@@ -13014,7 +13072,7 @@
       "created_at": "2026-12-08T04:39:53.511870+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:05:29.901990+00:00",
+      "last_attempt_at": "2026-12-12T22:00:25.818832+00:00",
       "stock_reviews": {
         "75675529af6c04c56524c98bf09f4a30d6b230236876f879ae6601448ed5bea2": {
           "matches": true,
@@ -13158,7 +13216,7 @@
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -13175,7 +13233,7 @@
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:05:59.612357+00:00",
+      "last_attempt_at": "2026-12-12T22:00:32.748283+00:00",
       "stock_reviews": {
         "8c46a049f217b89960f944be342bb8b589866bcc9f040a6fce3eb9d1d89668f2": {
           "matches": true,
@@ -13323,7 +13381,7 @@
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13435,9 +13493,12 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:59:55.366355+00:00",
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -13981,7 +14042,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.854984+00:00",
       "id": "b9a7a8bb6c1095e0",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
       "attempts": 4,
       "source_pipeline_version": 6,
@@ -14072,8 +14133,7 @@
           "reason": "The frame displays glowing jellyfish tanks in an aquarium setting, which is generic and unrelated to AI scientific research or terminal-based tasks."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 404; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 404; no paid fallback attempted"
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -14086,7 +14146,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:48.074000+00:00",
       "id": "6ce5638131c68849",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -14137,8 +14197,7 @@
           "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
         }
       },
-      "recovery_reason": "Script length outside target range: 53 words; need 54-90 for 30 seconds",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -14279,7 +14338,7 @@
       "created_at": "2026-12-11T00:39:19.899605+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:56:34.627835+00:00",
+      "last_attempt_at": "2026-12-12T22:00:41.927678+00:00",
       "stock_reviews": {
         "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
           "matches": false,
@@ -14418,7 +14477,7 @@
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -15296,56 +15355,180 @@
       "status": "QUEUED",
       "created_at": "2026-12-12T21:21:43.266906+00:00",
       "attempts": 0
+    },
+    "d2ff53658f81910f": {
+      "title": "Belgrade rallies to help victims of deadly factory explosions",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:38:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:57:03.008090+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d2ff53658f81910f",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.475060+00:00",
+      "attempts": 0
+    },
+    "62a8529a2452722f": {
+      "title": "Ukraine, latest news. Kyiv launches an attack on power stations, chemical plants and semiconductor facilities in Russia - Il Sole 24 ORE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcUxWR0daRkVxSzNOMmhxTnRkZ1l3Z3NyY3ZRTjNkenYtS0ozTnhxcmJsbk9tdFA0azI1VU9XcnNQS3ZHb2ZHYmxyX3RfQnJSR1lud21rdHNmZkFZUFhTYXhGODRETzRpcmYwYlNLaDhNYU5FWDY1STd6T0FZWU1hY2w5c3hKQzZYQ25UZndDZmRMaklrQ0JTLWowY1ZzWUlIZzhQUkFLaUY0bGsyRHo4VDd4NGtwYzlYb0JGUzZiMU1vZTA4Z3lSWXJZdDJlMkdydnJGWGlfQ1JMUjZwa2hvaktZVW0tUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T18:08:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:57:11.780020+00:00",
+      "id": "62a8529a2452722f",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.580454+00:00",
+      "attempts": 0
+    },
+    "fd45f3becf74c1ba": {
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:35:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:57:03.063718+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fd45f3becf74c1ba",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.634221+00:00",
+      "attempts": 0
+    },
+    "ef44ec7827f00bec": {
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:24:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:57:03.126853+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ef44ec7827f00bec",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.697400+00:00",
+      "attempts": 0
+    },
+    "0ee54cc7715fa6a3": {
+      "title": "War, latest news. Ukraine: Trump says, ‘Putin has agreed to a truce for the festive season’. Zelensky is ‘in favour’ - Il Sole 24 ORE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmhoNWtkenNRYW1HUGhkQ0pvT1pmV1ZqWkxXcWdEUm40cVFjTmdHbVQydEdLS2t1N3Q0TV9MaGdWMGRIY0hVUGpIbTcyUWhiajBwSm9ocV8xVTNuMTZJTUNuUE5va1FwWHQtS0daRzFfdEE2N1M2ZW1PT2pwTTdBNDQ2YzRDaHdZM0I0MEFGX1JtclR2aUlESXZKOFlOWWQ2bXJqTGxR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T12:20:50+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:57:11.574641+00:00",
+      "id": "0ee54cc7715fa6a3",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.807090+00:00",
+      "attempts": 0
+    },
+    "12455e0bcc9d770b": {
+      "title": "‘Extremely serious and worrying’: President Trump faces new World Cup scandal after leaked emails - Yahoo Sports",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dNTTdmSGFvVkdSckN1NEJiazlNeDZ6N3JEWmJMQ2hZN2JiRWx5ZGhsbTB4dDJHTFhRM2xYTUhFVDhONldfcmFIaXlyZHZqSnNiSmx4MnM0YnNiOWFkTXFVN1Rnb0s2N2QtSnNRcTFvUDM4V0xFMmQ0azJOcWFTaDB5dWUzbk5NYVVfQWYxZHQwNFNMWWh0M3J0bEc5LXc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T11:10:37+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:57:10.096767+00:00",
+      "id": "12455e0bcc9d770b",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.902319+00:00",
+      "attempts": 0
+    },
+    "1732a178fabaccd2": {
+      "title": "Scrooge Musical Cancels Glasgow Opening Night - Demokratis.co.id",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pZVBCTkF2OThfaE9YdzJiUWtwejE1SHBQWVVHZmhjc2dRcGJlRkdLeXdvQzZxZEZ2RkxZd0U4ZENGbHFsUVR3UHBBV0wtcEEwOS1LbWo5RGxEa0RIdGdJZWtqUUdHenhRdVFLY1BPeXdfWjgtOFRMZA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:57:08.939267+00:00",
+      "id": "1732a178fabaccd2",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:12.962205+00:00",
+      "attempts": 0
+    },
+    "aa1e27cd69465c32": {
+      "title": "Marti Pellow’s Scrooge Musical Canceled at Last Minute, New Opening Date and Refund Details Revealed - Aktualita.co",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGQyS3J1QjRIUS1VTjFLV1d6b0ppWGhpSTVDSWlxcDBERkhIa3l2enhnWWJyOFoyTnFtU28xNS1fWFpjcEdjc1kxMmlNUGVxVlNPY0FSS09HcVUxTE9sZWNvZ0N4QmRWY0xwVUJiMEEtVTZRM2NaWGpNNFBEZTFUWGh2UHp4ZnplZ016Uw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:57:09.189790+00:00",
+      "id": "aa1e27cd69465c32",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:57:13.067645+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-12",
     "reset_timezone": "America/Los_Angeles",
     "pixabay": 72,
-    "ai": 85
+    "ai": 96
   },
   "content_cycle_index": 3,
-  "content_batch": {
-    "category": "movies",
-    "completed": 0,
-    "story_keys": [],
-    "media_hashes": [],
-    "source_urls": []
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-12T21:21:43.282437+00:00",
+    "started_at": "2026-12-12T21:57:13.082864+00:00",
     "attempted_ids": [
-      "b244af4586a2a378",
-      "b9a7a8bb6c1095e0",
-      "6ce5638131c68849",
-      "3a44bdb665e0ff78",
-      "caea1d5875fac7ee",
-      "87220e532308cea4",
-      "2eaf715f2f305a4a"
+      "1f85c911e8bd6bdf",
+      "a16ebb730860a6c0",
+      "d7edbc8ed07a1a32",
+      "f8afcbd73d153658",
+      "0b218719b2d7b598",
+      "4be373e6c969b387",
+      "8de4a86ed5a99ce3"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "b244af4586a2a378": 1,
-      "b9a7a8bb6c1095e0": 0,
-      "6ce5638131c68849": 3,
-      "3a44bdb665e0ff78": 6,
-      "caea1d5875fac7ee": 3,
-      "87220e532308cea4": 0,
-      "2eaf715f2f305a4a": 8
+      "1f85c911e8bd6bdf": 8,
+      "a16ebb730860a6c0": 3,
+      "d7edbc8ed07a1a32": 0,
+      "f8afcbd73d153658": 0,
+      "0b218719b2d7b598": 0,
+      "4be373e6c969b387": 0,
+      "8de4a86ed5a99ce3": 0
     },
     "deferred_draft_ids": [
-      "2eaf715f2f305a4a"
+      "1f85c911e8bd6bdf"
     ],
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "categories_deferred": [
+      "movies",
+      "culture",
+      "president",
+      "music",
+      "world_news",
+      "creators",
       "science"
     ],
-    "finished_at": "2026-12-12T21:27:30.551125+00:00",
+    "finished_at": "2026-12-12T22:00:50.368101+00:00",
     "attempted": 7,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 21
+    "gemini_request_attempts": 11
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
