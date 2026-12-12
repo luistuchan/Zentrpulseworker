@@ -11948,9 +11948,9 @@
       "id": "c9661b220f93408c",
       "status": "WAITING",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
-      "attempts": 4,
+      "attempts": 5,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:54:13.968755+00:00",
+      "last_attempt_at": "2026-12-12T21:06:57.976043+00:00",
       "stock_reviews": {
         "dcd7f826cf7a9fd6332e13976cf9c40cc8025762cbad86b88ca4d7fc66078d1d": {
           "matches": false,
@@ -12123,9 +12123,25 @@
         "50b814247c98ffb74e4be551f0dddd955929cf89bf499d3db2f9ef9cb2883a63": {
           "matches": true,
           "reason": "The image shows a scientist examining a microscope slide in a laboratory, which is a relevant and fitting B-roll visual for a scientific discovery about cancer mutations and protein complexes."
+        },
+        "d35b0a3597074ba3ad4ff2ec3856f09d6a4fed3fcaa2d8de4dfee33aced8f0fe": {
+          "matches": true,
+          "reason": "The frame shows a medical procedure related to cancer diagnosis and treatment."
+        },
+        "5605434301b800e69a1c37f34cd99e82f3a3cf51a1dcb838f30cf28aad9b74c7": {
+          "matches": true,
+          "reason": "The frame shows a medical setting and blood draw procedure relevant to cancer research and treatment."
+        },
+        "1dd7cddfdbf06e6fa5fe40b096cf5760472ededa28dc76cbd9be77fb9aa769dd": {
+          "matches": true,
+          "reason": "The frame shows laboratory equipment and a researcher working with samples, which is meaningfully related to the video topic about cancer research and protein discovery."
+        },
+        "5ae5b5a29bc8e14b322cbe7406c11c14571741bc51442ed6b6c9966b3c85f0e4": {
+          "matches": true,
+          "reason": "The frame depicts a scientist in a laboratory setting working with test tubes, serving as relevant B-roll for medical and scientific research."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "caea1d5875fac7ee": {
       "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
@@ -12156,11 +12172,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.186957+00:00",
       "id": "00c9961015663274",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-08T04:20:45.215446+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:57:29.460151+00:00",
+      "last_attempt_at": "2026-12-12T21:04:35.833994+00:00",
       "stock_reviews": {
         "2a824af4fcc35d6a9d3f965f37f76e31cfd5625f5eaa72ec3f2eb83f5901238e": {
           "matches": true,
@@ -12257,10 +12273,83 @@
         "560d01007f268089fd48200d956cb874ab3a56a765a2f18a9a9e08f626d820f0": {
           "matches": true,
           "reason": "The frame shows a person working out with battle ropes, clearly illustrating muscle use and physical activity relevant to the video topic."
+        },
+        "30e51ba66f707eb0c2a1fb4d0720ebebbc28c30d57fa4ad12802fcff4cd13ae3": {
+          "matches": false,
+          "reason": "The image shows generic abstract dust particles floating in light against a dark background, which is unrelated to the scientific topic of blood sugar control and skeletal muscles."
+        },
+        "7ecb33f1a5a9dfd2f81e8c0e8a2b14ba6bce99d57800f364d3577f3481c3c82b": {
+          "matches": true,
+          "reason": "The frame shows a scientist or researcher working in a lab setting, which fits the scientific discovery context of the video."
+        },
+        "b91c1afe8eca1604c212733fe0196ae85a103e84c0f954566c1b9662f44b5aee": {
+          "matches": true,
+          "reason": "The frame depicts a healthcare professional or researcher using a tablet in a clinical office setting, relevant to medical research discussions."
+        },
+        "b00d7cefe1d30e7fcadf64c98db610840ca8c309a32a55a19e4fb77be8e03b54": {
+          "matches": true,
+          "reason": "The frame shows two researchers in lab coats discussing data on a tablet, fitting the theme of scientific discovery."
+        },
+        "2589efcb7cfc10dda5d521f6c9902e19cf1b0beea6afb6a54d6862633c7316f0": {
+          "matches": false,
+          "reason": "The frame depicts industrial manufacturing or 3D printing work rather than medical or scientific research related to blood sugar and diabetes."
+        },
+        "7299faaec35a1ceb7c0caebab4932d692368628afd4c6837431582327a95e9f0": {
+          "matches": true,
+          "reason": "The frame shows people walking or running outdoors, which relates to skeletal muscle activity and the video's theme of blood sugar control."
+        },
+        "ed73e8a30ffc3aff680e60fabc0182288c11268c6d6dce0f1cd98715fcb243af": {
+          "matches": false,
+          "reason": "The frame is heavily overexposed and blurred, showing mostly a bright, unclear white surface with faint shadows."
+        },
+        "68d41a55e3432173deb65a27654c1373f3f3dcdef86471efb08ace0b11d0e3ed": {
+          "matches": true,
+          "reason": "The low-angle shot of people running highlights leg muscles and physical activity, fitting the topic of skeletal muscle and glucose regulation."
+        },
+        "74e902c27d541f8d6bda840f75bd41beba56af73b427d99db1f07a7a7fe1698d": {
+          "matches": true,
+          "reason": "The shot of a person in athletic wear outdoors clearly visualizes skeletal muscle and physical exertion relevant to the video topic."
+        },
+        "e1f816d75b2a12ab0ea13917bd967a2cd3e92ca24c6c3dfee61ef71b10f8ea7d": {
+          "matches": true,
+          "reason": "The animation shows microscopic biological structures, which fits well with cellular mechanisms and blood sugar processes."
+        },
+        "c893777efc4d78d3624445baf94f5e5e27350fbf1a62316799bf389567c80705": {
+          "matches": false,
+          "reason": "This shows a blood pressure check, which is unrelated to blood sugar and insulin research."
+        },
+        "fe9108b52c2f79e1de53c1228bb04e06c9cdb0af1f33bf618775431c3da53a57": {
+          "matches": false,
+          "reason": "This shows a dialysis machine, which is unrelated to the topic of insulin-independent blood sugar control."
+        },
+        "3431efcfd0392a319be8cfde22200687a52ecec8e124149c4286ebc20a5cf9cf": {
+          "matches": true,
+          "reason": "The shot of blood sample tubes and laboratory work is relevant to scientific research on blood sugar."
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "edit_analysis": {
+        "video_sha256": "bfa49acfd2aee31f090128c2c771248efabe80dc9ac3e2b0e12525807c2cc595",
+        "duration_seconds": 29.08,
+        "cut_times": [
+          8.353711,
+          12.587044,
+          26.146745
+        ]
+      },
+      "video_sha256": "bfa49acfd2aee31f090128c2c771248efabe80dc9ac3e2b0e12525807c2cc595",
+      "completed_at": "2026-12-12T21:05:29.880075+00:00",
+      "source_story_urls": [
+        "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
+      ],
+      "rendered_pixabay_creators": [
+        "F1Digitals",
+        "allinonemovie",
+        "anncapictures",
+        "blackmarketmusic",
+        "lUQZ707",
+        "lumosajans"
+      ]
     },
     "7a6fce276f300808": {
       "title": "A Guide to the Creator Economy (2026) - Shopify",
@@ -12880,11 +12969,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:18:56.205111+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:05:29.901990+00:00",
       "stock_reviews": {
         "75675529af6c04c56524c98bf09f4a30d6b230236876f879ae6601448ed5bea2": {
           "matches": true,
@@ -12961,9 +13050,74 @@
         "01d8d368678565f13843e99ebb264c1b591d902670d0a8f6173ba7a80289d3d1": {
           "matches": true,
           "reason": "The shot shows a researcher handling multi-well plates and laboratory equipment, representing scientific testing and procedures related to pharmaceutical development."
+        },
+        "1686ce8771c03ddab9b02b21b2acd6a1813dc518e7c38c2753751a8a1595bd95": {
+          "matches": true,
+          "reason": "The image shows an anatomical model of the human torso and heart, which is directly relevant to the video topic about cardiac RyR2 channels and heart contraction."
+        },
+        "ab0f1866b535d42598a13f24c210df7e22b03461e94e1f9aa72b4e659de01a3e": {
+          "matches": false,
+          "reason": "The image features a person in a theatrical costume with blue hair, which is generic and unrelated to the scientific topic of cardiac receptor mechanisms."
+        },
+        "31198b363189a7af280b56bf55b6aae1ff22c119d4dbc808ce6cc9d6b26e9f94": {
+          "matches": false,
+          "reason": "The image shows a woman in a pink dress outdoors, which is irrelevant to scientific research on cardiac arrest and ion channels."
+        },
+        "37d47cc5259f0659273e7564145a706b40b38fa070764715a4f3eb2de9d98765": {
+          "matches": false,
+          "reason": "The image is too blurry and abstract, showing out-of-focus balloons, making it unsuitable as meaningful B-roll for a medical science video."
+        },
+        "8abf0df282756054b68c24a8b27a0331350cc489bb298cb8331798562c4e3f4a": {
+          "matches": false,
+          "reason": "Pouring milk with almonds is unrelated to the scientific topic of cardiac channel inhibitors."
+        },
+        "11274b1f95cd4a516857737b391a45980c798b2d6b9b53db222247d64777ab1d": {
+          "matches": true,
+          "reason": "A pill dropping into a glass serves as a suitable metaphorical B-roll for a small molecule drug acting on a target."
+        },
+        "842df1f38fb1585918e75a6408a3520417a5ef0e9f3c39466851dbe84a254b74": {
+          "matches": true,
+          "reason": "A pill dropping into a glass serves as a suitable metaphorical B-roll for a small molecule drug acting on a target."
+        },
+        "428e682a59729e627c18522e6f74021fd9fa5f4e368663226f3bebc2bbaf3315": {
+          "matches": false,
+          "reason": "Pouring liquid into a glass is generic and unrelated to the specific molecular biology topic."
+        },
+        "9c41d03f876d746e69ae6140ce0e6006fe58b5466c4a22e8be2154171348382f": {
+          "matches": false,
+          "reason": "This frame shows natural water and algae, which is completely unrelated to the biomedical topic of cardiac channels and molecular research."
+        },
+        "24b24182b9f5d75f415f0073e6fc83d55901a0f734df4bced50bc347abaa8093": {
+          "matches": true,
+          "reason": "This frame depicts a scientist in a laboratory examining a chemical sample, which fits well as illustrative B-roll for pharmaceutical research and discovery."
+        },
+        "d43ee7d3d7d4dd9d11fcd9adcf6a048a744237b110187deeaa2eb77f338309a1": {
+          "matches": true,
+          "reason": "This frame shows a researcher holding a flask with a glowing green solution in a lab setting, effectively representing scientific experimentation and molecular research."
+        },
+        "15b21cafd1d81ac7dd69866b6a6a9f4b994e8c163f878ba20e5b1b5bd7e5fc9b": {
+          "matches": true,
+          "reason": "This frame shows a researcher working diligently in a well-equipped laboratory with scientific equipment, serving as appropriate B-roll for scientific studies."
+        },
+        "3564f1db650f1f6344ead56dce23109ebe10d1fdd6d81ba609578f64e3c8b6d8": {
+          "matches": false,
+          "reason": "Bacon cooking in a pan is completely unrelated to cardiac research and RyR2 channel inhibition."
+        },
+        "757aee47d9608506605e5f2e58cde0a79e3fc62fff959a8378ddb267b50f0be0": {
+          "matches": false,
+          "reason": "A grilled burger patty is completely unrelated to the medical and scientific topic of the video."
+        },
+        "3f93131e896f42ca837f8c6648a48e79261c18fdd7822b880f87a355f761d9af": {
+          "matches": false,
+          "reason": "An egg frying in a pan is generic cooking footage and has no relevance to cardiac receptor mechanisms."
+        },
+        "3703b6cce43f820317e3298dd8cb6d5c66e7ab9b6e15d38cc134ce26d34467ec": {
+          "matches": false,
+          "reason": "An egg yolk in a pan is unrelated B-roll that does not connect to the scientific video topic."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -12976,11 +13130,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:20:24.058091+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:05:59.612357+00:00",
       "stock_reviews": {
         "8c46a049f217b89960f944be342bb8b589866bcc9f040a6fce3eb9d1d89668f2": {
           "matches": true,
@@ -13045,9 +13199,90 @@
         "c8671e9b1c52f62b6ba4b049d21019aff491eb66e7bc8632d8738e5f6779ef6f": {
           "matches": true,
           "reason": "The clip shows a medical or clinical setting examining a patient's knee, which is relevant to bionic leg technology and medical testing."
+        },
+        "674a3ac6e372cb76321f3e1bda0edfb2d8399cd8f45de77e4f5bc63bdd8d37b9": {
+          "matches": false,
+          "reason": "The frame shows an unrelated outdoor landscape with a person standing by a railing."
+        },
+        "971e082f6e34aafefba32aa7956fc8ba00a21c3219addee13ea8aa5099ead311": {
+          "matches": false,
+          "reason": "The frame shows a close-up of a person applying skincare, which is unrelated to bionic legs."
+        },
+        "487b1847e91516498318bc1ba6c83604072f503f27abd9f47fabde8fdb5508bf": {
+          "matches": true,
+          "reason": "The frame depicts a person exercising on stationary equipment, which relates well to physical mobility and prosthetics testing."
+        },
+        "038527a8defd492380dbde545e12fb392b3a99c73ae727b1184e25d782001b0f": {
+          "matches": false,
+          "reason": "The frame shows young girls wearing floral wreaths, which is unrelated to the topic of bionic prosthetics."
+        },
+        "644970a7a71f718f2f18b8ab524a2afede4168cf5b3f900801f4e3ca3f65e62d": {
+          "matches": false,
+          "reason": "The frame depicts an office consultation with documents, which is irrelevant to the bionic leg or technology topic."
+        },
+        "cbf01a96026519a485572bbb6ccc256ee464796c8fd138450112914a6f055a85": {
+          "matches": false,
+          "reason": "The blurry close-up of hands and paperwork is generic and does not meaningfully relate to the bionic leg project."
+        },
+        "03f97b1e0e53eb24f9b8fef6bf3bbfa473ff0f459953caa131f1fe0216756e9a": {
+          "matches": false,
+          "reason": "The corporate office environment with cubicles does not relate to the invention of a brain-controlled bionic leg."
+        },
+        "3f394b486c263e4a43fcc7a26d6d55829aa3e5c9eafc1c85d01ef65459d10496": {
+          "matches": false,
+          "reason": "The overhead view of a desk with financial charts, calculator, and laptop is generic office B-roll and unrelated to the story."
+        },
+        "72f7d89a82e9f4980507db54071566ece666acbb9fb9fa42c9fa16a95cdc2cdb": {
+          "matches": false,
+          "reason": "The footage shows the inside of a supermarket shopping cart, which is completely unrelated to brain-controlled bionic legs or medical technology."
+        },
+        "11ebdb0291937f38819b084d9575d4c5644f654413c2a99d6fad4e3e1c9eae0a": {
+          "matches": false,
+          "reason": "This is another angle of the shopping cart in a store, which has no connection to the topic of prosthetic technology or mobility."
+        },
+        "44e96fe70a2b22ef5f75ea719c8630d1a914134dc41db644f9338da0c945267c": {
+          "matches": false,
+          "reason": "The frame displays abstract white circles on a green screen, lacking any contextual relation to the bionic leg project."
+        },
+        "e1eda76bcd0215794a827e473817633335c94b6294c604fce181fdb659622112": {
+          "matches": false,
+          "reason": "The video shows deer resting on grass, which is completely unrelated to the story of teenagers developing a brain-controlled bionic leg."
+        },
+        "50b45b30aac96ea6aaf9dd5fc767e00fdac2f8dcfff1e3146017c0e98effe9f4": {
+          "matches": true,
+          "reason": "The frame shows counting US dollar bills, which effectively illustrates the discussion about the low cost of the bionic leg and standard prosthetic prices."
+        },
+        "25a7ca790a863dd901db3bcf95ece7568addaff2aa8237b5f7d00c845c1cbf67": {
+          "matches": true,
+          "reason": "The frame depicts a person counting paper currency, directly supporting the financial cost aspects mentioned in the video."
+        },
+        "7555a18225b9c164dacece2f57189e166871cbe959c8f6ac3dc10b54b5ee28c2": {
+          "matches": true,
+          "reason": "The close-up shot of counting one-hundred-dollar bills matches the video's references to the device's pricing and the Gordon E. Moore Award."
+        },
+        "598a01f9358248334ebfaad508b07fe47e531a77fe5c44121dc15cf7f51867b1": {
+          "matches": true,
+          "reason": "The spread of one-hundred-dollar bills visually corresponds well with the discussion of costs and prize money in the video."
+        },
+        "ca2b35600982f9bd644adfca0c933b3a87309dc6222cd8d50cfd96cd650893c7": {
+          "matches": true,
+          "reason": "The shot depicts an award trophy being immersed in liquid, which visually relates to winning the Gordon E. Moore Award mentioned in the script."
+        },
+        "91060b2eb86372376be78dc5e1dc47748132d1fa31b240e72bb20fd5c1ba97ce": {
+          "matches": true,
+          "reason": "The shot shows an award statue associated with fire or dramatic presentation, fitting the context of winning a major award."
+        },
+        "67693b66fa7db3ba61bdff6c56da3e968e4074ba527c852d91e7cceab0fd0d06": {
+          "matches": true,
+          "reason": "The shot shows someone counting money, which directly illustrates the cost comparison and affordability aspect of the bionic leg discussed in the video."
+        },
+        "e2e05cf1f05fe4993d450864d8913304893514e4903d1ee2a0701b36cf51fbb9": {
+          "matches": false,
+          "reason": "A frog swimming in a pond is completely unrelated to the topic of brain-controlled bionic limbs and cost reduction."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13240,11 +13475,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "HOLD",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:54:37.322712+00:00",
+      "last_attempt_at": "2026-12-12T21:06:34.800600+00:00",
       "stock_reviews": {
         "7f3deca84fa368ea569de24351f8c363c71e96301af970b7666258defce64c1d": {
           "matches": true,
@@ -13309,9 +13544,62 @@
         "1c5eeac6a9b1f6dc37ad200cde95bc619990d34e59e2ccc242274995ee79b0a9": {
           "matches": true,
           "reason": "The abstract technological visual of blue-lit circuits and modular blocks effectively represents advanced computing, data processing, and AI models like AlphaGenome discussed in the video context."
+        },
+        "a329464b6cf715e4cd8b474c386a74c1c7cfea548fa4575ad9913131ae17b74a": {
+          "matches": true,
+          "reason": "The shot depicts automated laboratory equipment processing samples, which directly relates to biological research and testing bottlenecks."
+        },
+        "49abf24bf7126dd432ece9b1f8247e581a677affd45096513cf8fcbc39c2e5f2": {
+          "matches": true,
+          "reason": "The frame shows lab equipment and data analysis screens, aligning well with genomic sequencing and biological data processing."
+        },
+        "2a1ae9c365cc61e244363a0ebb6a72c78f9787fba642dbdc6ce346aadb1857bd": {
+          "matches": true,
+          "reason": "The scene features a microscope and petri dish, directly illustrating laboratory work and petri dishes mentioned in the video topic."
+        },
+        "ec278c1b860be28589dad381b86bf8c7b1d5fdb0229ec7507c5b6c98875ef0c5": {
+          "matches": true,
+          "reason": "The scientist working with test tubes illustrates biological research, experimentation, and the physical testing of designs."
+        },
+        "349814ae70a2fed65294af5af7430fb876ab4530a5a23b0d3a438c6f5a2fef52": {
+          "matches": true,
+          "reason": "The frame depicts laboratory equipment and biological research, which directly relates to the video topic on biological research and petri dishes."
+        },
+        "9b9a7b32d66e476f662df668eb47c9794cc3bb54ff6e56b63fb59eced4bb4bbb": {
+          "matches": true,
+          "reason": "The shot shows a researcher working with petri dishes in a lab setting, perfectly aligning with the video theme."
+        },
+        "433286fc589db9c6af6b154b70a16dc1c313e96fdea5e07e28f85c025b928836": {
+          "matches": true,
+          "reason": "The close-up of a microscope is relevant to biological discovery and laboratory work discussed in the video."
+        },
+        "9f156bd84b9dff719f0cc36ca0c35d2a7cc2d4b5c609bea651dfbe03ec310490": {
+          "matches": true,
+          "reason": "The frame shows a scientist working on a computer in a laboratory setting, which relates well to the video topic about biological research, data, and AI models."
+        },
+        "5e898e2f9591e29461e7739b7c4e5e5314a9f35fab63a9a8a0cf605cc1a793e4": {
+          "matches": true,
+          "reason": "The frame depicts scientists in lab coats discussing data on a tablet in a research facility, directly supporting the video's theme of biological research and testing."
+        },
+        "254e1162891ce0aed4dba102afbe77add06dee6f716f302512aa73d56996d49b": {
+          "matches": false,
+          "reason": "Shows raw bacon cooking in a pan, which is unrelated to biological research, gene sequencing, or artificial intelligence."
+        },
+        "a317210c654bf999fa3aa60ccc2fb35a97e3cef6ab63341ac4afc5c45b32b850": {
+          "matches": false,
+          "reason": "Shows a burger patty grilling, which is unrelated to the video topic on biological research and AI."
+        },
+        "8a745b2928ab8eeb4353ea24a73e25a0008804f1ee5127a1a4793615ecd640cb": {
+          "matches": false,
+          "reason": "Shows a cracked egg in a pan, which is generic food preparation and does not relate to biological research or petri dishes in a scientific context."
+        },
+        "786e1b72d08daf3137a98cfa94903a33a84e454621e7674f528feac2939aa439": {
+          "matches": false,
+          "reason": "Shows a cracked egg yolk in a pan, which is unrelated to the topic of AI in biological research and genomics."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -13455,9 +13743,9 @@
       "id": "b244af4586a2a378",
       "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.713132+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:55:31.020766+00:00",
+      "last_attempt_at": "2026-12-12T21:07:13.481645+00:00",
       "stock_reviews": {
         "4cc479a6af8846da8283474a9b897e8e02d6fe7687eda01a67da2fb0470f4fc7": {
           "matches": false,
@@ -13580,7 +13868,7 @@
           "reason": "The frame shows someone reviewing charts and taking notes, which does not relate to the biological and quantum research described in the video."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "b9a7a8bb6c1095e0": {
       "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
@@ -13593,7 +13881,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.854984+00:00",
       "id": "b9a7a8bb6c1095e0",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -13684,7 +13972,7 @@
           "reason": "The frame displays glowing jellyfish tanks in an aquarium setting, which is generic and unrelated to AI scientific research or terminal-based tasks."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -13697,11 +13985,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:48.074000+00:00",
       "id": "6ce5638131c68849",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-11T00:41:22.958482+00:00",
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:06:27.271027+00:00",
       "stock_reviews": {
         "36abeafaef8032f6eb36c74b54229cbb0ee651ac2182fb86d6ea4cfcce73ba99": {
           "matches": true,
@@ -13748,7 +14036,8 @@
           "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Script length outside target range: 53 words; need 54-90 for 30 seconds"
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -13869,9 +14158,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:39:16.529274+00:00",
       "id": "1064ca4993bd021d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.800442+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4be373e6c969b387": {
       "title": "New protein discovery helps solve maternal DNA inheritance mystery - News-Medical",
@@ -14659,58 +14949,199 @@
       "status": "QUEUED",
       "created_at": "2026-12-12T20:54:13.912558+00:00",
       "attempts": 0
+    },
+    "8385e083b67238c9": {
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:55:33+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:04:22.472785+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8385e083b67238c9",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.034516+00:00",
+      "attempts": 0
+    },
+    "6da34af2fe208317": {
+      "title": "US plays down expectations for Trump and Xi's G20 dinner - RFI",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3hmcmVWQWNUZlliS28xcjNkZ3lvX3FHcTVsaXB1d1NJejVZU05qNzFpSXBDZ2FhYWRPNm5iMEtoWEpDamh2MGtIZ0FtWDBfOUZfZE5JRGh1QjRLYnNocmd1VFhPeFpTUTJiOWI5Tm9pQ2ZlS1kwY24talhrNjBQMTlTcVViRzl5RXF4OWFTMmt5bUxBcnNMQ2RpWmxfeW1YdHdzd3J5dHZSZw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T17:03:44+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:04:31.925099+00:00",
+      "id": "6da34af2fe208317",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.110702+00:00",
+      "attempts": 0
+    },
+    "10e1d98d9a251734": {
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:51:05+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:04:22.567251+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "10e1d98d9a251734",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.201035+00:00",
+      "attempts": 0
+    },
+    "bf868482da0da2bf": {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:36:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:04:19.565639+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bf868482da0da2bf",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.298850+00:00",
+      "attempts": 0
+    },
+    "687a2c948587d718": {
+      "title": "Why is Donald Trump at the Army-Navy game? President attending rivalry for seventh time - USA Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemRhMjEzajdCemdhVjdsd2xrTTZZaFJUU2wydFljcTV2Zl9hMTZuQmJ5MWs3VG5JY2s0MklmeEE4NTl4Rk5rRlZtelNYaDVJWVdEdDR5UVhxYWZsZnVEclcxeDl5cHR0UTE3RGltSTlIekFzWVpKMlNFSnhKa3JGRUNzY1FkS2VJM09kYWI4c3dESWJoU3gwMWxVLTAwY3Z5STZwLXp4Zl9tRDlKREE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T16:41:00+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-12T21:04:32.056936+00:00",
+      "id": "687a2c948587d718",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.422422+00:00",
+      "attempts": 0
+    },
+    "fc13dce4b7a32244": {
+      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T16:10:30+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:04:31.587664+00:00",
+      "id": "fc13dce4b7a32244",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.526161+00:00",
+      "attempts": 0
+    },
+    "5a220e72d6d2b3b4": {
+      "title": "MicroRNA (miRNA) | Description, Discovery, Function, & Role in Disease - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zbV9BaFUzSThIbFNSU2tiZmhlTDBJYVZzZ3VtVW1fQlJJRFpRX0JfeGxiTTZ6ZzR5bkJsZVd6Z2JtMmZYWkloOUdvaEY2NHY1YkpPLWZn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-12T21:04:27.679691+00:00",
+      "id": "5a220e72d6d2b3b4",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.619986+00:00",
+      "attempts": 0
+    },
+    "4bf4b9d5ce474f1d": {
+      "title": "Practical guidance for multi-omics machine learning modelling - Nature",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtNGM2ZHhsOU5hT2FVd2ljaDdVblFSR203QmN6Snc0cldCT1pzamNLZ0xUb2tONjFIZ081czUwSld1cFdVV0hBc21vcWp2UTZfZGV1ZWlweXNTRVV2X3Zn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:04:26.944771+00:00",
+      "id": "4bf4b9d5ce474f1d",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.708767+00:00",
+      "attempts": 0
+    },
+    "fdfa1c80793056ea": {
+      "title": "Accelerating stereochemical analysis - Chemistry World",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1dtNWhNLUlyTHNZZXNrbHRVUTF3V0NjSkFDbElFdHVlU0xHTG5NbjVSV2RCTFliSkdaeTJMRy1NTXVKVDBLRm5uTGhVMmNKX0F5d0dvaldRdXlPdnUzMGlncDI3TFhqajVOLWw2MzY5TkFSY0htZS15Wm1zVDA5U2xHdkFFcUFZa3VHOG1n?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:04:27.251970+00:00",
+      "id": "fdfa1c80793056ea",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:04:35.776216+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-12",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 49,
-    "ai": 32
+    "pixabay": 71,
+    "ai": 64
   },
   "content_cycle_index": 2,
-  "content_batch": null,
+  "content_batch": {
+    "category": "science",
+    "completed": 2,
+    "story_keys": [
+      "oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "scientists discover a hidden way to control blood sugar without insulin"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-12T20:54:13.930630+00:00",
+    "started_at": "2026-12-12T21:04:35.794429+00:00",
     "attempted_ids": [
-      "c9661b220f93408c",
+      "00c9961015663274",
+      "f8afcbd73d153658",
+      "0b218719b2d7b598",
+      "6ce5638131c68849",
       "ae46e29a32a57ae5",
-      "b244af4586a2a378",
-      "b9a7a8bb6c1095e0",
-      "4be373e6c969b387",
-      "8de4a86ed5a99ce3",
+      "c9661b220f93408c",
+      "b244af4586a2a378"
+    ],
+    "completed_ids": [
       "00c9961015663274"
     ],
-    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "c9661b220f93408c": 5,
-      "ae46e29a32a57ae5": 4,
-      "b244af4586a2a378": 5,
-      "b9a7a8bb6c1095e0": 3,
-      "4be373e6c969b387": 5,
-      "8de4a86ed5a99ce3": 5,
-      "00c9961015663274": 5
+      "00c9961015663274": 4,
+      "f8afcbd73d153658": 8,
+      "0b218719b2d7b598": 7,
+      "6ce5638131c68849": 3,
+      "ae46e29a32a57ae5": 8,
+      "c9661b220f93408c": 2,
+      "b244af4586a2a378": 0
     },
     "deferred_draft_ids": [
-      "c9661b220f93408c",
-      "b244af4586a2a378",
-      "4be373e6c969b387",
-      "8de4a86ed5a99ce3"
+      "f8afcbd73d153658",
+      "0b218719b2d7b598"
     ],
     "ai_pause_reason": "Per-run AI allowance reached; job saved for the next run",
-    "categories_deferred": [
-      "science",
-      "movies",
-      "culture",
-      "president",
-      "music",
-      "world_news",
-      "creators"
-    ],
-    "finished_at": "2026-12-12T20:57:46.778396+00:00",
+    "finished_at": "2026-12-12T21:07:19.966174+00:00",
     "attempted": 7,
-    "completed": 0,
+    "completed": 1,
     "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
@@ -14776,19 +15207,14 @@
       "started_at": "2026-12-10T12:11:38.921108+00:00",
       "message_id": 105,
       "completed_at": "2026-12-10T12:11:42.920380+00:00"
+    },
+    "ebd92f7daab462e82e0d133a68278a389d0f86a2ef214d32d3a48321040fd18f": {
+      "status": "DELIVERED",
+      "video_sha256": "bfa49acfd2aee31f090128c2c771248efabe80dc9ac3e2b0e12525807c2cc595",
+      "started_at": "2026-12-12T21:07:20.511407+00:00",
+      "message_id": 115,
+      "completed_at": "2026-12-12T21:07:23.310693+00:00"
     }
   },
-  "deferred_content_batches": {
-    "science": {
-      "category": "science",
-      "completed": 1,
-      "story_keys": [
-        "oxford scientists discover a material that breaks a fundamental rule of solar energy"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
-      ]
-    }
-  }
+  "deferred_content_batches": {}
 }
