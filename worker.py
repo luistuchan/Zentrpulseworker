@@ -1531,7 +1531,7 @@ def render(plan, entry, folder, budget, target):
     entry['_used_stock'] = []
     entry['_stock_ai_start'] = budget.run_counts['ai']
     video_context = '\n'.join([entry.get('title', ''), *(scene['narration'] for scene in plan['scenes'])])
-    # Resolve all missing visual assets before spending time encoding any scene.
+    # Persist each accepted asset before reviewing the next scene.
     prepared = {}
     for scene in plan['scenes']:
         out = folder / (scene['id'] + '.mp4')
@@ -1552,8 +1552,25 @@ def render(plan, entry, folder, budget, target):
             entry['_used_stock'].extend(x['id'] for x in prior_asset.get('additional_photos', []))
             continue
         _, seconds = narration(scene, folder, entry)
-        prepared[scene['id']] = select_asset({**scene, '_required_seconds': seconds,
-                                              '_video_context': video_context}, entry, folder, budget)
+        asset_cache = folder / (scene['id'] + '.selected.json')
+        saved = load(asset_cache, {})
+        cached_path = folder / saved.get('filename', '')
+        cached_meta = saved.get('asset', {})
+        if (saved.get('scene_key') == scene_key and cached_path.is_file()
+                and cached_path.resolve().is_relative_to(folder.resolve())
+                and saved.get('sha256') == digest(cached_path)
+                and description_credit_allowed(cached_meta)):
+            aid = cached_meta.get('id')
+            if aid is not None:
+                entry['_used_stock'].append('pixabay:' + str(aid) if cached_meta.get('provider') == 'Pixabay' else aid)
+            prepared[scene['id']] = (cached_path, cached_meta)
+            continue
+        asset, metadata = select_asset({**scene, '_required_seconds': seconds,
+                                        '_video_context': video_context}, entry, folder, budget)
+        prepared[scene['id']] = (asset, metadata)
+        if asset.resolve().is_relative_to(folder.resolve()):
+            atomic_json(asset_cache, {'scene_key': scene_key, 'filename': str(asset.resolve().relative_to(folder.resolve())),
+                                      'sha256': digest(asset), 'asset': metadata})
     for scene in plan['scenes']:
         out = folder / (scene['id'] + '.mp4')
         meta_path = folder / (scene['id'] + '.json')
@@ -1944,6 +1961,8 @@ def report(state, warnings):
               'Daily request counters: ' + json.dumps(state.get('budget', {}))]
     if run.get('ai_requests_by_candidate'):
         lines.append('Gemini requests by candidate: ' + json.dumps(run['ai_requests_by_candidate']))
+    if run.get('local_fallback'):
+        lines.append('Local fallback: ' + run['local_fallback'])
     if run.get('ai_pause_reason'):
         lines.append('Gemini-dependent jobs paused: ' + run['ai_pause_reason'])
     if run.get('pause_reason'):
@@ -2024,10 +2043,10 @@ def produce_batch(state, budget, target, reserve_local=False):
         max_attempts -= 2
     deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
     if reserve_local:
-        deadline -= 30
+        deadline -= min(240, max(30, int(os.getenv('PRODUCTION_SECONDS', '900')) // 3))
     def priority(job):
         folder = WORK / job['id']
-        progress = len(list(folder.glob('s[0-9][0-9].mp4'))) if folder.exists() else 0
+        progress = len({p.name[:3] for p in folder.glob('s[0-9][0-9].*') if p.name.endswith(('.mp4', '.selected.json'))}) if folder.exists() else 0
         has_plan = (folder / 'plan.json').is_file()
         critique = load(folder / 'critique.json', {}) if has_plan else {}
         approved_plan = critique.get('pass') is True and not critique.get('issues')
@@ -2048,7 +2067,7 @@ def produce_batch(state, budget, target, reserve_local=False):
         )
         # Rank remaining work, not just age: the closest draft gets first claim on requests.
         remaining = max(0, len(load(folder / 'plan.json', {}).get('scenes', [])) - progress) if has_plan else 99
-        return (int(quota_wait), int(job.get('status') == 'WAITING' and 'saved progress' in blocker), -int(approved_plan), -int(progress > 0), remaining, -progress, -int(has_plan), -int(verified),
+        return (int(quota_wait), -int(approved_plan), -int(progress > 0), remaining, -progress, -int(has_plan), -int(verified),
                 -int(trusted_lead), -min(supplied, 2),
                 job.get('last_attempt_at', job.get('created_at', '')))
     def clip_rank(job):
@@ -2150,6 +2169,8 @@ def produce_batch(state, budget, target, reserve_local=False):
                     # Skip further Gemini-dependent jobs after a provider error.
                     # Continue through the normal rotation for local clip editing.
                     reason = str(exc).lower()
+                    if 'saved progress' in reason or 'per-run ai allowance' in reason or 'ai request cap' in reason or 'http 429' in reason:
+                        job['attempts'] = max(0, job['attempts'] - 1)
                     gemini_outage = reason.startswith('gemini model ') and any(
                         term in reason for term in (
                             'http 500', 'http 502', 'http 503', 'http 504',
@@ -2226,11 +2247,16 @@ def produce_local_fallback(state, target, deadline):
     import clipper
     import public_media
     info = state['last_run']
-    if info.get('completed') or time.monotonic() >= deadline:
+    if info.get('completed'):
+        info['local_fallback'] = 'not_needed'
+        return
+    if time.monotonic() >= deadline:
+        info['local_fallback'] = 'deadline_exhausted'
         return
     limit = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
     remaining = min(3, limit - len(info['attempted_ids']))
     if remaining <= 0:
+        info['local_fallback'] = 'attempt_budget_exhausted'
         return
     info['local_fallback'] = 'started'
     queries = ('science experiment demonstration', 'science educational interview',
