@@ -1414,6 +1414,41 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
+def detect_letterbox(path, seconds=None, offset=0):
+    """Conservative black-border detection across several sampled frames."""
+    if Path(path).suffix.lower() in {'.jpg', '.jpeg', '.png', '.webp'}:
+        return None
+    info = next((v for v in probe(path)['streams'] if v['codec_type'] == 'video'), {})
+    w, h = info.get('width', 0), info.get('height', 0)
+    if not w or not h:
+        return None
+    span = min(seconds or duration(path), max(0, duration(path) - offset))
+    if span < .5:
+        return None
+    boxes = []
+    for fraction in (.15, .5, .85):
+        try:
+            p = subprocess.run(['ffmpeg', '-hide_banner', '-ss', str(offset + span * fraction),
+                '-i', str(path), '-an', '-t', '0.6', '-vf',
+                'cropdetect=limit=24:round=2:reset=0', '-f', 'null', '-'],
+                capture_output=True, timeout=25, check=True)
+        except (OSError, subprocess.SubprocessError):
+            continue
+        matches = re.findall(r'crop=(\d+):(\d+):(\d+):(\d+)', p.stderr.decode(errors='replace'))
+        if matches:
+            boxes.append(tuple(map(int, matches[-1])))
+    if len(boxes) < 2:
+        return None
+    # Require stable, substantial, symmetric opposing borders; ignore dark scenes.
+    a = boxes[0]
+    if any(max(abs(x-y) for x,y in zip(a,b)) > max(8, int(min(w,h)*.025)) for b in boxes[1:]):
+        return None
+    cw,ch,x,y = a
+    vertical = ch >= h*.35 and ch < h*.90 and y > h*.04 and abs(y-(h-ch-y)) < h*.035 and cw >= w*.95
+    horizontal = cw >= w*.35 and cw < w*.90 and x > w*.04 and abs(x-(w-cw-x)) < w*.035 and ch >= h*.95
+    return a if vertical or horizontal else None
+
+
 def media_quality(path, target):
     data = probe(path)
     streams = data.get('streams', [])
@@ -1422,6 +1457,8 @@ def media_quality(path, target):
     seconds = float(data['format']['duration'])
     if (video.get('width'), video.get('height')) != (1080, 1920) or not audio:
         raise Hold('Output failed vertical-video or audio-stream checks')
+    if detect_letterbox(path, seconds):
+        raise Hold('Visual quality gate: persistent embedded black bars; reject delivery')
     if not target * .75 <= seconds <= target * 1.25:
         raise Hold('Output duration outside target tolerance')
     # Decode entire file so a damaged tail cannot pass metadata-only checks.
@@ -1472,10 +1509,11 @@ def face_crop_focus(asset, sample_seconds=0):
     return ((x + w / 2) / gray.shape[1], (y + h * .75) / gray.shape[0])
 
 
-def large_foreground(height, focus=(.5, .5)):
+def large_foreground(height, focus=(.5, .5), crop=None):
     x, y = focus
+    prefix = '[0:v]' + ('crop=%d:%d:%d:%d,' % crop if crop else '') + 'setsar=1,'
     return (
-        '[0:v]split=2[bg][fg];'
+        prefix + 'split=2[bg][fg];'
         '[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:5[blur];'
         f'[fg]scale=1080:{height}:force_original_aspect_ratio=increase,'
         f"crop=1080:{height}:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
@@ -1503,7 +1541,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
-                                              'layout_version': 10}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
                 and description_credit_allowed(prior_asset) and out.exists()
@@ -1524,7 +1562,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
-                                              'layout_version': 10}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
         reviewed_photo = prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed')
@@ -1582,7 +1620,12 @@ def render(plan, entry, folder, budget, target):
             raise Hold('Matching footage is shorter than narration; supply a longer shot rather than looping it')
         height = 1920
         focus = ((.5, .5) if len(photos) > 1 else face_crop_focus(asset, offset + seconds / 2))
-        graph = (large_foreground(height, focus) +
+        border = detect_letterbox(asset, seconds, offset)
+        if border:
+            bw, bh, bx, by = border
+            vw, vh = video_info['width'], video_info['height']
+            focus = (max(0, min(1, (focus[0]*vw-bx)/bw)), max(0, min(1, (focus[1]*vh-by)/bh)))
+        graph = (large_foreground(height, focus, border) +
                  ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                  '[framed][brand]overlay=72:130:repeatlast=1[marked];'
                  f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
