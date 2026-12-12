@@ -1968,7 +1968,7 @@ def current_batch(state, excluded=()):
     return batch
 
 
-def produce_batch(state, budget, target):
+def produce_batch(state, budget, target, reserve_local=False):
     """Finish up to three different stories, trying bounded replacements for holds."""
     batch = current_batch(state)
     attempted, completed = [], []
@@ -1977,7 +1977,11 @@ def produce_batch(state, budget, target):
                          'ai_requests_by_candidate': {}}
     max_ready = max(1, min(3, int(os.getenv('MAX_JOBS_PER_RUN', '3'))))
     max_attempts = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    if reserve_local:
+        max_attempts -= 2
     deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
+    if reserve_local:
+        deadline -= 30
     def priority(job):
         folder = WORK / job['id']
         progress = len(list(folder.glob('s[0-9][0-9].mp4'))) if folder.exists() else 0
@@ -2171,6 +2175,75 @@ def produce_batch(state, budget, target):
     state['last_run']['attempted'] = len(attempted)
     state['last_run']['completed'] = len(completed)
     return batch
+
+
+
+def produce_local_fallback(state, target, deadline):
+    """Separate review-only local route; never calls Gemini or changes editorial rotation."""
+    import clipper
+    import public_media
+    info = state['last_run']
+    if info.get('completed') or time.monotonic() >= deadline:
+        return
+    limit = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    remaining = min(3, limit - len(info['attempted_ids']))
+    if remaining <= 0:
+        return
+    info['local_fallback'] = 'started'
+    queries = ('science experiment demonstration', 'science educational interview',
+               'film production tutorial', 'music production tutorial')
+    for query in queries:
+        if remaining <= 0 or time.monotonic() >= deadline:
+            break
+        try:
+            for media in public_media.discover(query, __import__(__name__)):
+                if remaining <= 0 or time.monotonic() >= deadline:
+                    break
+                if (media.get('provider') not in ('PeerTube', 'Internet Archive')
+                        or not public_media.permitted_license(media.get('license_url') or media.get('license'))
+                        or not public_media.relevant(query, media.get('title', ''))):
+                    continue
+                url = media.get('source_url', '')
+                if not url.startswith('https://') or not urllib.parse.urlsplit(url).path.lower().endswith(('.mp4', '.webm', '.mkv')):
+                    continue
+                title = media.get('title', '')
+                if re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I):
+                    continue
+                job_id = hashlib.sha256(('local-fallback:' + url).encode()).hexdigest()[:16]
+                if job_id in state['jobs']:
+                    continue
+                job = {'id': job_id, 'title': title, 'category': 'local_fallback',
+                       'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': 1,
+                       'created_at': now(), 'media': {**media, 'rights_confirmed': True,
+                           'rights_note': 'Provider item-level reuse license; human review required'}}
+                if not clipper.editorial_allowed(job):
+                    continue
+                state['jobs'][job_id] = job
+                info['attempted_ids'].append(job_id)
+                remaining -= 1
+                atomic_json(STATE / 'queue.json', state)
+                try:
+                    clipper.process(job, target, api=__import__(__name__), budget=None)
+                    folder = OUTPUT / job_id
+                    review = load(folder / 'review.json', {})
+                    if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()
+                            or review.get('video_sha256') != digest(folder / 'video.mp4')):
+                        raise Hold('Local fallback has no matching review-ready MP4')
+                    info['completed_ids'].append(job_id)
+                    info['local_fallback'] = 'review_ready'
+                    return
+                except (Hold, Wait) as exc:
+                    job.update(status='HOLD', blocker=str(exc))
+                except Exception as exc:
+                    job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
+                finally:
+                    info['attempted'] = len(info['attempted_ids'])
+                    info['completed'] = len(info['completed_ids'])
+                    info['finished_at'] = now()
+                    atomic_json(STATE / 'queue.json', state)
+        except (Hold, Wait, ValueError, TypeError):
+            continue
+    info['local_fallback'] = 'no_review_ready_source'
 
 
 def produce_supplied_gameplay(state, budget, title, url):
@@ -2437,7 +2510,9 @@ def main():
         if not 20 <= target <= 70:
             raise Hold('TARGET_SECONDS must be between 20 and 70')
         try:
-            batch = produce_batch(state, budget, target)
+            production_deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
+            batch = produce_batch(state, budget, target, reserve_local=True)
+            produce_local_fallback(state, target, production_deadline)
             if state.get('last_run', {}).get('categories_deferred'):
                 warnings.append('Stalled categories tried: ' +
                                 ', '.join(state['last_run']['categories_deferred']))
