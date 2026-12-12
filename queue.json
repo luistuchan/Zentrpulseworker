@@ -1396,12 +1396,51 @@
       "headline_score": 0,
       "discovered_at": "2026-11-16T10:36:11.187561+00:00",
       "id": "3a44bdb665e0ff78",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-16T10:36:13.793151+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 2,
-      "last_attempt_at": "2026-11-17T23:09:44.388363+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:22:54.831816+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "stock_reviews": {
+        "4250fe648292827c6f4cc37ed283b089c6130155f79e9724b0794becd0bdcf87": {
+          "matches": true,
+          "reason": "The frame shows hair styling and treatment in a salon setting, which is relevant to the hair relaxer video topic."
+        },
+        "cdb24b12835bd22b517ddde75cfb4dff4c32fa2ac87cf5c8066e289530966c48": {
+          "matches": true,
+          "reason": "The frame depicts the interior of a hair salon, serving as appropriate B-roll for a video about hair relaxers."
+        },
+        "83e266f4e4cbf7db30be77f1cb17feea70129d361c6d4d64f4562ba272857741": {
+          "matches": true,
+          "reason": "The exterior and interior view of a hair salon is relevant to the overall context of hair treatments and products."
+        },
+        "bbdeb930b5b40194e1ffc4fee4383becc14dd45c8cb1ddc2e0529014361201e9": {
+          "matches": true,
+          "reason": "The frame shows cosmetic foam being dispensed into a hand, meaningfully relating to chemical hair care products and applications discussed in the video."
+        },
+        "79a59e4c253c90f81ac0cd8e8d07ae665cc949c40ba715875250315d650d8529": {
+          "matches": true,
+          "reason": "This frame shows hair washing and scalp care at a salon sink, which is meaningfully related to hair treatment processes discussed in the video topic."
+        },
+        "8c0e33dfd4eebab30f8418f1187fbdb43b2b92c2417139f3311cd4c5f458e44c": {
+          "matches": true,
+          "reason": "This frame depicts salon hair washing, serving as relevant B-roll context for hair treatments and scalp exposure."
+        },
+        "d829c4baf65ff3d1ab1a46d25761d85fec71fd2936c9c49c8ef6b37ff3c16b72": {
+          "matches": true,
+          "reason": "This frame shows hair washing/treatment in a salon, aligning well with the overall video theme of hair care and scalp exposure."
+        },
+        "2d7694eab965124d89e05d45b60b938f22aec3f158172e694c7b50080a42837a": {
+          "matches": true,
+          "reason": "This frame illustrates hair treatment and washing at a salon basin, fitting the B-roll requirements for hair product application."
+        },
+        "ba2993c23d827520bb913fb0ce85a611f9ad433bb57c9f4d8d5d17a147e50295": {
+          "matches": false,
+          "reason": "The frame shows a conference presentation about open source policies and legal frameworks, which is completely unrelated to the hair relaxer lawsuit topic."
+        }
+      },
+      "blocker": "All available video providers exhausted for s04: Daily Pixabay search cap reached"
     },
     "4203fb43629a358c": {
       "title": "Earth's fiery birth may have created hundreds of oceans' worth of water - Science Daily",
@@ -11946,7 +11985,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:36.588929+00:00",
       "id": "c9661b220f93408c",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.939251+00:00",
       "attempts": 5,
       "source_pipeline_version": 6,
@@ -12141,7 +12180,7 @@
           "reason": "The frame depicts a scientist in a laboratory setting working with test tubes, serving as relevant B-roll for medical and scientific research."
         }
       },
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "Candidate retry limit reached; deliberate retry required"
     },
     "caea1d5875fac7ee": {
       "title": "Octopuses use a unique hidden 'switch' in the brain to preserve memories, Israeli study finds - The Jerusalem Post",
@@ -12154,12 +12193,13 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:37.057084+00:00",
       "id": "caea1d5875fac7ee",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.094216+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:06:33.444698+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:24:29.847341+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "00c9961015663274": {
       "title": "Scientists discover a hidden way to control blood sugar without insulin - Science Daily",
@@ -12804,12 +12844,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:45.184584+00:00",
       "id": "87220e532308cea4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.009113+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:10:21.944557+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:24:38.440496+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "f54ac3be4bc9d998": {
       "title": "[The Empty Stage in K-pop's Homeland 15] The Trap of Competing to Build Performance Venues... Government Must Set a Nationwide Supply Strategy - 아시아경제",
@@ -13424,12 +13465,67 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
-      "attempts": 1,
-      "source_pipeline_version": 5,
-      "last_attempt_at": "2026-12-10T12:21:35.452826+00:00",
-      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
+      "attempts": 2,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-12T21:25:02.877945+00:00",
+      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds",
+      "stock_reviews": {
+        "5c5575b2309f412455e853d773af5554ebdc43d8da487bc0e06dcd4252549404": {
+          "matches": true,
+          "reason": "The frame shows a close-up anatomical animation of a human brain, which directly relates to the video's topic on brain health and metabolism."
+        },
+        "9433ddfba634e742f6f8dadf66b23bd01bee82714cc5160362d6534ad43be5b2": {
+          "matches": true,
+          "reason": "The frame displays a clear 3D model of a human brain against a blue background, perfectly fitting the video's theme of brain health and energy consumption."
+        },
+        "0f58774a5cc762a98758e13349d8ecd9af1940740afbf350a0acc3634ec7edd7": {
+          "matches": true,
+          "reason": "The frame features stylized human heads with visible brain structures, symbolizing neurology and brain health in line with the video topic."
+        },
+        "8dd64a5577d617d5b64ccf4a749acc395a5ae2902942618febe2767eff4162ec": {
+          "matches": true,
+          "reason": "The frame depicts a brain silhouette integrated with circuit patterns and glowing neural activity, aligning well with the theme of brain function and health mechanisms."
+        },
+        "20899d8c01a618b7d482e227aa3cf225ef9a86b2413878cde9f532e6b6b0dbf7": {
+          "matches": true,
+          "reason": "The syringe and liquid imagery metaphorically relate to targeted mechanisms and health solutions discussed in the video context."
+        },
+        "4d7bbfa08c79e9710e90c50e43fb9553d259979552651ee4dc9044e95cd76087": {
+          "matches": true,
+          "reason": "The action involving a medical device relates well to the theme of health solutions and delivery mechanisms."
+        },
+        "e15cc81cfe49e12340565bcea529ab322c43395196227981490f9c3bc9056417": {
+          "matches": false,
+          "reason": "A generic thermometer graphic has no meaningful connection to brain health, lipids, or blood-brain barrier transport."
+        },
+        "a8cd6156cab2f395dd79db961dc113af26194a27cb792d54265243720152166d": {
+          "matches": true,
+          "reason": "Close-up of a syringe relates to medical and scientific treatments, fitting the health solutions and delivery mechanism theme."
+        },
+        "6bb2e61f125049d89a749fd90b8890a07c14f390df764c85975d7de5311093b2": {
+          "matches": false,
+          "reason": "The frame shows a person speaking in front of an animated background with a prominent corporate logo on their t-shirt, which is unrelated to the video topic about brain health and LPC."
+        },
+        "49b262a0b6011319d4b64110fc36c5cdec324e7183622feb394d482cf478ea22": {
+          "matches": true,
+          "reason": "The image illustrates molecular structures and biochemical concepts relevant to the discussion of lipids and transporters in brain health."
+        },
+        "2c0c5114c5b8e96017e35d622e522ec0b650f4dcba16eca768df6dc9c00f9c93": {
+          "matches": true,
+          "reason": "The frame depicts chemical structures, supporting the video's focus on biochemical mechanisms and molecules."
+        },
+        "caed24f5d76a12e7b5cb432f499711652e637e056c9cc900925e7e8ffa5aaa46": {
+          "matches": true,
+          "reason": "The frame shows protein structures and biological macromolecules, which is meaningfully related to the video's theme of biological health solutions."
+        },
+        "7a1d8c9cb29cbd23149bfd1507ce42ccb75db0ce7f006c06ee48091552e5339a": {
+          "matches": false,
+          "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -13741,11 +13837,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.783590+00:00",
       "id": "b244af4586a2a378",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.713132+00:00",
-      "attempts": 4,
+      "attempts": 5,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:07:13.481645+00:00",
+      "last_attempt_at": "2026-12-12T21:21:43.308110+00:00",
       "stock_reviews": {
         "4cc479a6af8846da8283474a9b897e8e02d6fe7687eda01a67da2fb0470f4fc7": {
           "matches": false,
@@ -13866,9 +13962,13 @@
         "df78a0c19d35f941efbb3795cbb16e2d3e7eaa1ab4dae61d5b68920ffd59b2a7": {
           "matches": false,
           "reason": "The frame shows someone reviewing charts and taking notes, which does not relate to the biological and quantum research described in the video."
+        },
+        "218cc85b7bd8022a2bc51f8e257359e5151bfa9aaccd408b29bcd8392de9705c": {
+          "matches": true,
+          "reason": "The frame shows a researcher using a computer, which fits well with the scientific research and data analysis context of mapping quantum effects and tadpole responses."
         }
       },
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "b9a7a8bb6c1095e0": {
       "title": "Terminal-Bench-Science: A Task-Level Analysis - alphaXiv",
@@ -13881,11 +13981,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:47.854984+00:00",
       "id": "b9a7a8bb6c1095e0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.780706+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T20:55:51.616115+00:00",
+      "last_attempt_at": "2026-12-12T21:22:24.347745+00:00",
       "stock_reviews": {
         "67dcf9608f17987fbebb521734bd3af58e0d20e8059835477055af27d89af18c": {
           "matches": true,
@@ -13972,7 +14072,8 @@
           "reason": "The frame displays glowing jellyfish tanks in an aquarium setting, which is generic and unrelated to AI scientific research or terminal-based tasks."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 404; no paid fallback attempted"
     },
     "6ce5638131c68849": {
       "title": "Scientists Align Crystals to Unlock a New Generation of Semiconductors - AZoM",
@@ -13987,9 +14088,9 @@
       "id": "6ce5638131c68849",
       "status": "HOLD",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:06:27.271027+00:00",
+      "last_attempt_at": "2026-12-12T21:22:46.317926+00:00",
       "stock_reviews": {
         "36abeafaef8032f6eb36c74b54229cbb0ee651ac2182fb86d6ea4cfcce73ba99": {
           "matches": true,
@@ -14036,8 +14137,8 @@
           "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Script length outside target range: 53 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 53 words; need 54-90 for 30 seconds",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -15087,62 +15188,164 @@
       "status": "QUEUED",
       "created_at": "2026-12-12T21:04:35.776216+00:00",
       "attempts": 0
+    },
+    "b50ab66e05d19aa7": {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:08:28+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:21:28.448132+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b50ab66e05d19aa7",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:42.778875+00:00",
+      "attempts": 0
+    },
+    "1c2208e75d96a4ae": {
+      "title": "'Hostility Toward Americans' Added to U.S. Visa Screening Under Trump's New Order - Latin Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWE2Sm16YVVMVTVqUmhaUXl5ckVWSllBa3p1R3pxeXo1eGMyQUdWTkIxZzVlOWtLazJmcDdXWEpseXh4R1F3OG5zRGpuamhncDlOSTdfWFpfclk0V2k3ZVJmdWJabWNzekdqZmxlR092eGt2RmsxTGM2aENhWS1JSmpEdw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T18:37:04+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:21:40.249770+00:00",
+      "id": "1c2208e75d96a4ae",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:42.873870+00:00",
+      "attempts": 0
+    },
+    "b92b2ecfc333940d": {
+      "title": "Syrian activist returns to Sednaya prison where he was detained",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:33:11+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:21:31.822418+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b92b2ecfc333940d",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:42.947295+00:00",
+      "attempts": 0
+    },
+    "3c8e681e4807899b": {
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:31:28+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-12T21:21:31.885340+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3c8e681e4807899b",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:43.008104+00:00",
+      "attempts": 0
+    },
+    "24076bc1dc34c3a5": {
+      "title": "Trump conditioning authorization of Saudi nuclear deal on Israel normalization – report - The Times of Israel",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSXA2NzRyWnJ6OHg3ZENmOWRxU3FPN0lzd1d0eXU5MDRGX3VJeW9waUZqa3pCUk15aVhIcW1PYVdQRzNjVU05Q3dIbGdwbnpfOUlwdU14akkyUUZzNEh4NkJMYkpKZlQwbExBZ2dGQUtWY3NSWFlvaTk4UHpJclYzcVNZa3BoeTNZeU1kZkVVMnVEOGFZWjRKS0tCNHB4aW14eTh0TldQUGFNNTY3enc4S2JrZ0FablnSAbwBQVVfeXFMTWRxUlV2bHBZUU8xR0RGSk9uQ0dWdDEtU2NkdkN2M0NkSTItbmRteEM0c0FoVkdla3gwdDNGV29DWFc2a09fUWNDZ2Y5bGMwVndQQ0ROck9ycWJzQm9GVWVjcFpBTDZiRzBNbkRFNHhUZHNFWlRQRGowR2Z1MXdtR0R4RVdTZV9nN3FUOC04ZDRpT2ZEc0V0TGdZNW1MZkhDb3F3cTlRVVBMeWVYVVd3LWpuOVkteXNZSWVvTVQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T16:06:50+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:21:41.864723+00:00",
+      "id": "24076bc1dc34c3a5",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:43.119647+00:00",
+      "attempts": 0
+    },
+    "75b94169dd1f6695": {
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump - DW.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNUG5ERWh3QVF2TTFXbTRQMXA0LVV3Q3d0bS1XMC0wWGZ3cnBkTFBKRldOdVZiUlBXU00xdXVScllHMjNxa3pRR2JJMGY2c2dOZFI4ZXAzN0RfWlo0TEthQnJZOEFGUE1STHhTUmM0S0NfaFZNZUdpUWFHT3lDVzZ2dFROLVpCUVdhZFJXSzI4dmR6QlIzMnlhYno3T1UwQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T13:09:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:21:39.792858+00:00",
+      "id": "75b94169dd1f6695",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:43.186866+00:00",
+      "attempts": 0
+    },
+    "22fb6d6a013b4265": {
+      "title": "Bibliometric Map Traces Two Decades of Hemozoin Research - Bioengineer.org",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNejNQMDJDazlnejRvbG5TQ3l0LTlOS3NfQUd6R2NrQWRrUGx4bVlQaXVHNXZ1WVJmT2FWUkdTdlJwM3NaWmNiOUxOY0ViSVladlZyZTVpTC1MdnI0dkEwM01LbVBIWGlhbUZ0OEduOC14Tlo0RE5mV3pISC1qdUhNVE9fc3h0Vm5M?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-12T21:21:36.230773+00:00",
+      "id": "22fb6d6a013b4265",
+      "status": "QUEUED",
+      "created_at": "2026-12-12T21:21:43.266906+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-12",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 71,
-    "ai": 64
+    "pixabay": 72,
+    "ai": 85
   },
-  "content_cycle_index": 2,
+  "content_cycle_index": 3,
   "content_batch": {
-    "category": "science",
-    "completed": 2,
-    "story_keys": [
-      "oxford scientists discover a material that breaks a fundamental rule of solar energy",
-      "scientists discover a hidden way to control blood sugar without insulin"
-    ],
+    "category": "movies",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-      "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-12T21:04:35.794429+00:00",
+    "started_at": "2026-12-12T21:21:43.282437+00:00",
     "attempted_ids": [
-      "00c9961015663274",
-      "f8afcbd73d153658",
-      "0b218719b2d7b598",
+      "b244af4586a2a378",
+      "b9a7a8bb6c1095e0",
       "6ce5638131c68849",
-      "ae46e29a32a57ae5",
-      "c9661b220f93408c",
-      "b244af4586a2a378"
+      "3a44bdb665e0ff78",
+      "caea1d5875fac7ee",
+      "87220e532308cea4",
+      "2eaf715f2f305a4a"
     ],
-    "completed_ids": [
-      "00c9961015663274"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "00c9961015663274": 4,
-      "f8afcbd73d153658": 8,
-      "0b218719b2d7b598": 7,
+      "b244af4586a2a378": 1,
+      "b9a7a8bb6c1095e0": 0,
       "6ce5638131c68849": 3,
-      "ae46e29a32a57ae5": 8,
-      "c9661b220f93408c": 2,
-      "b244af4586a2a378": 0
+      "3a44bdb665e0ff78": 6,
+      "caea1d5875fac7ee": 3,
+      "87220e532308cea4": 0,
+      "2eaf715f2f305a4a": 8
     },
     "deferred_draft_ids": [
-      "f8afcbd73d153658",
-      "0b218719b2d7b598"
+      "2eaf715f2f305a4a"
     ],
-    "ai_pause_reason": "Per-run AI allowance reached; job saved for the next run",
-    "finished_at": "2026-12-12T21:07:19.966174+00:00",
+    "categories_deferred": [
+      "science"
+    ],
+    "finished_at": "2026-12-12T21:27:30.551125+00:00",
     "attempted": 7,
-    "completed": 1,
-    "gemini_request_attempts": 32
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
+    "gemini_request_attempts": 21
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -15216,5 +15419,19 @@
       "completed_at": "2026-12-12T21:07:23.310693+00:00"
     }
   },
-  "deferred_content_batches": {}
+  "deferred_content_batches": {
+    "science": {
+      "category": "science",
+      "completed": 2,
+      "story_keys": [
+        "oxford scientists discover a material that breaks a fundamental rule of solar energy",
+        "scientists discover a hidden way to control blood sugar without insulin"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+        "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
+      ]
+    }
+  }
 }
