@@ -16371,6 +16371,54 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T07:09:51.203151+00:00",
       "attempts": 0
+    },
+    "d28413e78587ba4d": {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T18:35:31+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:14:54.613286+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d28413e78587ba4d",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:15:11.528384+00:00",
+      "attempts": 0
+    },
+    "6187fb06c1094897": {
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T17:59:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:14:55.513286+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6187fb06c1094897",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:15:11.657856+00:00",
+      "attempts": 0
+    },
+    "20f196b5090e5d55": {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T14:21:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:14:54.099438+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "20f196b5090e5d55",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:15:11.799511+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16383,7 +16431,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T07:09:51.217612+00:00",
+    "started_at": "2026-12-13T07:15:11.823002+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16397,7 +16445,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T07:09:51.263618+00:00",
+    "finished_at": "2026-12-13T07:15:11.912338+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16497,5 +16545,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
