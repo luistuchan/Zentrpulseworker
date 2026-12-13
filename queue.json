@@ -16467,6 +16467,54 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T07:20:23.845939+00:00",
       "attempts": 0
+    },
+    "4b24e80933954a92": {
+      "title": "What we know about the deadly Serbia factory blast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:34:05+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:25:26.379502+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4b24e80933954a92",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:25:38.660013+00:00",
+      "attempts": 0
+    },
+    "05cf021d4ba6bef7": {
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T07:42:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:25:24.538823+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "05cf021d4ba6bef7",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:25:38.757250+00:00",
+      "attempts": 0
+    },
+    "59a86272902a84e9": {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T06:02:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:25:24.744972+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "59a86272902a84e9",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:25:38.875264+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16479,7 +16527,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T07:20:23.860445+00:00",
+    "started_at": "2026-12-13T07:25:38.894077+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16493,7 +16541,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T07:20:23.906876+00:00",
+    "finished_at": "2026-12-13T07:25:38.947063+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16593,5 +16641,5 @@
       ]
     }
   },
-  "local_query_cursor": 1
+  "local_query_cursor": 2
 }
