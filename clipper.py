@@ -658,7 +658,7 @@ def caption_file(words, start, end, path, api, creator=''):
     selected = [w for w in words if w['end'] > start and w['start'] < end]
     # Reuse the existing caption style but replace its estimated phrase timings.
     api.captions('caption style template', max(.1, end-start), path)
-    header = path.read_text().split('Dialogue:', 1)[0]
+    header = path.read_text().split('Dialogue:', 1)[0].replace('&H00101010', '&H00552432').replace('&H0000D7FF', '&H0047D7FF')
     chunks, chunk = [], []
     for word in selected:
         if chunk and (len(chunk) >= 4 or len(' '.join(x['word'] for x in chunk + [word])) > 26):
@@ -669,9 +669,15 @@ def caption_file(words, start, end, path, api, creator=''):
         chunks.append(chunk)
     rows = []
     for chunk in chunks:
-        text = ' '.join(x['word'] for x in chunk).replace('\\', '').replace('{', '').replace('}', '').replace('\n', ' ')
-        rows.append(f'Dialogue: 0,{api.ass_time(max(0.,chunk[0]["start"]-start))},'
-                    f'{api.ass_time(min(end-start,chunk[-1]["end"]-start))},Default,,0,0,0,,{text}')
+        tokens = [x['word'].replace('\\', '').replace('{', '').replace('}', '').replace('\n', ' ') for x in chunk]
+        for j, word in enumerate(chunk):
+            lo = max(0., word['start']-start)
+            hi = min(end-start, chunk[j+1]['start']-start if j+1 < len(chunk) else word['end']-start)
+            if hi <= lo:
+                continue
+            styled = ' '.join(r'{\c&H47D7FF&\bord7\3c&HAA3985&}' + token + r'{\rDefault}' if k == j else token
+                              for k, token in enumerate(tokens))
+            rows.append(f'Dialogue: 0,{api.ass_time(lo)},{api.ass_time(hi)},Default,,0,0,0,,{styled}')
     # Attribution is preserved in the accompanying caption, not burned into the video.
     path.write_text(header + '\n'.join(rows) + '\n')
 
@@ -778,18 +784,21 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
                   '[v][brand]overlay=72:130:repeatlast=1[marked];'
                   f'[marked]fps=30,subtitles={subs.as_posix()},format=yuv420p[out]')
         api.run(['ffmpeg','-v','error','-y','-ss',f'{lo:.3f}','-i',str(source),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
-                 '-filter_complex',graph,'-map','[out]','-map','0:a:0','-c:v','libx264','-preset','veryfast',
-                 '-crf','21','-c:a','aac','-ar','48000','-ac','2',
-                 '-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(part)], timeout=300)
+                 '-filter_complex',graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
+                 '-crf','21','-movflags','+faststart',str(part)], timeout=300)
         parts.append(part)
     concat = folder / 'clip-concat.txt'
     concat.write_text(''.join("file '"+str(p)+"'\n" for p in parts))
     output.parent.mkdir(parents=True, exist_ok=True)
     partial = output.with_name('video.partial.mp4')
     api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(concat),
-             '-c','copy','-movflags','+faststart',str(partial)])
+             '-ss',f'{start:.3f}','-i',str(source),'-map','0:v:0','-map','1:a:0',
+             '-t',f'{end-start:.3f}','-c:v','copy','-c:a','aac','-ar','48000','-ac','2',
+             '-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(partial)])
     quality = api.media_quality(partial, end-start)
     quality['layout'] = 'full-screen portrait crop; no blurred padding'
+    quality['audio_edit'] = 'single continuous original source interval; normalized once'
+    quality['caption_style'] = 'gold active word, purple outline, white supporting words'
     measured = active_picture(partial, 0, end-start, 1080, 1920, api)
     if measured[0] < 1080*.94 or measured[1] < 1920*.94:
         raise api.Hold('Output still contains persistent black borders; reject rather than deliver')
