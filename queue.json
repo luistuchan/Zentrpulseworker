@@ -11955,11 +11955,11 @@
       "headline_score": 2,
       "discovered_at": "2026-12-08T04:20:34.840899+00:00",
       "id": "1f85c911e8bd6bdf",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-08T04:20:44.704845+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T05:27:00.051749+00:00",
+      "last_attempt_at": "2026-12-13T08:04:34.490748+00:00",
       "stock_reviews": {
         "7ded7cea27502adead914cb7c3a0eaa25969bcb5770069ccbde7b41116ceef77": {
           "matches": true,
@@ -12014,7 +12014,30 @@
           "reason": "The moving walkway in an airport terminal is relevant B-roll depicting travel and airport scenes."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "edit_analysis": {
+        "video_sha256": "a57a66200ff3861a9a1270affceb195831abfae65af1961e3f5663da0119b639",
+        "duration_seconds": 26.46,
+        "cut_times": [
+          4.437044,
+          9.037044,
+          13.437044,
+          17.937044,
+          22.041016
+        ]
+      },
+      "video_sha256": "a57a66200ff3861a9a1270affceb195831abfae65af1961e3f5663da0119b639",
+      "completed_at": "2026-12-13T08:05:24.484286+00:00",
+      "source_story_urls": [
+        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html"
+      ],
+      "rendered_pixabay_creators": [
+        "Activedia",
+        "NTbk",
+        "chayka1270",
+        "conolan",
+        "conte_public",
+        "tommyvideo"
+      ]
     },
     "a16ebb730860a6c0": {
       "title": "What other secret is Declan hiding about Rupert in Rivals? Jilly Cooper’s book explains it - The Tab",
@@ -12027,12 +12050,13 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:34.988125+00:00",
       "id": "a16ebb730860a6c0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.838320+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:59:47.261964+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "last_attempt_at": "2026-12-13T08:05:25.969345+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "c9661b220f93408c": {
       "title": "One in five cancers may share the same hidden weakness - Science Daily",
@@ -12775,7 +12799,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -12889,8 +12913,7 @@
           "matches": false,
           "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -13068,7 +13091,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13215,8 +13238,7 @@
           "reason": "An egg yolk in a pan is unrelated B-roll that does not connect to the scientific video topic."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -13229,7 +13251,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13380,8 +13402,7 @@
           "reason": "A frog swimming in a pond is completely unrelated to the topic of brain-controlled bionic limbs and cost reduction."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13493,12 +13514,86 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:59:55.366355+00:00",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "last_attempt_at": "2026-12-13T08:05:33.628045+00:00",
+      "stock_reviews": {
+        "ed1f0d0c1a93dd7d61855452b6d52cedd7a370cd791ca2ff92f9eeeaa5a26495": {
+          "matches": true,
+          "reason": "The frame features a prominent red carpet leading through an entrance, which illustrates the thematic use of red objects highlighted in the video."
+        },
+        "57baa3c77e504eeab514f16d69ce36732aae7881fad36248664a7fbdbf38e0c9": {
+          "matches": true,
+          "reason": "The person holding a bright red umbrella outside a building directly relates to the discussion of striking red objects signaling supernatural presence in ordinary moments."
+        },
+        "69fc3e1698e8ae691e8700e89f87b5facde770cba8bd777a0d0abf3be237a8ee": {
+          "matches": true,
+          "reason": "The weathered red door serves as a direct visual example of the red objects symbolizing intrusion from another world, as mentioned in the video."
+        },
+        "1b8a46e862395da7b8e0f8f565e602d7a7bd5e5ad616ef92bf48143b6135bed0": {
+          "matches": false,
+          "reason": "The shot of a bunker entrance surrounded by bushes with small red berries lacks a clear, prominent red focal point relevant to the specific thematic discussion of red in the film."
+        },
+        "4c8877b06fe558a7214c94e9f2eb3e27f44b9a630180b9f2685dc7f9f1df2cd3": {
+          "matches": true,
+          "reason": "The frame features branches with vibrant pinkish-red flowers, fitting the thematic focus on striking red details."
+        },
+        "1b618914cd5f7e8e285647dad3a686841ad7371a7e3cd634455709e2fb3f9e93": {
+          "matches": true,
+          "reason": "The frame shows a field of bright red poppies, aligning well with the prominent use of red objects highlighted in the video."
+        },
+        "dd9e9416ff7f14f6de64e9ac4c364c93a809516bf00b322c168840256b882815": {
+          "matches": true,
+          "reason": "The frame displays a scarlet macaw with vibrant red plumage, which connects visually to the video's emphasis on the color red."
+        },
+        "6b48c9545d0b883daaf637e2821b9979300853ebf3826ffa724ec703ee26ae0a": {
+          "matches": true,
+          "reason": "The frame features microscopic red blood cells or tissue, visually tying into the reddish tones and thematic discussions of the video."
+        },
+        "8cce0b727defb902affc0f7db65b4b01ab7cd57415957ea7f25b4bdc27b25e41": {
+          "matches": true,
+          "reason": "Atmospheric forest scene with mystical lighting that fits the supernatural and mysterious tone of The Sixth Sense discussion."
+        },
+        "8a327d11e620dbc0a07754e03d0e37d54858e5979c145d36be41bdf60dfc4543": {
+          "matches": true,
+          "reason": "Dark, spooky moonlit tree branches provide a fitting eerie B-roll background for talking about a supernatural thriller."
+        },
+        "e4a16aab544a178c57e9e53b7cf73e80781c6bb31bdfbec679b16a3b8b8b0273": {
+          "matches": false,
+          "reason": "A minimalist, abstract black-and-white shot of a person lying down is too generic and unrelated to the specific topic of the color red in The Sixth Sense."
+        },
+        "c93fb414a05d79ba9e799b24fa94a1d00a91ef99a3b8b01e3f750bfc66410e25": {
+          "matches": false,
+          "reason": "A silhouette of a person walking on a path at sunset lacks a clear thematic connection to the movie analysis or the color red."
+        },
+        "35092bab046b92a6cc260aa78452d68b9d818e6951bcdbedb4af1cba837ecc7b": {
+          "matches": true,
+          "reason": "Shows a vintage television displaying static, which fits the film analysis and cinematic themes of the video."
+        },
+        "9d5faf5c4e96e13ee11527ce7d533d8e16efb619a36521ef674f59afebc48e83": {
+          "matches": true,
+          "reason": "Shows a CRT television in a dark room with red lighting, fitting the spooky and suspenseful aesthetic of The Sixth Sense discussion."
+        },
+        "52bfb7e1fbf3f18fbad9c9295fe1bf1c760f419c94fad856b2fa8a787d1eb893": {
+          "matches": true,
+          "reason": "Shows a film reel and projector, which relates well to discussing movies, filmmaking details, and hidden visual clues."
+        },
+        "8aeb97c6faecfee829bd3bc0cc770e245c5ae9661fe732002319d7fe6c1ce7a8": {
+          "matches": false,
+          "reason": "Shows a grid wall of numbered tiles or control panels, which is generic and lacks a meaningful connection to the video topic."
+        },
+        "181d93fa5cf133a62b85c681c8678b3860be6a83c363a7e56279e255de5fcf1f": {
+          "matches": true,
+          "reason": "The macro view of a detail under magnification relates well to the theme of looking closely for hidden clues in the movie."
+        },
+        "d9d2d856641d5260206052bdd304fee221f12b9f9f05e0f499e1cf703675ba50": {
+          "matches": true,
+          "reason": "The shot showing a magnifying glass inspecting details connects directly to the concept of hidden clues and repeat viewing."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -13526,7 +13621,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13585,8 +13680,7 @@
           "matches": false,
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -13632,7 +13726,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -13755,8 +13849,7 @@
           "reason": "Shows a cracked egg yolk in a pan, which is unrelated to the topic of AI in biological research and genomics."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -14339,7 +14432,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-11T00:39:11.668319+00:00",
       "id": "4be373e6c969b387",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -14481,8 +14574,7 @@
           "matches": false,
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -15035,9 +15127,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-12T20:54:02.592630+00:00",
       "id": "7d9411c2cebf763b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:13.070534+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:05:24.505532+00:00",
+      "blocker": "Editor rejected candidate: The source material discusses hidden background details and cameos from a fictional movie franchise (It Chapter One and It Chapter Two) involving copyrighted film assets and fictio"
     },
     "b6015593ab7d655c": {
       "title": "New Materials Science Center to spark discovery through cross-discipline research - UC Santa Cruz - News",
@@ -15602,9 +15697,94 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T05:26:46.422698+00:00",
       "id": "c02626fb3100ce1a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:59.676377+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:06:39.110504+00:00",
+      "stock_reviews": {
+        "8b0cc2e5c0d5c6273bc2636a48ed0395f99678a23776a06fb94b645bca4c8acb": {
+          "matches": true,
+          "reason": "This frame shows handwriting in a notebook, which relates well to the video topic discussing document experts analyzing handwriting styles in the ransom note."
+        },
+        "56b2c0e143fd3562316a5ae2b82ffbb8590c4c26c9a1da723d96e7c45a9a4536": {
+          "matches": false,
+          "reason": "This frame shows a severed car with divorce-related text on it, which is completely unrelated to the JonBenét Ramsey case and ransom note."
+        },
+        "b3bce39e93e18535d5576f27f376e1be42febf19ff7fc03a8cc05905f1f31826": {
+          "matches": false,
+          "reason": "This frame shows a display of cherries at a market, which has no connection to the JonBenét Ramsey case or the ransom note."
+        },
+        "8508afdf880591054e6c500241e44a4a9d8dca362db8ce8736e835249e2a813d": {
+          "matches": false,
+          "reason": "This frame shows generic and unrelated graphic text spelling 'MUSIC', which is irrelevant to the video topic."
+        },
+        "2edf9f60f0d3c83a2ac3a3b0523201469497fbe8060918f6ef5ce2e5cfb00324": {
+          "matches": true,
+          "reason": "The frame shows counting money, directly relating to the ransom note demanding a specific sum and the Christmas bonus context."
+        },
+        "c3c7f8935fba1ed17014376aba7a9e162414ffdb58b3e204630a91a2f7476624": {
+          "matches": false,
+          "reason": "A person working at a laptop with a fan is unrelated to the JonBenét Ramsey ransom note topic."
+        },
+        "f2ca5e634e8745d61b9baa3ccd96e0430b0caee29187098685fe43fb04bfe8b1": {
+          "matches": true,
+          "reason": "The frame depicts stacks of cash and counting money, appropriately illustrating the ransom demand discussed in the story."
+        },
+        "ec7f015ed354ce43c57a8404f4bfaaf9fab94d069698662b2e64e634b7311bab": {
+          "matches": true,
+          "reason": "The frame shows someone counting paper currency, which connects well to the theme of ransom money in the video."
+        },
+        "136c444451543cfdb73e1ff1c8535eae8fcca43851cf0abb6b8dce4bd38412b6": {
+          "matches": true,
+          "reason": "Shows an ink bottle, which is relevant to handwriting analysis of the ransom note."
+        },
+        "231b392d29345d0909e7c232a44b07cc5344c909962fe8b8052399b1d28f4519": {
+          "matches": true,
+          "reason": "Shows someone writing on paper with an ink pen, fitting the theme of analyzing the ransom note's handwriting."
+        },
+        "6aeb8700bc4e10ca0a6da75806901c7f7d2e49b37ccfa099d4b9251ab07fa9c5": {
+          "matches": true,
+          "reason": "Depicts an inkwell and desk setup, relevant to the segment discussing handwriting analysis of the letter."
+        },
+        "42e35bf207fe0412a447f7ddd8d260a3b4abf4e68a97274b21985fd6eb562903": {
+          "matches": false,
+          "reason": "Shows modern drawing tablets and a spiral notebook, which does not fit the historical context of the ransom note case."
+        },
+        "f1f6f2954aae38eda57402d48bc5b14a4ccffcf4a070c8efd6480c7612fd3d73": {
+          "matches": true,
+          "reason": "The vector illustration of a movie projector relates to the mention of famous lines from action films in the text."
+        },
+        "45a24937bebd1b6ae3c3ba28b9fe514209dd55b22b6dbb65b34f6cbb7b1a94d8": {
+          "matches": true,
+          "reason": "The close-up of a film projector mechanism appropriately supports the reference to action films."
+        },
+        "e42981d0b485db1ffacf35054d42a9f4c2a2422aae014831fed9402164238925": {
+          "matches": true,
+          "reason": "People watching a movie in a cinema visually ties into the discussion of action films referenced in the ransom note."
+        },
+        "df27238723c2afbe266d45f30d8c360bfa0958c0dc7cac5eee6e4d10e5be79b4": {
+          "matches": true,
+          "reason": "A projected film screen connects conceptually to the film quotes mentioned in the story."
+        },
+        "59d3aa108be58ba96ea60f428b6bdbfa2cde67425d44b5d04b0a7ef0cae277ac": {
+          "matches": true,
+          "reason": "The frame shows hands handling old, bound paper documents, which aligns well with the discussion of analyzing the ransom note."
+        },
+        "5a116a4b758dfa64db63e00068a96a5ba97a7e55c0db7e1977ae8381ba5a6a86": {
+          "matches": true,
+          "reason": "The frame depicts an old book and candlelit setting, fitting the investigation theme regarding handwritten notes and clues."
+        },
+        "00d5145e15e9e7d164cf3e8efbf1c34e09d6bb855191aa42fc742f0b8a4f1dc9": {
+          "matches": true,
+          "reason": "The frame shows someone browsing through the pages of an old book, relevant to analyzing written text and documents."
+        },
+        "a15a1ef7602a95bfa90e0bf9bbdaeba9aedf8c0820dfc5246a9f3bc295b35b13": {
+          "matches": true,
+          "reason": "The frame shows a close-up of reading and turning the pages of an antique book, matching the context of examining document clues."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "e58d4b669a0e2120": {
       "title": "Scientists Discover Cancer Cells Help Each Other To Survive Chemotherapy - SciTechDaily",
@@ -16737,34 +16917,49 @@
     }
   },
   "budget": {
-    "day": "2026-12-12",
+    "day": "2026-12-13",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 72,
-    "ai": 96
+    "pixabay": 13,
+    "ai": 20
   },
   "content_cycle_index": 3,
-  "content_batch": null,
+  "content_batch": {
+    "category": "movies",
+    "completed": 1,
+    "story_keys": [
+      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T07:59:11.731357+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
-    "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "categories_deferred": [
-      "movies",
-      "culture",
-      "president",
-      "music",
-      "world_news",
-      "creators",
-      "science"
+    "started_at": "2026-12-13T08:04:34.448476+00:00",
+    "attempted_ids": [
+      "1f85c911e8bd6bdf",
+      "7d9411c2cebf763b",
+      "a16ebb730860a6c0",
+      "d7edbc8ed07a1a32",
+      "c02626fb3100ce1a"
     ],
-    "finished_at": "2026-12-13T07:59:11.781220+00:00",
-    "attempted": 0,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 0
+    "completed_ids": [
+      "1f85c911e8bd6bdf"
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "ai_requests_by_candidate": {
+      "1f85c911e8bd6bdf": 0,
+      "7d9411c2cebf763b": 1,
+      "a16ebb730860a6c0": 3,
+      "d7edbc8ed07a1a32": 8,
+      "c02626fb3100ce1a": 8
+    },
+    "finished_at": "2026-12-13T08:07:53.896746+00:00",
+    "attempted": 5,
+    "completed": 1,
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 20
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -16843,6 +17038,13 @@
       "started_at": "2026-12-13T05:31:17.481316+00:00",
       "message_id": 120,
       "completed_at": "2026-12-13T05:31:20.716206+00:00"
+    },
+    "753c9a515e456e0d63a824dd278b06a11d695adbb77fa9387a6bc74cb3ac8fd7": {
+      "status": "DELIVERED",
+      "video_sha256": "a57a66200ff3861a9a1270affceb195831abfae65af1961e3f5663da0119b639",
+      "started_at": "2026-12-13T08:07:54.800404+00:00",
+      "message_id": 125,
+      "completed_at": "2026-12-13T08:07:58.701322+00:00"
     }
   },
   "deferred_content_batches": {
