@@ -18171,6 +18171,36 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T13:18:00.284522+00:00",
       "attempts": 0
+    },
+    "7593dbf4c6573374": {
+      "title": "Cuba's Communist Party says defense is top priority amid US threats - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXlrNFZHbEQyTlFpdkJaYVg4OWVTbjlseVFWNjVXbkFCTGpTOVY2dzBjbDdSNHNNOUJtNXBBTndJdF9DdkF2QWdoWmFnNVpmQW1JZmQxMWF3QTVYLUtwVGJWVkpvX1pXeWg5eWFKU3VPVVk1RENfU2RjZ2ZXMTlpWFF1Y1BXTEtBUzlURmFXN01RUFdjdzM3T19URFZFY1RQekNDS1NrVWs?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T13:11:12+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T13:23:36.037743+00:00",
+      "id": "7593dbf4c6573374",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T13:23:36.411790+00:00",
+      "attempts": 0
+    },
+    "341545c800470fce": {
+      "title": "Trump says Putin will join G20 summit in Florida via Zoom - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0c0cDNmNnZNbTdaTTdJUllGMDVIUHlDbkhSb3QwTU9OSzJDbHp6QzVUYWtCeWQtdGhuVHFOZXljUVBuRkdhX1hnYzJ6M19UT3NhUFBsRmM2YTNkcGhnQ0drcXpmcExGSTRnYzh3SFBTTG5Sb1pqcjJBNXBkTVJQVHc0ekY1Z1dZRExWZmRSMC1kNXB4b0QtamdiN0U?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T13:09:56+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T13:23:34.054798+00:00",
+      "id": "341545c800470fce",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T13:23:36.505992+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18183,7 +18213,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T13:18:00.305724+00:00",
+    "started_at": "2026-12-13T13:23:36.524031+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18197,7 +18227,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T13:18:00.392828+00:00",
+    "finished_at": "2026-12-13T13:23:36.625261+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18336,5 +18366,5 @@
       ]
     }
   },
-  "local_query_cursor": 9
+  "local_query_cursor": 10
 }
