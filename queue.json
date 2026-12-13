@@ -17519,6 +17519,37 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T08:43:35.571648+00:00",
       "attempts": 0
+    },
+    "702c063cf843271d": {
+      "title": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T09:09:15.599416+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "702c063cf843271d",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:09:24.670525+00:00",
+      "attempts": 0
+    },
+    "144109e1ae13b3f6": {
+      "title": "‘SNL’ Makes Grim Prediction About JD Vance’s Path to the Presidency - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1pZcFU1dXluNHMyVnhScWd6TlpxdGxYam9zbFZSYnk1Mlh3NkJKTjlkTmNGcFNxWlkwQnNNOHlSRzN4ZWE1bTZyZGtxMFd5d1JQTHlWaTdyNk1XNnlKaEZIaTFDQTM4TF81eHV1REhORjJKZkVwVGRQcFRoOHhGX09abkltWmZhclFYUC1pcUlRaFYtRzVfNmxXZWVidXhGN0ZreHREczN6ZERGQXlneVdwSlhOam9aM041bWtQbWx4UW9G?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:22:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T09:09:24.573391+00:00",
+      "id": "144109e1ae13b3f6",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:09:24.794534+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -17531,7 +17562,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T09:03:46.531287+00:00",
+    "started_at": "2026-12-13T09:09:24.813416+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17545,7 +17576,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T09:03:46.597957+00:00",
+    "finished_at": "2026-12-13T09:09:24.880926+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17684,5 +17715,5 @@
       ]
     }
   },
-  "local_query_cursor": 2
+  "local_query_cursor": 3
 }
