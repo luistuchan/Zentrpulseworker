@@ -17343,9 +17343,10 @@
       "discovered_at": "2026-12-13T07:37:06.171608+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c861d6889c51ea04",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:37:21.327547+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e20189e931e41adb": {
       "title": "Hormone deprivation kills prostate tumor cells through ferroptosis, Eric Topol reports - Digg",
@@ -18417,7 +18418,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T15:07:26.641371+00:00",
+    "started_at": "2026-12-13T15:13:07.797760+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18431,7 +18432,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T15:07:26.712403+00:00",
+    "finished_at": "2026-12-13T15:13:07.918353+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18570,5 +18571,5 @@
       ]
     }
   },
-  "local_query_cursor": 4
+  "local_query_cursor": 5
 }
