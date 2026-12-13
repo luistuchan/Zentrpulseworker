@@ -15728,7 +15728,100 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Source spoken language is not confidently English; select another clip"
+      "blocker": "Excluded by Pulse editorial category policy"
+    },
+    "f4af05726c0a6432": {
+      "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T02:15:58+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:42:21.400990+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f4af05726c0a6432",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.047018+00:00",
+      "attempts": 0
+    },
+    "b08f123e48247169": {
+      "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms - Sky News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmZTUVB0WnhOenRZekZWVGkyQWt4QzlNOVhUWFgtU1BLMmJqeUF2UF9hc01mWTlwOWlUbDREc3cydzA0M3hTMHFUdndqU3U0ZkhHZkVvdWlPeEJ6aDhwYVBWbHpqODRSaHJPNjkzSjE2SjF0b29ZUWVjdGkxRm9EZ1dMQzlnWTNFWm9Wek1mNENPdjZhQVZUTk5RT3JaQ3pmSkk1WTRFMTRiRlY0RWow?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T03:09:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:42:30.599707+00:00",
+      "id": "b08f123e48247169",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.137927+00:00",
+      "attempts": 0
+    },
+    "d7e2ed9ed5350c05": {
+      "title": "Nearly 1,000 Santas take over London streets for charity ride",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T01:44:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:42:21.491345+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d7e2ed9ed5350c05",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.212591+00:00",
+      "attempts": 0
+    },
+    "dedd6c95aece1e2d": {
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T01:18:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:42:21.585916+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dedd6c95aece1e2d",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.290787+00:00",
+      "attempts": 0
+    },
+    "3f421d3c350dd0d9": {
+      "title": "Trump attends Army-Navy game with Air Force One flyover to honor 25th anniversary of 9/11 - WJAR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwNBVV95cUxOaDFUOG91aFVhdFZTNmJxX1JfTzRsZ1NSS1hBWTVwNlNiQzY4NGl1ek5OaWpaaDJDc2JoU2hvTHlQSjRVWkV6ZWRLZUtNNGU5dlpBM2RyRkh5aEcyeXZRd0xlSEt5ay1fazkwQlpTenBNUDNHV2VBTDgyX3B6MGxCQmVKSzNSSnJaQlhBNjNMNTB2UThRYTh0UVVkRS1yTktRQzVIaUZka3JVNzY5S3R2YVNpdmg1LWFiVlcwRFNudGthV3FvQlNKQV9QYmo0a0FhVGlUTHAyVHFDMFZZTE9KQU9LSlpWeGRKOEdPYzNNemlUVjg4UVhnUmVsYkRTOW1qRUhQcnV2dHB0Z20xbkFlRlRoT3RNemRvMFY2QVpuajJrY0Q3a3VaSWprd25MelRmcXhnMnZmc0RSVmhlMWRjcENWTlRKLU1oTXk3dFc2MXVrOEdZU0U4VG5CVFNpb2w3b1BpQWlGQk51cDk3THZEQXFiYWxpRDAtVzhzTXBvQUREeHdTcjJseWlWSWM2QkJCakdUQWEwem5QRE0?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T22:47:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:42:29.973960+00:00",
+      "id": "3f421d3c350dd0d9",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.397916+00:00",
+      "attempts": 0
+    },
+    "57019ec7c8c038b6": {
+      "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown - Time Magazine",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTd1TE1BdHVXV0lRUGhieHRjaFFTUDdsOUplUHVYTzZPSWYzV3JfSFdFWG43MEJNTEx2ZEtCWGxseFVxR2w0WWtDUDBPLS1rNk5HaXF4NzJqTnRsXzFnN1lfYXN1VGRLUExOOWlNbktmZjVIbUtCR21MWGw1UlpJc1BOc0x4RE95QUVXZHluNEpvdGNGYU5URFNZdTNSLVdlbG5qVQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:12:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:42:29.043820+00:00",
+      "id": "57019ec7c8c038b6",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:42:32.488497+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -15741,10 +15834,8 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T05:36:28.231403+00:00",
-    "attempted_ids": [
-      "06b1b71dbc43f97d"
-    ],
+    "started_at": "2026-12-13T05:42:32.504417+00:00",
+    "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
@@ -15757,8 +15848,8 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T05:38:05.403299+00:00",
-    "attempted": 1,
+    "finished_at": "2026-12-13T05:42:32.547696+00:00",
+    "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
     "gemini_request_attempts": 0
@@ -15857,5 +15948,5 @@
       ]
     }
   },
-  "local_query_cursor": 2
+  "local_query_cursor": 3
 }
