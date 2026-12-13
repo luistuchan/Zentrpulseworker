@@ -1492,9 +1492,9 @@
       "id": "5c2fc0b7929fbd7e",
       "status": "HOLD",
       "created_at": "2026-11-16T10:36:13.824771+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:19:13.928140+00:00",
+      "last_attempt_at": "2026-12-13T08:28:35.115583+00:00",
       "youtube_visual_discovery": [],
       "stock_reviews": {
         "ba51fa8b3804262ad3fa9329c96be49a9e07ede9aaea5ea85ca40bfe7312d1b4": {
@@ -1552,10 +1552,46 @@
         "dbb1b8abccad6c7d75dd542c555ef8206b084173b9a84a4e5040132fc1d78d07": {
           "matches": true,
           "reason": "The shot of hands using a modern video game controller is relevant to the video game topic."
+        },
+        "4920a3bef0d8915f5c97da2e669dea5619f0272391e9bd8a8c363031a44e0973": {
+          "matches": true,
+          "reason": "The helicopter footage relates well to the military combat theme of Call of Duty on the Korean Peninsula."
+        },
+        "e0f0a59781f829279f1abc888722d7f845f6eaae26771d485e8ca9e5ca4615c0": {
+          "matches": false,
+          "reason": "The map shows the Middle East region rather than the Korean Peninsula."
+        },
+        "a1d7297dec06ef9e4b396f60c7f3eda9bad05569b8b5e1f64dcda70fb05bad8f": {
+          "matches": true,
+          "reason": "An outdoor military or training setting relates to the video game warfare topic."
+        },
+        "cb786d476746b3fc73df1b08b0aea534126e1b3bd61d1d7439e7563642eb5168": {
+          "matches": false,
+          "reason": "A laptop showing a generic map is unrelated to the specific music and Korean Peninsula war theme of the video."
+        },
+        "2bb0b1c1619bd6202fda85022697a01cb9c5ad02d52cc9f8cebe2d2400638b78": {
+          "matches": false,
+          "reason": "Generic underwater footage of fish unrelated to Call of Duty, JAMBINAI, or Korean music."
+        },
+        "24ecfb17716eef2e08417d7f09d360a810e16aab11cab1d4db6c2779e2da64ee": {
+          "matches": false,
+          "reason": "Generic aquarium footage showing fish swimming, unrelated to the video topic."
+        },
+        "e16e44c85e78b6986db8ecf6e8af9b6b917455a068e879871d0b261a8500bb67": {
+          "matches": false,
+          "reason": "Close-up of catfish in an aquarium, lacking any connection to the video's subject matter."
+        },
+        "204d762f33b0036f95f9342d949398c7a64800621bee7f4138bd94ef28588a76": {
+          "matches": false,
+          "reason": "Footage of baking cookies, completely unrelated to video games, music, or Korea."
+        },
+        "4aaee2a8c58cfc7d83f27f4d6ccabe4e709117eb956520f2a28d2b60d7b41115": {
+          "matches": false,
+          "reason": "The frame shows a news anchor in front of an NBC Bay Area logo, which is generic news footage and features prominent network logos unrelated to the video topic about Call of Duty and JAMBINAI."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "All available video providers exhausted for s04: No matching Pixabay footage for s04: 9 hits for 'sealed envelope', 6 hits for 'classified stamp', 9 hits for 'secret documents'; inspect diagnostics in review artifact"
     },
     "1dc34d956ddca456": {
       "title": "Virtual creators team with HYBE unit NEWEPICBASE to release single and YouTube series - Chosunbiz",
@@ -12542,9 +12578,9 @@
       "id": "32839eaf71358833",
       "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:19:22.530533+00:00",
+      "last_attempt_at": "2026-12-13T08:29:22.086733+00:00",
       "stock_reviews": {
         "aef25125f0b619c00e6d93c633a0cf808e02deab609567be3839b5e862061a5d": {
           "matches": true,
@@ -12583,7 +12619,8 @@
           "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Script length outside target range: 52 words; need 54-90 for 30 seconds"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -12679,12 +12716,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:39.181749+00:00",
       "id": "501feaaedc8025ae",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.985723+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:21:35.628813+00:00",
-      "blocker": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
     },
     "8e7e28c10830820b": {
       "title": "India’s Modi mocked over staged ‘act of devotion’",
@@ -13060,12 +13097,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.461513+00:00",
       "id": "f54ac3be4bc9d998",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:52.155782+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:21:45.409568+00:00",
-      "blocker": "Script length outside target range: 43 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 43 words; need 54-90 for 30 seconds"
     },
     "51cacd6044bf299f": {
       "title": "Fred again.. Brings His Live Show To India For The First Time With Three Major Concerts - That Eric Alper",
@@ -13080,9 +13117,9 @@
       "id": "51cacd6044bf299f",
       "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:21:58.050753+00:00",
+      "last_attempt_at": "2026-12-13T08:27:22.977968+00:00",
       "stock_reviews": {
         "b9af6dd18c3e07b263e38c9dd8663522c924e5a1da156248815acefa59d6541a": {
           "matches": true,
@@ -13131,8 +13168,65 @@
         "e7ae4e72e3b95a0cbcb095496c5b6c43d015e46c5a0636e4b10ccc7470abb993": {
           "matches": true,
           "reason": "The candidate displays a live concert scene with stage lights and an engaged crowd, fitting the theme of major music concerts."
+        },
+        "bfc59f54801d5d5192372bb063ca35881effc10c843d75fe2ae243d7e9b2a5ad": {
+          "matches": true,
+          "reason": "The candidate shows a live concert performance with band members and an enthusiastic crowd, which fits well as B-roll for Fred again..s live shows."
+        },
+        "ec602182fa2e959e5215d725edcbcbe847482939dc4d8c78e29c91ea12bbf5de": {
+          "matches": true,
+          "reason": "The candidate depicts a concert stage with purple lighting and a crowd, effectively illustrating a live music concert atmosphere."
+        },
+        "dbce857049e1c04fca9cf0094026fc0483b95a7af0209067c86f6d2df91f8ee0": {
+          "matches": true,
+          "reason": "The candidate captures a large crowd of concertgoers with their hands up, suitable for illustrating live tour audiences."
+        },
+        "454403a6116e3f70c5c2ff2024c8effcd19520bfd52bd7cf0386f09222e2021f": {
+          "matches": true,
+          "reason": "The candidate shows a close-up of a drummer playing, which relates well to live instrumentation mentioned in the video context."
+        },
+        "71714aca0d930e3284b2f5b356685b5c9543aafd9b42a1614bbe759bcfddc451": {
+          "matches": true,
+          "reason": "The frame shows a musician playing an electronic keyboard and wearing headphones, which meaningfully relates to the topic of electronic music producer Fred again.. and his live performances."
+        },
+        "99a50877b3288b08e19368fc029db5091a64e32f2ba0f8e84b0d0649eeaad76b": {
+          "matches": true,
+          "reason": "The frame shows the control knobs of an electronic music controller, fitting the theme of electronic music production."
+        },
+        "490dae8954ac36a5f5bf1eabe394c69fcb90b4f0f53acaf37e5c8838a10e19eb": {
+          "matches": true,
+          "reason": "The frame displays hands playing a keyboard controller, representing electronic music production and live instrumentation."
+        },
+        "fd294b42be3fd110cc3970f96a4ed914d2b216374fe6b227f4a5a6e827a74cbe": {
+          "matches": true,
+          "reason": "The frame depicts a glowing electronic keyboard controller and pads being played in a studio setting, directly relating to electronic music production."
+        },
+        "a22e5812252e8638341be4fb30a287a7c0b9505f59a08c7d4ac675d0e4ffac0e": {
+          "matches": true,
+          "reason": "The frame shows a DJ performing at a live electronic music concert, which directly relates to Fred again.'s live tour."
+        },
+        "d7db9d6e0200941d6f2ddc69537ffa6909acb0ef2f450a93b8fee6a04c8d3088": {
+          "matches": true,
+          "reason": "The frame captures a live concert crowd with stage lighting, which visually supports the topic of major live music performances."
+        },
+        "5a2303baf5dfbca1867a16b642f04a6cec8fde1a98d4c4153b16b2211d04b7b5": {
+          "matches": true,
+          "reason": "The frame shows a vibrant crowd dancing outside, which fits the lively atmosphere of electronic music concerts."
+        },
+        "835e6ff5e97b67944248d6688a4f347360f8fb9653de35b1e9eb34d43c803773": {
+          "matches": true,
+          "reason": "People gathered outdoors in a celebratory crowd setting match the theme of a major live concert tour."
+        },
+        "a265741998ec847fb3d56672ddb3bb0484f3bcbc8b60e3a6a1e9286902afa5df": {
+          "matches": true,
+          "reason": "The group of people enjoying an outdoor event aligns well with concert anticipation and fan energy."
+        },
+        "232e3331ced8f4a5e92e1681ad311a20d8fa0d56bd6ad4b351794393dd393820": {
+          "matches": true,
+          "reason": "An outdoor gathering and public performance setting works well as illustrative B-roll for live concert events."
         }
       },
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
       "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "38240a4c5a47e58b": {
@@ -14056,9 +14150,116 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:27.160057+00:00",
       "id": "99a6f9750e7cda9d",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-10T12:06:33.230657+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:29:31.463943+00:00",
+      "stock_reviews": {
+        "c6594ede84b4c5f941639c8da92d2a939e64cffff10fd6c9f63f71cd13dcd382": {
+          "matches": true,
+          "reason": "The frame shows a live musical performance on stage with lights and a crowd, which aligns well with a Broadway musical opening context."
+        },
+        "6d307fb5fa95495c043d38b891bf29c61d943cfdfe27cb466cbd945de1a940bc": {
+          "matches": true,
+          "reason": "The frame depicts stage lighting and an audience, matching the atmosphere of a theater stage performance."
+        },
+        "0d9d5bc6a11cb86668f5ab0334e6b24beda14974026ef9e7915b57561cf33edf": {
+          "matches": true,
+          "reason": "The frame shows a large crowd of eager fans watching a performance, fitting the theme of a theater audience."
+        },
+        "4cdd50016afa430c9fb55eb38e48a65645cbb2d88f35eb3ee776f3a7df060c54": {
+          "matches": true,
+          "reason": "The frame features performers on a stage with dramatic lighting, relevant to a stage production on Broadway."
+        },
+        "6d5faceb15c1d519142e77f460721224ed105853c1c0f5731ee97a3fd021bd28": {
+          "matches": true,
+          "reason": "The red theatre curtains opening are directly relevant to a Broadway musical opening."
+        },
+        "e5b6f32bfd72e89474c0334182e5110fbb10acad01fac85a2ecc5fc32c9758de": {
+          "matches": false,
+          "reason": "A person wearing a mask does not meaningfully relate to a Broadway musical news story."
+        },
+        "2a812b66c6e2057aef8dc70bad51aee5a355092480b1206f0de0390ed8f7ebc9": {
+          "matches": false,
+          "reason": "People eating popcorn in a cinema setting is generic footage unrelated to a Broadway theater production."
+        },
+        "36c6d479721b6025c2ac17bf69114a3506ab6d50cd02d5523b40132c04a7991c": {
+          "matches": false,
+          "reason": "A person in a smoky environment is too generic and unrelated to the musical preview topic."
+        },
+        "2bf2734a565dd45117fbece6c2d2441ed037f2f35eea0b447740c4b755cf37d4": {
+          "matches": false,
+          "reason": "Shows wasps on a nest, which is unrelated to the Broadway musical topic."
+        },
+        "2ee029e18558cbbf80e14b2a9fd0fca518ba76d1f94944fa452c812f81a4bbbf": {
+          "matches": false,
+          "reason": "Shows a close-up of balloons, which does not meaningfully relate to the Broadway musical topic."
+        },
+        "c6984257a71914857923fd847d16bcc399ba248fe53d0b172d35061d239fbe28": {
+          "matches": false,
+          "reason": "Shows someone in a kitchen rolling out dough, which is unrelated to the video topic."
+        },
+        "cf89a7ae85ba251c38fa4d2f19adfa874ae85f14c8d0e340b7b2939de9d44dc1": {
+          "matches": false,
+          "reason": "Shows a book flipping pages on a sandy beach, which is unrelated to the Broadway musical topic."
+        },
+        "f7693e8cc4eeb8c70d64514e1b7d207c8c45a90d71a782d6998affc200f96aa4": {
+          "matches": true,
+          "reason": "The shot of someone holding money relates well to the line about special ticket pricing."
+        },
+        "7f1199250e6428a5964cc9b08301744a3a427c3447ffe9927508fb18ce036253": {
+          "matches": false,
+          "reason": "This clip shows a person working on a laptop with an electric fan, which is unrelated to the Broadway musical topic."
+        },
+        "781108170d4b91e982ab5a669d890ca9043e0d00abecadf2c58e449e5d2d39d0": {
+          "matches": true,
+          "reason": "Holding cash fits the context of purchasing tickets or special pricing for the show."
+        },
+        "b05cfb3fa1d1c5c4ad4dbd4894241c917d66e77aaf018b7da7598d0997d3de8f": {
+          "matches": true,
+          "reason": "Counting and stacking money relates directly to ticket sales and pricing mentioned in the video context."
+        },
+        "5cdffeb5ecd1981ca1ae7eb13dcd027a41bcaad33a5d40fc848de0777c7d8281": {
+          "matches": true,
+          "reason": "The shimmering fabric and costume details relate directly to the rhinestone production musical theme."
+        },
+        "da612e8a7639608008320a78e15bcdec0da2e9aaea8fe75e3233bd86206e364f": {
+          "matches": true,
+          "reason": "Shows costume or garment design in a workshop, which fits the musical production context."
+        },
+        "7bfd4133541a76b81fc4b940d46c17a9b2faee8ff91fba6ee77c3b7b690026dd": {
+          "matches": true,
+          "reason": "Shows fabric handling and tailoring elements relevant to costume creation for the musical."
+        },
+        "e17eece869ba48ed4c4c434ae6ebe0cc707c5018d787bc4da34481cb940131e0": {
+          "matches": true,
+          "reason": "Shows a cutting machine working on material, relating to costume and wardrobe design for the show."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "64fed1ea5bbb1b400b83a96f38f314d61344c3aa9961185d4385a44fb64d38a9",
+        "duration_seconds": 28.7,
+        "cut_times": [
+          9.793034,
+          14.833008,
+          15.399674,
+          19.333008
+        ]
+      },
+      "video_sha256": "64fed1ea5bbb1b400b83a96f38f314d61344c3aa9961185d4385a44fb64d38a9",
+      "completed_at": "2026-12-13T08:30:49.235836+00:00",
+      "source_story_urls": [
+        "https://www.wkrn.com/news/local-news/nashville/dolly-a-true-original-musical-kicks-off-preview-performances-on-broadway/amp/"
+      ],
+      "rendered_pixabay_creators": [
+        "ALTECH_SYSTEM",
+        "Coverr-Free-Footage",
+        "HeLLuX",
+        "RoyBuri",
+        "Vimeo-Free-Videos",
+        "bellergy"
+      ]
     },
     "a00988d6635ff933": {
       "title": "Peacock Feathers, Chimes and 30 Rock: How the Set of NBC’s Live 100th-Anniversary Celebration Honors the Network’s Legacy (Exclusive Photos) - The Hollywood Reporter",
@@ -17228,59 +17429,86 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T08:10:44.055575+00:00",
       "attempts": 0
+    },
+    "b4105f4a35f642e7": {
+      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T08:07:36+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T08:27:12.150195+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b4105f4a35f642e7",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T08:27:22.887608+00:00",
+      "attempts": 0
+    },
+    "9daa52c297ea7f60": {
+      "title": "2026: The year in pictures",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T08:05:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T08:27:12.189811+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9daa52c297ea7f60",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T08:27:22.927284+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-13",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 44,
-    "ai": 67
+    "pixabay": 61,
+    "ai": 94
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 0,
   "content_batch": {
     "category": "music",
-    "completed": 2,
+    "completed": 3,
     "story_keys": [
       "jarret and raja productions shark tank update shark tank season 7",
-      "why does ava max s kings queens sound like bon jovi the original song explained"
+      "why does ava max s kings queens sound like bon jovi the original song explained",
+      "dolly a true original musical kicks off preview performances on broadway"
     ],
     "media_hashes": [],
     "source_urls": [
       "https://www.sharktankblog.com/business/jarret-and-raja-productions/",
-      "https://routenote.com/radar/why-does-ava-maxs-kings-queens-sound-like-bon-jovi-the-original-song-explained/"
+      "https://routenote.com/radar/why-does-ava-maxs-kings-queens-sound-like-bon-jovi-the-original-song-explained/",
+      "https://www.wkrn.com/news/local-news/nashville/dolly-a-true-original-musical-kicks-off-preview-performances-on-broadway/amp/"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T08:19:13.866168+00:00",
+    "started_at": "2026-12-13T08:27:22.946239+00:00",
     "attempted_ids": [
+      "51cacd6044bf299f",
       "5c2fc0b7929fbd7e",
       "32839eaf71358833",
-      "cb3d49fdcb5d1707",
-      "501feaaedc8025ae",
-      "f54ac3be4bc9d998",
-      "51cacd6044bf299f",
-      "e45cf63b1711a21d"
+      "99a6f9750e7cda9d"
     ],
     "completed_ids": [
-      "cb3d49fdcb5d1707",
-      "e45cf63b1711a21d"
+      "99a6f9750e7cda9d"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "5c2fc0b7929fbd7e": 3,
-      "32839eaf71358833": 6,
-      "cb3d49fdcb5d1707": 5,
-      "501feaaedc8025ae": 3,
-      "f54ac3be4bc9d998": 3,
-      "51cacd6044bf299f": 6,
-      "e45cf63b1711a21d": 3
+      "51cacd6044bf299f": 8,
+      "5c2fc0b7929fbd7e": 6,
+      "32839eaf71358833": 4,
+      "99a6f9750e7cda9d": 9
     },
-    "finished_at": "2026-12-13T08:24:20.135602+00:00",
-    "attempted": 7,
-    "completed": 2,
+    "finished_at": "2026-12-13T08:30:49.259007+00:00",
+    "attempted": 4,
+    "completed": 1,
     "local_fallback": "not_needed",
-    "gemini_request_attempts": 29
+    "gemini_request_attempts": 27
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -17380,6 +17608,13 @@
       "started_at": "2026-12-13T08:24:23.894529+00:00",
       "message_id": 127,
       "completed_at": "2026-12-13T08:24:26.129618+00:00"
+    },
+    "303f1ecc2de17b9325ca5a26465c1624f32816141eef0d108666c0e4f62c21c1": {
+      "status": "DELIVERED",
+      "video_sha256": "64fed1ea5bbb1b400b83a96f38f314d61344c3aa9961185d4385a44fb64d38a9",
+      "started_at": "2026-12-13T08:30:49.952409+00:00",
+      "message_id": 128,
+      "completed_at": "2026-12-13T08:30:53.585624+00:00"
     }
   },
   "deferred_content_batches": {
