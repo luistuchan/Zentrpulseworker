@@ -18709,6 +18709,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T18:30:41.124990+00:00",
       "attempts": 0
+    },
+    "f3f8a4965c622cbf": {
+      "title": "Trump did not invite Zelensky to the G20 summit in Miami, but confirmed Putin's attendance - www.unian.info",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hPTmx4RERoOEhlQzZvNUJTOEd1ZFNKYkFyVVkxdzg2dHBIZV9xWnJVVE5TV1J1RWVsOWUwaUo4SjlON25RcmQtNmJ2M01hNW5HQXJhRFhMaXVzRW5vTEY0ZzVIRTRiMkJIT3h5TTlKaVY5a1lkWUpwMmR6SzhreHJxOWZvYnZQQ1E2YnJuc01DLTFpVFl4YXVLd3RFTlFGMEE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T17:56:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T18:47:52.065129+00:00",
+      "id": "f3f8a4965c622cbf",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T18:47:54.724910+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18721,7 +18736,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T18:41:39.271898+00:00",
+    "started_at": "2026-12-13T18:47:54.745234+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18735,7 +18750,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T18:41:39.392316+00:00",
+    "finished_at": "2026-12-13T18:47:54.814862+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18874,5 +18889,5 @@
       ]
     }
   },
-  "local_query_cursor": 6
+  "local_query_cursor": 7
 }
