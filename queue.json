@@ -17778,7 +17778,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T10:43:24.193488+00:00",
+    "started_at": "2026-12-13T10:48:54.797663+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17792,7 +17792,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T10:43:24.284323+00:00",
+    "finished_at": "2026-12-13T10:48:54.911360+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17931,5 +17931,5 @@
       ]
     }
   },
-  "local_query_cursor": 6
+  "local_query_cursor": 7
 }
