@@ -17612,6 +17612,36 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T09:38:39.912704+00:00",
       "attempts": 0
+    },
+    "f260c5a01681e9dc": {
+      "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits - The Conversation",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaHg5NjNodWxyazktRjVvUUFkcTZXcnB0RHpLMjFMbXJkNWFSekhrTW1DUEZXR0RoOEM2dE41R3VyY0hmeGtRRFlRRDQtTzdXU1RpOGFKMEVfVzhkdkdfRk56cHFDWm5YRlJjeUdfTGVWcWNLMm16ckN5YzNzbXZzc0pabjg0TnRFSVFXSldEMWRhNmU4Sy1maDI4QWtjdDVJWkF2dDRzY3NKd2JCc184S1BVVUUtTnloT1JETk9MeWgtSHZpbmo3TEQ2cXpHTTl2MXlITjV6T09CdTV1UE5TWkdwUm1rbFhIRkdYZGJ3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T22:03:18+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T09:43:50.028948+00:00",
+      "id": "f260c5a01681e9dc",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:43:51.035555+00:00",
+      "attempts": 0
+    },
+    "dc635213adf992a0": {
+      "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTl1U0J6MEN1bmtKVVpsNkxtQW9uaVRyaXZnNGlYcEJGR3NoSTlRUWVaS1FlTy10aHB4R2VnTnZleUY5LW1HNVFxVUhvd01SS09ERG5XNGZmc1BKM2R6WDgzUHdtQVdKSDFyTk1PWnJFWUNQbHpNX183cnRyYmltN25iU3lORllvMjZNUFNHNEwybnFBcjhTLXFNZmR5dkxtaGdjd2FFTVotWFU3d2gxbmJCX1kyY1ItV0NuddIBwgFBVV95cUxPN1RXa2NGRm1lQmFfZVJDNnRYc0pvb0x4WjBuLVdtWjlRVEV4SGJzYmxaSTRjYzJBUVFfdnlEOHNfMzVqelpYb2xYdV9xdm15dWZnWTNVY2k4SmZ1TWdBOW92UDloOUtJWGZyS0lmNV9JOHB5SzVpcmlkSjhYTXQ0YlFpdFRpengxZzRYYVliQWFPYWZpSGRMcHJsT3hqSUc0NDJVTXNPMFp4ME5yMElncmdfTmhWbkV0YzdfWHFlUEN1Zw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T10:53:50+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T09:43:49.774290+00:00",
+      "id": "dc635213adf992a0",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:43:51.264214+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -17624,7 +17654,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T09:38:39.938457+00:00",
+    "started_at": "2026-12-13T09:43:51.288815+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17638,7 +17668,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T09:38:40.054411+00:00",
+    "finished_at": "2026-12-13T09:43:51.401182+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17777,5 +17807,5 @@
       ]
     }
   },
-  "local_query_cursor": 7
+  "local_query_cursor": 8
 }
