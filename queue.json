@@ -18453,6 +18453,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T15:52:19.580044+00:00",
       "attempts": 0
+    },
+    "2ed23ebcc165e66d": {
+      "title": "Major update on Trump's new European military base for Putin’s ‘new kind of war’ - Daily Express",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeHhhQWNYSHcyOGdwamxhTklob1N5enh0dE91cGdkUUYwUXo4MGRzSHBldmE0eDdZX3h1VjZ1SjJQdDRBNDdHNDRpVWpPVmVfenBaTjlsbHNLVnJmZDhGZEN4aXJvRFhoZC1aejdJT1Zwa3FTS3FFa2YxUWtGMmRYaGpB0gGHAUFVX3lxTE13cW1OcnRlZ21LeXE0bC1pcmxiNm1HQ3hQVlNYQ2RYOWxaRkQwXzgwTTVCTXJ2QVpPSnNWOU1fRUgzZHdWZE1ZaE45aENjLVhoRW5yeGMyTWQxT1c0Y0xhTmJUdTVTdi13NVFmMFpqZnBtTVEtYk9xX19mME5fVjR0MzVnS3ZrZw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T11:32:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T15:57:46.505963+00:00",
+      "id": "2ed23ebcc165e66d",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T15:57:48.131126+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18465,7 +18480,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T15:52:19.602012+00:00",
+    "started_at": "2026-12-13T15:57:48.148931+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18479,7 +18494,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T15:52:19.689691+00:00",
+    "finished_at": "2026-12-13T15:57:48.217305+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18618,5 +18633,5 @@
       ]
     }
   },
-  "local_query_cursor": 0
+  "local_query_cursor": 1
 }
