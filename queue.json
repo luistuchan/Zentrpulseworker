@@ -16275,6 +16275,54 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T06:59:47.204560+00:00",
       "attempts": 0
+    },
+    "d087d671c05f7778": {
+      "title": "Trump condemns Milwaukee mosque shooting",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T23:35:36+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:04:41.384636+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d087d671c05f7778",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:04:48.970215+00:00",
+      "attempts": 0
+    },
+    "59fe8313f87ba000": {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T22:59:55+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:04:38.140562+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "59fe8313f87ba000",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:04:49.040913+00:00",
+      "attempts": 0
+    },
+    "202cfb37622ca5a8": {
+      "title": "Tens of thousands rally against far-right AfD across Germany",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T22:55:58+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:04:41.445069+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "202cfb37622ca5a8",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:04:49.100802+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16287,7 +16335,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T06:59:47.218847+00:00",
+    "started_at": "2026-12-13T07:04:49.115197+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16301,7 +16349,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T06:59:47.263412+00:00",
+    "finished_at": "2026-12-13T07:04:49.161178+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16401,5 +16449,5 @@
       ]
     }
   },
-  "local_query_cursor": 9
+  "local_query_cursor": 10
 }
