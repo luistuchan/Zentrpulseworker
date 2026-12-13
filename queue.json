@@ -15659,6 +15659,76 @@
       "video_sha256": "bc2807f8a88c3b641a9906401d480c8b5241d7056dff89cfa4f32fc439b15d41",
       "source_media_sha256": "7dc0a89afb39df53033f584885d60f8d8e6c602469b9b0c73a0f02f43d0b8d03",
       "completed_at": "2026-12-13T05:31:16.876217+00:00"
+    },
+    "629ccca3f404c048": {
+      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T03:25:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:33:20.740849+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "629ccca3f404c048",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:36:28.013655+00:00",
+      "attempts": 0
+    },
+    "f18628b173c51a5f": {
+      "title": "Vance warns against the rise of socialism in US",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T03:25:13+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:33:20.829694+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f18628b173c51a5f",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:36:28.098941+00:00",
+      "attempts": 0
+    },
+    "cdf53dfea84bdd9e": {
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T02:51:10+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:33:20.945925+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cdf53dfea84bdd9e",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:36:28.210496+00:00",
+      "attempts": 0
+    },
+    "06b1b71dbc43f97d": {
+      "id": "06b1b71dbc43f97d",
+      "title": "Conscience animale & Science : Revue de lecture",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-13T05:37:54.211140+00:00",
+      "created_at": "2026-12-13T05:37:54.211155+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://peertube-playlists.web.garage.kher.nl/hls/cae87324-7b6a-49a3-a877-c4ff93ca114f/bcaf2cd7-97a8-461b-89b8-884cdbb8fa36-1080-fragmented.mp4",
+        "title": "Conscience animale & Science : Revue de lecture",
+        "attribution_url": "https://tube.kher.nl/videos/watch/cae87324-7b6a-49a3-a877-c4ff93ca114f",
+        "creator": "Sohan AVERSEING",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
@@ -15671,21 +15741,13 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T05:26:59.990393+00:00",
+    "started_at": "2026-12-13T05:36:28.231403+00:00",
     "attempted_ids": [
-      "1f85c911e8bd6bdf",
-      "2eaf715f2f305a4a",
-      "32397e4c7258f228"
+      "06b1b71dbc43f97d"
     ],
-    "completed_ids": [
-      "32397e4c7258f228"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "1f85c911e8bd6bdf": 0,
-      "2eaf715f2f305a4a": 0
-    },
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "ai_requests_by_candidate": {},
     "categories_deferred": [
       "movies",
       "culture",
@@ -15695,10 +15757,10 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T05:31:16.884033+00:00",
-    "attempted": 3,
-    "completed": 1,
-    "local_fallback": "review_ready",
+    "finished_at": "2026-12-13T05:38:05.403299+00:00",
+    "attempted": 1,
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -15795,5 +15857,5 @@
       ]
     }
   },
-  "local_query_cursor": 1
+  "local_query_cursor": 2
 }
