@@ -17279,9 +17279,10 @@
       "discovered_at": "2026-12-13T07:31:42.267545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "341ff27db0a36dac",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:31:59.659613+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "77375314970f8be5": {
       "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
@@ -18766,7 +18767,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T19:29:50.223506+00:00",
+    "started_at": "2026-12-13T19:35:24.386997+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18780,7 +18781,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T19:29:50.295362+00:00",
+    "finished_at": "2026-12-13T19:35:24.459076+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18919,5 +18920,5 @@
       ]
     }
   },
-  "local_query_cursor": 1
+  "local_query_cursor": 2
 }
