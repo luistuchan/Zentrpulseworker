@@ -12052,11 +12052,11 @@
       "id": "a16ebb730860a6c0",
       "status": "HOLD",
       "created_at": "2026-12-08T04:20:44.838320+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:05:25.969345+00:00",
+      "last_attempt_at": "2026-12-13T08:11:19.228848+00:00",
       "recovery_reason": "Evidence quote not found in fetched source",
-      "blocker": "Evidence quote not found in fetched source"
+      "blocker": "All available video providers exhausted for s01: No matching Pixabay footage for s01: 9 hits for 'detective notes', 9 hits for 'secret documents', 9 hits for 'confidential files'; inspect diagnostics in review artifact"
     },
     "c9661b220f93408c": {
       "title": "One in five cancers may share the same hidden weakness - Science Daily",
@@ -12521,9 +12521,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:36.158231+00:00",
       "id": "adef5c9965129906",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.626247+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:11:55.682899+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "32839eaf71358833": {
       "title": "K-Pop Dance Startup HiDirectors Raises $1.5M, Preps New Group - Digital Music News",
@@ -13516,9 +13519,9 @@
       "id": "d7edbc8ed07a1a32",
       "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:05:33.628045+00:00",
+      "last_attempt_at": "2026-12-13T08:10:44.126315+00:00",
       "stock_reviews": {
         "ed1f0d0c1a93dd7d61855452b6d52cedd7a370cd791ca2ff92f9eeeaa5a26495": {
           "matches": true,
@@ -13593,7 +13596,8 @@
           "reason": "The shot showing a magnifying glass inspecting details connects directly to the concept of hidden clues and repeat viewing."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Script length outside target range: 49 words; need 54-90 for 30 seconds"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -15035,9 +15039,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:08.460319+00:00",
       "id": "c3ff3ff7a4afaf7c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.458498+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:12:20.595280+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "8e284d1195ec3c35": {
       "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
@@ -15082,9 +15089,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.752103+00:00",
       "id": "a1494e4020965dd4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.712602+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:13:02.746102+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "09a573911871b380": {
       "title": "Trump To Have Final Word As US Signals India Trade Deal Could Be Unveiled At G20 - NDTV Profit",
@@ -15097,9 +15107,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.666490+00:00",
       "id": "09a573911871b380",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.831884+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:13:27.472144+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "481d676ce02c74f7": {
       "title": "Why do we remember some ordinary moments but forget others? Scientists discover a hidden brain mechanism - The Times of India",
@@ -15697,11 +15710,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T05:26:46.422698+00:00",
       "id": "c02626fb3100ce1a",
-      "status": "HOLD",
+      "status": "WAITING",
       "created_at": "2026-12-13T05:26:59.676377+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:06:39.110504+00:00",
+      "last_attempt_at": "2026-12-13T08:10:51.641324+00:00",
       "stock_reviews": {
         "8b0cc2e5c0d5c6273bc2636a48ed0395f99678a23776a06fb94b645bca4c8acb": {
           "matches": true,
@@ -15782,9 +15795,90 @@
         "a15a1ef7602a95bfa90e0bf9bbdaeba9aedf8c0820dfc5246a9f3bc295b35b13": {
           "matches": true,
           "reason": "The frame shows a close-up of reading and turning the pages of an antique book, matching the context of examining document clues."
+        },
+        "28fd14e0dc73f593cd5a59e352912dff0243d03e8bce77fa9aa87bc96b8c15c1": {
+          "matches": true,
+          "reason": "Shows handwriting and a notebook, directly relevant to the handwriting analysis and ransom note discussion."
+        },
+        "84b8c5b6fb5ebd4d16c4f75dde56086eb512d58936fa608a3a10579394efd197": {
+          "matches": false,
+          "reason": "Unrelated image of a customized car part with humorous text about divorce."
+        },
+        "9419be77cbe77cc843d78d55115d047d012a44407419ad20f0dda89ce9fc11d9": {
+          "matches": false,
+          "reason": "Generic footage of cherries at a market, completely unrelated to the JonBenét Ramsey case."
+        },
+        "77d83914493ed206e12bd727d6a66bb30152ab0d7f9009fb68a7b04e01815793": {
+          "matches": false,
+          "reason": "Generic and irrelevant graphic art with the word MUSIC."
+        },
+        "1955e96fc38afd4f3e01042b90a195e6c1bd2c8048bfbf39a770457f7f5c2343": {
+          "matches": true,
+          "reason": "The shot depicts someone handling cash, which directly relates to the ransom note demand discussed in the video."
+        },
+        "0be125cc2ae8ce573299d8bdd7e6af91dde3095bfb67cfc4f27708a09ea3a02e": {
+          "matches": false,
+          "reason": "This shows a person working on a laptop with an electric fan, which is unrelated to the JonBenét Ramsey ransom note topic."
+        },
+        "c6c93e7561050f8c93c0a043751d6ceaf70e9ed8676aa2139ee567d019c25d71": {
+          "matches": true,
+          "reason": "This shows someone sorting through stacks of hundred-dollar bills, effectively illustrating the ransom money aspect of the story."
+        },
+        "6f43cc1427b68743058883ea30aa596b8af064a28625591cb7c14d1ebbcc3bbc": {
+          "matches": true,
+          "reason": "The footage shows cash being counted, matching the ransom demand topic in the video."
+        },
+        "001869b17601983b9a864f4026fc97eb87cea3b0fdf3dcce43389078cba50957": {
+          "matches": false,
+          "reason": "The frame shows a generic animated cartoon projector, which is unrelated to the JonBenét Ramsey ransom note case."
+        },
+        "5767741c172dce227c190856e30bead513b8635d78b37f7d86c7d276c5fb561c": {
+          "matches": false,
+          "reason": "The frame depicts a mechanical film projector running, which does not relate to the ransom note or investigation details."
+        },
+        "f651c4ade034530a303cf0253f40556c572b14afffdfe19660726d75f99a79ce": {
+          "matches": false,
+          "reason": "The frame shows people eating popcorn in a movie theater, completely unrelated to the video topic."
+        },
+        "d4d81bc66b29daab0cc0c931bcbcf97e51e3471ae4346b3410bc2e2eff8dd2a6": {
+          "matches": false,
+          "reason": "The frame shows a blank movie projection screen, which lacks relevance to the true crime documentary topic."
+        },
+        "1d1849d4daf7015a9a8764fa43ccd6aa2de994f8c313da9e5881272be3de954e": {
+          "matches": true,
+          "reason": "The vintage film projector relates well to the video mentioning lines pulled from popular action films."
+        },
+        "6b35440a6b6145bf38d8902e723a69f7b4611e00c5a726488e2b26bf1cedc901": {
+          "matches": true,
+          "reason": "A vintage film projector connects well with the discussion of movie quotes used in the ransom note."
+        },
+        "0ad8fbd124d97f35e9cb78c58fb8f599a51fb3de680e042040ed5717c1af5cc3": {
+          "matches": false,
+          "reason": "An aerial view of a scenic coastal harbor with boats has no meaningful connection to the JonBenét Ramsey case or ransom note."
+        },
+        "e7d7eeed3e4941357962ce9f26dccf4b6616d3ba3cf93bd8d6e9ce2f69bf6eec": {
+          "matches": true,
+          "reason": "Reel-to-reel audio or film equipment fits nicely as thematic B-roll for an investigation involving audio/text analysis and movie references."
+        },
+        "1178bbf5601b87503d9b79e76911f451c98589309f123e2c5098764af963b7b1": {
+          "matches": true,
+          "reason": "The frame shows someone writing in a notebook, which relates well to the video topic about handwriting analysis of the ransom note."
+        },
+        "d7f3177ab0d8b8363958b95e6a169b9281f8a9d7daec04c9fa29a0f3cda85671": {
+          "matches": true,
+          "reason": "The shot depicts writing in a notebook next to a teddy bear, which fits the context of analyzing a ransom note related to a young child's case."
+        },
+        "00438da1920f62f256f9d92f173db6fe520611eca41bd20040fde826d6d2948d": {
+          "matches": true,
+          "reason": "The person reviewing documents or writing on a couch connects to the overall theme of examining clues and handwriting in the JonBenét Ramsey case."
+        },
+        "594d6b7bcffd04a6ba72b4c3bb79b7f5eb0885fb52714fd2ade8d56eed8451d5": {
+          "matches": true,
+          "reason": "An overhead shot of people writing and reviewing notes directly illustrates handwriting analysis and investigation."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "e58d4b669a0e2120": {
       "title": "Scientists Discover Cancer Cells Help Each Other To Survive Chemotherapy - SciTechDaily",
@@ -16914,52 +17008,88 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T07:59:11.713234+00:00",
       "attempts": 0
+    },
+    "ad93a85a39053273": {
+      "title": "Ukraine, latest news. Trump: ‘Zelensky must reach an agreement; Putin is more willing’ - Il Sole 24 ORE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbU5mLWY4VnlEZGZGY1JzQXk3ZXhCZE82OHczeGpUWnctNkRENUw5bDROTG5KWHlsZnhuM0ZucDdSQ2h1d1lqX0ROUWhqNndsbUxBQVpRdUZnYWZGdk9wdkl0TUhjeGZjMzF2d1B1SnMxWk9XbkZtaWJLLUhfc1BqandOeHRhN0lEMlQyY240N0w2YU0tRmxIQ0xzZGwtYjA4SmNvRG84M3J4MU1nMUtNdkZwbmZ3akhDM1hKelRwYW9qYjQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T08:05:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T08:10:43.314140+00:00",
+      "id": "ad93a85a39053273",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T08:10:43.955424+00:00",
+      "attempts": 0
+    },
+    "d22e1f6896891030": {
+      "title": "Trump raised his voice at times during call with Zelenskyy – Axios - Українська правда",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDb3pwQVNra3AwVkJTcmhYeExtQkxvLUsxNFlwYzF1dVYxX0h5VVZmeW51aGp6b2t5TEx1Y0pZbGJJanpFNE9TZEV3QlBpWWsyc1hlRjFaeEI5NG9LU2p6Tlk0ZGzSAXBBVV95cUxNUTNNZnRwVUstR3pNTGZxU2N3ODVKLXZ6Qzd4Ulk3VVJuaE1oMTBKNkFwLTh1NVI0WWE0N2NLNEl5RmFHNkZndzRReldELVB6ZmY3cnRiZ2g5MEVtOFRVaUtvYjdQRjlyU0J0WV84QkFM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T09:29:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T08:10:42.807298+00:00",
+      "id": "d22e1f6896891030",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T08:10:44.055575+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-13",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 13,
-    "ai": 20
+    "pixabay": 19,
+    "ai": 38
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 7,
   "content_batch": {
-    "category": "movies",
-    "completed": 1,
-    "story_keys": [
-      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind"
-    ],
+    "category": "music",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T08:04:34.448476+00:00",
+    "started_at": "2026-12-13T08:10:44.076249+00:00",
     "attempted_ids": [
-      "1f85c911e8bd6bdf",
-      "7d9411c2cebf763b",
-      "a16ebb730860a6c0",
       "d7edbc8ed07a1a32",
-      "c02626fb3100ce1a"
+      "c02626fb3100ce1a",
+      "a16ebb730860a6c0",
+      "adef5c9965129906",
+      "c3ff3ff7a4afaf7c",
+      "a1494e4020965dd4",
+      "09a573911871b380"
     ],
-    "completed_ids": [
-      "1f85c911e8bd6bdf"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "1f85c911e8bd6bdf": 0,
-      "7d9411c2cebf763b": 1,
-      "a16ebb730860a6c0": 3,
-      "d7edbc8ed07a1a32": 8,
-      "c02626fb3100ce1a": 8
+      "d7edbc8ed07a1a32": 3,
+      "c02626fb3100ce1a": 8,
+      "a16ebb730860a6c0": 4,
+      "adef5c9965129906": 0,
+      "c3ff3ff7a4afaf7c": 3,
+      "a1494e4020965dd4": 0,
+      "09a573911871b380": 0
     },
-    "finished_at": "2026-12-13T08:07:53.896746+00:00",
-    "attempted": 5,
-    "completed": 1,
-    "local_fallback": "not_needed",
-    "gemini_request_attempts": 20
+    "deferred_draft_ids": [
+      "c02626fb3100ce1a"
+    ],
+    "categories_deferred": [
+      "movies",
+      "culture",
+      "president"
+    ],
+    "finished_at": "2026-12-13T08:13:55.635446+00:00",
+    "attempted": 7,
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
+    "gemini_request_attempts": 18
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -17060,7 +17190,18 @@
         "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
         "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
       ]
+    },
+    "movies": {
+      "category": "movies",
+      "completed": 1,
+      "story_keys": [
+        "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html"
+      ]
     }
   },
-  "local_query_cursor": 8
+  "local_query_cursor": 9
 }
