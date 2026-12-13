@@ -17766,6 +17766,67 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T10:43:24.171853+00:00",
       "attempts": 0
+    },
+    "8edab82e07480990": {
+      "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T10:42:33+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T10:54:51.551000+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8edab82e07480990",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T10:55:03.392282+00:00",
+      "attempts": 0
+    },
+    "2a77597921dd3e70": {
+      "title": "Trump in South Florida: President in town for G20, Christmas, New Year's - The Palm Beach Post",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ21kbTBETGhDZzRicVVLQkROdkdsblB0U0Q3RWFfbWFNWFZ3VXV4RlBYQlVyb3BXTHFmR2FiYzJJNGh6eHcxWGxZZkt5a0pwSmUzX0NEVnVJalhUbDdtZjJFM0h0LS1Pbk9OTHFVcGVVNHZMT1ZnZmlyLW45bU9qbnNuOHV3cEdoanJkTWluSi1TZWs2YWVLYXNMcXpCdFBmMjFhRUJpNklOeTUwelVWT1l4MTZUMXBzUklTZHRJcnpGTUs1N01KcXNraGczOU1NeDZ5M1dtZWRvLWtWVXVsUzJRbw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T10:45:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T10:55:00.219573+00:00",
+      "id": "2a77597921dd3e70",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T10:55:03.516366+00:00",
+      "attempts": 0
+    },
+    "679fb5adf19d1e70": {
+      "title": "Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’. Zelensky: ‘It stands in the way of peace; the G20 must not forget this’ - Il Sole 24 ORE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbU5mLWY4VnlEZGZGY1JzQXk3ZXhCZE82OHczeGpUWnctNkRENUw5bDROTG5KWHlsZnhuM0ZucDdSQ2h1d1lqX0ROUWhqNndsbUxBQVpRdUZnYWZGdk9wdkl0TUhjeGZjMzF2d1B1SnMxWk9XbkZtaWJLLUhfc1BqandOeHRhN0lEMlQyY240N0w2YU0tRmxIQ0xzZGwtYjA4SmNvRG84M3J4MU1nMUtNdkZwbmZ3akhDM1hKelRwYW9qYjQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T09:54:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T10:55:02.985594+00:00",
+      "id": "679fb5adf19d1e70",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T10:55:03.707142+00:00",
+      "attempts": 0
+    },
+    "0645a3ebc3fffd00": {
+      "title": "Trump to host Xi for G20 dinner as US eyes trade truce extension | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZktUTk5mcmFLS2E0cFlPakRSN19melhyQ212WGswNWRTcWdZbUZKVEFxbjZ4Um1GN1NfNjhZd1lfOTdZbGZHZGVYbEJjWlB1ZGZIOS1OeWNwODhhV1BJSmc2Rm5DNEhUM2N2U0JIQWgtQ2piVWpsaGY5Qk9reUNsc2hEQjVEUF9BTTB0WWJCeW13TmtzVS1kcGRoWjFDcFlKUjl4Unp3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T08:25:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T10:55:01.029330+00:00",
+      "id": "0645a3ebc3fffd00",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T10:55:03.845493+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -17778,7 +17839,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T10:48:54.797663+00:00",
+    "started_at": "2026-12-13T10:55:03.865341+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17792,7 +17853,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T10:48:54.911360+00:00",
+    "finished_at": "2026-12-13T10:55:03.935700+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17931,5 +17992,5 @@
       ]
     }
   },
-  "local_query_cursor": 7
+  "local_query_cursor": 8
 }
