@@ -12576,7 +12576,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -12619,8 +12619,7 @@
           "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Script length outside target range: 52 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 52 words; need 54-90 for 30 seconds"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -13115,7 +13114,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.587521+00:00",
       "id": "51cacd6044bf299f",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13226,8 +13225,7 @@
           "reason": "An outdoor gathering and public performance setting works well as illustrative B-roll for live concert events."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "38240a4c5a47e58b": {
       "title": "The Nigerian girls filming their way back to school",
@@ -15415,9 +15413,12 @@
       "discovered_at": "2026-12-12T20:54:00.168836+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "22ff19087c67453a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.364119+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:33:31.625399+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "c3ff3ff7a4afaf7c": {
       "title": "Trump signs bill that keeps the government open and averts shutdown - PBS",
@@ -15449,9 +15450,12 @@
       "discovered_at": "2026-12-12T20:54:00.263694+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8e284d1195ec3c35",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.549856+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:34:04.441446+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "d3e429bd9c2b5283": {
       "title": "Paris protesters demand French news channel CNews be taken off air",
@@ -15465,9 +15469,12 @@
       "discovered_at": "2026-12-12T20:54:00.352185+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d3e429bd9c2b5283",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.636851+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:34:35.338585+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "a1494e4020965dd4": {
       "title": "Adam Ball Named New Vice President of EPCOT - WDW News Today",
@@ -15640,9 +15647,12 @@
       "discovered_at": "2026-12-12T21:04:22.472785+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8385e083b67238c9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.034516+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:35:05.410083+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "6da34af2fe208317": {
       "title": "US plays down expectations for Trump and Xi's G20 dinner - RFI",
@@ -15671,9 +15681,12 @@
       "discovered_at": "2026-12-12T21:04:22.567251+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "10e1d98d9a251734",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.201035+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:35:31.719007+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "bf868482da0da2bf": {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -15687,9 +15700,12 @@
       "discovered_at": "2026-12-12T21:04:19.565639+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bf868482da0da2bf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.298850+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:36:13.270837+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "687a2c948587d718": {
       "title": "Why is Donald Trump at the Army-Navy game? President attending rivalry for seventh time - USA Today",
@@ -15778,9 +15794,12 @@
       "discovered_at": "2026-12-12T21:21:28.448132+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b50ab66e05d19aa7",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-12T21:21:42.778875+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:36:40.212489+00:00",
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "1c2208e75d96a4ae": {
       "title": "'Hostility Toward Americans' Added to U.S. Visa Screening Under Trump's New Order - Latin Times",
@@ -17461,54 +17480,70 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T08:27:22.927284+00:00",
       "attempts": 0
+    },
+    "3f0b7e95aff22bcb": {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T11:33:13+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T08:33:16.280641+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3f0b7e95aff22bcb",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T08:33:31.555595+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-13",
     "reset_timezone": "America/Los_Angeles",
     "pixabay": 61,
-    "ai": 94
+    "ai": 96
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 1,
   "content_batch": {
-    "category": "music",
-    "completed": 3,
-    "story_keys": [
-      "jarret and raja productions shark tank update shark tank season 7",
-      "why does ava max s kings queens sound like bon jovi the original song explained",
-      "dolly a true original musical kicks off preview performances on broadway"
-    ],
+    "category": "creators",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://www.sharktankblog.com/business/jarret-and-raja-productions/",
-      "https://routenote.com/radar/why-does-ava-maxs-kings-queens-sound-like-bon-jovi-the-original-song-explained/",
-      "https://www.wkrn.com/news/local-news/nashville/dolly-a-true-original-musical-kicks-off-preview-performances-on-broadway/amp/"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T08:27:22.946239+00:00",
+    "started_at": "2026-12-13T08:33:31.579143+00:00",
     "attempted_ids": [
-      "51cacd6044bf299f",
-      "5c2fc0b7929fbd7e",
-      "32839eaf71358833",
-      "99a6f9750e7cda9d"
+      "22ff19087c67453a",
+      "8e284d1195ec3c35",
+      "d3e429bd9c2b5283",
+      "8385e083b67238c9",
+      "10e1d98d9a251734",
+      "bf868482da0da2bf",
+      "b50ab66e05d19aa7"
     ],
-    "completed_ids": [
-      "99a6f9750e7cda9d"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "51cacd6044bf299f": 8,
-      "5c2fc0b7929fbd7e": 6,
-      "32839eaf71358833": 4,
-      "99a6f9750e7cda9d": 9
+      "22ff19087c67453a": 0,
+      "8e284d1195ec3c35": 0,
+      "d3e429bd9c2b5283": 0,
+      "8385e083b67238c9": 0,
+      "10e1d98d9a251734": 0,
+      "bf868482da0da2bf": 0,
+      "b50ab66e05d19aa7": 2
     },
-    "finished_at": "2026-12-13T08:30:49.259007+00:00",
-    "attempted": 4,
-    "completed": 1,
-    "local_fallback": "not_needed",
-    "gemini_request_attempts": 27
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-13T08:37:16.552843+00:00",
+    "attempted": 7,
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
+    "gemini_request_attempts": 2
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -17643,5 +17678,5 @@
       ]
     }
   },
-  "local_query_cursor": 9
+  "local_query_cursor": 10
 }
