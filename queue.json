@@ -15915,6 +15915,99 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T05:45:36.982403+00:00",
       "attempts": 0
+    },
+    "a2695a1d257e9ef2": {
+      "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:28:53+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:48:19.916116+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a2695a1d257e9ef2",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.023443+00:00",
+      "attempts": 0
+    },
+    "1422d4ad555f7061": {
+      "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide - CBS News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3p6NEpaX25XTjdhQ0VGN1pPVFo3b0FhMWZ0TDRZbWllQzh2U1ZydGZ5Q0kzejF5OXlUa1Rfak5YM1NrdlRjWTBtOWdNWkhrOEtUNUhyMjJrelJQMW5DTklQMHN5MG56LXlEQlN1bWZWZlhRTVpVd09Wd1AxR2xxYWNGOWdEcHRX?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:55:04+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:48:30.574427+00:00",
+      "id": "1422d4ad555f7061",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.188950+00:00",
+      "attempts": 0
+    },
+    "b8a9d0aac81282f4": {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:13:23+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:48:14.893529+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b8a9d0aac81282f4",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.341040+00:00",
+      "attempts": 0
+    },
+    "fc04eff7e9baed42": {
+      "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:48:20.051433+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fc04eff7e9baed42",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.473008+00:00",
+      "attempts": 0
+    },
+    "dce0401b2f80d254": {
+      "title": "Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025 - The Palm Beach Post",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUJoRnBqLWdWeVExTENuckdHSGRZTkM3YnVGZS1SWXhkN0VhbXEwWHJHcFlROTAtYVVacnBJTUtZcDd5blBWRWtrYXB0YzhLNzNxeFNYd2wtZXJWNEQ0N3V2aEc1WW5tWW1yQnQ5aHhKX2JDZHZKODlnaG12V09zaFUwV2dVdmwxUzlIOVk5bldPUmZkS0hTS0tSSlRiNGJYY09DT01FNDJTVENPbmtxYnJBckZFNzBCZUEwYXlIeXBsR2xDZm1pX3dZNUtJUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:36:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:48:31.210068+00:00",
+      "id": "dce0401b2f80d254",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.633878+00:00",
+      "attempts": 0
+    },
+    "3cfd273125aba893": {
+      "title": "Kazakhstan’s President Tokayev to Attend G20 Summit in Miami On Trump’s Invitation - The Diplomatic Insight",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sNmZHNGtleHFWNm1ZU2tiX3F2TVJ1QXpiajVFdDRkNVBLYVJEX0E4OHZtaWpXVE1KblFpQ2NwLUgycjhpWUUzVUc2RGxlNXVMR3JzdjBrZ1pLWmdXd3NCb0hBVWpBQ0RWd0dOQVhCYldFUXd0NnNLV1lMMkQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T15:22:20+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:48:33.552681+00:00",
+      "id": "3cfd273125aba893",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:48:34.808029+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -15927,7 +16020,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T05:45:37.000495+00:00",
+    "started_at": "2026-12-13T05:48:34.830837+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -15941,7 +16034,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T05:45:37.051123+00:00",
+    "finished_at": "2026-12-13T05:48:34.918761+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16041,5 +16134,5 @@
       ]
     }
   },
-  "local_query_cursor": 4
+  "local_query_cursor": 5
 }
