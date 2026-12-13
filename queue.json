@@ -18201,6 +18201,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T13:23:36.505992+00:00",
       "attempts": 0
+    },
+    "9abe41d134b61436": {
+      "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal - CNBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOci1LVy0teTJSNVJOOTFYOURGSF83eHRIZHBxUXRNcGRkYnlka1l4eHE2R01KblZhYTN4MkdYVlNzMWRyMnNJcVRTLXhoSDdaZnY2LTNIbUJYaHczbGQ1Q09mdHVlbGdZc0tZb2Q5dXk0cDdiY1dVTDRxWWFKNWU1XzJuR1BvWXlXZ0E2Y2NEaGVrUVhfelUzaGNsQU1iNnd4UmFjMNIBqgFBVV95cUxOU281QWt4bWNfS2JxRnJIYXppbWNYQ3hidzFMM21wVHVfV1U0MFNUZ0RxalMtR1d5TTFOT0w1U0ZWUlVBNFpWbDFnSTBQUjhGLXF4a2k3NlBSQlZqTDg2c2dDYXlvQVlra3YwOHpRQl8wSjllOTFvNElOTEZJUUUzS0ZRR1lLSUpfMkR2Y0lJWmNnS3pVYWdpV29uR0s3Y3I3NTVrRUVSbWsydw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T09:35:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T13:34:37.272705+00:00",
+      "id": "9abe41d134b61436",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T13:34:39.539187+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18213,7 +18228,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T13:29:00.982620+00:00",
+    "started_at": "2026-12-13T13:34:39.556661+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18227,7 +18242,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T13:29:01.047718+00:00",
+    "finished_at": "2026-12-13T13:34:39.622475+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18366,5 +18381,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
