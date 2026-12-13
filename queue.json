@@ -17374,9 +17374,10 @@
       "discovered_at": "2026-12-13T07:42:26.372620+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cca3547bc889cc89",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:42:42.746806+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b314c6769aaf0afe": {
       "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
@@ -18046,6 +18047,68 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T12:26:36.717041+00:00",
       "attempts": 0
+    },
+    "95a9a0c8d0961548": {
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T12:25:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T12:32:38.256318+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "95a9a0c8d0961548",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T12:32:52.322167+00:00",
+      "attempts": 0
+    },
+    "36b61b7034d9561b": {
+      "title": "Vance declares ‘era of globalism is over,’ urges firms to prioritize American workers - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWZ1Q0JjZGdacnZ3aktFRVNqN2liRHl2TjRPeFVxX3JkeXo3aEhwSU1LalAxTmdtRWg5OXRfdTc1VVFkdWxFYWJ0SWJsV0ZPTEVGdWxSMWVTZzcxQkZVS0ExVk9aQk9JRjFlX1JhN1VEbzhycm9ITjBHM2tPUEdSaVlDcHhzeGp3ZWxTYUFjSnFoX3BLVFZzaVVEQ2czc290ZENMYW81SGFTRzZHeDRpUGNBQ0F3UlJCSzU5dnZR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T10:24:55+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T12:32:52.053893+00:00",
+      "id": "36b61b7034d9561b",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T12:32:52.513308+00:00",
+      "attempts": 0
+    },
+    "18a0476d820fff27": {
+      "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T12:25:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T12:32:38.417717+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "18a0476d820fff27",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T12:32:52.648556+00:00",
+      "attempts": 0
+    },
+    "c06a1bc7b6fb6ca7": {
+      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - WGN Radio 720",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc29lb3FUYWRmZVBQMGdDZGR6TEhiZ0stMDNFQ1dMY1hFNmxvQmR2UGxQMGl6UThHWUFSd3BqWngtQ1BpdWJQdGUwR0Y2aEp2b2ZsdEtfdS1KZElLU1dqVzV6bWhSM3ZSU2NtbG5qTjBpYVdRZFZvUDNrQlZPWUY2dEE2RDgyZDQteFl2R3dYbmtoMWtwdzRZalNoY0N2MHlIUzFKdDVjYkpTT0N1N1o0Z2tMcGEwM0k0b0dha2JEQ1dFN3FyVlNuZG9Cem9wNlliVW1jZFU1OV9VZ9IB3wFBVV95cUxQbDMzc1IzU1M0QjZzLTRnUHNJZ2RtLVk3NHdYZ1pNT3FYZEw0akRVRlp3dDBzc3dFUFlvck5wMzFTMFZMLWk2NFZSZXBwOUp2dHhia2phbUxpSklyTzFlRjFGVk5iMFZyQTRNQTZ4b3NzamJYdms0UDhHS0pYbU9pbUV5YW9yOHJraV90VVhYNk9mTHRjajZKTUhvQ29lMmpDSEVYbFRSNWVzbi1TNnBNRTZWbEtPT3B4TUphbm55TTdTVURHWjMwMVM2RlBzWDNPTFU4MDIwdENHd0g2QW9N?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T05:06:20+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T12:32:51.410026+00:00",
+      "id": "c06a1bc7b6fb6ca7",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T12:32:52.865160+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18058,7 +18121,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T12:26:36.743295+00:00",
+    "started_at": "2026-12-13T12:32:52.890253+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18072,7 +18135,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T12:26:36.858706+00:00",
+    "finished_at": "2026-12-13T12:32:52.988980+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18211,5 +18274,5 @@
       ]
     }
   },
-  "local_query_cursor": 0
+  "local_query_cursor": 1
 }
