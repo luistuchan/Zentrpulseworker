@@ -18438,6 +18438,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T15:46:27.470346+00:00",
       "attempts": 0
+    },
+    "dc497865ded4ffbc": {
+      "title": "Israeli defense minister, US vice president discuss deepening bilateral cooperation by phone - US Muslims",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3QyTUNPY0VwUE82a1NNYVd4TUI0a3ZDT1F6YnZvZ3lTVnUxOHJvLWZtbTRJakJLNUpieE5aRFdIQVd3S1JUX1VnLW1YcUhGNnNkZEpBRXk0T004QzFDbXpfdkpYVXZyYUFUTU51OG1sSlZqQ0FSU0c0SmZMUXc5OEQtd3NtMWlFZWpac1E4Q1c3TmFPMDdXYVBoS0JJa0JkVXZuWDY3UllYSWdSZWxpdkJMSVpBcmpNOVp4VdIBzAFBVV95cUxPM1hGYm9IREh6cE1kRzliV3c1b1hkNUVpQWVjMS1XUnhjZkNHQ2lmOVo1S0s2S19WRldfTjlrLUVWZFVIVThJeDkxR1hfTVNoX2hzMS1BSVdrT3JTejNzMFVFWFAtQUI0TXlaOXFRaDNVbDZaZnlLYzJ2S0ZzTUlXbmg1TmVfMzNFUEl3V01Zd29HODNxWUU4TFNNWEpRRkQ4U25TQlJGZmtOM2pObzZ5YWRmX2xraFlhblBIY1IxWC03anVBZmYwanVQMXU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T21:44:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T15:52:19.419973+00:00",
+      "id": "dc497865ded4ffbc",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T15:52:19.580044+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18450,7 +18465,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T15:46:27.488531+00:00",
+    "started_at": "2026-12-13T15:52:19.602012+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18464,7 +18479,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T15:46:27.559026+00:00",
+    "finished_at": "2026-12-13T15:52:19.689691+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18603,5 +18618,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
