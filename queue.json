@@ -18030,6 +18030,22 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T12:21:02.133126+00:00",
       "attempts": 0
+    },
+    "467f01eca7dae89f": {
+      "title": "Nigerian presidential candidate survives assassination attempt, party says",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T12:12:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T12:26:22.403162+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "467f01eca7dae89f",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T12:26:36.717041+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18042,7 +18058,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T12:21:02.152180+00:00",
+    "started_at": "2026-12-13T12:26:36.743295+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18056,7 +18072,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T12:21:02.221165+00:00",
+    "finished_at": "2026-12-13T12:26:36.858706+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18195,5 +18211,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
