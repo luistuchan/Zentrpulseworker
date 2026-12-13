@@ -15822,6 +15822,99 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T05:42:32.488497+00:00",
       "attempts": 0
+    },
+    "bfc516885ee2bc12": {
+      "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T05:32:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:45:23.706217+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bfc516885ee2bc12",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.414955+00:00",
+      "attempts": 0
+    },
+    "7fbcb0c7418ae4aa": {
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQzFZQ0RmTGNlTTRHTWQzaEVYcGl2a0ZCZW5RcWdKeHVvdjFuMDhmbTF4MjNxbVdrdDRoYm01YUVRZVVGTXNfQ29oZDFaTDdKVUpicDFfdER2S2kxRkoxUFZCdWxDNm1vOVNQNFViRVZPVHp5UWhNNGVHcW1NVzFfcWk2MnIzYXFLYkRNbjFNUk1ZSVRDai1COW5QNlRMc201SHVSR0lwMjFhMTdlVkxlUHIzY1dMRk1jYjY1SjRiWFF3VlJ5YkFpLUs2WDcteUVCZHc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:45:50+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:45:33.401642+00:00",
+      "id": "7fbcb0c7418ae4aa",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.553432+00:00",
+      "attempts": 0
+    },
+    "73af1ac3884e1b90": {
+      "title": "Tommy Robinson holds Christmas rally ahead of sentencing",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:58:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:45:24.603134+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "73af1ac3884e1b90",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.632456+00:00",
+      "attempts": 0
+    },
+    "96df1987a02db532": {
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:33:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:45:23.109598+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "96df1987a02db532",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.753680+00:00",
+      "attempts": 0
+    },
+    "39922bbe3d5024ff": {
+      "title": "White House lowers expectations for Trump-Xi meeting in Miami - Politico",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOE4xLTYwaGV2N0w4NUdxTlFVeExJOF9jM3pXSlg4c1FXdWxZYmhlTGRLc2JXcnlralg1QW9JRUlHczY0SHBRVmF4TF9pSVpkN1E1V1BzVFFJNDB4ZEdteGxjUGdWODFxVXBTVkZyM3lwcWtaSmR6WGoydG9RN0JwdEdR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:29:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:45:33.091333+00:00",
+      "id": "39922bbe3d5024ff",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.851300+00:00",
+      "attempts": 0
+    },
+    "8c65c1734d3b8c48": {
+      "title": "Rosie O’Donnell announces she’s returned to the United States: ‘And I’m staying’ - Yahoo News UK",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTUnZHYjV3Y3p1YjVYcVdzcFdlcDg3bldMc3N6RUJoa0daekhGRFFUNnlnR0NFUGlfVDJlNG9lWHZJNlptRk16SzI5UE1qaTlwR2ZXaDZvd3pkVXBNUlFMWklLd1VrQkFJcG9oNUlvaERrbk5IcUEwZ1NR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:21:03+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:45:35.902937+00:00",
+      "id": "8c65c1734d3b8c48",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:45:36.982403+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -15834,7 +15927,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T05:42:32.504417+00:00",
+    "started_at": "2026-12-13T05:45:37.000495+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -15848,7 +15941,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T05:42:32.547696+00:00",
+    "finished_at": "2026-12-13T05:45:37.051123+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -15948,5 +16041,5 @@
       ]
     }
   },
-  "local_query_cursor": 3
+  "local_query_cursor": 4
 }
