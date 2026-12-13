@@ -16731,7 +16731,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T07:42:43.095112+00:00",
+    "started_at": "2026-12-13T07:47:49.942168+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16745,7 +16745,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T07:42:43.182849+00:00",
+    "finished_at": "2026-12-13T07:47:49.990632+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16845,5 +16845,5 @@
       ]
     }
   },
-  "local_query_cursor": 5
+  "local_query_cursor": 6
 }
