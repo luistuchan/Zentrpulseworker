@@ -16179,6 +16179,54 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T06:49:29.064919+00:00",
       "attempts": 0
+    },
+    "6fdbdf4ad0d12726": {
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T04:13:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:54:25.721220+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6fdbdf4ad0d12726",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:54:40.526374+00:00",
+      "attempts": 0
+    },
+    "b6a5d1fa27622dfc": {
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T02:25:54+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:54:25.814897+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b6a5d1fa27622dfc",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:54:40.618884+00:00",
+      "attempts": 0
+    },
+    "0639be2b444defc3": {
+      "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:27:57+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:54:28.053465+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0639be2b444defc3",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:54:40.731652+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16191,7 +16239,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T06:49:29.087813+00:00",
+    "started_at": "2026-12-13T06:54:40.750763+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16205,7 +16253,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T06:49:29.172004+00:00",
+    "finished_at": "2026-12-13T06:54:40.811978+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16305,5 +16353,5 @@
       ]
     }
   },
-  "local_query_cursor": 7
+  "local_query_cursor": 8
 }
