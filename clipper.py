@@ -734,6 +734,113 @@ def active_picture(source, start, end, width, height, api):
     return width,height,0,0
 
 
+def contextual_query(words):
+    """Conservative local noun/action matching; never broaden a named product to a generic store."""
+    text = ' '.join(w['word'] for w in words).lower()
+    # Curated concrete combinations avoid abstract or ambiguous keyword cutaways.
+    rules = (
+        (r'\biphone\b', r'\b(camera|photo|photos|film|filming|record|recording)\b', 'iphone camera'),
+        (r'\biphone\b', r'\b(hold|holding|use|using|screen|touch)\b', 'iphone hand'),
+        (r'\bapple store\b', r'\b(buy|buying|shopping|visit|store)\b', 'apple store'),
+        (r'\b(solar panels?|solar energy)\b', r'\b(panel|panels|roof|sunlight|install)\b', 'solar panels roof'),
+        (r'\b(microscope|microscopes)\b', r'\b(cells?|sample|lab|laboratory|look)\b', 'microscope laboratory'),
+        (r'\b(rocket|rockets)\b', r'\b(launch|launches|launching|liftoff)\b', 'rocket launch'),
+        (r'\b(guitar|guitars)\b', r'\b(play|playing|strings|music)\b', 'guitar playing'),
+        (r'\b(coffee)\b', r'\b(brew|brewing|pour|pouring|making)\b', 'coffee brewing'),
+        (r'\b(electric car|electric vehicle)\b', r'\b(charge|charging|plug)\b', 'electric car charging'),
+        (r'\b(ocean|sea)\b', r'\b(waves|wave|surf)\b', 'ocean waves'),
+        (r'\b(volcano|volcanic)\b', r'\b(eruption|erupt|lava)\b', 'volcano lava'),
+        (r'\b(bee|bees)\b', r'\b(pollen|pollination|flowers?)\b', 'bee flower'),
+    )
+    for subject, action, query in rules:
+        if re.search(subject, text) and re.search(action, text):
+            return query
+    return None
+
+
+def broll_metadata_matches(query, title):
+    import public_media
+    actual = public_media.terms(title)
+    required = public_media.terms(query)
+    if not required or not required <= actual:
+        return False
+    return not re.search(r'\b(mockup|mock-up|isolated|white background|product listing|render|animation|illustration|logo|unboxing thumbnail|template|slideshow)\b', title, re.I)
+
+
+def contextual_broll(words, start, end, shots, folder, api):
+    """Free video-only illustrative cutaways; metadata is heuristic, human review remains required."""
+    import public_media
+    import time
+    if os.getenv('PULSE_CONTEXTUAL_BROLL', '1') != '1':
+        return {}
+    if not os.getenv('PIXABAY_API_KEY', '').strip():
+        return {}
+    selected, used, searches = {}, set(), {}
+    deadline = time.monotonic() + 55
+    # Retain at least 65% of the speaker, including the opening and ending.
+    allowance = (end-start)*.35
+    for i, shot in enumerate(shots):
+        if i == 0 or i == len(shots)-1 or i-1 in selected or len(selected) >= 2 or time.monotonic() >= deadline:
+            continue
+        length = shot['end']-shot['start']
+        if not 1.5 <= length <= min(4.5, allowance):
+            continue
+        lo, hi = start+shot['start'], start+shot['end']
+        local = [w for w in words if lo <= w['start'] < hi]
+        query = contextual_query(local)
+        if not query:
+            continue
+        if query not in searches:
+            if len(searches) >= 2:
+                continue
+            try:
+                searches[query] = list(public_media.pixabay_video(query, api))[:5]
+            except (api.Hold, api.Wait, ValueError, TypeError):
+                searches[query] = []
+        for media in searches[query]:
+            if time.monotonic() >= deadline:
+                break
+            url = media.get('source_url', '')
+            if url in used or not broll_metadata_matches(query, media.get('title', '')):
+                continue
+            import hashlib
+            path = folder / ('broll-' + hashlib.sha256(url.encode()).hexdigest()[:16] + '.mp4')
+            try:
+                if not path.is_file():
+                    raw, _, kind = api.http(url, limit=60_000_000, retries=0)
+                    if not (kind.startswith('video/') or 'octet-stream' in kind):
+                        continue
+                    path.write_bytes(raw)
+                if api.duration(path) < length + .1:
+                    continue
+                # Reject static, nearly-white, and low-motion sampled footage.
+                import cv2
+                import numpy as np
+                frames = []
+                cap = cv2.VideoCapture(str(path))
+                try:
+                    for offset in (.1, length*.4, length*.8):
+                        cap.set(cv2.CAP_PROP_POS_MSEC, offset*1000)
+                        ok, frame = cap.read()
+                        if not ok:
+                            break
+                        frames.append(cv2.resize(frame, (160, 90)))
+                finally:
+                    cap.release()
+                if len(frames) != 3 or any(np.mean(np.all(f > 235, axis=2)) > .55 for f in frames):
+                    continue
+                if max(float(np.mean(cv2.absdiff(frames[k], frames[k+1]))) for k in (0, 1)) < 3.0:
+                    continue
+                check_embedded_subtitles(path, 0, length, folder, api)
+            except (api.Hold, api.Wait, ValueError, TypeError, OSError, ImportError):
+                continue
+            selected[i] = {'path': path, 'query': query, 'media': {k: media.get(k, '') for k in ('provider','title','attribution_url','creator','license','license_url')}}
+            used.add(url)
+            allowance -= length
+            break
+    return selected
+
+
 def render(source, words, start, end, shots, folder, output, api, creator=''):
     streams = api.probe(source)['streams']
     video = next(x for x in streams if x['codec_type'] == 'video')
@@ -743,6 +850,8 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     active_w, active_h, active_x, active_y = active_picture(source, start, end, width, height, api)
     has_borders = (active_w, active_h) != (width, height)
     parts = []
+    cutaways = contextual_broll(words, start, end, shots, folder, api)
+    applied_cutaways = []
     watermark = folder / 'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent / 'assets' / 'pulse-watermark.png.b64').read_text().strip(), validate=True))
     for i, shot in enumerate(shots):
@@ -780,12 +889,23 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
             graph = ('[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,'
                 f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
                 f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
-        graph += (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+        speaker_graph = graph
+        overlay_graph = (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                   '[v][brand]overlay=72:130:repeatlast=1[marked];'
                   f'[marked]fps=30,subtitles={subs.as_posix()},format=yuv420p[out]')
-        api.run(['ffmpeg','-v','error','-y','-ss',f'{lo:.3f}','-i',str(source),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
-                 '-filter_complex',graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
-                 '-crf','21','-movflags','+faststart',str(part)], timeout=300)
+        def encode(input_path, offset, visual_graph):
+            api.run(['ffmpeg','-v','error','-y','-ss',f'{offset:.3f}','-i',str(input_path),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
+                     '-filter_complex',visual_graph+overlay_graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
+                     '-crf','21','-movflags','+faststart',str(part)], timeout=300)
+        cutaway = cutaways.get(i)
+        if cutaway:
+            try:
+                encode(cutaway['path'], 0., '[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[v]')
+                applied_cutaways.append({'start': shot['start'], 'end': shot['end'], 'query': cutaway['query'], **cutaway['media']})
+            except (api.Hold, api.Wait):
+                encode(source, lo, speaker_graph)
+        else:
+            encode(source, lo, speaker_graph)
         parts.append(part)
     concat = folder / 'clip-concat.txt'
     concat.write_text(''.join("file '"+str(p)+"'\n" for p in parts))
@@ -799,6 +919,9 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     quality['layout'] = 'full-screen portrait crop; no blurred padding'
     quality['audio_edit'] = 'single continuous original source interval; normalized once'
     quality['caption_style'] = 'gold active word, purple outline, white supporting words'
+    quality['contextual_broll'] = applied_cutaways
+    if applied_cutaways:
+        quality['requires_human_review'].append('B-roll semantic relevance, natural appearance and license')
     measured = active_picture(partial, 0, end-start, 1080, 1920, api)
     if measured[0] < 1080*.94 or measured[1] < 1920*.94:
         raise api.Hold('Output still contains persistent black borders; reject rather than deliver')
