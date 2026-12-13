@@ -16227,6 +16227,54 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T06:54:40.731652+00:00",
       "attempts": 0
+    },
+    "a17cc10f2c256472": {
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:02:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:59:36.063363+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a17cc10f2c256472",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:59:47.068826+00:00",
+      "attempts": 0
+    },
+    "443723245e5c4651": {
+      "title": "Iran war live: Araghchi arrives in Libya; Houthi drone downed near Riyadh",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:59:39.386703+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "443723245e5c4651",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:59:47.140632+00:00",
+      "attempts": 0
+    },
+    "1de6c90998f3a23b": {
+      "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T23:54:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:59:39.449222+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1de6c90998f3a23b",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:59:47.204560+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16239,7 +16287,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T06:54:40.750763+00:00",
+    "started_at": "2026-12-13T06:59:47.218847+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16253,7 +16301,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T06:54:40.811978+00:00",
+    "finished_at": "2026-12-13T06:59:47.263412+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16353,5 +16401,5 @@
       ]
     }
   },
-  "local_query_cursor": 8
+  "local_query_cursor": 9
 }
