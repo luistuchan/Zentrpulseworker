@@ -17327,9 +17327,10 @@
       "discovered_at": "2026-12-13T07:37:06.697839+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f85fb0ed60c0a1f0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:37:21.223794+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c861d6889c51ea04": {
       "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
@@ -18560,7 +18561,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T16:38:04.138309+00:00",
+    "started_at": "2026-12-13T16:44:46.520920+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18574,7 +18575,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T16:38:04.208567+00:00",
+    "finished_at": "2026-12-13T16:44:46.591565+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18713,5 +18714,5 @@
       ]
     }
   },
-  "local_query_cursor": 8
+  "local_query_cursor": 9
 }
