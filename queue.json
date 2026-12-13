@@ -16101,6 +16101,84 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T06:43:50.942957+00:00",
       "attempts": 0
+    },
+    "5bb0be94f32cc803": {
+      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:24:40+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:49:13.912773+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5bb0be94f32cc803",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:49:28.505359+00:00",
+      "attempts": 0
+    },
+    "cb65d42647319059": {
+      "title": "Ukraine: Trump Pressures Zelensky: \"You Have to Make a Deal with Putin\" - jiji press",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0lWLThDamNGeGxkWXV2MGxCQWNwZVFsYzNyZmswWUk4NmduY2lqVkJBaGxGa19zZ0w5TzE5MU0zUkJWOHBEM3ROLWF4a0NYN1V3RFR6S0hqS09ocTB1c3Jybm1STjlHamF5QWhrWFdKakRMQmVzaEc2VU1JRG5DRHktaXE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:35:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T06:49:27.938523+00:00",
+      "id": "cb65d42647319059",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:49:28.652085+00:00",
+      "attempts": 0
+    },
+    "07da9035cf53842e": {
+      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:06:10+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:49:14.054074+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "07da9035cf53842e",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:49:28.788222+00:00",
+      "attempts": 0
+    },
+    "8fefc826fd530ce9": {
+      "title": "South Africa’s poorest pupils still learning under asbestos roofs",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T05:51:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:49:14.181383+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8fefc826fd530ce9",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:49:28.910802+00:00",
+      "attempts": 0
+    },
+    "84ed89ff987effa0": {
+      "title": "Zelenskyy backs Christmas, New Year truces proposed by Trump | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxONG9hOWtzdWpwWkhJTTc0ejRCVWQwVUpsQU1HSDVSUU1KdDllZWtwVVBvR1R3NzhoZTcxaDNUblowcXpnN2s3Q2NpNEpjRHc0ZDFqTVRIbFh5Nk1aeGh3OVRqeDVITnFyOHd4dTZReDZSNUFJYXVWaTNkMHExTzVVQVdGMTIxQkxYMy1CbURVSHNpS3BrVjB6cnNnenplclU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T09:09:31+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T06:49:28.257772+00:00",
+      "id": "84ed89ff987effa0",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:49:29.064919+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16113,7 +16191,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T06:43:50.962078+00:00",
+    "started_at": "2026-12-13T06:49:29.087813+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16127,7 +16205,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T06:43:51.023127+00:00",
+    "finished_at": "2026-12-13T06:49:29.172004+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16227,5 +16305,5 @@
       ]
     }
   },
-  "local_query_cursor": 6
+  "local_query_cursor": 7
 }
