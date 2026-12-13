@@ -17527,44 +17527,25 @@
     "ai": 96
   },
   "content_cycle_index": 4,
-  "content_batch": {
-    "category": "culture",
-    "completed": 0,
-    "story_keys": [],
-    "media_hashes": [],
-    "source_urls": []
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T08:43:35.591267+00:00",
-    "attempted_ids": [
-      "ae46e29a32a57ae5",
-      "f8afcbd73d153658",
-      "0b218719b2d7b598",
-      "4be373e6c969b387",
-      "2eaf715f2f305a4a",
-      "8de4a86ed5a99ce3",
-      "c02626fb3100ce1a"
-    ],
+    "started_at": "2026-12-13T08:49:34.671551+00:00",
+    "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "ae46e29a32a57ae5": 0,
-      "f8afcbd73d153658": 0,
-      "0b218719b2d7b598": 0,
-      "4be373e6c969b387": 0,
-      "2eaf715f2f305a4a": 0,
-      "8de4a86ed5a99ce3": 0,
-      "c02626fb3100ce1a": 0
-    },
+    "ai_requests_by_candidate": {},
     "categories_deferred": [
+      "culture",
+      "president",
+      "music",
+      "world_news",
       "creators",
       "science",
       "movies"
     ],
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "finished_at": "2026-12-13T08:43:55.970315+00:00",
-    "attempted": 7,
+    "finished_at": "2026-12-13T08:49:34.784969+00:00",
+    "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
     "gemini_request_attempts": 0
@@ -17702,5 +17683,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
