@@ -1,6 +1,9 @@
 name: ZENTR Pulse Production
 
 on:
+  schedule:
+    # Watchdog only: normal production is chained on completion.
+    - cron: '17,47 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'tests/**']
@@ -31,6 +34,7 @@ concurrency:
 
 jobs:
   process-videos:
+    if: ${{ github.event_name != 'schedule' || (github.event.repository.private == false && vars.PULSE_AUTORUN != '0') }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -189,4 +193,27 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
-
+  continue-production:
+    needs: process-videos
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && github.event.repository.private == false && vars.PULSE_AUTORUN != '0' && !inputs.gameplay_url }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Continue autonomous production
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_RESULT: ${{ needs.process-videos.result }}
+        run: |
+          set -euo pipefail
+          # Avoid hot retry loops during upstream outages or setup failures.
+          if [ "$PREVIOUS_RESULT" != success ]; then sleep 180; fi
+          # A watchdog or code push may already have queued the next run.
+          pending=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pulse.yml --branch main --limit 30 --json databaseId,status --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"pending\" or .status == \"in_progress\" or .status == \"waiting\"))] | length")
+          if [ "$pending" -gt 0 ]; then
+            echo "Another production run is already active or queued."
+            exit 0
+          fi
+          gh workflow run pulse.yml --repo "$GITHUB_REPOSITORY" --ref main
