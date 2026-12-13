@@ -1490,11 +1490,11 @@
       "headline_score": 0,
       "discovered_at": "2026-11-16T10:36:12.396048+00:00",
       "id": "5c2fc0b7929fbd7e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-11-16T10:36:13.824771+00:00",
-      "attempts": 2,
-      "source_pipeline_version": 4,
-      "last_attempt_at": "2026-11-24T09:22:35.183664+00:00",
+      "attempts": 3,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:19:13.928140+00:00",
       "youtube_visual_discovery": [],
       "stock_reviews": {
         "ba51fa8b3804262ad3fa9329c96be49a9e07ede9aaea5ea85ca40bfe7312d1b4": {
@@ -1554,7 +1554,8 @@
           "reason": "The shot of hands using a modern video game controller is relevant to the video game topic."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "1dc34d956ddca456": {
       "title": "Virtual creators team with HYBE unit NEWEPICBASE to release single and YouTube series - Chosunbiz",
@@ -12521,12 +12522,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:36.158231+00:00",
       "id": "adef5c9965129906",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.626247+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:11:55.682899+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "32839eaf71358833": {
       "title": "K-Pop Dance Startup HiDirectors Raises $1.5M, Preps New Group - Digital Music News",
@@ -12539,9 +12540,50 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:19:22.530533+00:00",
+      "stock_reviews": {
+        "aef25125f0b619c00e6d93c633a0cf808e02deab609567be3839b5e862061a5d": {
+          "matches": true,
+          "reason": "The shot depicts someone dancing under stage lighting, which visually aligns with a dance startup and performance production."
+        },
+        "894dd6df3502b380d452a4fe93808d7176f3ad5af1e954917b4d3735fc71e74c": {
+          "matches": true,
+          "reason": "This frame shows dancing performance movement with stage lighting, directly relating to the dance and choreography theme."
+        },
+        "2247e4c846075859d807f5234bc41b8bbb57f7ab8393a9394990d09e694db04d": {
+          "matches": true,
+          "reason": "The person holding headphones represents music production and preparation, which fits the general theme of a music startup and group creation."
+        },
+        "bc2da6a5de9ed69937095e5e3d8c2c6ae3389492064311f85c474415082e8882": {
+          "matches": true,
+          "reason": "The artistic, music-themed costuming with a boombox head relates to the music and performance industry context of the video."
+        },
+        "ac6d4fc695a392d09af9c660deb6ec476958bc59ecca1f8075e91b5f00ffa101": {
+          "matches": false,
+          "reason": "The image shows an old portable mini-disc player, which is unrelated to the K-pop dance startup, funding, or boy band production described in the video context."
+        },
+        "e5d1ab2232e977b133daee4d282f2a654ccd0955a3c809e0f8050ff06060de17": {
+          "matches": true,
+          "reason": "Shows a music and performance production studio setup, fitting the context of a dance and music production startup."
+        },
+        "0920b5c3c860f4bd89659e3a86efbccec13b6a68000972862c5fcb4ffe87bc6a": {
+          "matches": true,
+          "reason": "Depicts a producer working in a studio, matching the startup's background in creative production and training."
+        },
+        "df6b69696fbdc15ea71d375e66846dd6f4475329e5ebbf45a126a7438cb12208": {
+          "matches": false,
+          "reason": "An empty desk setup is too generic and lacks a meaningful connection to the specific music and dance startup story."
+        },
+        "21e3e109ef8c83f7164acd6f5346937b448aa18349052fd196567f74a3f1d4df": {
+          "matches": true,
+          "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -12554,9 +12596,77 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:39.038458+00:00",
       "id": "cb3d49fdcb5d1707",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-08T04:20:45.853508+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:20:25.417131+00:00",
+      "stock_reviews": {
+        "e0a1f6b3c52d501ceb3c89b942d36eb77ba8465557e46420093000c43a16cb40": {
+          "matches": true,
+          "reason": "The magical, ethereal imagery of a person covered in glowing particles fits well with the theme of illusionists and magic."
+        },
+        "5a3165eb5807803633812b9f2c3665a885fd2a4a47af6ffe0e09616a89854cb9": {
+          "matches": false,
+          "reason": "An espresso machine dispensing coffee is completely unrelated to a Shark Tank update about illusionists and touring."
+        },
+        "6257e224225e51e159637fd06d734cd49942b8902a213c73d9ce26fcdccc71f6": {
+          "matches": false,
+          "reason": "A close-up of a glass dropper with liquid in a snowy setting is completely unrelated to the video topic."
+        },
+        "89c6f276a056175990b95f29a0812a6f7ff03ea716daf87e21d3834c4b0539d9": {
+          "matches": false,
+          "reason": "An espresso machine pouring coffee into a cup is irrelevant to the story of illusionists Jarret and Raja."
+        },
+        "449607a69cf697409a370a69ba6a75e7d16d6acf873bbe92d26f52079c7fe073": {
+          "matches": true,
+          "reason": "The clip shows people walking on a city street and touring, which fits the context of touring and live stage careers."
+        },
+        "36e737dcab509a0595c7f69b7703c0471798da2cade886eba33816b4f1d6e363": {
+          "matches": true,
+          "reason": "The interior of a bus relates well to the theme of touring and travel associated with an independent touring career."
+        },
+        "dd2b6d84ad4aba2c856ea48e4d252ccb8998eb45f6b87a853858bef536a44391": {
+          "matches": true,
+          "reason": "Traffic and highway travel visually represents touring and hitting the road for live shows."
+        },
+        "e5b84e49f88fe98f23de001f2b962bf8ceed872b560c9701fa10cb10429175f7": {
+          "matches": true,
+          "reason": "City buses at night effectively capture the atmosphere of travel and touring."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "5e9cd69a332cf77bca874e325a42d05f9222d62461d0b22e51ee95e20b293f0a",
+        "duration_seconds": 27.81,
+        "cut_times": [
+          5.061003,
+          10.101042,
+          15.875716,
+          20.679688,
+          20.746354,
+          20.946354,
+          21.546354,
+          21.746354,
+          22.146354,
+          22.346354,
+          22.546354,
+          23.546354,
+          23.813021
+        ]
+      },
+      "video_sha256": "5e9cd69a332cf77bca874e325a42d05f9222d62461d0b22e51ee95e20b293f0a",
+      "completed_at": "2026-12-13T08:21:35.601893+00:00",
+      "source_story_urls": [
+        "https://www.sharktankblog.com/business/jarret-and-raja-productions/"
+      ],
+      "rendered_pixabay_creators": [
+        "Alkurya",
+        "HeLLuX",
+        "JoshuaWoroniecki",
+        "KaiMiano",
+        "NanoEc",
+        "RafterJr72"
+      ]
     },
     "501feaaedc8025ae": {
       "title": "BABYMETAL Take Heavy Music Beyond Its Boundaries With ‘Metal Forth (Deluxe Edition)’ - That Eric Alper",
@@ -12569,9 +12679,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:39.181749+00:00",
       "id": "501feaaedc8025ae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.985723+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:21:35.628813+00:00",
+      "blocker": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
     },
     "8e7e28c10830820b": {
       "title": "India’s Modi mocked over staged ‘act of devotion’",
@@ -12947,9 +13060,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.461513+00:00",
       "id": "f54ac3be4bc9d998",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.155782+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:21:45.409568+00:00",
+      "blocker": "Script length outside target range: 43 words; need 54-90 for 30 seconds"
     },
     "51cacd6044bf299f": {
       "title": "Fred again.. Brings His Live Show To India For The First Time With Three Major Concerts - That Eric Alper",
@@ -12962,9 +13078,62 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.587521+00:00",
       "id": "51cacd6044bf299f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:21:58.050753+00:00",
+      "stock_reviews": {
+        "b9af6dd18c3e07b263e38c9dd8663522c924e5a1da156248815acefa59d6541a": {
+          "matches": true,
+          "reason": "Shows a glass of amber liquid, which fits the narrative about whisky brand partnership."
+        },
+        "95ddcc03a16d873326817d4c68cd7278e0b6059a40205312920dac8593a1d4e3": {
+          "matches": true,
+          "reason": "Shows a close-up of a drink with a label, fitting the whisky sponsorship theme."
+        },
+        "1920eeeaa9f671bf6c2e70cf86f977bd5d8dbcbb3d977dd29e19247d88a5d0a1": {
+          "matches": false,
+          "reason": "Generic interior shot with blurred foreground decorations, unrelated to the specific story."
+        },
+        "5852eae80068961633297f9064c657be977f8c3774a21087841ac759e9cd08b1": {
+          "matches": false,
+          "reason": "Shows milk being poured into a cup, completely unrelated to the topic."
+        },
+        "5e7097a70902aeb10a306f7997e46edf11b9f74451a303c017958f5642b6d7e5": {
+          "matches": true,
+          "reason": "The frame shows glasses of whisky, which directly relates to the corporate partnership with the whisky brand Monkey Shoulder mentioned in the video."
+        },
+        "3d9ff8cf4c4a157effba0a09f87d7119ba846fd578d9824a1900be000ca5360f": {
+          "matches": true,
+          "reason": "The frame shows liquid being poured into a glass with ice, visually representing whisky, which aligns with the Monkey Shoulder brand partnership topic."
+        },
+        "4d695ca4da9d2752aecb9eeb343566432547b0b03db2c41b54f207d0a2419d89": {
+          "matches": true,
+          "reason": "The close-up shot of whisky over ice relates directly to the Scottish whisky brand partnering with the tour."
+        },
+        "4fdd3180de901f84f3e4b9f72c04f4be30906ab275cb0545e1db2ab94caa7e56": {
+          "matches": true,
+          "reason": "The shot is identical or closely related to the previous whisky footage, fitting the whisky brand partnership context."
+        },
+        "94cb24829560ff5f2df09aa9c2b4a5416bd78224079a92fd60b4173085b23b2b": {
+          "matches": true,
+          "reason": "The candidate shows a live concert performance with stage lighting and a crowd, which is relevant to the topic of music concerts and live tours."
+        },
+        "eed4326da66154064b1dcf7da7865b77528676858dc6128c640dfc7f2bbe374c": {
+          "matches": true,
+          "reason": "The candidate depicts a live music concert venue with stage lighting and audience members, aligning well with the video topic about concert tours."
+        },
+        "0ac98142808b4916f22d53aaf717c81813ef78d8dafe4e4dd501ad10719b9217": {
+          "matches": true,
+          "reason": "The candidate shows someone playing drums, which relates well to musical performances and live tour production."
+        },
+        "e7ae4e72e3b95a0cbcb095496c5b6c43d015e46c5a0636e4b10ccc7470abb993": {
+          "matches": true,
+          "reason": "The candidate displays a live concert scene with stage lights and an engaged crowd, fitting the theme of major music concerts."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "38240a4c5a47e58b": {
       "title": "The Nigerian girls filming their way back to school",
@@ -13517,7 +13686,7 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13596,8 +13765,7 @@
           "reason": "The shot showing a magnifying glass inspecting details connects directly to the concept of hidden clues and repeat viewing."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Script length outside target range: 49 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 49 words; need 54-90 for 30 seconds"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -13610,9 +13778,31 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:27.271733+00:00",
       "id": "e45cf63b1711a21d",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-10T12:06:32.653243+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-13T08:23:21.569479+00:00",
+      "edit_analysis": {
+        "video_sha256": "dbd1442653a5c4bc02d3c3f77189f06e0cae22950e58c6b5eb0a223fcbb731c8",
+        "duration_seconds": 24.89,
+        "cut_times": [
+          16.853711
+        ]
+      },
+      "video_sha256": "dbd1442653a5c4bc02d3c3f77189f06e0cae22950e58c6b5eb0a223fcbb731c8",
+      "completed_at": "2026-12-13T08:24:20.109753+00:00",
+      "source_story_urls": [
+        "https://routenote.com/radar/why-does-ava-maxs-kings-queens-sound-like-bon-jovi-the-original-song-explained/"
+      ],
+      "rendered_pixabay_creators": [
+        "Coverr-Free-Footage",
+        "Engin_Akyurt",
+        "Helena1962",
+        "Matthias_Groeneveld",
+        "fabriciosena2020",
+        "motion5"
+      ]
     },
     "2eaf715f2f305a4a": {
       "title": "Why Mechanism Matters and How LPC is Shaping the Next Generation in Brain Health and Healthspan - WholeFoods Magazine",
@@ -15039,12 +15229,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:08.460319+00:00",
       "id": "c3ff3ff7a4afaf7c",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-12T20:54:12.458498+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:12:20.595280+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "8e284d1195ec3c35": {
       "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
@@ -15089,12 +15279,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.752103+00:00",
       "id": "a1494e4020965dd4",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-12T20:54:12.712602+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:13:02.746102+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "09a573911871b380": {
       "title": "Trump To Have Final Word As US Signals India Trade Deal Could Be Unveiled At G20 - NDTV Profit",
@@ -15107,12 +15297,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.666490+00:00",
       "id": "09a573911871b380",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-12T20:54:12.831884+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:13:27.472144+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "481d676ce02c74f7": {
       "title": "Why do we remember some ordinary moments but forget others? Scientists discover a hidden brain mechanism - The Times of India",
@@ -17043,53 +17233,54 @@
   "budget": {
     "day": "2026-12-13",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 19,
-    "ai": 38
+    "pixabay": 44,
+    "ai": 67
   },
   "content_cycle_index": 7,
   "content_batch": {
     "category": "music",
-    "completed": 0,
-    "story_keys": [],
+    "completed": 2,
+    "story_keys": [
+      "jarret and raja productions shark tank update shark tank season 7",
+      "why does ava max s kings queens sound like bon jovi the original song explained"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.sharktankblog.com/business/jarret-and-raja-productions/",
+      "https://routenote.com/radar/why-does-ava-maxs-kings-queens-sound-like-bon-jovi-the-original-song-explained/"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T08:10:44.076249+00:00",
+    "started_at": "2026-12-13T08:19:13.866168+00:00",
     "attempted_ids": [
-      "d7edbc8ed07a1a32",
-      "c02626fb3100ce1a",
-      "a16ebb730860a6c0",
-      "adef5c9965129906",
-      "c3ff3ff7a4afaf7c",
-      "a1494e4020965dd4",
-      "09a573911871b380"
+      "5c2fc0b7929fbd7e",
+      "32839eaf71358833",
+      "cb3d49fdcb5d1707",
+      "501feaaedc8025ae",
+      "f54ac3be4bc9d998",
+      "51cacd6044bf299f",
+      "e45cf63b1711a21d"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "cb3d49fdcb5d1707",
+      "e45cf63b1711a21d"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "d7edbc8ed07a1a32": 3,
-      "c02626fb3100ce1a": 8,
-      "a16ebb730860a6c0": 4,
-      "adef5c9965129906": 0,
-      "c3ff3ff7a4afaf7c": 3,
-      "a1494e4020965dd4": 0,
-      "09a573911871b380": 0
+      "5c2fc0b7929fbd7e": 3,
+      "32839eaf71358833": 6,
+      "cb3d49fdcb5d1707": 5,
+      "501feaaedc8025ae": 3,
+      "f54ac3be4bc9d998": 3,
+      "51cacd6044bf299f": 6,
+      "e45cf63b1711a21d": 3
     },
-    "deferred_draft_ids": [
-      "c02626fb3100ce1a"
-    ],
-    "categories_deferred": [
-      "movies",
-      "culture",
-      "president"
-    ],
-    "finished_at": "2026-12-13T08:13:55.635446+00:00",
+    "finished_at": "2026-12-13T08:24:20.135602+00:00",
     "attempted": 7,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 18
+    "completed": 2,
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 29
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -17175,6 +17366,20 @@
       "started_at": "2026-12-13T08:07:54.800404+00:00",
       "message_id": 125,
       "completed_at": "2026-12-13T08:07:58.701322+00:00"
+    },
+    "1a4433a635aee3ee551f0ad249166f8c5cfab7343bc4466e8079263407441421": {
+      "status": "DELIVERED",
+      "video_sha256": "5e9cd69a332cf77bca874e325a42d05f9222d62461d0b22e51ee95e20b293f0a",
+      "started_at": "2026-12-13T08:24:20.780765+00:00",
+      "message_id": 126,
+      "completed_at": "2026-12-13T08:24:23.864937+00:00"
+    },
+    "ab08f68ecf627bd8116d9eaacd42a550fe693b538fb34a81aafd0e6c5cb11a2d": {
+      "status": "DELIVERED",
+      "video_sha256": "dbd1442653a5c4bc02d3c3f77189f06e0cae22950e58c6b5eb0a223fcbb731c8",
+      "started_at": "2026-12-13T08:24:23.894529+00:00",
+      "message_id": 127,
+      "completed_at": "2026-12-13T08:24:26.129618+00:00"
     }
   },
   "deferred_content_batches": {
