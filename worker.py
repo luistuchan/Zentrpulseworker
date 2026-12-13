@@ -2254,13 +2254,18 @@ def produce_local_fallback(state, target, deadline):
         info['local_fallback'] = 'deadline_exhausted'
         return
     limit = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
-    remaining = min(3, limit - len(info['attempted_ids']))
+    remaining = limit - len(info['attempted_ids'])
     if remaining <= 0:
         info['local_fallback'] = 'attempt_budget_exhausted'
         return
     info['local_fallback'] = 'started'
-    queries = ('science experiment demonstration', 'science educational interview',
-               'film production tutorial', 'music production tutorial')
+    queries = ('science interview', 'science experiment', 'film interview', 'music interview',
+               'technology interview', 'space exploration', 'documentary interview',
+               'engineering demonstration', 'film production', 'music production',
+               'science lecture', 'cultural interview')
+    offset = int(state.get('local_query_cursor', 0)) % len(queries)
+    queries = queries[offset:] + queries[:offset]
+    state['local_query_cursor'] = (offset + 1) % len(queries)
     for query in queries:
         if remaining <= 0 or time.monotonic() >= deadline:
             break
@@ -2270,7 +2275,7 @@ def produce_local_fallback(state, target, deadline):
                     break
                 if (media.get('provider') not in ('PeerTube', 'Internet Archive')
                         or not public_media.permitted_license(media.get('license_url') or media.get('license'))
-                        or not public_media.relevant(query, media.get('title', ''))):
+                        or not public_media.relevant(query, media.get('title', '') + ' ' + media.get('description', ''))):
                     continue
                 url = media.get('source_url', '')
                 if not url.startswith('https://') or not urllib.parse.urlsplit(url).path.lower().endswith(('.mp4', '.webm', '.mkv')):
@@ -2279,11 +2284,18 @@ def produce_local_fallback(state, target, deadline):
                 if re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I):
                     continue
                 job_id = hashlib.sha256(('local-fallback:' + url).encode()).hexdigest()[:16]
-                if job_id in state['jobs']:
+                previous = state['jobs'].get(job_id, {})
+                if job_id in info['attempted_ids'] or (previous and (previous.get('status') not in ('WAITING', 'PRODUCING') or previous.get('attempts', 0) >= 5)):
                     continue
-                job = {'id': job_id, 'title': title, 'category': 'local_fallback',
-                       'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': 1,
-                       'created_at': now(), 'media': {**media, 'rights_confirmed': True,
+                if previous.get('status') == 'WAITING' and previous.get('last_attempt_at'):
+                    try:
+                        if datetime.fromisoformat(previous['last_attempt_at']) > datetime.now(timezone.utc) - timedelta(hours=1):
+                            continue
+                    except (ValueError, TypeError):
+                        pass
+                job = {**previous, 'id': job_id, 'title': title, 'category': 'local_fallback',
+                       'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
+                       'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media, 'rights_confirmed': True,
                            'rights_note': 'Provider item-level reuse license; human review required'}}
                 if not clipper.editorial_allowed(job):
                     continue
@@ -2301,7 +2313,9 @@ def produce_local_fallback(state, target, deadline):
                     info['completed_ids'].append(job_id)
                     info['local_fallback'] = 'review_ready'
                     return
-                except (Hold, Wait) as exc:
+                except Wait as exc:
+                    job.update(status='WAITING', blocker=str(exc))
+                except Hold as exc:
                     job.update(status='HOLD', blocker=str(exc))
                 except Exception as exc:
                     job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
