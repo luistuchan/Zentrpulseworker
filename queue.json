@@ -16008,6 +16008,99 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T05:48:34.808029+00:00",
       "attempts": 0
+    },
+    "3a282129c6e52b55": {
+      "title": "US Senator displays bomb casing decorated for Christmas",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:34:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:43:38.657649+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3a282129c6e52b55",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.421370+00:00",
+      "attempts": 0
+    },
+    "42706d2e0e3d79d0": {
+      "title": "Trump's approval rating plummets to 11% as Americans seek compromise following midterms - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajgyMDVXZU5MM1lJQ3g2VWhad3VkRXhLWjdtbFN3V3NsMDZRaHBOTHUySWJteHk5ckhtMHM5Z1NCX2xuTXNPRTJydGw5YlM2TnMwSlFublVieTlnUW1RdTRjaklJZERNUTJuazh1WGhSaDdrSjNlWkI5M2ZydjhteXlsWFprR2d2amlJc2ExWWJob1ljV053dFpqUW52R2JmZGNtN0NNZWhYbkphODJCZnl1elV3dTdSckVfQTJaSkEwanlIZUtDTzlTeDZTSGs5ZUltd1JDUUROMkZOSll2Zi1n?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T20:42:12+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T06:43:50.084845+00:00",
+      "id": "42706d2e0e3d79d0",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.582880+00:00",
+      "attempts": 0
+    },
+    "fae4375796ce5ee4": {
+      "title": "What the Houthis really want",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:28:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:43:38.703705+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fae4375796ce5ee4",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.629171+00:00",
+      "attempts": 0
+    },
+    "cb0545c26f1723d6": {
+      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:25:30+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T06:43:38.785108+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cb0545c26f1723d6",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.711386+00:00",
+      "attempts": 0
+    },
+    "733687727fef6acf": {
+      "title": "Why Donald Trump Is excluding South Africa from the G20 summit - DW.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1Y5aXgzRzRULUhXaE9TMGY2ZkxiSWtXdWt3T2dPV1ZRSXRzRGM4N2lfTUlxSVlScTRwVzNjNUZsN2JBMnJMdnZwNkFYSUg3Vm9uZ05xQzBnVzB4QTFhTDVwRDRLdFpjemFTaUUxVDBUWlE5Y0FXZHlWNndBaXpzZmlyempWU2hDU3FCMGJqbVFmNk53NXBRRGZnVdIBmwFBVV95cUxQS1QzTlkzUGc5a0hJVEpQckVBTTdCd2IyRHFBVFpmZWNSeFZYY3BneU4tekhNYjJBREt5YW8wZUZsU1p4Vkt2a0k3YkhBeTh2UjF1aFpkYTQ0aHFxOTZqd2NORHpDeGx2RF9BdzIzUFhxVmFlZDF2MGdScEhnRkZpOUJoRXdiQUZ6TFZ2Z1V6VXhmcnNZMmFEWDU2bw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T13:18:47+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-13T06:43:48.607911+00:00",
+      "id": "733687727fef6acf",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.809921+00:00",
+      "attempts": 0
+    },
+    "69a52eddc26d10db": {
+      "title": "Zelenskyy backs Trump's Christmas, New Year ceasefires proposals | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSENmY2IycV9CRmJFNjJ6ZGlCVTR0WEp1Vm9vVXVPLUtqdEt2c0pLcHdRQVlmMnMzelRWUXVRcjNhR1FadkFycVIyR2dkUXFKZWxmWmhSelVOcF9UeVdlNG4zQlAwWmZHWlFMVHBTUlB6b2ZMZF9ja09xcFc2NkwyZ3NmeG5WZEF0eTJySDBjWHYzYTdEZFBwd3JfOGk2LUpxcnFv?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T06:46:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T06:43:50.218628+00:00",
+      "id": "69a52eddc26d10db",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T06:43:50.942957+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16020,7 +16113,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T05:48:34.830837+00:00",
+    "started_at": "2026-12-13T06:43:50.962078+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16034,7 +16127,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T05:48:34.918761+00:00",
+    "finished_at": "2026-12-13T06:43:51.023127+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16134,5 +16227,5 @@
       ]
     }
   },
-  "local_query_cursor": 5
+  "local_query_cursor": 6
 }
