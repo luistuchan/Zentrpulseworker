@@ -11959,7 +11959,7 @@
       "created_at": "2026-12-08T04:20:44.704845+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:57:13.115021+00:00",
+      "last_attempt_at": "2026-12-13T05:27:00.051749+00:00",
       "stock_reviews": {
         "7ded7cea27502adead914cb7c3a0eaa25969bcb5770069ccbde7b41116ceef77": {
           "matches": true,
@@ -12014,7 +12014,7 @@
           "reason": "The moving walkway in an airport terminal is relevant B-roll depicting travel and airport scenes."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "a16ebb730860a6c0": {
       "title": "What other secret is Declan hiding about Rupert in Rivals? Jilly Cooper’s book explains it - The Tab",
@@ -12027,12 +12027,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:20:34.988125+00:00",
       "id": "a16ebb730860a6c0",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:44.838320+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-12T21:59:47.261964+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "c9661b220f93408c": {
       "title": "One in five cancers may share the same hidden weakness - Science Daily",
@@ -13530,7 +13530,7 @@
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-12T21:25:02.877945+00:00",
+      "last_attempt_at": "2026-12-13T05:27:01.137502+00:00",
       "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds",
       "stock_reviews": {
         "5c5575b2309f412455e853d773af5554ebdc43d8da487bc0e06dcd4252549404": {
@@ -13586,7 +13586,7 @@
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -14241,9 +14241,10 @@
       "discovered_at": "2026-12-11T00:39:04.186417+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb129eddc128e9d5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.269651+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "42f93abdd0236016": {
       "title": "Trump congratulates incoming Israeli Prime Minister Eisenkot on formation of new government: Report - Anadolu Ajansı",
@@ -14256,9 +14257,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:39:17.120992+00:00",
       "id": "42f93abdd0236016",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.403390+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c086823d42c9c8b7": {
       "title": "Kenya’s femicide crisis: When home is no longer safe",
@@ -14272,9 +14274,10 @@
       "discovered_at": "2026-12-11T00:39:07.151765+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c086823d42c9c8b7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.472494+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "de722d3b48b9e756": {
       "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
@@ -14288,9 +14291,10 @@
       "discovered_at": "2026-12-11T00:39:07.246729+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "de722d3b48b9e756",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.565854+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cac3d22d357bf3b6": {
       "title": "'A huge geopolitical mistake': U.S. senators defend military ties with Canada | CBC News - CBC",
@@ -14303,9 +14307,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:39:19.041376+00:00",
       "id": "cac3d22d357bf3b6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:19.675745+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1064ca4993bd021d": {
       "title": "EXCLUSIVE: Trump orders tougher vetting of US visa applicants, targeting extremism and fraud - Fox News",
@@ -14536,9 +14541,10 @@
       "discovered_at": "2026-12-11T00:45:00.464715+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5b6b55f7a19b2fd2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:11.990740+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9ef4f2d6d1f87570": {
       "title": "Trump Casts Doubt on Iran Talks - Arms Control Association",
@@ -14568,9 +14574,10 @@
       "discovered_at": "2026-12-11T00:45:00.551944+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a81f1589f89a4381",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:12.150861+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "91b35609d68f950a": {
       "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
@@ -14584,9 +14591,10 @@
       "discovered_at": "2026-12-11T00:45:00.627747+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "91b35609d68f950a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:45:12.223599+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b2d20e8e4fb5abed": {
       "title": "Eisenkot sworn in as Israel's 15th ; Trump hints at further strikes on Iran TV7 Israel News 10 Dec. - TV7 Israel News",
@@ -14677,9 +14685,10 @@
       "discovered_at": "2026-12-11T02:25:47.725961+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "758ea734c33db53a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.258100+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "41fff6e2f88a626f": {
       "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News",
@@ -14692,9 +14701,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T02:25:57.594568+00:00",
       "id": "41fff6e2f88a626f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.409150+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "960468c3f4d08b35": {
       "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
@@ -14708,9 +14718,10 @@
       "discovered_at": "2026-12-11T02:25:47.833426+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "960468c3f4d08b35",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.513399+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3642025b2888e5d4": {
       "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
@@ -14724,9 +14735,10 @@
       "discovered_at": "2026-12-11T02:25:47.956485+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3642025b2888e5d4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.632090+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a3a83012e79c23cb": {
       "title": "Trump Congratulates Israel's New PM Eisenkot - U.S. News & World Report",
@@ -14739,9 +14751,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T02:25:57.717210+00:00",
       "id": "a3a83012e79c23cb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T02:26:02.746504+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5b6f5454e707466e": {
       "title": "President Trump is now an FBI Special Agent. What does that mean? - BBC",
@@ -14801,9 +14814,10 @@
       "discovered_at": "2026-12-11T05:03:31.514817+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c5eb096928803663",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.317089+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7fbb68a0690aa434": {
       "title": "AI-manipulated videos falsely shared as US president's response to killing of Chinese chef - Yahoo",
@@ -14816,9 +14830,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T05:03:47.810271+00:00",
       "id": "7fbb68a0690aa434",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.456692+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c58ebb00c2c4c070": {
       "title": "Will the US government shut down? Here’s what to know",
@@ -14832,9 +14847,10 @@
       "discovered_at": "2026-12-11T05:03:34.702049+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c58ebb00c2c4c070",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.541058+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a173f28cd79276c1": {
       "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
@@ -14848,9 +14864,10 @@
       "discovered_at": "2026-12-11T05:03:31.194289+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a173f28cd79276c1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.663019+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "35852e23c63db3ad": {
       "title": "Indonesia's Parliament to Appoint New Vice President on Friday, Official Says - U.S. News & World Report",
@@ -14863,9 +14880,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T05:03:47.520892+00:00",
       "id": "35852e23c63db3ad",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.807243+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b04faf97e5cb17fc": {
       "title": "Boxing-Trump signs boxing overhaul bill backed by UFC's White - Yahoo Sports",
@@ -14878,9 +14896,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T05:03:48.239106+00:00",
       "id": "b04faf97e5cb17fc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T05:03:48.920591+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "421db2485944a785": {
       "title": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’ - The New York Times",
@@ -15478,6 +15497,168 @@
       "status": "QUEUED",
       "created_at": "2026-12-12T21:57:13.067645+00:00",
       "attempts": 0
+    },
+    "bb4b9f9630456782": {
+      "title": "French right-wing mayor to hold first major presidential campaign rally",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T04:59:58+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:26:43.266381+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bb4b9f9630456782",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:58.678321+00:00",
+      "attempts": 0
+    },
+    "e4f536444bb1834a": {
+      "title": "Trump to Sign Vietnam Trade Deal as Hanoi Rushes a $920 Million Trump Tower - CEOWORLD magazine",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWZ0YmhHRlZCRTl2aXcyc2VsNEx6OThLSWZ1WGNfejNCY253bC1YR01iWDFpOGZLQ3U3OGxMalBFemptajd1QldzaGJ6X1J2Z1dXZW5nNWMwOXd4elFXeEhIOGFseHkxazZZa2FfZHdCUnA5R19kdTBYOHc2b1NoQm02Wm1hUGJfSEdRT3JnMTJCcjduSXhVYVpFSkVwOFRsemlFQzFIZGJNN0E?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T03:12:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:26:57.039925+00:00",
+      "id": "e4f536444bb1834a",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:58.842940+00:00",
+      "attempts": 0
+    },
+    "662d0f2496eaf785": {
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T04:37:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:26:43.394739+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "662d0f2496eaf785",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:58.967054+00:00",
+      "attempts": 0
+    },
+    "edc0f3e3c9539048": {
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T04:18:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T05:26:43.530205+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "edc0f3e3c9539048",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.098397+00:00",
+      "attempts": 0
+    },
+    "966a8c7e3a0ee6e5": {
+      "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHltS3RZcWRlZXhIX0JVV1ZwZU9tYnh4RVAzMks1djBfQTh4UUk1QTRCVEwycENGZUdONW81S3NMLU95Q0JsWlZpVkNod3pfak9oVUZMUHV4SUNvRDFnRVdiSVdtX3FzcjlHRHZSZmZnOC1NWkExcGJ3c18yZGltdEd4Vng5TlFXZlMwdWhDNFZuaVF4b3F2VkVKTHZwSFo0NlRRckh0OVhsWm1tM2NPdXQ1WGJhby1PTzlGaXF3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T01:05:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:26:55.607203+00:00",
+      "id": "966a8c7e3a0ee6e5",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.253806+00:00",
+      "attempts": 0
+    },
+    "e9b4b1042c716958": {
+      "title": "US President Trump warns Iran’s power plants & bridges will be destroyed if Iran does not meet his latest deadline to agree to deal | Akashvani News - News On AIR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYm9ldXRna25qZ3JRMDN1azg0RkN4NzZTWm4zNWJaX3BuMkdQQzZzbG1JcGNiR0hzcmVPZElxMEFwTHZkNl9ZYVlBZVVmNHUzQUdrbVVzRExmZEVqeDgwUWJvNi1WZkR0UDc5OVpBQjczZ0pJQmJOMmNsRDNuMHMwWEszX0NJMHJQc0NURmJlRGxScmZvaF93TUM1d2tGRE5OdlRYYjFUTGJEZkdkYlVfQnNaQVhhTmlTaXV1WkdlY0x3ZFJxZlBPanRtQ0t4V3p6SjV2RlprU0w5VTN3UVdfY1FSaEo2eUoyaUE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T00:00:58+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:26:55.999679+00:00",
+      "id": "e9b4b1042c716958",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.523641+00:00",
+      "attempts": 0
+    },
+    "c02626fb3100ce1a": {
+      "title": "Real-life JonBenét Ramsey ransom note & the theories over 'clues' hidden in text - The Sun",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlR1emxhS0dOb0xEcElla0lISjF4UG9sUEdNTE5hRU1FU0xqMi1FbXVHeEQxRjBXVnlzS3pkaUU5dGstamtVZ2VYTUNmNDQ1LS03NldNeEREXzF6MEc4Mm1LRjVlaW1PU09BbFJlVXJ3V2xOeXpWWUZZVHU4a2ZYNkRMbVNjWlhrTm1OUjJ4UTk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-13T05:26:46.422698+00:00",
+      "id": "c02626fb3100ce1a",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.676377+00:00",
+      "attempts": 0
+    },
+    "e58d4b669a0e2120": {
+      "title": "Scientists Discover Cancer Cells Help Each Other To Survive Chemotherapy - SciTechDaily",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWNFdUQzMGNXNVhfX0NjSTVvVmdxcnNOUVdUX3NOOE11RVg2MXZIdVJXZ2NwNmFHTHAwT29qb29QZS13Ym1wWXEyY1I2enYxWGt3VU5SQnZlak9HS3Vkd1d1X0s0S1lpdGhqQ1VTQkdJS0VmRDRoRWhaRDlMdWpUajdrNFFJZ1llYUctSWROSkxhcGgwcm9NSmtfcERYOUk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:26:49.374645+00:00",
+      "id": "e58d4b669a0e2120",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.824900+00:00",
+      "attempts": 0
+    },
+    "f1f1352dc6881a03": {
+      "title": "Sinchon looks to indie roots to give young artists place to grow - The Korea Times",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0phOWg2V2JjWEdqUW1WOWlNQnNpOWx6QmpocTZKVTFfd1QxNnVsaXo1ejhPaHVNbjZzQm9fTk5RdndDQktmSnEwT04xZGJPNnZETDFBcUdST2lfSENkREJQcUx1UFlBNkUzaHpNSDhodVcwLUM4Tk5ZbWZZRkdmUmhGSTlkTldIaXRaZXAxdDZoZUcxNlR3WUUtNWhNWFlhLXpNYmZldTBsdkgyNlZna2I5al9KR1paWWhrUtIBwgFBVV95cUxPT19fN3JCOXBOV3pvVFQ1akV3SHJWYVp4ZHUwNHk5THJOVHBNang2RXByNmdNUUUxTlpwSWk3N3hqbXFLN2padnVMT2xUV2Q4dDBZXzBFWlZkYTRNek9wd3BhMnpCX3ozekFBWDRZV1ZlZzdFYUpQV3hyd19IWWg5Zk51VkdFUEozd0VRLUtseFROMnBhVXZjQzdFUnFiUDk5aGpDQkpjSmZYOXdIaWFWd1dZSXVSMFhDbmVROUcxeS1QUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T05:26:52.642451+00:00",
+      "id": "f1f1352dc6881a03",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T05:26:59.967979+00:00",
+      "attempts": 0
+    },
+    "32397e4c7258f228": {
+      "id": "32397e4c7258f228",
+      "title": "Music production with open-source software and Linux?",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-13T05:30:14.234723+00:00",
+      "created_at": "2026-12-13T05:30:14.234736+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://peertube.kx.studio/static/streaming-playlists/hls/d21f86ec-651b-4fb2-814f-aa098afb1105/d21f86ec-651b-4fb2-814f-aa098afb1105-1080-fragmented.mp4",
+        "title": "Music production with open-source software and Linux?",
+        "attribution_url": "https://peertube.kx.studio/videos/watch/d21f86ec-651b-4fb2-814f-aa098afb1105",
+        "creator": "unfa🇺🇦",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "bc2807f8a88c3b641a9906401d480c8b5241d7056dff89cfa4f32fc439b15d41",
+      "source_media_sha256": "7dc0a89afb39df53033f584885d60f8d8e6c602469b9b0c73a0f02f43d0b8d03",
+      "completed_at": "2026-12-13T05:31:16.876217+00:00"
     }
   },
   "budget": {
@@ -15490,30 +15671,20 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-12T21:57:13.082864+00:00",
+    "started_at": "2026-12-13T05:26:59.990393+00:00",
     "attempted_ids": [
       "1f85c911e8bd6bdf",
-      "a16ebb730860a6c0",
-      "d7edbc8ed07a1a32",
-      "f8afcbd73d153658",
-      "0b218719b2d7b598",
-      "4be373e6c969b387",
-      "8de4a86ed5a99ce3"
+      "2eaf715f2f305a4a",
+      "32397e4c7258f228"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "32397e4c7258f228"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "1f85c911e8bd6bdf": 8,
-      "a16ebb730860a6c0": 3,
-      "d7edbc8ed07a1a32": 0,
-      "f8afcbd73d153658": 0,
-      "0b218719b2d7b598": 0,
-      "4be373e6c969b387": 0,
-      "8de4a86ed5a99ce3": 0
+      "1f85c911e8bd6bdf": 0,
+      "2eaf715f2f305a4a": 0
     },
-    "deferred_draft_ids": [
-      "1f85c911e8bd6bdf"
-    ],
     "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "categories_deferred": [
       "movies",
@@ -15524,11 +15695,11 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-12T22:00:50.368101+00:00",
-    "attempted": 7,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 11
+    "finished_at": "2026-12-13T05:31:16.884033+00:00",
+    "attempted": 3,
+    "completed": 1,
+    "local_fallback": "review_ready",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -15600,6 +15771,13 @@
       "started_at": "2026-12-12T21:07:20.511407+00:00",
       "message_id": 115,
       "completed_at": "2026-12-12T21:07:23.310693+00:00"
+    },
+    "e82602bbf865b2b9698b3acff4ddf3491d658008d56819934b72b1d23ee6975a": {
+      "status": "DELIVERED",
+      "video_sha256": "bc2807f8a88c3b641a9906401d480c8b5241d7056dff89cfa4f32fc439b15d41",
+      "started_at": "2026-12-13T05:31:17.481316+00:00",
+      "message_id": 120,
+      "completed_at": "2026-12-13T05:31:20.716206+00:00"
     }
   },
   "deferred_content_batches": {
@@ -15616,5 +15794,6 @@
         "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
       ]
     }
-  }
+  },
+  "local_query_cursor": 1
 }
