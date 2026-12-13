@@ -18264,6 +18264,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T14:10:13.374732+00:00",
       "attempts": 0
+    },
+    "e0d2e2bbcbff44b2": {
+      "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYV9wS19ENXFaNTVSTWEzeFF4ZTF4VnJkdVdKdzRMV1BRbXFWN3dBZUNsV3d1QzIweGZIdzB6RHRmUXhjM1UxUUE3X2ZDQ016aUlrVXRNQU5CYm5taXJ1TXAwbjJfTW1td3AySkg5eTlkNTV2M3g1aF90R0IwVkdHVjZreWJGQ0RhVWpQbHBGVWZrLU1PaHZ2dXlCOXZoak92T2x0NUtZRzc5NDRDR1hHVmZBUnl4TDhhTVFCeU5iNTRhQ1lYZllDNkR5LVM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T22:41:32+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T14:27:37.019018+00:00",
+      "id": "e0d2e2bbcbff44b2",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T14:27:38.959507+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18276,7 +18291,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T14:22:04.109715+00:00",
+    "started_at": "2026-12-13T14:27:38.986075+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18290,7 +18305,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T14:22:04.228617+00:00",
+    "finished_at": "2026-12-13T14:27:39.078612+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18429,5 +18444,5 @@
       ]
     }
   },
-  "local_query_cursor": 8
+  "local_query_cursor": 9
 }
