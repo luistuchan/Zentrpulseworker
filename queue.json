@@ -17643,6 +17643,21 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T09:43:51.264214+00:00",
       "attempts": 0
+    },
+    "c8dac1c4e5c5832f": {
+      "title": "G20 summit: US downplays expectations for Trump-Xi dinner - DW.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV29ndGRITVgtNU5kR0o5c05lTXdiOFRGdTdzMGZNS1VDVWJlcnNlVldkM0lYVXpNX0M5Z05Tb08waGxLR3FJV3NURVF5eU5vTEloVGVhdUs3b2U0NzMyNkpBWkpub1l3V2ctOW1WY2RMSmw2cFRQVnJhU05LMXBickNLdmp0MnNYWWdGdFVHd1hvLVnSAZMBQVVfeXFMT25UTXptSjJ5dlE4Z0w5OXN5Q0VSRUR2NElPT2tHZnpVUWl5S0VhZVJtZXdRTm5OTW94Y2FDaEdLMXZMLXdPcHJMZ3JYTjhzaWFYZUdJVlpUanNEZGxpZjN3aHViMXFGZ3BHamx3Z3JWYUFFbVhIYUlnRjc1bTNkUXpSSjR2MHVKQk9PblA0bHpLeVdJ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T02:15:32+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T10:00:04.753189+00:00",
+      "id": "c8dac1c4e5c5832f",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T10:00:07.904391+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -17655,7 +17670,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T09:54:49.174470+00:00",
+    "started_at": "2026-12-13T10:00:07.928108+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17669,7 +17684,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T09:54:49.263836+00:00",
+    "finished_at": "2026-12-13T10:00:08.020623+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17808,5 +17823,5 @@
       ]
     }
   },
-  "local_query_cursor": 10
+  "local_query_cursor": 11
 }
