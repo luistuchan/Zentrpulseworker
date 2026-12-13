@@ -195,7 +195,7 @@ jobs:
 
   continue-production:
     needs: process-videos
-    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' && github.event.repository.private == false && vars.PULSE_AUTORUN != '0' && !inputs.gameplay_url }}
+    if: ${{ always() && github.ref == 'refs/heads/main' && vars.PULSE_AUTORUN != '0' && (needs.process-videos.result == 'success' || needs.process-videos.result == 'failure') && (github.event_name != 'workflow_dispatch' || inputs.gameplay_url == '') }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -208,6 +208,11 @@ jobs:
           PREVIOUS_RESULT: ${{ needs.process-videos.result }}
         run: |
           set -euo pipefail
+          # Public repositories only, to avoid unexpected private runner charges.
+          if [ "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" != PUBLIC ]; then
+            echo 'Autonomous continuation disabled for non-public repository.'
+            exit 0
+          fi
           # Avoid hot retry loops during upstream outages or setup failures.
           if [ "$PREVIOUS_RESULT" != success ]; then sleep 180; fi
           # A watchdog or code push may already have queued the next run.
