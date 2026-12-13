@@ -18771,6 +18771,53 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T19:41:04.735475+00:00",
       "attempts": 0
+    },
+    "c45ecaad5f17bf9f": {
+      "title": "Egypt releases two of six detained Matsadaash journalists",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T19:45:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T19:57:56.523663+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c45ecaad5f17bf9f",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T19:58:11.472015+00:00",
+      "attempts": 0
+    },
+    "32d91bdf8f62ffb9": {
+      "title": "Trump signs bill averting US government shutdown until March - 1News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2xPajA2ZFJEZ0EtNjljT1h6Ukg3QjBVLWJHV0xxcTBLTjdoUFhlUl9mcXlwTzZSclFzR3o0MGpTWlRKeFE1dXlEbFFVTEUyTENmeko4bFJXcE1LWVBmSzlWME9IOGxuaDdhWXJ2STJZWVNZTFp2QzAwbVB0Qnd5NVhMS3U5Z2xsUkhEM0ppNlBjei1SZHU2cFJPenM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T06:44:34+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T19:58:10.149168+00:00",
+      "id": "32d91bdf8f62ffb9",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T19:58:11.619712+00:00",
+      "attempts": 0
+    },
+    "dc50b144b05de931": {
+      "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T19:38:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T19:57:56.675526+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dc50b144b05de931",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T19:58:11.768912+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18783,7 +18830,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T19:52:32.857906+00:00",
+    "started_at": "2026-12-13T19:58:11.796148+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18797,7 +18844,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T19:52:32.982582+00:00",
+    "finished_at": "2026-12-13T19:58:11.918384+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -18936,5 +18983,5 @@
       ]
     }
   },
-  "local_query_cursor": 5
+  "local_query_cursor": 6
 }
