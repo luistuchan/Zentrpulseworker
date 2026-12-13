@@ -16515,6 +16515,99 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T07:25:38.875264+00:00",
       "attempts": 0
+    },
+    "d1bcc457240d6237": {
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T23:09:01+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:31:43.213521+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d1bcc457240d6237",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.088248+00:00",
+      "attempts": 0
+    },
+    "42ad836b3ab72647": {
+      "title": "Trump accuses Zelensky of standing in the way of peace - The Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOVy1FUjM2Y3pYblFMX0FTV0RTN00xZktqZWl1N0xCLVN0RUZMRDVjdHdfYUFOSTFRTnFrcC1DZVZGRlh1VU9uUVVjdFE5OU0ycjZpMWR0bjh3RmdJUkYzZEd6VVY0UGRUeUFiNFgxSTh1MUQzeWN6M1hOaVRXM1g4RVFpeURDUUQ2X3BzQ25tVUQtTWxoalR5UGpnbkRZQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T03:23:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T07:31:55.615438+00:00",
+      "id": "42ad836b3ab72647",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.220742+00:00",
+      "attempts": 0
+    },
+    "23ed24e8ab60c7d7": {
+      "title": "'No shutdown': Trump signs funding bill to keep government open - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcTJYX0Y3dTRheFpua2tpcTJaOVp1a3dCNFh6UXhNN1lUTEJCa2NPdVY5ZElMYXBpejdzaUx1bHJiWF9YUjFLSExCc2d1cUkzcUZic0ZMelV0dVBrbm91ZXNaQU1oWmtjZmtNU0RDb1Nra2o5c1Mxcng0Y29MMXZDVTZwVEhyUDRjcEhsQkZSSmpmYTZiR3NnZ0pqMNIBoAFBVV95cUxQNG55ckZxcDZZR09oQXhCZHpfeXp1dXNZZ1YxYl9Qdkt1Vkw2VjFiMkFqUkw3cFcxeXRGQTFsMUhkWk16YXMtUjU5OU5jTGQ0WWRzUjk4YmtqdGV5SWRSS1JXUWZ1OG5sWHNDd05NbXk3TDRDem8wS0swRlJfS3pQdjYwLWEtNldicDhTcERMRG9pMGRpcGg3OS12TkJ6VGhx?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T19:43:47+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T07:31:56.453179+00:00",
+      "id": "23ed24e8ab60c7d7",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.412653+00:00",
+      "attempts": 0
+    },
+    "62a0ab24d793fbd1": {
+      "title": "Iran's president: Time to end war in 'position of strength' - DW.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkJSOWJZTDJuazNiRTBrR0JzYm9mekllOUxGZTJXLVNLQ3BGODB1UzNkOHpFeXVBQ1JpYXh5cE53SVMweFlxaDh4LXhjZmpIWkJnQTNmakhWZl9OcjNXaHN6SEs4U2NNWWN4SnhUblZEOXBBOHM5dnJIN2FFN2tXSm9CMXhaSWU2X09sOFVWalhOQdIBkgFBVV95cUxONmdHRkowQkRTclFBR1A0d21YY1FXeUk1c0VybUFGUHBHdTNrTG4yZm5WeW9tQXFrZkZnUFRGSy00ZC1uTFVBR1lidDZHaTFHNUVOLWhrbi0xbUZ2NHNyNVRMaU5JWlBIUzM3aXZzbU5zR25iV1dWMTdNSUp3NnpGaFJUS2VrRHZkcXFNNWVYRjBjUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-12T14:07:37+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T07:31:55.100849+00:00",
+      "id": "62a0ab24d793fbd1",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.540889+00:00",
+      "attempts": 0
+    },
+    "341ff27db0a36dac": {
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T19:32:10+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:31:42.267545+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "341ff27db0a36dac",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.659613+00:00",
+      "attempts": 0
+    },
+    "77375314970f8be5": {
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-11T17:48:41+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T07:31:42.400844+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "77375314970f8be5",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T07:31:59.791424+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -16527,7 +16620,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T07:25:38.894077+00:00",
+    "started_at": "2026-12-13T07:31:59.815172+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -16541,7 +16634,7 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-13T07:25:38.947063+00:00",
+    "finished_at": "2026-12-13T07:31:59.902577+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -16641,5 +16734,5 @@
       ]
     }
   },
-  "local_query_cursor": 2
+  "local_query_cursor": 3
 }
