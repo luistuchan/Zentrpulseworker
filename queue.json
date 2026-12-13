@@ -18849,6 +18849,37 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T20:15:48.893178+00:00",
       "attempts": 0
+    },
+    "9603f3f76cac3041": {
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T20:14:46+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T20:21:42.627206+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9603f3f76cac3041",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T20:21:58.060362+00:00",
+      "attempts": 0
+    },
+    "d15fd5a19529fc90": {
+      "title": "Eisenkot expected to meet Trump at Mar-a-Lago next week in first trip abroad as PM - Ynetnews",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTWxnV3JzMmRZelM2UGpaZXA5ckY0Tkp5MXRTR3RuWk5sWUx2Q0lzQlNrVlBmcTY5Sno1dm9ZbG4yX3B3M3RmX19fVkllR2NSNjJIcEpn?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T17:31:34+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T20:21:56.570616+00:00",
+      "id": "d15fd5a19529fc90",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T20:21:58.214637+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -18861,7 +18892,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T20:15:48.914364+00:00",
+    "started_at": "2026-12-13T20:21:58.237467+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -18875,7 +18906,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T20:15:48.987814+00:00",
+    "finished_at": "2026-12-13T20:21:58.327969+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -19014,5 +19045,5 @@
       ]
     }
   },
-  "local_query_cursor": 9
+  "local_query_cursor": 10
 }
