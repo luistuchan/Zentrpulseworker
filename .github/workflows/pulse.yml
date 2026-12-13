@@ -195,7 +195,7 @@ jobs:
 
   continue-production:
     needs: process-videos
-    if: ${{ always() && github.ref == 'refs/heads/main' && vars.PULSE_AUTORUN != '0' && (needs.process-videos.result == 'success' || needs.process-videos.result == 'failure') && (github.event_name != 'workflow_dispatch' || inputs.gameplay_url == '') }}
+    if: ${{ always() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -206,8 +206,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PREVIOUS_RESULT: ${{ needs.process-videos.result }}
+          AUTORUN: ${{ vars.PULSE_AUTORUN }}
+          GAMEPLAY_URL: ${{ inputs.gameplay_url }}
         run: |
           set -euo pipefail
+          # Evaluate continuation guards in the running job so skips are observable.
+          if [ "$GITHUB_REF" != refs/heads/main ] || [ "$AUTORUN" = 0 ] || [ -n "$GAMEPLAY_URL" ]; then
+            echo 'Continuation disabled by branch, configuration, or single-gameplay request.'
+            exit 0
+          fi
+          case "$PREVIOUS_RESULT" in success|failure) ;; *) echo "No continuation for $PREVIOUS_RESULT"; exit 0;; esac
           # Public repositories only, to avoid unexpected private runner charges.
           if [ "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" != PUBLIC ]; then
             echo 'Autonomous continuation disabled for non-public repository.'
