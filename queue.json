@@ -17581,6 +17581,37 @@
       "status": "QUEUED",
       "created_at": "2026-12-13T09:24:22.215929+00:00",
       "attempts": 0
+    },
+    "ecccf2fae52167bf": {
+      "title": "Photos: Drought and war leave Darfur struggling for survival",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T09:22:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-13T09:38:25.530228+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ecccf2fae52167bf",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:38:39.747147+00:00",
+      "attempts": 0
+    },
+    "59a0af1a7b31de11": {
+      "title": "Trump renews call to end Ukraine war, says Zelenskyy must make peace - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcldBQkQzcTY3Z1gwdVZQNDdUVnR4eG5VbFpNd2dFTGJPWUtHYzZ1NDhOa3FPOTFrbHI5OV9NbXhETDlxcGVpTHowLU1fVzdGX1h5a2xSOGNhUGhaSmpmTUwxMi11TDk5WVdMa3pvY2k3d0ZVNC1MZVJLamxMMGt3WGdhdS1ubXY0VzZRLTRUbTZoS1VLMlJFaWNDSUFWbVpqTmNxdkRiczZTUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-13T08:28:06+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-13T09:38:37.745688+00:00",
+      "id": "59a0af1a7b31de11",
+      "status": "QUEUED",
+      "created_at": "2026-12-13T09:38:39.912704+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -17593,7 +17624,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T09:33:22.985773+00:00",
+    "started_at": "2026-12-13T09:38:39.938457+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -17607,7 +17638,7 @@
       "science",
       "movies"
     ],
-    "finished_at": "2026-12-13T09:33:23.054243+00:00",
+    "finished_at": "2026-12-13T09:38:40.054411+00:00",
     "attempted": 0,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
@@ -17746,5 +17777,5 @@
       ]
     }
   },
-  "local_query_cursor": 6
+  "local_query_cursor": 7
 }
