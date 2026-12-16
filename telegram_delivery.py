@@ -11,7 +11,7 @@ import worker as w
 def upload(token, chat, video, caption):
     boundary = 'Pulse' + uuid.uuid4().hex
     chunks = []
-    for key, value in {'chat_id': chat, 'caption': caption[:1024], 'supports_streaming': 'true'}.items():
+    for key, value in {'chat_id': chat, 'caption': caption[:1024], 'supports_streaming': 'true', 'width': '1080', 'height': '1920'}.items():
         chunks.append(('--'+boundary+'\r\nContent-Disposition: form-data; name="'+key+
                        '"\r\n\r\n'+value+'\r\n').encode())
     chunks.append(('--'+boundary+'\r\nContent-Disposition: form-data; name="video"; filename="ZENTR_Pulse.mp4"'
@@ -63,6 +63,9 @@ def deliver(state):
             continue
         if prior.get('status') == 'UNCONFIRMED':
             raise w.Hold('Prior Telegram delivery unconfirmed; inspect chat before retrying')
+        # Recheck real pixels and playback geometry immediately before upload,
+        # including previously generated drafts submitted via manual delivery.
+        w.framing_quality(video)
         ledger[key] = {'status': 'UNCONFIRMED', 'video_sha256': sha, 'started_at': w.now()}
         w.atomic_json(w.STATE / 'queue.json', state)
         title = review.get('plan', {}).get('title', 'ZENTR Pulse video draft')
@@ -75,9 +78,15 @@ def deliver(state):
         message = result.get('result', {})
         if not message.get('message_id') or not message.get('video'):
             raise w.Hold('Telegram response did not confirm a video message')
-        ledger[key].update(status='DELIVERED', message_id=message['message_id'], completed_at=w.now())
+        video_receipt = message['video']
+        ledger[key].update(status='DELIVERED', message_id=message['message_id'], completed_at=w.now(),
+                           telegram_width=video_receipt.get('width'), telegram_height=video_receipt.get('height'))
+        if video_receipt.get('width') not in (None, 1080) or video_receipt.get('height') not in (None, 1920):
+            w.atomic_json(w.STATE / 'queue.json', state)
+            raise w.Hold('Telegram accepted the video but reported unexpected playback dimensions; inspect the delivered message')
         w.atomic_json(w.STATE / 'queue.json', state)
-        print('TELEGRAM VIDEO DELIVERED: message '+str(message['message_id']))
+        print('TELEGRAM VIDEO DELIVERED: message '+str(message['message_id']) +
+              '; dimensions '+str(video_receipt.get('width'))+'x'+str(video_receipt.get('height')))
         sent += 1
     return sent
 

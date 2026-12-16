@@ -70,6 +70,10 @@ class Hold(Exception):
     """A visible, recoverable production blocker."""
 
 
+class FramingHold(Hold):
+    """A failed framing gate: retry once with the uncropped foreground."""
+
+
 class Wait(Hold):
     """Temporary service or daily budget blocker; safe to retry next run."""
 
@@ -1457,9 +1461,9 @@ def detect_letterbox(path, seconds=None, offset=0):
     if Path(path).suffix.lower() in {'.jpg', '.jpeg', '.png', '.webp'}:
         return None
     info = next((v for v in probe(path)['streams'] if v['codec_type'] == 'video'), {})
-    w, h = info.get('width', 0), info.get('height', 0)
-    if not w or not h:
+    if not info.get('width') or not info.get('height'):
         return None
+    w, h, _ = picture_geometry(info)
     span = min(seconds or duration(path), max(0, duration(path) - offset))
     if span < .5:
         return None
@@ -1495,8 +1499,9 @@ def media_quality(path, target):
     seconds = float(data['format']['duration'])
     if (video.get('width'), video.get('height')) != (1080, 1920) or not audio:
         raise Hold('Output failed vertical-video or audio-stream checks')
+    framing = framing_quality(path)
     if detect_letterbox(path, seconds):
-        raise Hold('Visual quality gate: persistent embedded black bars; reject delivery')
+        raise FramingHold('Visual quality gate: persistent embedded black bars; reject delivery')
     if not target * .75 <= seconds <= target * 1.25:
         raise Hold('Output duration outside target tolerance')
     # Decode entire file so a damaged tail cannot pass metadata-only checks.
@@ -1510,7 +1515,7 @@ def media_quality(path, target):
     peak = re.search(r'max_volume:\s*(-?(?:[0-9.]+|inf)) dB', audio_check)
     if not peak or float(peak.group(1)) < -45:
         raise Hold('Output audio is silent or too quiet')
-    return {'dimensions': [1080, 1920], 'duration_seconds': seconds,
+    return {'dimensions': [1080, 1920], 'duration_seconds': seconds, 'framing': framing,
             'audio': True, 'audio_peak_db': float(peak.group(1)), 'decode': 'passed', 'caption_timing': 'scene-aligned, phrase timing estimated',
             'requires_human_review': ['facts and source independence', 'visual match and rights',
                                       'caption timing/readability', 'voice pronunciation and pacing']}
@@ -1547,17 +1552,113 @@ def face_crop_focus(asset, sample_seconds=0):
     return ((x + w / 2) / gray.shape[1], (y + h * .75) / gray.shape[0])
 
 
-def large_foreground(height, focus=(.5, .5), crop=None):
-    x, y = focus
-    prefix = '[0:v]' + ('crop=%d:%d:%d:%d,' % crop if crop else '') + 'setsar=1,'
-    return (
-        prefix + 'split=2[bg][fg];'
-        '[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:5[blur];'
-        f'[fg]scale=1080:{height}:force_original_aspect_ratio=increase,'
-        f"crop=1080:{height}:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
-        f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)'[front];"
-        '[blur][front]overlay=(W-w)/2:(H-h)/2[framed]'
-    )
+FRAMING_VERSION = 12
+MAX_FOREGROUND_ZOOM = 1.25
+
+
+def picture_geometry(video):
+    """Use displayed pixels (including rotation and sample aspect ratio)."""
+    w, h = int(video['width']), int(video['height'])
+    try:
+        a, b = map(int, video.get('sample_aspect_ratio', '1:1').split(':'))
+        sar = a / b if a > 0 and b > 0 else 1.
+    except (ValueError, ZeroDivisionError):
+        sar = 1.
+    rotation = next((int(x.get('rotation', 0)) for x in video.get('side_data_list', [])
+                     if 'rotation' in x), 0)
+    if rotation % 180:
+        w, h, sar = h, w, 1 / sar
+    return w, h, sar
+
+
+def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, label='framed'):
+    """Cap foreground zoom relative to aspect-fit. Background alone may cover/crop."""
+    w, h, sar = picture_geometry(video)
+    if crop:
+        w, h, _, _ = crop
+    dw = w * sar
+    if min(dw, h) < 2:
+        raise FramingHold('Invalid source dimensions')
+    fit = min(1080 / dw, 1920 / h)
+    cover = max(1080 / dw, 1920 / h)
+    zoom = min(1. if conservative else MAX_FOREGROUND_ZOOM, cover / fit)
+    scale = fit * zoom
+    sw = max(2, round(dw * scale / 2) * 2)
+    sh = max(2, round(h * scale / 2) * 2)
+    fw, fh = min(1080, sw), min(1920, sh)
+    x, y = [max(0., min(1., float(a))) for a in focus]
+    prefix = '[0:v]setpts=PTS-STARTPTS,' + ('crop=%d:%d:%d:%d,' % crop if crop else '')
+    prefix += f'scale={sw}:{sh},setsar=1'
+    fg_crop = (f"crop={fw}:{fh}:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
+               f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)'")
+    mode = 'full_portrait' if (fw, fh) == (1080, 1920) else 'adaptive_blurred_fill'
+    if mode == 'full_portrait':
+        graph = prefix + ',' + fg_crop + f'[{label}]'
+    else:
+        # A low-resolution blur is faster and avoids displaying distracting detail.
+        graph = (prefix + ',split=2[back][frontsource];'
+                 '[back]scale=270:480:force_original_aspect_ratio=increase,'
+                 'crop=270:480,boxblur=12:3,scale=1080:1920,setsar=1[blur];'
+                 '[frontsource]' + fg_crop + '[front];'
+                 f'[blur][front]overlay=(W-w)/2:(H-h)/2:shortest=1,setsar=1[{label}]')
+    meta = {'version': FRAMING_VERSION, 'mode': mode, 'foreground_width': fw,
+            'foreground_height': fh, 'foreground_height_fraction': round(fh / 1920, 4),
+            'zoom_relative_to_fit': round(zoom, 4),
+            'visible_source_fraction': round(min(fw/sw, fh/sh), 4),
+            'source_active_dimensions': [w, h]}
+    return graph, meta
+
+
+def matte_axes(frame, width=90, height=160):
+    """Detect hard, opposing near-black matte strips despite caption/logo overlays.
+    Require abrupt transitions to lit content to avoid rejecting ordinary dark scenes.
+    """
+    rows = [frame[i*width:(i+1)*width] for i in range(height)]
+    axes = []
+    for name, lines in (('top_bottom', rows), ('left_right', list(zip(*rows)))):
+        n = len(lines)
+        dark = [sum(v <= 24 for v in line) / len(line) >= .90 for line in lines]
+        def edge(values):
+            count = 0
+            for value in values:
+                if not value:
+                    break
+                count += 1
+            return count
+        a, b = edge(dark), edge(dark[::-1])
+        if min(a,b) < n*.035 or a+b > n*.65:
+            continue
+        if abs(a-b) > n*.10:
+            continue
+        # Content adjacent to each border must have a visible discontinuity.
+        if (sum(not v for v in dark[a:a+4]) >= 3
+                and sum(not v for v in dark[n-b-4:n-b]) >= 3):
+            axes.append(name)
+    return axes
+
+
+def framing_quality(path):
+    """Pixel-level portrait gate independent of captions and nominal MP4 size."""
+    video = next((x for x in probe(path)['streams'] if x['codec_type'] == 'video'), {})
+    if (video.get('width'), video.get('height')) != (1080, 1920):
+        raise FramingHold('Framing gate: output is not 1080x1920')
+    if (video.get('sample_aspect_ratio') != '1:1'
+            or video.get('display_aspect_ratio') != '9:16'
+            or any(int(x.get('rotation', 0)) % 360 for x in video.get('side_data_list', []))):
+        raise FramingHold('Framing gate: non-square pixels or rotated display')
+    raw = run(['ffmpeg', '-v', 'error', '-i', str(path), '-an', '-vf',
+               'fps=2,scale=90:160,format=gray', '-f', 'rawvideo', '-'], timeout=120)
+    size = 90 * 160
+    if len(raw) < size:
+        raise FramingHold('Framing gate: no decoded sample frames')
+    previous = set()
+    for offset in range(0, len(raw)-size+1, size):
+        current = set(matte_axes(raw[offset:offset+size]))
+        if previous & current:
+            raise FramingHold('Framing gate: persistent black matte; rerender or replace footage')
+        previous = current
+    return {'version': FRAMING_VERSION, 'sampled_frames': len(raw)//size,
+            'square_pixels': True, 'display_aspect_ratio': '9:16', 'matte_check': 'passed'}
 
 
 def render(plan, entry, folder, budget, target):
@@ -1579,7 +1680,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
-                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': FRAMING_VERSION}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
                 and description_credit_allowed(prior_asset) and out.exists()
@@ -1594,7 +1695,13 @@ def render(plan, entry, folder, budget, target):
         saved = load(asset_cache, {})
         cached_path = folder / saved.get('filename', '')
         cached_meta = saved.get('asset', {})
-        if (saved.get('scene_key') == scene_key and cached_path.is_file()
+        legacy_scene_key = hashlib.sha256(json.dumps({'scene': scene, 'assets': entry.get('assets', {}),
+                                              'audio': entry.get('audio', {}),
+                                              'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
+                                              if entry.get('audio', {}).get(scene['id']) else None,
+                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
+                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
+        if (saved.get('scene_key') in (scene_key, legacy_scene_key) and cached_path.is_file()
                 and cached_path.resolve().is_relative_to(folder.resolve())
                 and saved.get('sha256') == digest(cached_path)
                 and description_credit_allowed(cached_meta)):
@@ -1617,7 +1724,7 @@ def render(plan, entry, folder, budget, target):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', 'en-US-GuyNeural'),
-                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': FRAMING_VERSION}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
         reviewed_photo = prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed')
@@ -1653,7 +1760,9 @@ def render(plan, entry, folder, budget, target):
                     piece = folder / f"{scene['id']}-photo-{index}.mp4"
                     run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', '30',
                          '-i', str(photo), '-t', f'{seconds / len(photos) + .067:.3f}',
-                         '-filter_complex', large_foreground(1920, face_crop_focus(photo)) +
+                         '-filter_complex', adaptive_framing(
+                             next(v for v in probe(photo)['streams'] if v['codec_type'] == 'video'),
+                             face_crop_focus(photo))[0] +
                          ';[framed]setsar=1,format=yuv420p[v]', '-map', '[v]',
                          '-c:v', 'libx264', '-preset', 'veryfast', str(piece)])
                     pieces.append(piece)
@@ -1673,23 +1782,32 @@ def render(plan, entry, folder, budget, target):
         is_photo = asset.suffix.lower() in {'.jpg', '.jpeg', '.png', '.webp'}
         if not is_photo and (offset < 0 or duration(asset) - offset < seconds - .05):
             raise Hold('Matching footage is shorter than narration; supply a longer shot rather than looping it')
-        height = 1920
         focus = ((.5, .5) if len(photos) > 1 else face_crop_focus(asset, offset + seconds / 2))
         border = detect_letterbox(asset, seconds, offset)
         if border:
             bw, bh, bx, by = border
-            vw, vh = video_info['width'], video_info['height']
+            vw, vh, _ = picture_geometry(video_info)
             focus = (max(0, min(1, (focus[0]*vw-bx)/bw)), max(0, min(1, (focus[1]*vh-by)/bh)))
-        graph = (large_foreground(height, focus, border) +
-                 ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
-                 '[framed][brand]overlay=72:130:repeatlast=1[marked];'
-                 f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
-        # Safe generated paths only appear in the FFmpeg filter expression.
+        # Photos already composed into portrait clips must not be reframed again.
         visual_input = (['-loop', '1', '-framerate', '30'] if is_photo else ['-ss', str(offset)])
-        run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
-             '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
-             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
-             '-ac', '2', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-movflags', '+faststart', str(out)])
+        for conservative in (False, True):
+            frame_graph, frame_meta = adaptive_framing(video_info, focus, border, conservative=conservative)
+            graph = (frame_graph +
+                     ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+                     '[framed][brand]overlay=72:130:repeatlast=1[marked];'
+                     f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
+            run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
+                 '-filter_complex_threads', '2', '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
+                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
+                 '-ac', '2', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-movflags', '+faststart', str(out)])
+            try:
+                framing_quality(out)
+                break
+            except FramingHold:
+                out.unlink(missing_ok=True)
+                if conservative:
+                    raise
+        metadata['framing'] = frame_meta
         meta = {'scene_key': scene_key, 'duration': seconds, 'asset': metadata, 'render_sha256': digest(out)}
         atomic_json(meta_path, meta)
         parts.append(out)
@@ -1720,6 +1838,7 @@ def render(plan, entry, folder, budget, target):
          '-c', 'copy', '-movflags', '+faststart', str(tmp)])
     quality = media_quality(tmp, target)
     quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
+    quality['scene_framing'] = [asset.get('framing', {}) for asset in asset_log]
     tmp.replace(result)
     run(['ffmpeg', '-v', 'error', '-y', '-i', str(result), '-vf', 'thumbnail,scale=270:480',
          '-frames:v', '1', str(result.parent / 'preview.jpg')])

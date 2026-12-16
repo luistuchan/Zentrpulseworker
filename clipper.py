@@ -627,7 +627,7 @@ def shot_plan(words, start, end, points):
             if face:
                 x, y, width, height = face['box']
                 centers.append([sample['time'] - lo, x + width / 2, y + height / 2, width])
-        # When the speaker is uncertain, frame the visible people rather than adding blur.
+        # When the speaker is uncertain, preserve the full scene with conservative framing.
         face_centers = [(f['box'][0] + f['box'][2] / 2, f['box'][1] + f['box'][3] / 2)
                         for p in samples for f in p['faces']]
         focus = ([sum(p[0] for p in face_centers) / len(face_centers),
@@ -846,66 +846,59 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     video = next(x for x in streams if x['codec_type'] == 'video')
     if not any(x['codec_type'] == 'audio' for x in streams):
         raise api.Hold('Clipper source must contain its original audio')
-    width, height = video['width'], video['height']
+    width, height, _ = api.picture_geometry(video)
     active_w, active_h, active_x, active_y = active_picture(source, start, end, width, height, api)
-    has_borders = (active_w, active_h) != (width, height)
     parts = []
     cutaways = contextual_broll(words, start, end, shots, folder, api)
     applied_cutaways = []
+    framing_records = []
     watermark = folder / 'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent / 'assets' / 'pulse-watermark.png.b64').read_text().strip(), validate=True))
     for i, shot in enumerate(shots):
         lo, hi = start + shot['start'], start + shot['end']
         subs, part = folder / f'clip-{i:03}.ass', folder / f'clip-{i:03}.mp4'
         caption_file(words, lo, hi, subs, api, creator)
-        if has_borders:
-            # Crop encoded borders first, then fill portrait with the active image.
-            focus = shot.get('fallback_focus')
-            if shot['centers']:
-                mid = shot['centers'][len(shot['centers'])//2]
-                focus = (mid[1], mid[2])
-            x = (focus[0]-active_x)/active_w if focus else .5
-            y = (focus[1]-active_y)/active_h if focus else .5
-            graph = (f"[0:v]setpts=PTS-STARTPTS,crop={active_w}:{active_h}:{active_x}:{active_y},"
-                "scale=1080:1920:force_original_aspect_ratio=increase,"
-                f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
-                f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
-        elif shot['centers']:
-            face_width = sorted(x[3] for x in shot['centers'])[len(shot['centers'])//2]
-            cw = int(min(width, height * 9 / 16, max(height * 9 / 16 * .55, face_width * 4))) // 2 * 2
-            ch = int(cw * 16 / 9) // 2 * 2
-            positions = [[p[0], p[1]-cw/2, p[2]-ch*.28] for p in shot['centers']]
-            x = motion_expression(positions, 1, width-cw)
-            y = motion_expression(positions, 2, height-ch)
-            graph = f"[0:v]setpts=PTS-STARTPTS,crop={cw}:{ch}:x='{x}':y='{y}',scale=1080:1920,setsar=1[v]"
+        # Analyze each shot's own embedded borders. Keep the same crop ceiling
+        # for speakers and cutaways; uncertain speaker detection uses aspect-fit.
+        crop = api.detect_letterbox(source, hi-lo, lo)
+        if crop:
+            cw, ch, cx, cy = crop
         else:
-            # Fill the entire phone display with real footage; never insert blurred padding.
-            # Use the midpoint of visible faces when available, otherwise center crop.
-            focus = shot.get('fallback_focus')
-            if focus:
-                x, y = focus[0] / width, focus[1] / height
-            else:
-                x, y = .5, .5
-            graph = ('[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,'
-                f"crop=1080:1920:x='clip(iw*{x:.5f}-ow/2,0,iw-ow)':"
-                f"y='clip(ih*{y:.5f}-oh/2,0,ih-oh)',setsar=1[v]")
-        speaker_graph = graph
+            cw, ch, cx, cy = width, height, 0, 0
+        focus = shot.get('fallback_focus')
+        if shot['centers']:
+            mid = shot['centers'][len(shot['centers'])//2]
+            focus = (mid[1], mid[2])
+        focus = ((focus[0]-cx)/cw, (focus[1]-cy)/ch) if focus else (.5,.5)
         overlay_graph = (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                   '[v][brand]overlay=72:130:repeatlast=1[marked];'
-                  f'[marked]fps=30,subtitles={subs.as_posix()},format=yuv420p[out]')
-        def encode(input_path, offset, visual_graph):
-            api.run(['ffmpeg','-v','error','-y','-ss',f'{offset:.3f}','-i',str(input_path),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
-                     '-filter_complex',visual_graph+overlay_graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
-                     '-crf','21','-movflags','+faststart',str(part)], timeout=300)
+                  f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out]')
+        def encode(input_path, offset, info, crop, focal_point, conservative=False):
+            for safe_fit in (conservative, True):
+                visual_graph, record = api.adaptive_framing(info, focal_point, crop,
+                                                            conservative=safe_fit, label='v')
+                api.run(['ffmpeg','-v','error','-y','-ss',f'{offset:.3f}','-i',str(input_path),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
+                         '-filter_complex_threads','2','-filter_complex',visual_graph+overlay_graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
+                         '-crf','21','-movflags','+faststart',str(part)], timeout=300)
+                try:
+                    api.framing_quality(part)
+                    return record
+                except api.FramingHold:
+                    part.unlink(missing_ok=True)
+                    if safe_fit:
+                        raise
         cutaway = cutaways.get(i)
         if cutaway:
             try:
-                encode(cutaway['path'], 0., '[0:v]setpts=PTS-STARTPTS,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1[v]')
+                cut_info = next(x for x in api.probe(cutaway['path'])['streams'] if x['codec_type'] == 'video')
+                record = encode(cutaway['path'], 0., cut_info,
+                                api.detect_letterbox(cutaway['path'], hi-lo), (.5,.5))
                 applied_cutaways.append({'start': shot['start'], 'end': shot['end'], 'query': cutaway['query'], **cutaway['media']})
             except (api.Hold, api.Wait):
-                encode(source, lo, speaker_graph)
+                record = encode(source, lo, video, crop, focus, not shot['centers'])
         else:
-            encode(source, lo, speaker_graph)
+            record = encode(source, lo, video, crop, focus, not shot['centers'])
+        framing_records.append(record)
         parts.append(part)
     concat = folder / 'clip-concat.txt'
     concat.write_text(''.join("file '"+str(p)+"'\n" for p in parts))
@@ -916,7 +909,8 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
              '-t',f'{end-start:.3f}','-c:v','copy','-c:a','aac','-ar','48000','-ac','2',
              '-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(partial)])
     quality = api.media_quality(partial, end-start)
-    quality['layout'] = 'full-screen portrait crop; no blurred padding'
+    quality['layout'] = 'adaptive portrait; natural foreground with blurred fill when needed'
+    quality['scene_framing'] = framing_records
     quality['audio_edit'] = 'single continuous original source interval; normalized once'
     quality['caption_style'] = 'gold active word, purple outline, white supporting words'
     quality['contextual_broll'] = applied_cutaways
@@ -925,7 +919,7 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     measured = active_picture(partial, 0, end-start, 1080, 1920, api)
     if measured[0] < 1080*.94 or measured[1] < 1920*.94:
         raise api.Hold('Output still contains persistent black borders; reject rather than deliver')
-    quality['foreground_coverage'] = 1.0
+    quality['foreground_coverage'] = round(sum(r['foreground_height_fraction'] for r in framing_records) / len(framing_records), 4)
     quality['source_active_picture'] = [active_w, active_h, active_x, active_y]
     quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
     partial.replace(output)
