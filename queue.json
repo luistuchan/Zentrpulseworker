@@ -12558,13 +12558,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:36.158231+00:00",
       "id": "adef5c9965129906",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.626247+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-16T01:50:59.144897+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "32839eaf71358833": {
       "title": "K-Pop Dance Startup HiDirectors Raises $1.5M, Preps New Group - Digital Music News",
@@ -19202,12 +19201,67 @@
       "discovered_at": "2026-12-16T01:47:37.021024+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2577ad08055d7af1",
-      "status": "HOLD",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-16T01:47:50.807546+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-16T01:47:52.694645+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "last_attempt_at": "2026-12-16T01:55:56.906084+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "stock_reviews": {
+        "724093bd5ab2f9a4dc0bc5ac91d92db21f6b0859628e47eb67db6dc8d36ed167": {
+          "matches": true,
+          "reason": "Shows a person using a mobile phone, which directly relates to interacting with a smartphone AI chatbot."
+        },
+        "27eddab1e9207e71e09dd93791a616cb2ae3624994c23daefdb2c829a12cc6cd": {
+          "matches": true,
+          "reason": "Shows people interacting with a smartphone in a professional setting, fitting the theme of using digital services and chatbots."
+        },
+        "f9db908f14ec8713cb4b17fa5769880beb7548f582efacb7d7b6c951703ac646": {
+          "matches": true,
+          "reason": "Shows multiple people using smartphones, representing public adoption and usage of mobile technology."
+        },
+        "6994d7e5f9a0d2a2371c87b66479c6fa63c54c65bf0ed0b72a7970e418f735ee": {
+          "matches": true,
+          "reason": "Shows a close-up of a person typing on a smartphone, suitable as b-roll for using a mobile AI service."
+        },
+        "63eba62bc9cfe0ec29f83b586bd9efd0c75592adcf04501115b0ab28f2054e43": {
+          "matches": true,
+          "reason": "The frame shows a person using a laptop, which relates well to digital tasks and AI chatbot usage."
+        },
+        "4eb79cc233ad6de8b9d74fe4d407816c9795a179099c6d57a6ea4f1fe65ad8f3": {
+          "matches": true,
+          "reason": "The close-up of a person texting on a smartphone fits the theme of managing daily tasks and communicating via mobile apps."
+        },
+        "035fcc8a45a83ae985289dc278cbe5e9f8f72fdea113ff30a98680ef31dbd58a": {
+          "matches": true,
+          "reason": "The shot of a person working on a laptop is relevant to digital services and interacting with technology."
+        },
+        "afebd0c4b3557364ec723bde430e93142ed640176c459ae59eec75269d8ea9da": {
+          "matches": true,
+          "reason": "The frame shows a person studying and using a tablet, reflecting how people adapt to new technology for daily tasks and productivity."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "a3460f94c865260f703f98720fe89abad79d2f8a95f34e311e1810a2195d998e",
+        "duration_seconds": 22.86,
+        "cut_times": [
+          8.157031,
+          19.163672
+        ]
+      },
+      "video_sha256": "a3460f94c865260f703f98720fe89abad79d2f8a95f34e311e1810a2195d998e",
+      "completed_at": "2026-12-16T01:56:59.625371+00:00",
+      "source_story_urls": [
+        "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "rendered_pixabay_creators": [
+        "AlexKopeykin",
+        "ChristianBodhi",
+        "MUHAMMADSAQIB107",
+        "Natures_Embrace",
+        "mephala1980",
+        "viarami"
+      ]
     },
     "db61f29d172e9041": {
       "title": "Tesla's self-driving system approved for whole of EU",
@@ -19221,11 +19275,11 @@
       "discovered_at": "2026-12-16T01:47:37.290858+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "db61f29d172e9041",
-      "status": "HOLD",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-16T01:47:50.915174+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-16T01:48:05.010030+00:00",
+      "last_attempt_at": "2026-12-16T01:54:51.259986+00:00",
       "stock_reviews": {
         "2b52944abc7b8828703885d3d3becf47d3991fa18b72a70356ad8163a4fe3bf4": {
           "matches": false,
@@ -19274,9 +19328,79 @@
         "181367d6e0c80c07c3eca35f03ab05b12f19692e3a036234210935176bb838f2": {
           "matches": false,
           "reason": "The frame shows a motorcycle instrument cluster, which is unrelated to cars or assisted driving technology."
+        },
+        "7f88629c2d7d8de21e60aff428e81e2b01b8f75f388f1daf7a8a5e38c89c4ee1": {
+          "matches": true,
+          "reason": "Shows a busy city intersection with cars and pedestrians, fitting the theme of daily commuting and automated driving rollout."
+        },
+        "7a2bd41eac687ffd4c5866ee1f80f690952744c3d853caffa17aa0a11d8be4c9": {
+          "matches": true,
+          "reason": "Depicts city traffic at night with light trails, relevant to automated travel and driving systems."
+        },
+        "c34324de503117ca38799336ea9e1bb07cf743b7fd5c778e37234744c1d33697": {
+          "matches": true,
+          "reason": "Displays a nighttime street view with moving traffic, aligning with urban commuting and vehicle technology topics."
+        },
+        "26e492775dfd60205d433877353f0f604c9f5cfe715b075886a1b99aec8790d8": {
+          "matches": true,
+          "reason": "Provides an aerial view of a brightly lit city skyline and heavy traffic at night, suitable for illustrating the scale of urban travel."
+        },
+        "22b2dc1f139c86d3becb90397345e5163cd0c8e893074a571432d9117bebcb22": {
+          "matches": true,
+          "reason": "Shows a modern car dashboard with a display screen, fitting the theme of vehicle technology and driving assistance systems."
+        },
+        "229872b146c8393ef3be133568cdce470b58f27ec2b9465a9232ac1db4c42492": {
+          "matches": false,
+          "reason": "Shows an airplane cockpit control panel, which is unrelated to automotive self-driving systems."
+        },
+        "bfe5cdf2d594a1ca5edec2ee17813e147c7c414e8b89cdb6d9c1ea7e79d5c78b": {
+          "matches": false,
+          "reason": "Shows a motorcycle dashboard, which does not relate to the topic of car autonomous driving technology."
+        },
+        "f54e09b2d606c603090190134e1e235f79899c888728299b30566b8b0d34ef2b": {
+          "matches": false,
+          "reason": "Shows a vintage antique car, which is irrelevant to modern automated driving software."
+        },
+        "4e44a685f8372efb2bae6126c12eb64c2b8b8686bfcdbfc72fa47a0a795eb70c": {
+          "matches": true,
+          "reason": "An aerial view of a modern city skyline and highway infrastructure serves as fitting B-roll for commuting and automated travel."
+        },
+        "b382cf07620e5616f9bb8af3dbfe07dc796633a556d44a5b1111ac376e89a5cf": {
+          "matches": true,
+          "reason": "An overhead shot of a highway intersection with moving traffic directly illustrates daily commuting and road travel."
+        },
+        "76f5d21c9b5359c50cf00aa170ecc3f36ebcc969df324144dcd756d8573f8710": {
+          "matches": true,
+          "reason": "A shot of urban skyscrapers and elevated roadways relates well to the theme of daily commuting and automated transport."
+        },
+        "0d828b9d46351a18e1481a0360a0cc91bff07f7b68e22b086f400ec9a742983a": {
+          "matches": true,
+          "reason": "A high-angle panoramic view of a sprawling metropolis and complex highway systems works well as contextual B-roll for traffic and commuting."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "edit_analysis": {
+        "video_sha256": "2d57d2198dd5dbd7ef1a86a1a0d0ba640b0eb29c9d7b6a910a1ab1e733ecdf00",
+        "duration_seconds": 26.5,
+        "cut_times": [
+          4.487044,
+          18.896354,
+          22.832357
+        ]
+      },
+      "video_sha256": "2d57d2198dd5dbd7ef1a86a1a0d0ba640b0eb29c9d7b6a910a1ab1e733ecdf00",
+      "completed_at": "2026-12-16T01:55:56.880973+00:00",
+      "source_story_urls": [
+        "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "rendered_pixabay_creators": [
+        "AlexKopeykin",
+        "Kanenori",
+        "VariousPhotography",
+        "WestNL",
+        "engrahmad2653",
+        "surendrabhati"
+      ]
     },
     "ca0be8dd12ca3a3e": {
       "title": "Dangerous AI incident could be weeks away, warns PM",
@@ -19543,50 +19667,429 @@
       "status": "QUEUED",
       "created_at": "2026-12-16T01:47:52.624405+00:00",
       "attempts": 0
+    },
+    "2670313962f63982": {
+      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T01:35:40+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:54:31.813843+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2670313962f63982",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:48.478656+00:00",
+      "attempts": 0
+    },
+    "aad336bfab232f33": {
+      "title": "The Latest: Trump meets China’s Xi over private dinner in his final scheduled event of the G20 - WTOP News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPODA5SmxVZl8ydHZ0REFMbEF0djk4WGJ4TTNfNUJJQmJzQUtORlFCR3JKUE5VVDZTTFVJYWlsc3dGcGZTcVI2ZlIzR1VXUnBmSTdRbENWN3FLTFpLTmRHUWQweFd3Q1luSTNIRkx4OWhBRW1YQk5SYUtoRUF6YmZnMWhXRjZlV1Y5SFRtbk5VM05wbkhveTl1ckdrMWVuMEZiTnhjNXBSOXUxMWxjZk5kVmtrRG84NHBUb1VvU08wbERmbllqN0E?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:08:23+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:44.547508+00:00",
+      "id": "aad336bfab232f33",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:48.635523+00:00",
+      "attempts": 0
+    },
+    "312701bfc94fc10b": {
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:25:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:54:31.245430+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "312701bfc94fc10b",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:48.751317+00:00",
+      "attempts": 0
+    },
+    "4140cd5d9d75092f": {
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:23:55+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:54:31.128436+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4140cd5d9d75092f",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:48.879124+00:00",
+      "attempts": 0
+    },
+    "0ca704c996b703cf": {
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkTnF4SE4tdWRNa3hWZW5fM2tpMGxNeHdzZ2dRRTV6SDdRUUdlelpGeFhNNUNRS3JEWnhaQ2x5bHVUdkQ2ck42MmpXUHlKTmt1dzU4LTl1anRuQzQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-15T22:17:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:44.380129+00:00",
+      "id": "0ca704c996b703cf",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:48.977778+00:00",
+      "attempts": 0
+    },
+    "3aed6573e8bb0d10": {
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability - NPR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNmh6ZG1UdHdWQm04WXRNakYwcGhaV3VIaXhxRTY0MnAxelByOW1HMXg0eWFiN25nMUtmckNWYnV3Wm1EbnRBRGFaNi1jOTVaa05nSXBMOUVTT1g2TDk5WUdMRnhQMmNlZGVFVjkxeWpUZDY2b0JZb3VhUzhGNzdqWjhpd19DVkVZaEhsSnVaUzNiSmxGeWhtTEkteURGRXRtZmROZXJpMVh6VFhWSGVzYTRCUHltbVNWUXVNSTZodVBKbXd0eWRLVkswU1Y4U3FVelB2aUN3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-15T22:06:56+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:44.914768+00:00",
+      "id": "3aed6573e8bb0d10",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.122904+00:00",
+      "attempts": 0
+    },
+    "0f29152724d3ec55": {
+      "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:35.417323+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0f29152724d3ec55",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.271425+00:00",
+      "attempts": 0
+    },
+    "332c620417e84ec6": {
+      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:35.636252+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "332c620417e84ec6",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.477159+00:00",
+      "attempts": 0
+    },
+    "8fcaf46d049fcb7a": {
+      "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:35.762085+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8fcaf46d049fcb7a",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.596334+00:00",
+      "attempts": 0
+    },
+    "58177af939090e48": {
+      "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:36.740049+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "58177af939090e48",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.730281+00:00",
+      "attempts": 0
+    },
+    "981f4b5c35d91e2e": {
+      "title": "2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/15/2026-roblox-recap-adult-players/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:36.871675+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "981f4b5c35d91e2e",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.848121+00:00",
+      "attempts": 0
+    },
+    "c5ca719d1fa4baa5": {
+      "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/15/google-ai-mode-chatbot-referrals-profound-study/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:36.994346+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c5ca719d1fa4baa5",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:49.958693+00:00",
+      "attempts": 0
+    },
+    "814ab701ac8d21cc": {
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:37.938067+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "814ab701ac8d21cc",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.044456+00:00",
+      "attempts": 0
+    },
+    "9cf1c3b8f92869c1": {
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:38.120102+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9cf1c3b8f92869c1",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.145637+00:00",
+      "attempts": 0
+    },
+    "1409b7fe382c302a": {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:38.228737+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1409b7fe382c302a",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.248922+00:00",
+      "attempts": 0
+    },
+    "0e4335196445080e": {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:39.990433+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0e4335196445080e",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.348670+00:00",
+      "attempts": 0
+    },
+    "93eeb8bc2a58d271": {
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:40.097787+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "93eeb8bc2a58d271",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.450706+00:00",
+      "attempts": 0
+    },
+    "4ee672363ce5aa66": {
+      "title": "Great Egret at NASA Kennedy",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:40.154680+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4ee672363ce5aa66",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.505291+00:00",
+      "attempts": 0
+    },
+    "b72d44688771650c": {
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:41.054704+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b72d44688771650c",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.608358+00:00",
+      "attempts": 0
+    },
+    "eb9635f6482c5ff0": {
+      "title": "Teenager Self becomes second-youngest main-draw winner",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:41.147837+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb9635f6482c5ff0",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.697325+00:00",
+      "attempts": 0
+    },
+    "75b3a12502e511b1": {
+      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:54:41.247828+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "75b3a12502e511b1",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.792894+00:00",
+      "attempts": 0
+    },
+    "0c6cd42852c4f47c": {
+      "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmlteTlxWER2djB6b1hyeFIwSmdydFdTWENlaUVSemhTWXFmNGxMUVlYTFBqUk1MWkdjc1h4R1lyaVFid0t1WDcxVUxyNHlEN1BtZWlNdktpOTRPRVN0ZUtxTk1oVVFQT0Vabm5QZnA4ZGl2ZDZWNW92ZjRYQ3BkSw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:42.305095+00:00",
+      "id": "0c6cd42852c4f47c",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:50.907677+00:00",
+      "attempts": 0
+    },
+    "e07d84db143968be": {
+      "title": "Grammy Nominations 2027: New Categories, Ceremony Date And Most Awarded Artists Of All Time | NileFM | EGYPT'S#1 FOR HIT MUSIC - NileFM",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWdkRElnMjZ4blI5OFZlc3hvR0hsYzlJR2ltcTVvMlBta0RDR29RRXVQTmo1d3NRbVhHWndnUU9iQ01WUkJFdXlZLUprai1ycGFxZkJKZGZqQ0xTN2x6OTB3VHJ5RkVSRjAtT3FhVDJzbHF3N1lqQUYwWG1sM3JBVDF6bno1Xy1EOGt3X3NpZE9qNnVCVk9rcVJieGtYOV9TYThtSXBKU1cwcmdUYkc4bVNsVlMyajMteG5iQW12dHBuNFJY?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:42.495766+00:00",
+      "id": "e07d84db143968be",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:51.086299+00:00",
+      "attempts": 0
+    },
+    "8d857459b0d74377": {
+      "title": "Auditoria brings immersive sound to Eid Al Etihad celebrations - LSi Online",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZC1scUl3blp3VmUxSm50T29UbXBXZnZLajFDS2JFMGhRemlMLXVYaWZjODRYMHg0dGtlNUhjMExPVTJVaFRVX2xIb1liLVpYaWU4RTdfVmxoMTNEM0ZWYnB3eGk1WHh6UjhaeURIdmRUeEFfb0Z4MGhYUno4UVdyQ285LUp6MEVfald6S09iWTBvWFpSdVN0SVJB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:54:42.622980+00:00",
+      "id": "8d857459b0d74377",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:54:51.205851+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-15",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 17,
-    "pixabay": 15
+    "ai": 29,
+    "pixabay": 26
   },
-  "content_cycle_index": 4,
+  "content_cycle_index": 5,
   "content_batch": {
     "category": "culture",
-    "completed": 1,
+    "completed": 3,
     "story_keys": [
-      "dangerous ai incident could be weeks away warns pm"
+      "dangerous ai incident could be weeks away warns pm",
+      "tesla s self driving system approved for whole of eu",
+      "watch trying out south korea s free official ai chatbot"
     ],
     "media_hashes": [],
     "source_urls": [
-      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-16T01:47:52.650323+00:00",
+    "started_at": "2026-12-16T01:54:51.226580+00:00",
     "attempted_ids": [
-      "2577ad08055d7af1",
       "db61f29d172e9041",
-      "ca0be8dd12ca3a3e",
-      "adef5c9965129906"
+      "2577ad08055d7af1"
     ],
     "completed_ids": [
-      "ca0be8dd12ca3a3e"
+      "db61f29d172e9041",
+      "2577ad08055d7af1"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "2577ad08055d7af1": 3,
-      "db61f29d172e9041": 5,
-      "ca0be8dd12ca3a3e": 9,
-      "adef5c9965129906": 0
+      "db61f29d172e9041": 6,
+      "2577ad08055d7af1": 6
     },
-    "finished_at": "2026-12-16T01:51:40.403539+00:00",
-    "attempted": 4,
-    "completed": 1,
+    "finished_at": "2026-12-16T01:56:59.647514+00:00",
+    "attempted": 2,
+    "completed": 2,
     "local_fallback": "not_needed",
-    "gemini_request_attempts": 17
+    "gemini_request_attempts": 12
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -19700,6 +20203,20 @@
       "started_at": "2026-12-16T01:51:40.994554+00:00",
       "message_id": 130,
       "completed_at": "2026-12-16T01:51:43.812224+00:00"
+    },
+    "4916bc9b24aeaa59cd333b93545eb12edcd9d28dabc971825b250fd0f392b5f8": {
+      "status": "DELIVERED",
+      "video_sha256": "a3460f94c865260f703f98720fe89abad79d2f8a95f34e311e1810a2195d998e",
+      "started_at": "2026-12-16T01:57:00.090889+00:00",
+      "message_id": 131,
+      "completed_at": "2026-12-16T01:57:02.915696+00:00"
+    },
+    "0b58250ea0030f0efff3511577d9d80ed6ac529a81520179195c470771aff1b1": {
+      "status": "DELIVERED",
+      "video_sha256": "2d57d2198dd5dbd7ef1a86a1a0d0ba640b0eb29c9d7b6a910a1ab1e733ecdf00",
+      "started_at": "2026-12-16T01:57:02.942555+00:00",
+      "message_id": 132,
+      "completed_at": "2026-12-16T01:57:04.731826+00:00"
     }
   },
   "deferred_content_batches": {
