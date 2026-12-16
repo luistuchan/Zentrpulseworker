@@ -281,6 +281,41 @@ def publisher_news_leads(existing_titles=()):
     return leads, errors
 
 
+# Direct publisher RSS backups avoid reliance on a single discovery service.
+# These are leads only: process() still checks evidence, editorial review and footage.
+PUBLISHER_BACKUP_FEEDS = {
+    'science': ('https://www.nasa.gov/feed/', 'https://www.sciencedaily.com/rss/top/science.xml'),
+    'culture': ('https://feeds.bbci.co.uk/news/technology/rss.xml',),
+    'music': ('https://www.npr.org/rss/rss.php?id=1039',),
+    'movies': ('https://www.indiewire.com/feed/',),
+    'creators': ('https://www.tubefilter.com/feed/',),
+    'sports': ('https://feeds.bbci.co.uk/sport/rss.xml',),
+}
+
+def backup_publisher_leads(category, existing_titles):
+    leads = []
+    for url in PUBLISHER_BACKUP_FEEDS.get(category, ()):
+        try:
+            root = ET.fromstring(http(url, retries=0)[0])
+            for item in root.findall('./channel/item')[:30]:
+                title = (item.findtext('title') or '').strip()
+                link = (item.findtext('link') or '').strip()
+                if (len(title) < 20 or not link.startswith('https://')
+                        or duplicate(title, existing_titles)
+                        or duplicate(title, [lead['title'] for lead in leads])
+                        or re.search(r'coupon|tickets on sale|shopping guide|horoscope', title, re.I)):
+                    continue
+                leads.append({'title': title, 'category': category, 'source_urls': [link],
+                              'content_type': 'explainer', 'source_published_at': None,
+                              'headline_score': 1, 'discovered_at': now(),
+                              'discovery_quality': 'publisher_feed_v1'})
+                if len(leads) >= 3:
+                    return leads
+        except (Hold, ET.ParseError):
+            continue
+    return leads
+
+
 def discover(limit, existing_titles=()):
     """Free RSS discovery. Headlines are leads, not evidence or virality proof."""
     leads, errors = publisher_news_leads(existing_titles)
@@ -322,6 +357,9 @@ def discover(limit, existing_titles=()):
                               'discovered_at': now()})
         except (Hold, ET.ParseError):
             errors.append(category)
+        if not is_news and not any(lead['category'] == category for lead in leads):
+            leads.extend(backup_publisher_leads(category,
+                         list(existing_titles) + [lead['title'] for lead in leads]))
     # Round-robin categories; do not let one category consume the queue.
     def discovery_priority(lead):
         published = lead.get('source_published_at')
@@ -2107,7 +2145,7 @@ def produce_batch(state, budget, target, reserve_local=False):
                 if job_category(job) != batch['category'] or job['status'] not in ('QUEUED', 'PRODUCING', 'WAITING'):
                     continue
                 if job.get('attempts', 0) >= 5:
-                    job.update(status='HOLD', blocker='Candidate retry limit reached; deliberate retry required')
+                    job.update(status='HOLD', blocker='Candidate retry limit reached; replace with a fresh story')
                     continue
                 # Cached approved drafts can finish without new AI requests.
                 if ai_unavailable and job.get('content_type') != 'clipper':
@@ -2169,8 +2207,13 @@ def produce_batch(state, budget, target, reserve_local=False):
                     # Skip further Gemini-dependent jobs after a provider error.
                     # Continue through the normal rotation for local clip editing.
                     reason = str(exc).lower()
-                    if 'saved progress' in reason or 'per-run ai allowance' in reason or 'ai request cap' in reason or 'http 429' in reason:
+                    if ('per-run ai allowance' in reason or 'ai request cap' in reason
+                            or 'http 429' in reason or 'quota' in reason):
                         job['attempts'] = max(0, job['attempts'] - 1)
+                    # Candidate-specific saved-progress limits count toward the
+                    # five-visit ceiling. Provider-wide limits do not.
+                    if ('saved progress' in reason and job['attempts'] >= 5):
+                        job.update(status='HOLD', blocker='Candidate retry limit reached; replace with a fresh story')
                     gemini_outage = reason.startswith('gemini model ') and any(
                         term in reason for term in (
                             'http 500', 'http 502', 'http 503', 'http 504',
@@ -2181,6 +2224,7 @@ def produce_batch(state, budget, target, reserve_local=False):
                         state['last_run']['rate_limited_clip_hosts'] = sorted(blocked_clip_hosts)
                         stop = False
                     elif gemini_outage:
+                        job['attempts'] = max(0, job['attempts'] - 1)
                         ai_unavailable = True
                         state['last_run']['ai_pause_reason'] = job['blocker']
                     elif not is_clip and ('per-run ai allowance' in reason or 'ai request cap' in reason

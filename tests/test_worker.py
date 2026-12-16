@@ -27,6 +27,52 @@ def fixture():
 
 
 class WorkerTests(unittest.TestCase):
+    def test_exhausted_candidate_replaced_without_relaxing_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = {'jobs': {
+                'old': {'id': 'old', 'title': 'Old exhausted topic', 'category': 'science',
+                        'status': 'WAITING', 'attempts': 4, 'created_at': '1'},
+                'new': {'id': 'new', 'title': 'Fresh scientific finding', 'category': 'science',
+                        'status': 'QUEUED', 'attempts': 0, 'created_at': '2'},
+            }}
+            def process(job, budget, target):
+                if job['id'] == 'old':
+                    raise w.Wait('Candidate reached 10 Gemini requests; saved progress')
+                folder = root / 'output' / job['id']
+                folder.mkdir(parents=True)
+                video = folder / 'video.mp4'
+                video.write_bytes(b'fixture only')
+                w.atomic_json(folder / 'review.json', {'video_sha256': w.digest(video)})
+                job['status'] = 'REVIEW_REQUIRED'
+            with patch.object(w, 'STATE', root / 'state'), patch.object(w, 'WORK', root / 'work'), \
+                    patch.object(w, 'OUTPUT', root / 'output'), patch.object(w, 'process', side_effect=process), \
+                    patch.dict(os.environ, {'MAX_AI_CALLS': '96'}):
+                w.produce_batch(state, w.Budget(state), 30)
+            self.assertEqual(state['jobs']['old']['status'], 'HOLD')
+            self.assertEqual(state['jobs']['old']['attempts'], 5)
+            self.assertEqual(state['last_run']['attempted_ids'], ['old', 'new'])
+            self.assertEqual(state['last_run']['completed_ids'], ['new'])
+
+    def test_provider_quota_preserves_candidate_attempt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = {'jobs': {'old': {'id': 'old', 'title': 'Science topic', 'category': 'science',
+                                      'status': 'QUEUED', 'attempts': 4}}}
+            with patch.object(w, 'STATE', root), patch.object(w, 'WORK', root), \
+                    patch.object(w, 'process', side_effect=w.Wait('AI request cap reached; saved progress')), \
+                    patch.dict(os.environ, {'MAX_AI_CALLS': '96'}):
+                w.produce_batch(state, w.Budget(state), 30)
+            self.assertEqual(state['jobs']['old']['status'], 'WAITING')
+            self.assertEqual(state['jobs']['old']['attempts'], 4)
+
+    def test_publisher_backup_excludes_existing_topics(self):
+        rss = b'<rss><channel><item><title>Old duplicate scientific report</title><link>https://example.org/old</link></item><item><title>Fresh experiment reveals a mechanism</title><link>https://example.org/new</link></item></channel></rss>'
+        with patch.object(w, 'http', return_value=(rss, '', 'application/rss+xml')):
+            leads = w.backup_publisher_leads('science', ['Old duplicate scientific report'])
+        self.assertEqual([x['source_urls'] for x in leads], [['https://example.org/new']])
+        self.assertEqual(leads[0]['content_type'], 'explainer')
+
     def test_stalled_news_batch_does_not_restore_excluded_clipper(self):
         news_batch = {'category': 'world_news', 'completed': 1, 'story_keys': ['prior-news']}
         state = {

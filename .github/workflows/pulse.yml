@@ -34,10 +34,16 @@ concurrency:
 
 jobs:
   process-videos:
-    if: ${{ github.event_name != 'schedule' || (github.event.repository.private == false && vars.PULSE_AUTORUN != '0') }}
+    if: ${{ github.event_name != 'schedule' || vars.PULSE_AUTORUN != '0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
+      - name: Confirm public repository before scheduled production
+        if: ${{ github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" = PUBLIC
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -221,8 +227,12 @@ jobs:
             echo 'Autonomous continuation disabled for non-public repository.'
             exit 0
           fi
-          # Avoid hot retry loops during upstream outages or setup failures.
-          if [ "$PREVIOUS_RESULT" != success ]; then sleep 180; fi
+          # The twice-hourly watchdog retries failures with a fresh queue and
+          # daily budget reset. Never chain an empty or failed run indefinitely.
+          if [ "$PREVIOUS_RESULT" != success ]; then
+            echo 'No finished production; next scheduled watchdog will retry.'
+            exit 0
+          fi
           # A watchdog or code push may already have queued the next run.
           pending=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pulse.yml --branch main --limit 30 --json databaseId,status --jq "[.[] | select(.databaseId != $GITHUB_RUN_ID and (.status == \"queued\" or .status == \"pending\" or .status == \"in_progress\" or .status == \"waiting\"))] | length")
           if [ "$pending" -gt 0 ]; then
