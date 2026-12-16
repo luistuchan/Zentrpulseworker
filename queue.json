@@ -12558,12 +12558,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:36.158231+00:00",
       "id": "adef5c9965129906",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.626247+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:11:55.682899+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "last_attempt_at": "2026-12-16T01:50:59.144897+00:00",
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "32839eaf71358833": {
       "title": "K-Pop Dance Startup HiDirectors Raises $1.5M, Preps New Group - Digital Music News",
@@ -12951,7 +12952,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -13065,8 +13066,7 @@
           "matches": false,
           "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -13356,7 +13356,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13503,8 +13503,7 @@
           "reason": "An egg yolk in a pan is unrelated B-roll that does not connect to the scientific video topic."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -13517,7 +13516,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13668,8 +13667,7 @@
           "reason": "A frog swimming in a pond is completely unrelated to the topic of brain-controlled bionic limbs and cost reduction."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13910,7 +13908,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -13969,8 +13967,7 @@
           "matches": false,
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -14016,7 +14013,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -14139,8 +14136,7 @@
           "reason": "Shows a cracked egg yolk in a pan, which is unrelated to the topic of AI in biological research and genomics."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -14830,7 +14826,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-11T00:39:11.668319+00:00",
       "id": "4be373e6c969b387",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -14972,8 +14968,7 @@
           "matches": false,
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -15419,12 +15414,13 @@
       "discovered_at": "2026-12-12T20:54:00.168836+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "22ff19087c67453a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.364119+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:33:31.625399+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c3ff3ff7a4afaf7c": {
       "title": "Trump signs bill that keeps the government open and averts shutdown - PBS",
@@ -15437,12 +15433,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:08.460319+00:00",
       "id": "c3ff3ff7a4afaf7c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.458498+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:12:20.595280+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8e284d1195ec3c35": {
       "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
@@ -15456,12 +15453,13 @@
       "discovered_at": "2026-12-12T20:54:00.263694+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8e284d1195ec3c35",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.549856+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:34:04.441446+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d3e429bd9c2b5283": {
       "title": "Paris protesters demand French news channel CNews be taken off air",
@@ -15475,12 +15473,13 @@
       "discovered_at": "2026-12-12T20:54:00.352185+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d3e429bd9c2b5283",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.636851+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:34:35.338585+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a1494e4020965dd4": {
       "title": "Adam Ball Named New Vice President of EPCOT - WDW News Today",
@@ -15493,12 +15492,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.752103+00:00",
       "id": "a1494e4020965dd4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.712602+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:13:02.746102+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "09a573911871b380": {
       "title": "Trump To Have Final Word As US Signals India Trade Deal Could Be Unveiled At G20 - NDTV Profit",
@@ -15511,12 +15511,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:11.666490+00:00",
       "id": "09a573911871b380",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:12.831884+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:13:27.472144+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "481d676ce02c74f7": {
       "title": "Why do we remember some ordinary moments but forget others? Scientists discover a hidden brain mechanism - The Times of India",
@@ -15653,12 +15654,13 @@
       "discovered_at": "2026-12-12T21:04:22.472785+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8385e083b67238c9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.034516+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:35:05.410083+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6da34af2fe208317": {
       "title": "US plays down expectations for Trump and Xi's G20 dinner - RFI",
@@ -15671,9 +15673,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:04:31.925099+00:00",
       "id": "6da34af2fe208317",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.110702+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "10e1d98d9a251734": {
       "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
@@ -15687,12 +15690,13 @@
       "discovered_at": "2026-12-12T21:04:22.567251+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "10e1d98d9a251734",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.201035+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:35:31.719007+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bf868482da0da2bf": {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -15706,12 +15710,13 @@
       "discovered_at": "2026-12-12T21:04:19.565639+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bf868482da0da2bf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.298850+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:36:13.270837+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "687a2c948587d718": {
       "title": "Why is Donald Trump at the Army-Navy game? President attending rivalry for seventh time - USA Today",
@@ -15724,9 +15729,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-12T21:04:32.056936+00:00",
       "id": "687a2c948587d718",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.422422+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fc13dce4b7a32244": {
       "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
@@ -15739,9 +15745,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:04:31.587664+00:00",
       "id": "fc13dce4b7a32244",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:04:35.526161+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5a220e72d6d2b3b4": {
       "title": "MicroRNA (miRNA) | Description, Discovery, Function, & Role in Disease - Britannica",
@@ -15800,12 +15807,12 @@
       "discovered_at": "2026-12-12T21:21:28.448132+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b50ab66e05d19aa7",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:42.778875+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:36:40.212489+00:00",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1c2208e75d96a4ae": {
       "title": "'Hostility Toward Americans' Added to U.S. Visa Screening Under Trump's New Order - Latin Times",
@@ -15818,9 +15825,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:21:40.249770+00:00",
       "id": "1c2208e75d96a4ae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:42.873870+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b92b2ecfc333940d": {
       "title": "Syrian activist returns to Sednaya prison where he was detained",
@@ -15834,9 +15842,10 @@
       "discovered_at": "2026-12-12T21:21:31.822418+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b92b2ecfc333940d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:42.947295+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3c8e681e4807899b": {
       "title": "Who should be responsible for ISIL-linked detainees?",
@@ -15850,9 +15859,10 @@
       "discovered_at": "2026-12-12T21:21:31.885340+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3c8e681e4807899b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:43.008104+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "24076bc1dc34c3a5": {
       "title": "Trump conditioning authorization of Saudi nuclear deal on Israel normalization – report - The Times of Israel",
@@ -15865,9 +15875,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:21:41.864723+00:00",
       "id": "24076bc1dc34c3a5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:43.119647+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "75b94169dd1f6695": {
       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump - DW.com",
@@ -15880,9 +15891,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:21:39.792858+00:00",
       "id": "75b94169dd1f6695",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:21:43.186866+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "22fb6d6a013b4265": {
       "title": "Bibliometric Map Traces Two Decades of Hemozoin Research - Bioengineer.org",
@@ -15911,9 +15923,10 @@
       "discovered_at": "2026-12-12T21:57:03.008090+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d2ff53658f81910f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.475060+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "62a8529a2452722f": {
       "title": "Ukraine, latest news. Kyiv launches an attack on power stations, chemical plants and semiconductor facilities in Russia - Il Sole 24 ORE",
@@ -15926,9 +15939,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:57:11.780020+00:00",
       "id": "62a8529a2452722f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.580454+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fd45f3becf74c1ba": {
       "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
@@ -15942,9 +15956,10 @@
       "discovered_at": "2026-12-12T21:57:03.063718+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fd45f3becf74c1ba",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.634221+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ef44ec7827f00bec": {
       "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
@@ -15958,9 +15973,10 @@
       "discovered_at": "2026-12-12T21:57:03.126853+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ef44ec7827f00bec",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.697400+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0ee54cc7715fa6a3": {
       "title": "War, latest news. Ukraine: Trump says, ‘Putin has agreed to a truce for the festive season’. Zelensky is ‘in favour’ - Il Sole 24 ORE",
@@ -15973,9 +15989,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:57:11.574641+00:00",
       "id": "0ee54cc7715fa6a3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.807090+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "12455e0bcc9d770b": {
       "title": "‘Extremely serious and worrying’: President Trump faces new World Cup scandal after leaked emails - Yahoo Sports",
@@ -15988,9 +16005,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:57:10.096767+00:00",
       "id": "12455e0bcc9d770b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T21:57:12.902319+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1732a178fabaccd2": {
       "title": "Scrooge Musical Cancels Glasgow Opening Night - Demokratis.co.id",
@@ -16034,9 +16052,10 @@
       "discovered_at": "2026-12-13T05:26:43.266381+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bb4b9f9630456782",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:58.678321+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e4f536444bb1834a": {
       "title": "Trump to Sign Vietnam Trade Deal as Hanoi Rushes a $920 Million Trump Tower - CEOWORLD magazine",
@@ -16049,9 +16068,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:26:57.039925+00:00",
       "id": "e4f536444bb1834a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:58.842940+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "662d0f2496eaf785": {
       "title": "South Africa probing teen’s flight to Hong Kong without documents check",
@@ -16065,9 +16085,10 @@
       "discovered_at": "2026-12-13T05:26:43.394739+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "662d0f2496eaf785",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:58.967054+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "edc0f3e3c9539048": {
       "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
@@ -16081,9 +16102,10 @@
       "discovered_at": "2026-12-13T05:26:43.530205+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "edc0f3e3c9539048",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:59.098397+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "966a8c7e3a0ee6e5": {
       "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani - NBC News",
@@ -16096,9 +16118,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:26:55.607203+00:00",
       "id": "966a8c7e3a0ee6e5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:59.253806+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e9b4b1042c716958": {
       "title": "US President Trump warns Iran’s power plants & bridges will be destroyed if Iran does not meet his latest deadline to agree to deal | Akashvani News - News On AIR",
@@ -16111,9 +16134,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:26:55.999679+00:00",
       "id": "e9b4b1042c716958",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:59.523641+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c02626fb3100ce1a": {
       "title": "Real-life JonBenét Ramsey ransom note & the theories over 'clues' hidden in text - The Sun",
@@ -16126,7 +16150,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T05:26:46.422698+00:00",
       "id": "c02626fb3100ce1a",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-13T05:26:59.676377+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -16293,8 +16317,7 @@
           "reason": "An overhead shot of people writing and reviewing notes directly illustrates handwriting analysis and investigation."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "e58d4b669a0e2120": {
       "title": "Scientists Discover Cancer Cells Help Each Other To Survive Chemotherapy - SciTechDaily",
@@ -16362,9 +16385,10 @@
       "discovered_at": "2026-12-13T05:33:20.740849+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "629ccca3f404c048",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:36:28.013655+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f18628b173c51a5f": {
       "title": "Vance warns against the rise of socialism in US",
@@ -16378,9 +16402,10 @@
       "discovered_at": "2026-12-13T05:33:20.829694+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f18628b173c51a5f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:36:28.098941+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cdf53dfea84bdd9e": {
       "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
@@ -16394,9 +16419,10 @@
       "discovered_at": "2026-12-13T05:33:20.945925+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cdf53dfea84bdd9e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:36:28.210496+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "06b1b71dbc43f97d": {
       "id": "06b1b71dbc43f97d",
@@ -16432,9 +16458,10 @@
       "discovered_at": "2026-12-13T05:42:21.400990+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f4af05726c0a6432",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.047018+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b08f123e48247169": {
       "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms - Sky News",
@@ -16447,9 +16474,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:42:30.599707+00:00",
       "id": "b08f123e48247169",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.137927+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d7e2ed9ed5350c05": {
       "title": "Nearly 1,000 Santas take over London streets for charity ride",
@@ -16463,9 +16491,10 @@
       "discovered_at": "2026-12-13T05:42:21.491345+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d7e2ed9ed5350c05",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.212591+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dedd6c95aece1e2d": {
       "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
@@ -16479,9 +16508,10 @@
       "discovered_at": "2026-12-13T05:42:21.585916+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dedd6c95aece1e2d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.290787+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3f421d3c350dd0d9": {
       "title": "Trump attends Army-Navy game with Air Force One flyover to honor 25th anniversary of 9/11 - WJAR",
@@ -16494,9 +16524,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:42:29.973960+00:00",
       "id": "3f421d3c350dd0d9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.397916+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "57019ec7c8c038b6": {
       "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown - Time Magazine",
@@ -16509,9 +16540,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:42:29.043820+00:00",
       "id": "57019ec7c8c038b6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:42:32.488497+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bfc516885ee2bc12": {
       "title": "Protests in Italy call for Meloni’s resignation over high cost of living",
@@ -16525,9 +16557,10 @@
       "discovered_at": "2026-12-13T05:45:23.706217+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bfc516885ee2bc12",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.414955+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7fbcb0c7418ae4aa": {
       "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks - France 24",
@@ -16540,9 +16573,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:45:33.401642+00:00",
       "id": "7fbcb0c7418ae4aa",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.553432+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "73af1ac3884e1b90": {
       "title": "Tommy Robinson holds Christmas rally ahead of sentencing",
@@ -16556,9 +16590,10 @@
       "discovered_at": "2026-12-13T05:45:24.603134+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "73af1ac3884e1b90",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.632456+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "96df1987a02db532": {
       "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
@@ -16572,9 +16607,10 @@
       "discovered_at": "2026-12-13T05:45:23.109598+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "96df1987a02db532",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.753680+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "39922bbe3d5024ff": {
       "title": "White House lowers expectations for Trump-Xi meeting in Miami - Politico",
@@ -16587,9 +16623,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:45:33.091333+00:00",
       "id": "39922bbe3d5024ff",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.851300+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8c65c1734d3b8c48": {
       "title": "Rosie O’Donnell announces she’s returned to the United States: ‘And I’m staying’ - Yahoo News UK",
@@ -16602,9 +16639,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:45:35.902937+00:00",
       "id": "8c65c1734d3b8c48",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:45:36.982403+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a2695a1d257e9ef2": {
       "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
@@ -16618,9 +16656,10 @@
       "discovered_at": "2026-12-13T05:48:19.916116+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a2695a1d257e9ef2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.023443+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1422d4ad555f7061": {
       "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide - CBS News",
@@ -16633,9 +16672,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:48:30.574427+00:00",
       "id": "1422d4ad555f7061",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.188950+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b8a9d0aac81282f4": {
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -16649,9 +16689,10 @@
       "discovered_at": "2026-12-13T05:48:14.893529+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b8a9d0aac81282f4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.341040+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fc04eff7e9baed42": {
       "title": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
@@ -16665,9 +16706,10 @@
       "discovered_at": "2026-12-13T05:48:20.051433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fc04eff7e9baed42",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.473008+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dce0401b2f80d254": {
       "title": "Trump's historic Christmas, New Year's stay at Mar-a-Lago in 2025 - The Palm Beach Post",
@@ -16680,9 +16722,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:48:31.210068+00:00",
       "id": "dce0401b2f80d254",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.633878+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3cfd273125aba893": {
       "title": "Kazakhstan’s President Tokayev to Attend G20 Summit in Miami On Trump’s Invitation - The Diplomatic Insight",
@@ -16695,9 +16738,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:48:33.552681+00:00",
       "id": "3cfd273125aba893",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:48:34.808029+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3a282129c6e52b55": {
       "title": "US Senator displays bomb casing decorated for Christmas",
@@ -16711,9 +16755,10 @@
       "discovered_at": "2026-12-13T06:43:38.657649+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3a282129c6e52b55",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.421370+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "42706d2e0e3d79d0": {
       "title": "Trump's approval rating plummets to 11% as Americans seek compromise following midterms - NewsBreak: Local News & Alerts",
@@ -16726,9 +16771,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T06:43:50.084845+00:00",
       "id": "42706d2e0e3d79d0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.582880+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fae4375796ce5ee4": {
       "title": "What the Houthis really want",
@@ -16742,9 +16788,10 @@
       "discovered_at": "2026-12-13T06:43:38.703705+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fae4375796ce5ee4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.629171+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cb0545c26f1723d6": {
       "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
@@ -16758,9 +16805,10 @@
       "discovered_at": "2026-12-13T06:43:38.785108+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cb0545c26f1723d6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.711386+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "733687727fef6acf": {
       "title": "Why Donald Trump Is excluding South Africa from the G20 summit - DW.com",
@@ -16773,9 +16821,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T06:43:48.607911+00:00",
       "id": "733687727fef6acf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.809921+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "69a52eddc26d10db": {
       "title": "Zelenskyy backs Trump's Christmas, New Year ceasefires proposals | America News - Yeni Safak English",
@@ -16788,9 +16837,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T06:43:50.218628+00:00",
       "id": "69a52eddc26d10db",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:43:50.942957+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5bb0be94f32cc803": {
       "title": "Israel’s new government seals the exclusion of Palestinian citizens",
@@ -16804,9 +16854,10 @@
       "discovered_at": "2026-12-13T06:49:13.912773+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5bb0be94f32cc803",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:49:28.505359+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cb65d42647319059": {
       "title": "Ukraine: Trump Pressures Zelensky: \"You Have to Make a Deal with Putin\" - jiji press",
@@ -16819,9 +16870,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T06:49:27.938523+00:00",
       "id": "cb65d42647319059",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:49:28.652085+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "07da9035cf53842e": {
       "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
@@ -16835,9 +16887,10 @@
       "discovered_at": "2026-12-13T06:49:14.054074+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "07da9035cf53842e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:49:28.788222+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8fefc826fd530ce9": {
       "title": "South Africa’s poorest pupils still learning under asbestos roofs",
@@ -16851,9 +16904,10 @@
       "discovered_at": "2026-12-13T06:49:14.181383+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8fefc826fd530ce9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:49:28.910802+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "84ed89ff987effa0": {
       "title": "Zelenskyy backs Christmas, New Year truces proposed by Trump | America News - Yeni Safak English",
@@ -16866,9 +16920,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T06:49:28.257772+00:00",
       "id": "84ed89ff987effa0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:49:29.064919+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6fdbdf4ad0d12726": {
       "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
@@ -16882,9 +16937,10 @@
       "discovered_at": "2026-12-13T06:54:25.721220+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6fdbdf4ad0d12726",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:54:40.526374+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b6a5d1fa27622dfc": {
       "title": "Escaped tiger recaptured alive in India after a week on loose",
@@ -16898,9 +16954,10 @@
       "discovered_at": "2026-12-13T06:54:25.814897+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b6a5d1fa27622dfc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:54:40.618884+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0639be2b444defc3": {
       "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
@@ -16914,9 +16971,10 @@
       "discovered_at": "2026-12-13T06:54:28.053465+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0639be2b444defc3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:54:40.731652+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a17cc10f2c256472": {
       "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
@@ -16930,9 +16988,10 @@
       "discovered_at": "2026-12-13T06:59:36.063363+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a17cc10f2c256472",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:59:47.068826+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "443723245e5c4651": {
       "title": "Iran war live: Araghchi arrives in Libya; Houthi drone downed near Riyadh",
@@ -16946,9 +17005,10 @@
       "discovered_at": "2026-12-13T06:59:39.386703+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "443723245e5c4651",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:59:47.140632+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1de6c90998f3a23b": {
       "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
@@ -16962,9 +17022,10 @@
       "discovered_at": "2026-12-13T06:59:39.449222+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1de6c90998f3a23b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T06:59:47.204560+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d087d671c05f7778": {
       "title": "Trump condemns Milwaukee mosque shooting",
@@ -16978,9 +17039,10 @@
       "discovered_at": "2026-12-13T07:04:41.384636+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d087d671c05f7778",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:04:48.970215+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "59fe8313f87ba000": {
       "title": "500 applications and no luck: A top student's battle to find a job in China",
@@ -16994,9 +17056,10 @@
       "discovered_at": "2026-12-13T07:04:38.140562+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "59fe8313f87ba000",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:04:49.040913+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "202cfb37622ca5a8": {
       "title": "Tens of thousands rally against far-right AfD across Germany",
@@ -17010,9 +17073,10 @@
       "discovered_at": "2026-12-13T07:04:41.445069+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "202cfb37622ca5a8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:04:49.100802+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7f3ae40fac1f22db": {
       "title": "Escaped tiger captured in India after eight-day search",
@@ -17026,9 +17090,10 @@
       "discovered_at": "2026-12-13T07:09:42.058611+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7f3ae40fac1f22db",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:09:51.061810+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "298d347f727dc208": {
       "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
@@ -17042,9 +17107,10 @@
       "discovered_at": "2026-12-13T07:09:43.461873+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "298d347f727dc208",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:09:51.134211+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "eb680392833e9de7": {
       "title": "Belgium's prime minister resigns after failed budget negotiations",
@@ -17058,9 +17124,10 @@
       "discovered_at": "2026-12-13T07:09:40.138817+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb680392833e9de7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:09:51.203151+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d28413e78587ba4d": {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -17074,9 +17141,10 @@
       "discovered_at": "2026-12-13T07:14:54.613286+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d28413e78587ba4d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:15:11.528384+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6187fb06c1094897": {
       "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
@@ -17090,9 +17158,10 @@
       "discovered_at": "2026-12-13T07:14:55.513286+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6187fb06c1094897",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:15:11.657856+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "20f196b5090e5d55": {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -17106,9 +17175,10 @@
       "discovered_at": "2026-12-13T07:14:54.099438+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "20f196b5090e5d55",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:15:11.799511+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "edd1e1510516e804": {
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
@@ -17122,9 +17192,10 @@
       "discovered_at": "2026-12-13T07:20:12.832203+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "edd1e1510516e804",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:20:23.708874+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "173ba530924d6eec": {
       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -17138,9 +17209,10 @@
       "discovered_at": "2026-12-13T07:20:12.753037+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "173ba530924d6eec",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:20:23.785034+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "37f0e4c8fe32d654": {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -17154,9 +17226,10 @@
       "discovered_at": "2026-12-13T07:20:13.060189+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "37f0e4c8fe32d654",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:20:23.845939+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4b24e80933954a92": {
       "title": "What we know about the deadly Serbia factory blast",
@@ -17170,9 +17243,10 @@
       "discovered_at": "2026-12-13T07:25:26.379502+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4b24e80933954a92",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:25:38.660013+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "05cf021d4ba6bef7": {
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
@@ -17186,9 +17260,10 @@
       "discovered_at": "2026-12-13T07:25:24.538823+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "05cf021d4ba6bef7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:25:38.757250+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "59a86272902a84e9": {
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -17202,9 +17277,10 @@
       "discovered_at": "2026-12-13T07:25:24.744972+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "59a86272902a84e9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:25:38.875264+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d1bcc457240d6237": {
       "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
@@ -17218,9 +17294,10 @@
       "discovered_at": "2026-12-13T07:31:43.213521+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d1bcc457240d6237",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:31:59.088248+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "42ad836b3ab72647": {
       "title": "Trump accuses Zelensky of standing in the way of peace - The Times",
@@ -17233,9 +17310,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T07:31:55.615438+00:00",
       "id": "42ad836b3ab72647",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:31:59.220742+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "23ed24e8ab60c7d7": {
       "title": "'No shutdown': Trump signs funding bill to keep government open - ABC News - Breaking News, Latest News and Videos",
@@ -17248,9 +17326,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T07:31:56.453179+00:00",
       "id": "23ed24e8ab60c7d7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:31:59.412653+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "62a0ab24d793fbd1": {
       "title": "Iran's president: Time to end war in 'position of strength' - DW.com",
@@ -17263,9 +17342,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T07:31:55.100849+00:00",
       "id": "62a0ab24d793fbd1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:31:59.540889+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "341ff27db0a36dac": {
       "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
@@ -17429,9 +17509,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T07:59:11.229209+00:00",
       "id": "dd196cc33804f7f6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T07:59:11.713234+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ad93a85a39053273": {
       "title": "Ukraine, latest news. Trump: ‘Zelensky must reach an agreement; Putin is more willing’ - Il Sole 24 ORE",
@@ -17444,9 +17525,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T08:10:43.314140+00:00",
       "id": "ad93a85a39053273",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:10:43.955424+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d22e1f6896891030": {
       "title": "Trump raised his voice at times during call with Zelenskyy – Axios - Українська правда",
@@ -17459,9 +17541,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T08:10:42.807298+00:00",
       "id": "d22e1f6896891030",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:10:44.055575+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b4105f4a35f642e7": {
       "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
@@ -17475,9 +17558,10 @@
       "discovered_at": "2026-12-13T08:27:12.150195+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b4105f4a35f642e7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:27:22.887608+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9daa52c297ea7f60": {
       "title": "2026: The year in pictures",
@@ -17491,9 +17575,10 @@
       "discovered_at": "2026-12-13T08:27:12.189811+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9daa52c297ea7f60",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:27:22.927284+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3f0b7e95aff22bcb": {
       "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -17507,9 +17592,10 @@
       "discovered_at": "2026-12-13T08:33:16.280641+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3f0b7e95aff22bcb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:33:31.555595+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b75d108ca4726247": {
       "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
@@ -17523,9 +17609,10 @@
       "discovered_at": "2026-12-13T08:43:25.145556+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b75d108ca4726247",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T08:43:35.571648+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "702c063cf843271d": {
       "title": "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh",
@@ -17539,9 +17626,10 @@
       "discovered_at": "2026-12-13T09:09:15.599416+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "702c063cf843271d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:09:24.670525+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "144109e1ae13b3f6": {
       "title": "‘SNL’ Makes Grim Prediction About JD Vance’s Path to the Presidency - NewsBreak: Local News & Alerts",
@@ -17554,9 +17642,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:09:24.573391+00:00",
       "id": "144109e1ae13b3f6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:09:24.794534+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "79f3d107e1bdd5b7": {
       "title": "Teen female driver targeting Formula 1 history",
@@ -17570,9 +17659,10 @@
       "discovered_at": "2026-12-13T09:24:07.101294+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "79f3d107e1bdd5b7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:24:22.030963+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2590bda5264340cb": {
       "title": "Avengers: Doomsday directors comments on post-credit teases leading to the film - www.hungamaexpress.com",
@@ -17601,9 +17691,10 @@
       "discovered_at": "2026-12-13T09:38:25.530228+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ecccf2fae52167bf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:38:39.747147+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "59a0af1a7b31de11": {
       "title": "Trump renews call to end Ukraine war, says Zelenskyy must make peace - Yeni Safak English",
@@ -17616,9 +17707,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:38:37.745688+00:00",
       "id": "59a0af1a7b31de11",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:38:39.912704+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f260c5a01681e9dc": {
       "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits - The Conversation",
@@ -17631,9 +17723,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:43:50.028948+00:00",
       "id": "f260c5a01681e9dc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:43:51.035555+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dc635213adf992a0": {
       "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - ABC News - Breaking News, Latest News and Videos",
@@ -17646,9 +17739,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:43:49.774290+00:00",
       "id": "dc635213adf992a0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T09:43:51.264214+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c8dac1c4e5c5832f": {
       "title": "G20 summit: US downplays expectations for Trump-Xi dinner - DW.com",
@@ -17661,9 +17755,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:00:04.753189+00:00",
       "id": "c8dac1c4e5c5832f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:00:07.904391+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5021606749a749ce": {
       "title": "Trump's Real Loyalties UNDER FIRE? Ex-NATO Chief Says US President Is Acting Like Putin's Agent - The Times of India",
@@ -17676,9 +17771,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:17:13.962771+00:00",
       "id": "5021606749a749ce",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:17:14.535455+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3684852f61c7a433": {
       "title": "Escaped tiger captured after eight-day hunt in India",
@@ -17692,9 +17788,10 @@
       "discovered_at": "2026-12-13T10:32:03.230704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3684852f61c7a433",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:32:18.024797+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5868ad3cbf4e7c68": {
       "title": "Gotye vs. Doechii: The $10 Million Sampling Lawsuit Explained - Sherafy.com",
@@ -17723,9 +17820,10 @@
       "discovered_at": "2026-12-13T10:37:28.579747+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "87a7c9931a535bc9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:37:43.288412+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "aea59dd6d287c7c6": {
       "title": "Trump sets a ‘back to basics’ approach for G20 summit",
@@ -17739,9 +17837,10 @@
       "discovered_at": "2026-12-13T10:37:28.689150+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "aea59dd6d287c7c6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:37:43.399784+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f9f368cb2274ef85": {
       "title": "Ukraine, latest news. Trump: ‘Putin is more inclined towards peace’. Zelensky: ‘No, he is preventing it’ - Il Sole 24 ORE",
@@ -17754,9 +17853,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:43:23.170835+00:00",
       "id": "f9f368cb2274ef85",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:43:23.992743+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "af2baaad89accd06": {
       "title": "Donald Trump raises voice at Zelenskyy in tense call, tells him to negotiate directly with Putin: Report - The Times of India",
@@ -17769,9 +17869,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:43:23.834979+00:00",
       "id": "af2baaad89accd06",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:43:24.171853+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8edab82e07480990": {
       "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
@@ -17785,9 +17886,10 @@
       "discovered_at": "2026-12-13T10:54:51.551000+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8edab82e07480990",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:55:03.392282+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2a77597921dd3e70": {
       "title": "Trump in South Florida: President in town for G20, Christmas, New Year's - The Palm Beach Post",
@@ -17800,9 +17902,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:55:00.219573+00:00",
       "id": "2a77597921dd3e70",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:55:03.516366+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "679fb5adf19d1e70": {
       "title": "Ukraine, latest news. Putin: ‘Russia is ready to repel an attack from Europe’. Zelensky: ‘It stands in the way of peace; the G20 must not forget this’ - Il Sole 24 ORE",
@@ -17815,9 +17918,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:55:02.985594+00:00",
       "id": "679fb5adf19d1e70",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:55:03.707142+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0645a3ebc3fffd00": {
       "title": "Trump to host Xi for G20 dinner as US eyes trade truce extension | America News - Yeni Safak English",
@@ -17830,9 +17934,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T10:55:01.029330+00:00",
       "id": "0645a3ebc3fffd00",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T10:55:03.845493+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5a571e0b23f17df4": {
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
@@ -17846,9 +17951,10 @@
       "discovered_at": "2026-12-13T11:05:59.923487+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5a571e0b23f17df4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:06:14.878516+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "142e2482890c8174": {
       "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
@@ -17862,9 +17968,10 @@
       "discovered_at": "2026-12-13T11:06:02.642892+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "142e2482890c8174",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:06:15.018591+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f780c4f8cba46f4f": {
       "title": "How Canada's Carney and India's Modi are mending ruptured ties",
@@ -17878,9 +17985,10 @@
       "discovered_at": "2026-12-13T11:06:02.746261+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f780c4f8cba46f4f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:06:15.122454+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2f47a8764cdde307": {
       "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
@@ -17894,9 +18002,10 @@
       "discovered_at": "2026-12-13T11:11:42.553737+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2f47a8764cdde307",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:11:54.339078+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e6f536fb54bbaf7c": {
       "title": "Cuba declares national defense top priority amid reports of possible US military intervention - Anadolu Ajansı",
@@ -17909,9 +18018,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T11:11:51.814510+00:00",
       "id": "e6f536fb54bbaf7c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:11:54.493315+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b5f6710a8ac94c97": {
       "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
@@ -17925,9 +18035,10 @@
       "discovered_at": "2026-12-13T11:11:39.784215+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b5f6710a8ac94c97",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:11:54.604194+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "588e402a7fe8366d": {
       "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
@@ -17940,9 +18051,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T11:17:30.977948+00:00",
       "id": "588e402a7fe8366d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:17:32.949684+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "662d15a325049d26": {
       "title": "India, Canada announce trade deal: How do they each gain?",
@@ -17956,9 +18068,10 @@
       "discovered_at": "2026-12-13T11:52:23.357779+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "662d15a325049d26",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:52:36.574579+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "73e5be6b9ba4e5db": {
       "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -17972,9 +18085,10 @@
       "discovered_at": "2026-12-13T11:52:20.112058+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "73e5be6b9ba4e5db",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T11:52:36.711617+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "909abb2bc3bdba00": {
       "title": "Can Gotye Sue Doechii for Sampling a Song He Sampled Himself? The $10 Million Anxiety Lawsuit Explained - Sherafy.com",
@@ -18002,9 +18116,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:09:13.107566+00:00",
       "id": "e46b1b426d6bf8e3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:09:13.355770+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ce9bfceb19d06a1f": {
       "title": "How AI deepfakes are being used against Arab women",
@@ -18018,9 +18133,10 @@
       "discovered_at": "2026-12-13T12:14:33.635825+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ce9bfceb19d06a1f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:14:45.351121+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1e1c0b38fd4e4312": {
       "title": "Trump calls Milwaukee Islamic center shooting ‘a terrible thing’ - Yeni Safak English",
@@ -18033,9 +18149,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:21:00.417771+00:00",
       "id": "1e1c0b38fd4e4312",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:21:02.133126+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "467f01eca7dae89f": {
       "title": "Nigerian presidential candidate survives assassination attempt, party says",
@@ -18049,9 +18166,10 @@
       "discovered_at": "2026-12-13T12:26:22.403162+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "467f01eca7dae89f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:26:36.717041+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "95a9a0c8d0961548": {
       "title": "Serbia mourns as factory explosions death toll rises to 13",
@@ -18065,9 +18183,10 @@
       "discovered_at": "2026-12-13T12:32:38.256318+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "95a9a0c8d0961548",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:32:52.322167+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "36b61b7034d9561b": {
       "title": "Vance declares ‘era of globalism is over,’ urges firms to prioritize American workers - Yeni Safak English",
@@ -18080,9 +18199,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:32:52.053893+00:00",
       "id": "36b61b7034d9561b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:32:52.513308+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "18a0476d820fff27": {
       "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
@@ -18096,9 +18216,10 @@
       "discovered_at": "2026-12-13T12:32:38.417717+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "18a0476d820fff27",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:32:52.648556+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c06a1bc7b6fb6ca7": {
       "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations - WGN Radio 720",
@@ -18111,9 +18232,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:32:51.410026+00:00",
       "id": "c06a1bc7b6fb6ca7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:32:52.865160+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "381ce9c17d40082b": {
       "title": "Peskov Confirms Putin Will Attend G20 Summit Remotely - REFORM.news",
@@ -18126,9 +18248,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:44:00.872549+00:00",
       "id": "381ce9c17d40082b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:44:01.181802+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7ac44bb409a74fda": {
       "title": "Carney heads to Trump's G20 meeting, where U.S. trade talks are No. 1 priority - CBC",
@@ -18141,9 +18264,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T12:49:22.980196+00:00",
       "id": "7ac44bb409a74fda",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:49:25.630505+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c8e43e3ce567f51f": {
       "title": "How war is reshaping business, trade and the economy in Sudan",
@@ -18157,9 +18281,10 @@
       "discovered_at": "2026-12-13T12:54:50.400681+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c8e43e3ce567f51f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T12:55:01.257060+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "01b7d002d268e796": {
       "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
@@ -18173,9 +18298,10 @@
       "discovered_at": "2026-12-13T13:17:48.630691+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "01b7d002d268e796",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:18:00.284522+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7593dbf4c6573374": {
       "title": "Cuba's Communist Party says defense is top priority amid US threats - Yeni Safak English",
@@ -18188,9 +18314,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T13:23:36.037743+00:00",
       "id": "7593dbf4c6573374",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:23:36.411790+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "341545c800470fce": {
       "title": "Trump says Putin will join G20 summit in Florida via Zoom - Yeni Safak English",
@@ -18203,9 +18330,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T13:23:34.054798+00:00",
       "id": "341545c800470fce",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:23:36.505992+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9abe41d134b61436": {
       "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal - CNBC",
@@ -18218,9 +18346,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T13:34:37.272705+00:00",
       "id": "9abe41d134b61436",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:34:39.539187+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "16c865b17a58c722": {
       "title": "Malcolm X: Justice by any means",
@@ -18234,9 +18363,10 @@
       "discovered_at": "2026-12-13T13:46:27.099882+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "16c865b17a58c722",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:46:40.062400+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "92f6a744ea56425c": {
       "title": "Residents remain in shock after Serbia’s Baric explosion",
@@ -18250,9 +18380,10 @@
       "discovered_at": "2026-12-13T13:58:32.228371+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "92f6a744ea56425c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T13:58:45.422232+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d52f05fbe3015eae": {
       "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
@@ -18266,9 +18397,10 @@
       "discovered_at": "2026-12-13T14:10:03.741316+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d52f05fbe3015eae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:10:13.374732+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e0d2e2bbcbff44b2": {
       "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - PBS",
@@ -18281,9 +18413,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T14:27:37.019018+00:00",
       "id": "e0d2e2bbcbff44b2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:27:38.959507+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "acc27aa52c26a584": {
       "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
@@ -18297,9 +18430,10 @@
       "discovered_at": "2026-12-13T14:32:42.841917+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "acc27aa52c26a584",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:32:59.966570+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d036d5f2eecedbd9": {
       "title": "Why Japan’s male-only royal succession rules are sparking protests",
@@ -18313,9 +18447,10 @@
       "discovered_at": "2026-12-13T14:32:42.996220+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d036d5f2eecedbd9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:33:00.120055+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9b4861229975de1c": {
       "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
@@ -18329,9 +18464,10 @@
       "discovered_at": "2026-12-13T14:32:43.132730+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9b4861229975de1c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:33:00.253579+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4d5354a3d043634f": {
       "title": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
@@ -18345,9 +18481,10 @@
       "discovered_at": "2026-12-13T14:38:24.162903+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4d5354a3d043634f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:38:36.050748+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bba19de3c90b9f7c": {
       "title": "Trump, Obama and the fight over racial segregation in US",
@@ -18361,9 +18498,10 @@
       "discovered_at": "2026-12-13T14:38:24.261856+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bba19de3c90b9f7c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:38:36.150953+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a6cfe6deccf3effd": {
       "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’ - WBTV",
@@ -18376,9 +18514,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T14:44:53.234864+00:00",
       "id": "a6cfe6deccf3effd",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:44:53.456817+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "896c401e02ac7ec1": {
       "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
@@ -18392,9 +18531,10 @@
       "discovered_at": "2026-12-13T14:55:32.358343+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "896c401e02ac7ec1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T14:55:46.826647+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d6fd7ea71bd81064": {
       "title": "5 richest U.S. presidents in history — and the staggering gap between Donald Trump and No. 2 - HELLO!",
@@ -18407,9 +18547,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T15:01:03.191721+00:00",
       "id": "d6fd7ea71bd81064",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T15:01:03.790766+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7314815d49290cba": {
       "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
@@ -18423,9 +18564,10 @@
       "discovered_at": "2026-12-13T15:24:05.001323+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7314815d49290cba",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T15:24:18.400996+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fa3a6a246577d918": {
       "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
@@ -18439,9 +18581,10 @@
       "discovered_at": "2026-12-13T15:46:17.981097+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fa3a6a246577d918",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T15:46:27.470346+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dc497865ded4ffbc": {
       "title": "Israeli defense minister, US vice president discuss deepening bilateral cooperation by phone - US Muslims",
@@ -18454,9 +18597,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T15:52:19.419973+00:00",
       "id": "dc497865ded4ffbc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T15:52:19.580044+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2ed23ebcc165e66d": {
       "title": "Major update on Trump's new European military base for Putin’s ‘new kind of war’ - Daily Express",
@@ -18469,9 +18613,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T15:57:46.505963+00:00",
       "id": "2ed23ebcc165e66d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T15:57:48.131126+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8444dc14355fa4b2": {
       "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
@@ -18485,9 +18630,10 @@
       "discovered_at": "2026-12-13T16:03:21.543002+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8444dc14355fa4b2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:03:35.486082+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "94db480ad13ebe4e": {
       "title": "Should Israel be suspended from international basketball?",
@@ -18501,9 +18647,10 @@
       "discovered_at": "2026-12-13T16:14:43.730162+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "94db480ad13ebe4e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:14:55.766980+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5ec4d640d7f5540c": {
       "title": "Six Colombian soldiers killed in attack near Venezuelan border",
@@ -18517,9 +18664,10 @@
       "discovered_at": "2026-12-13T16:14:43.833455+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5ec4d640d7f5540c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:14:55.870166+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8d7992ead1271545": {
       "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
@@ -18533,9 +18681,10 @@
       "discovered_at": "2026-12-13T16:31:53.126872+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8d7992ead1271545",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:32:01.843975+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "393efd996ff4aa24": {
       "title": "Television actor Lee Majors dies aged 87",
@@ -18549,9 +18698,10 @@
       "discovered_at": "2026-12-13T16:37:51.064518+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "393efd996ff4aa24",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:38:04.118096+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9950e06179e52532": {
       "title": "Jerusalem Daily: Israelis protest new government",
@@ -18565,9 +18715,10 @@
       "discovered_at": "2026-12-13T16:50:07.505700+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9950e06179e52532",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:50:16.286996+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fc3121651f917570": {
       "title": "France’s Greens vote to back Melenchon for president",
@@ -18581,9 +18732,10 @@
       "discovered_at": "2026-12-13T16:55:45.805541+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fc3121651f917570",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:55:57.639978+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "92fd7e36bf5ade52": {
       "title": "Iran’s FM makes historic Libya visit in push for African ties",
@@ -18597,9 +18749,10 @@
       "discovered_at": "2026-12-13T16:55:45.906742+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "92fd7e36bf5ade52",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:55:57.745998+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9c2c4a262f416f45": {
       "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
@@ -18613,9 +18766,10 @@
       "discovered_at": "2026-12-13T16:55:46.009822+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9c2c4a262f416f45",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T16:55:57.858124+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6a44259bf45d46d8": {
       "title": "India and Canada strike landmark trade deal after years of tensions",
@@ -18629,9 +18783,10 @@
       "discovered_at": "2026-12-13T17:01:10.297917+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6a44259bf45d46d8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T17:01:21.984711+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "56fb10a2b8fdd401": {
       "title": "Somalia relaunches national airline after 35-year absence from the skies",
@@ -18645,9 +18800,10 @@
       "discovered_at": "2026-12-13T17:06:52.013904+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "56fb10a2b8fdd401",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T17:07:03.895033+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b103d87311971b38": {
       "title": "Chinese President Xi Jinping arrives in Miami for G20 summit - Anadolu Ajansı",
@@ -18660,9 +18816,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T17:23:52.118312+00:00",
       "id": "b103d87311971b38",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T17:23:55.097425+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e0689e17ad11e922": {
       "title": "Republicans win final two seats in US Congress",
@@ -18676,9 +18833,10 @@
       "discovered_at": "2026-12-13T17:34:32.786796+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e0689e17ad11e922",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T17:34:47.011456+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a980466b963b76cd": {
       "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations - MySA",
@@ -18691,9 +18849,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T17:45:46.443163+00:00",
       "id": "a980466b963b76cd",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T17:45:47.883204+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "da0c3b38dc4ba895": {
       "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
@@ -18707,9 +18866,10 @@
       "discovered_at": "2026-12-13T18:30:31.396108+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "da0c3b38dc4ba895",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T18:30:41.124990+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f3f8a4965c622cbf": {
       "title": "Trump did not invite Zelensky to the G20 summit in Miami, but confirmed Putin's attendance - www.unian.info",
@@ -18722,9 +18882,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T18:47:52.065129+00:00",
       "id": "f3f8a4965c622cbf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T18:47:54.724910+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "94f9afa1ce10d4da": {
       "title": "Turkish president departs for US to attend G20 leaders' summit in Miami - Anadolu Ajansı",
@@ -18737,9 +18898,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T19:17:11.726173+00:00",
       "id": "94f9afa1ce10d4da",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:17:12.681608+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "286c50677b2a3b55": {
       "title": "'Compelled to tell his story': New biography explores life of President Jeffrey R. Holland - KSL",
@@ -18752,9 +18914,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T19:29:49.466516+00:00",
       "id": "286c50677b2a3b55",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:29:50.203440+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "59a4a6529ace2225": {
       "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
@@ -18768,9 +18931,10 @@
       "discovered_at": "2026-12-13T19:40:55.520551+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "59a4a6529ace2225",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:41:04.735475+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c45ecaad5f17bf9f": {
       "title": "Egypt releases two of six detained Matsadaash journalists",
@@ -18784,9 +18948,10 @@
       "discovered_at": "2026-12-13T19:57:56.523663+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c45ecaad5f17bf9f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:58:11.472015+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "32d91bdf8f62ffb9": {
       "title": "Trump signs bill averting US government shutdown until March - 1News",
@@ -18799,9 +18964,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T19:58:10.149168+00:00",
       "id": "32d91bdf8f62ffb9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:58:11.619712+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dc50b144b05de931": {
       "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
@@ -18815,9 +18981,10 @@
       "discovered_at": "2026-12-13T19:57:56.675526+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dc50b144b05de931",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T19:58:11.768912+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1aa69c114f490668": {
       "title": "Britain's Burnham heads to G20 with ambitious AI aims - Forth.News",
@@ -18830,9 +18997,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T20:09:24.148779+00:00",
       "id": "1aa69c114f490668",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T20:09:24.442542+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d61048e05f3c0c62": {
       "title": "Are altered allegiances affecting the Ukraine war?",
@@ -18846,9 +19014,10 @@
       "discovered_at": "2026-12-13T20:15:37.730962+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d61048e05f3c0c62",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T20:15:48.893178+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9603f3f76cac3041": {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -18862,9 +19031,10 @@
       "discovered_at": "2026-12-13T20:21:42.627206+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9603f3f76cac3041",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T20:21:58.060362+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d15fd5a19529fc90": {
       "title": "Eisenkot expected to meet Trump at Mar-a-Lago next week in first trip abroad as PM - Ynetnews",
@@ -18877,40 +19047,546 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T20:21:56.570616+00:00",
       "id": "d15fd5a19529fc90",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T20:21:58.214637+00:00",
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
+    },
+    "9330b15076e2e7e2": {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T01:44:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:47:27.110682+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9330b15076e2e7e2",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:49.385679+00:00",
+      "attempts": 0
+    },
+    "fa68e3ed31204676": {
+      "title": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGFGMnNNbnBvMFNFdy1Ga1o3ZkppNUVhT3FFdGxlS2UzejZza3FCanhrczdJN3A1RUgySDVqbkRuUEo2ZVpCa2xVUTNwY2dSQVJiOHhUa2FRRW1WYmZNcjZKNmlZekFiUWVSVnBMUHVqN3hkNGItOWhvWnBFaTZmTmJwbV9VdUN1?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:08:05+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:44.567501+00:00",
+      "id": "fa68e3ed31204676",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:49.523837+00:00",
+      "attempts": 0
+    },
+    "e946c19c7fca095c": {
+      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:55:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:47:31.295550+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e946c19c7fca095c",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:49.663654+00:00",
+      "attempts": 0
+    },
+    "d41f1aa9ba389cee": {
+      "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-16T00:32:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-16T01:47:31.442154+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d41f1aa9ba389cee",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:49.806574+00:00",
+      "attempts": 0
+    },
+    "241bfb47ac1037c1": {
+      "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG5wNjhJM2pvUEpkbTkyQVdseWxoelJ4Rk5sNEd1cmdvY2tyLXIwM3NPLTFsUVJmdndaMm9hQnZjc04yV1V6X3Itc1NJTHhWYl83VEZMLVRibUxmejdlR1NfX1ByRHJLNzkyajFCdUZfb2VTeWNLWDVMVEppUzVfOTQ1blhadmFQQ0U5OEZINDRJc0dMX1dfTkZ0OTZWTXlRcU9mTzNibGRSZHl5cEtBNWVmSVNOWVFqNl9HOXBLaFc1Nk5RSWdTSTFvZnRnOEU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-15T23:46:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:43.533413+00:00",
+      "id": "241bfb47ac1037c1",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:50.004300+00:00",
+      "attempts": 0
+    },
+    "b80b624ce26c4d43": {
+      "title": "US President Meets Prime Minister and Minister of Foreign Affairs - وزارة الخارجية القطرية",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ0diUWxaa1lJMnVsR3VkS3dwRHc0alVNMGdudXpCTHRoNUJlcDBhOGktRnQ5ZDhTc25FVUpYQ0tLRm4yQk9MajVjb2huaHU2NG1xRG56VWRjVmtjLXRHaW43bjNidllWM29kQnF2MnJhS3ZNVkNtVVhGTElmTzlqMDF2YXFrNkhvcXdHaXdRX0Fxd0xPMWZTXzR1MTFnU1M4MHF6N19TbGRBSnpTaURCQWdnMUZuTC1VRWppaWo1OHo5ZTRiLTJVYktILXBZakRzSVREVGctaVE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-15T23:17:04+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:44.709772+00:00",
+      "id": "b80b624ce26c4d43",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:50.137070+00:00",
+      "attempts": 0
+    },
+    "f3631909f3244b5e": {
+      "title": "Avengers: Doomsday Timeline To Remember: Every Post-Credit Scene, Easter Eggs, Missed Clues Explained - Mashable India",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSHpTLTg4ajVXdUVlV04tUWZUWkFsUDl4OTFTd3hvNnFEMHEwVUNoZDB4REFlLV95eE5BdmZINzh5ZXY3c1FzMGNUVmFjdDhFMW1pT1ZodnM0dk80Z0owQmwtdlFka3h3dGU1UnQ5MWZiSHo2Xy1VOUVGdWp0d0Z2Y1dEM2huR0RiMDllb1Q4YUdDaXhteVhkWGhkUjR0dEphc2Zuejl3bWdlTkM3Nm5NbVE0UUIwMkR5bmtXTGpoOUIwemViQW5CTmtTc1ZlT2JPQzNFN3BnV0xuWGRKcGhfZ2tn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:34.969312+00:00",
+      "id": "f3631909f3244b5e",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:50.342432+00:00",
+      "attempts": 0
+    },
+    "aaa1ae06fb6f3f87": {
+      "title": "Bouma Ending Explained: What really happens at Rose Villa? The shocking climax decoded - Mathrubhumi English",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS0gwSGh2djFwcFdfV0N0VHpUTDlORjZsU0F0MmlKQ3MxOWc1dTg1SUE0LUQwaTV5bU9MbGdGdElmWElUWmdGbmxpMFA0RnFvYldsbENwbEhzQnhjZENBRTNRcG02Uk9Ia19ubzZwSE81bkVoYjNIR0pWMEcxQjMxcjJjZEgza3lIeWtRTjBoMmNBWFcxSXFTWUczOXJ2c0otSmtoazZZd28xR1I3V2JqbHgxY3hrdGlWdU94WG93ZGdZVlNFSE4zak1Xa0s1anJsY1poQU0wb9IB3AFBVV95cUxPcnNacWRlMEUyZ01DYmpIZG9QMHRsRk9wVHpVLWR3MHYybExSbTk4RXhuNGduU0d5Rkp6MHBkT08xejVkYTlzVmphcjRIcDJxYnJObFdPblNnT3Z2OF9mc05XSHlLSGkxcnF1RUdQZDZwemxGSFY1bmhxWWgtOWt2bE9rTmNIdkl0TGd1aUIzTjdKWk5sbWtWNzhKZXM0aGlzNmdfSnQ0dkZ1bmh5SGhNZHgzR3hsZmtDa29SZFYtWE5QYno4Z3NKcW15MS1FeTYwb3hPUzZYSzZEWHds?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:35.167540+00:00",
+      "id": "aaa1ae06fb6f3f87",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:50.530175+00:00",
+      "attempts": 0
+    },
+    "79e4525ea0d622a6": {
+      "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVDlWT0N5cURPQWNZYmRmaUVodGJERTJ4TC1WVVA1azRCUExoZUM5LUJxeGFhRW9LMm5KWnlIbVdLOGVPVFI2TGFuMm5kMkhuWW9oZ1lrOURZN1pwODc3UHRiY2VTRGdvWnp5Qy0zVEhNMFBEOVpSWkptUTI4aTlUTEZhS3EydnRtSnEwTjVMdTFRSWtYRjNqYjMxXzNZZGNHR1hDWFRXWmdaRHdFcjlZTlNlY1A?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:35.340528+00:00",
+      "id": "79e4525ea0d622a6",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:50.694203+00:00",
+      "attempts": 0
+    },
+    "2577ad08055d7af1": {
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:37.021024+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2577ad08055d7af1",
+      "status": "HOLD",
+      "created_at": "2026-12-16T01:47:50.807546+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-16T01:47:52.694645+00:00",
+      "blocker": "Evidence quote not found in fetched source"
+    },
+    "db61f29d172e9041": {
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:37.290858+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "db61f29d172e9041",
+      "status": "HOLD",
+      "created_at": "2026-12-16T01:47:50.915174+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-16T01:48:05.010030+00:00",
+      "stock_reviews": {
+        "2b52944abc7b8828703885d3d3becf47d3991fa18b72a70356ad8163a4fe3bf4": {
+          "matches": false,
+          "reason": "The image shows a kangaroo in a natural setting, which is completely unrelated to Tesla's self-driving system or EU road safety."
+        },
+        "71a1bfb79e51bcb28b9656e7cbebe6b792e6af60b3a51dd901b04982b7845644": {
+          "matches": false,
+          "reason": "The image shows a tiger, which is unrelated to the topic of Tesla assisted driving in Europe."
+        },
+        "5f96ed1b214dd16895c425eab0ff3e000a89e9ca52e425552b8364eff67435d2": {
+          "matches": false,
+          "reason": "The image shows a small bird on moss, which has no relevance to Tesla or EU driving regulations."
+        },
+        "36a89e9fb7d344e2e9f6dd6d1152ce43097f93a20b199087590b510554b68cae": {
+          "matches": false,
+          "reason": "The image features a small bird perched on a branch, unrelated to automated driving systems or road safety discussions."
+        },
+        "a3107f0ff0013f9a9874f30297bc02ef7532152124ed3b44846198b623bc741d": {
+          "matches": true,
+          "reason": "The frame shows a driver's perspective on a highway, which is relevant to assisted driving and road testing."
+        },
+        "87389474075644246fe21e43cd0f29670178ded89dfd51248d8850c58e129c64": {
+          "matches": false,
+          "reason": "Walking on a wooden walkway is unrelated to Tesla's assisted driving system and public road safety."
+        },
+        "63abfff54d2c14a010a6e27cd6e6ab372177d76551afcb7a999e55084ac6449e": {
+          "matches": true,
+          "reason": "The scene depicts driving on a public road through a scenic route, fitting the context of road testing and driving systems."
+        },
+        "12766b993a1b13cb4b006066eedd3fb3f700a75f2d814867908140cede153187": {
+          "matches": true,
+          "reason": "The frame shows a driver inside a car holding the steering wheel, relevant to the discussion of human supervision of automated driving systems."
+        },
+        "bc3c3802b5101b9003f312644644679f55c9d8c81e2f7f8790f5f7afc0621c64": {
+          "matches": true,
+          "reason": "The frame shows a driver's perspective operating a car on a road, which relates directly to the topic of driving and automated driver assistance systems."
+        },
+        "2304ab9375576080722115b47947e5d837adf51e1a949b85d84214162c22213c": {
+          "matches": true,
+          "reason": "The frame shows a car interior dashboard with a navigation and traffic display, fitting the context of vehicle technology and automated systems."
+        },
+        "652e918b12ef467155de295593b3459f5d304771e33a8aa241f05c66201c6769": {
+          "matches": false,
+          "reason": "The frame shows a motorcycle being ridden on a scenic road, which does not relate to cars or autonomous driving systems."
+        },
+        "181367d6e0c80c07c3eca35f03ab05b12f19692e3a036234210935176bb838f2": {
+          "matches": false,
+          "reason": "The frame shows a motorcycle instrument cluster, which is unrelated to cars or assisted driving technology."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+    },
+    "ca0be8dd12ca3a3e": {
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:37.402801+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ca0be8dd12ca3a3e",
+      "status": "REVIEW_REQUIRED",
+      "created_at": "2026-12-16T01:47:51.017605+00:00",
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-16T01:49:23.847102+00:00",
+      "stock_reviews": {
+        "6c09b4cb99355daa6e926e5249d9cd45582cdc044cebb7bbcd225af07a2ffff6": {
+          "matches": true,
+          "reason": "The shot of network cables and server equipment is meaningfully related to the topic of AI infrastructure and cyber threats."
+        },
+        "558ceb8e40335b27c73503bbe94b1b56f99bdd4c92f8c89673b9df7fa01b0229": {
+          "matches": true,
+          "reason": "The rack servers illustrate technology infrastructure relevant to the video topic about AI incidents and tech risks."
+        },
+        "28b9df879bc7a8fea64a68404f678872eab93edfd3322918667ca9208c41beed": {
+          "matches": true,
+          "reason": "Close-up of server hardware supports the theme of digital systems and AI infrastructure."
+        },
+        "4a256dd9678ab841ec8d3eb29986ae6953822a1a2f525a9fa538ee7ffdd35899": {
+          "matches": true,
+          "reason": "Server racks provide appropriate B-roll context for a story about technology systems and cyber threats."
+        },
+        "5cc301a0dcd601366e95ac5743537cfee56cc4d90a8afbb658ed6ed857467c92": {
+          "matches": false,
+          "reason": "Shows a generic mountain landscape under the stars, completely unrelated to AI warnings or prime ministerial announcements."
+        },
+        "fb225803b4ee2a52a44861bc08736d98cbf1d56418974a3eab916392c299b13f": {
+          "matches": false,
+          "reason": "Shows a moody, dark mountain scene with storm clouds, lacking any meaningful connection to artificial intelligence or cyber threats."
+        },
+        "be2d61f8ba1cb6f03e4cf3521c3a165c74f72402a02d5a54ed267d8e38f266f7": {
+          "matches": false,
+          "reason": "Shows standard daytime aerial footage of snow-capped mountains, unrelated to the video topic."
+        },
+        "166577c1d879dd4e34bde4407ae009be90da88ff12d0aef9cd300f308a5086e0": {
+          "matches": false,
+          "reason": "Shows a rocky peak covered in snow under sunlight, which is generic travel or nature footage unrelated to AI disaster warnings."
+        },
+        "6f21ee2b3350fc9122e36d020b47acfe6596e9b7158c1374f7100c9cb608515f": {
+          "matches": false,
+          "reason": "Top-down view of people writing on paper is generic and does not meaningfully relate to high-level meetings between a prime minister and tech executives regarding AI safety."
+        },
+        "91aabe095b28726f3a5edb379a5a9bfd70fbd520328b7ca8053add86559b0192": {
+          "matches": false,
+          "reason": "The footage is heavily blurred and indistinct, making it unusable as illustrative B-roll."
+        },
+        "51ea02d13e495b7b47a828d46f3dfb4234509d0453e5e15dba0363dddbef67a1": {
+          "matches": true,
+          "reason": "Shows a formal business or tech meeting with a leader addressing a team, which appropriately illustrates the meetings between top industry executives and officials mentioned in the video context."
+        },
+        "ad6241593f065cd4a664badb48dc728f2bd9befeaef9c0bd7acd0e10bd1f4499": {
+          "matches": true,
+          "reason": "Shows people working around laptops in an office environment, which relates well to tech industry context and strategy sessions."
+        },
+        "793b7e645463186c64766ec45be86769cbbd20dee12a7c9531dc5ee733ffa712": {
+          "matches": true,
+          "reason": "The laptop displaying code or system warnings relates well to discussions about tech vulnerabilities and AI disasters."
+        },
+        "022b3605a5338b2fef0a3bf633557659440c3886f689f17b48555b0c2dc3735c": {
+          "matches": true,
+          "reason": "The digital UI with maps and a globe fits the theme of global tracking and high-stakes tech infrastructure warnings."
+        },
+        "d6d850e77e108952850a0e0b9af36501d16c0ad431bb795768bedefc61294f3a": {
+          "matches": true,
+          "reason": "The masked figure in a hoodie visually represents cyber attacks and security threats mentioned in the video."
+        },
+        "6acda4a28e0af2866bae9f65f68a9f2dc50878a5a00e14697852e66411d67953": {
+          "matches": true,
+          "reason": "A person using a mobile device is relevant contextually to modern technology use and digital communications."
+        },
+        "76cbbf76545b21c8c92d0bbfa268c3eb7004be83325740211257489b32d30728": {
+          "matches": true,
+          "reason": "The glowing digital globe effectively illustrates global action and worldwide concerns regarding artificial intelligence."
+        },
+        "8ca4cee6dfcc23e098767bceace3472c73114edbe5ac126cc6056a8a2d0dae2a": {
+          "matches": true,
+          "reason": "The abstract digital interface represents technology and cyber networks discussed in the video."
+        },
+        "8558c6a82987e8c4bb0376d217c7a014d6702eb7371b0e9e7bbf6ba8fab062ef": {
+          "matches": true,
+          "reason": "The stormy clouds over a landscape visually symbolize an impending disaster or severe threat."
+        },
+        "f56659aa91033c902778a94632eab1c85d1cea8b25d7b5e7363c695c501a6190": {
+          "matches": true,
+          "reason": "Someone interacting with a smartphone connects to technology and digital communication themes."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "d8c8a388ffb6b2e56ba3f65c4717f00910d3ad774cfaad1ecfb3ceeb3297f99f",
+        "duration_seconds": 29.77,
+        "cut_times": [
+          4.725,
+          12.674023,
+          13.207357,
+          13.807357,
+          14.807357,
+          15.407357,
+          16.04069,
+          16.407357,
+          16.674023,
+          16.907357,
+          21.674023
+        ]
+      },
+      "video_sha256": "d8c8a388ffb6b2e56ba3f65c4717f00910d3ad774cfaad1ecfb3ceeb3297f99f",
+      "completed_at": "2026-12-16T01:50:59.112304+00:00",
+      "source_story_urls": [
+        "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+      ],
+      "rendered_pixabay_creators": [
+        "DespiertaYa",
+        "Ian5152",
+        "Thomas-Ritter",
+        "cipnt",
+        "huchideng0769",
+        "svaillan",
+        "viarami"
+      ]
+    },
+    "7fae799fd781ab1e": {
+      "title": "Groundbreaking Muscle Discovery Could Lead to an Insulin-Free Approach to Diabetes Treatment - ScienceAlert",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2tuQUJRX2NtWHNmZV83QU9zcmcycWtmenA5VzkzaHBPUnRNT3Nva2owUU5wQlVUVHgyTG5kT1lGdUc4ZjdoRGlUOVZYWk1Db3pPX1IxTWQwSTRIM3FsYVVuSmhxdHBWOWFKMFhGTDI5NkpRVTl0QklhdGRMLXoyUExsMEx4Y0lHOVJRRFZZa2s5bGRYTEREUjZnQU1DdTJObWpOREtxQ2wydEZZZTRpb1ZjNi1zekpCQnYxcUZ3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:39.042005+00:00",
+      "id": "7fae799fd781ab1e",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:51.210621+00:00",
+      "attempts": 0
+    },
+    "e580e9a3e2ef2d9e": {
+      "title": "Glaring stat exposes real issue after latest coach axing, new rules twist in bizarre teamsheet saga - NBL Talk - Fox Sports",
+      "category": "sports",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgJBVV95cUxOanEyOXVVWEtvcE9JZVZyYy1VQXlxMVJ2TU43S3ctTkFNNDNHMG5heng2TmhnUC01V2JueG1VV21pWTNKbXpsSUNaZFJiQXA1dzczLTZ5Y0h4NmlRQkR5bWEwT3ZYTjF5OFFjQ3VDOXFkT2phTm5RWmkzWE5pQ09DS3lreUNocmJnTWVOODA2ajlWanhlSDVnYmZMSHQ3WkttdnNBOGNqbmNVa29zeEdIQ3ZtVnhhQzZfUkJ5TnRlRjBoc0tPUzU1dDlYUXFHbXUySDR6WVNCU0JYLUNKZnAwQnl5ZDFMaWFERFpzcEFPVGlLdERPbnlXdXpJWG1MTkE0bElXWEF3Q1VTRklkalE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-16T01:47:40.159418+00:00",
+      "id": "e580e9a3e2ef2d9e",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:51.430131+00:00",
+      "attempts": 0
+    },
+    "bdd346f86efa7ed9": {
+      "title": "Mechanical Gaming Microphone Market Forecast to 2035, Driven by Creator Economy and Premium Audio Demand - IndexBox",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzlnT0Y2OXpTd0VFaFFkYkx1LTRHZmU2LUdKZnFiaEIzMmJsbzNFeFpSdVhlTXJWc1IwV0EwLUtYQ1g5NHFlXzBQNDNQYThfbzNiYXN6SHNjMWc4UUY5N1luc2hUYzgtOWdpZEI2YTMtUWhYUmdzYll5Z004Y2JCYk05U0hJUVhTWk1oM3BJOV85WURaWGFwLUkyN0JlTHRPZkRERml1ZDVTY0kzcTRWYTdaMlBvRHpSOVNBTFVZNlVNeUpRbnFKTzdEZDhhUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:36.060952+00:00",
+      "id": "bdd346f86efa7ed9",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:51.628019+00:00",
+      "attempts": 0
+    },
+    "93bcefd7feba5075": {
+      "title": "CEO Janice Chin's significance lies in steering a traditional news aggregation app into a creator-driven media ecosystem - Newswav",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEhjX19ReWloXzNkV2RWUHhrenc1S290SDRRcFM4NDJOWE5hQ0VzM09UNDlqLWZSOE9NdE1Oc1I4eGlscDJ3MW92NW1ubmRwUVdENFFaM1c5bXFpd3hJSmFkd1NuMHpJSWRrOHdPeGVtRU1iUk54WE1KTk1jOGxNM1F0VHM0RFg1NXFxdzlVTmt3amp1dURwbVlLOExfajlmdnBlNkVNcENUVkFGbzdOaURKcnlqeEE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:36.310910+00:00",
+      "id": "93bcefd7feba5075",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:51.865274+00:00",
+      "attempts": 0
+    },
+    "4c1f6b4c794a1ce6": {
+      "title": "Researchers identify vascular mechanism linking osteoarthritis and hypertension - News-Medical",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:38.836771+00:00",
+      "id": "4c1f6b4c794a1ce6",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:52.037823+00:00",
+      "attempts": 0
+    },
+    "611cf91f85ba1f7c": {
+      "title": "Heredity - Extranuclear DNA, Genes, Chromosomes - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyWU9MVEIwWi1nb3VCakdLOS1TSUxFdERXUTBBakZSUE9wZ2NPSXYtYi1UX3pPaTJGRGUzYnB1aWJFbmJlUE1HV0lIQ240Vk9iSXhKN0xkNHctalJ0a09DZTFmRzBtOEgxZElzVms0YnJOU0ZISW95dQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:39.274912+00:00",
+      "id": "611cf91f85ba1f7c",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:52.149640+00:00",
+      "attempts": 0
+    },
+    "4a49f9fccad08748": {
+      "title": "All the details - The State Press",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE16Snh3a29HTDIwc2NtUTd2bHdzTkdyRjBSUm5ycnVRN3BRUTUzNWgzeWJYOXJ0WnQ0VlVJMWo1WUF0SXVEcVRRNEJPNjZ5aWlnZkJ1VktUdGpwVGRwTjNYU3JHaUVaWGFXaF83Nk9ueVJBTDBJb0E?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:40.724530+00:00",
+      "id": "4a49f9fccad08748",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:52.223064+00:00",
+      "attempts": 0
+    },
+    "5400cee7472e92a7": {
+      "title": "Round ‘Midnight’: How YouTube creator Todrick Hall hopes to bring his hit downtown musical to Broadway - Gold Derby",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMWZBSFRhN3pPenh6VVk5TmN2UzROT1VaZnYtLUU4Vm4xUmNNZTczLU5SUjBVWXZqOGswd3lUUnZNc2RfTlMyS2RnQ0luaVNzRVZYNWJJUmFTdmhJTGtHVllaSmthcHZBTThXcHd0OXVVZ3dZaHQ4NnozbmlkRWtIc00zSFU2ejBnai10RFlUSzNWTlVaZlhLWGljOWllYzUxdjExNQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:41.056061+00:00",
+      "id": "5400cee7472e92a7",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:52.428642+00:00",
+      "attempts": 0
+    },
+    "0b4329cf2f44b81b": {
+      "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos - Business Insider",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZnNhZ1FwNk82Z2FTTnNFQWVwZUNrcEh2UEpuOEJlVHhUN0lHc1k2Y0pKRlpNSS1nZlhvYWEzVGlCNS1QNGU1YnhfOWcxRjV3b0t0SXpYOWt0MHN3eWpJYmtUOVNZN3ROMXFBZVczanY5VnA0Y2cyOHpuWUp0NHlseTFlNW1uY3lVV3ZZakp5MXhMR1ZJZmljQjVsZ2VrVzBFSnVDcmJfaVJuVTk4bkVlYVpFVGpJbEhVcHNsWUEzVkwwUTdBbjdzMEt1RFJWbGtPYUxlS0R0clBGQ3YxMlZfRW9oZURScmdtQmR0TkRVWlJscXVib3p3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-16T01:47:41.265277+00:00",
+      "id": "0b4329cf2f44b81b",
+      "status": "QUEUED",
+      "created_at": "2026-12-16T01:47:52.624405+00:00",
       "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-13",
+    "day": "2026-12-15",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 63,
-    "ai": 96
+    "ai": 17,
+    "pixabay": 15
   },
   "content_cycle_index": 4,
-  "content_batch": null,
+  "content_batch": {
+    "category": "culture",
+    "completed": 1,
+    "story_keys": [
+      "dangerous ai incident could be weeks away warns pm"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-13T20:21:58.237467+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
-    "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "categories_deferred": [
-      "culture",
-      "president",
-      "music",
-      "world_news",
-      "creators",
-      "science",
-      "movies"
+    "started_at": "2026-12-16T01:47:52.650323+00:00",
+    "attempted_ids": [
+      "2577ad08055d7af1",
+      "db61f29d172e9041",
+      "ca0be8dd12ca3a3e",
+      "adef5c9965129906"
     ],
-    "finished_at": "2026-12-13T20:21:58.327969+00:00",
-    "attempted": 0,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 0
+    "completed_ids": [
+      "ca0be8dd12ca3a3e"
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "ai_requests_by_candidate": {
+      "2577ad08055d7af1": 3,
+      "db61f29d172e9041": 5,
+      "ca0be8dd12ca3a3e": 9,
+      "adef5c9965129906": 0
+    },
+    "finished_at": "2026-12-16T01:51:40.403539+00:00",
+    "attempted": 4,
+    "completed": 1,
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 17
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -19017,6 +19693,13 @@
       "started_at": "2026-12-13T08:30:49.952409+00:00",
       "message_id": 128,
       "completed_at": "2026-12-13T08:30:53.585624+00:00"
+    },
+    "08935c0ed42fd505489d50b8a157b75e64b69fa98b2095d314e8689c733586c1": {
+      "status": "DELIVERED",
+      "video_sha256": "d8c8a388ffb6b2e56ba3f65c4717f00910d3ad774cfaad1ecfb3ceeb3297f99f",
+      "started_at": "2026-12-16T01:51:40.994554+00:00",
+      "message_id": 130,
+      "completed_at": "2026-12-16T01:51:43.812224+00:00"
     }
   },
   "deferred_content_batches": {
