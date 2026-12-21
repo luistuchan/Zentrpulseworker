@@ -13355,11 +13355,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.630173+00:00",
       "id": "f8afcbd73d153658",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-08T04:39:53.511870+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:41.414652+00:00",
+      "last_attempt_at": "2026-12-21T08:52:58.951269+00:00",
       "stock_reviews": {
         "75675529af6c04c56524c98bf09f4a30d6b230236876f879ae6601448ed5bea2": {
           "matches": true,
@@ -13500,9 +13500,105 @@
         "3703b6cce43f820317e3298dd8cb6d5c66e7ab9b6e15d38cc134ce26d34467ec": {
           "matches": false,
           "reason": "An egg yolk in a pan is unrelated B-roll that does not connect to the scientific video topic."
+        },
+        "6f3817811b84b5288040cafdacdc71ebe11bac77ae55d109cc3dc7d7cc4271c4": {
+          "matches": false,
+          "reason": "The footage shows someone assembling a plastic model airplane, which is completely unrelated to the scientific topic of Ryanozole and cardiac RyR2 channels."
+        },
+        "e5544102763343a92bbc782e44827ac8e3a009714d63c269b4085f65f327b291": {
+          "matches": false,
+          "reason": "The footage shows food being cut in a salad, which is irrelevant to molecular biology, heart channels, or cardiac arrest."
+        },
+        "1d190e2c7d5983c366c992eb6d88a1ade3f749b4b8263e44e8e9d9881bfedb90": {
+          "matches": false,
+          "reason": "Generic footage of someone typing on a smartphone, completely unrelated to scientific research on cardiac receptors and molecules."
+        },
+        "cfca400ce73322b8b6bbbfd9d6fb4f0fea02b6f61a2f1adfa7127c0c722ffdbf": {
+          "matches": false,
+          "reason": "Generic footage of a man and a child interacting outdoors, unrelated to the medical and scientific topic of Ryanozole and cardiac RyR2 channels."
+        },
+        "35695ad63e519dd10a34b6fd9e98a59216083dbbc43cda9461f94dd94344f8e3": {
+          "matches": false,
+          "reason": "Generic footage of a person using a smartphone, unrelated to the video topic of molecular mechanisms in cardiac arrest research."
+        },
+        "c8d5ac39f2c37bc90e6ef6108c2678d6c161fc39e047f2af348a95ecdfef5880": {
+          "matches": false,
+          "reason": "Footage of baboons grooming is completely unrelated to the scientific topic of cardiac RyR2 channels and molecular inhibition."
+        },
+        "6dd90c61aa7396041b118e45903dccb6ec9a4b437e68190504edd4e75c233c3e": {
+          "matches": false,
+          "reason": "Generic footage of people walking holding hands is unrelated to cardiac scientific research."
+        },
+        "3c2c207c361d5dc69fe582d5ac573438fa694ecbb31842377b3a448f1bab7303": {
+          "matches": false,
+          "reason": "Footage of monkeys in a tree is unrelated to the topic of cardiac channel inhibition."
+        },
+        "14e3cf33b9a6d409eca7ca20628c8d809172a068dcc1109079ed7abe581081c1": {
+          "matches": false,
+          "reason": "Shots of sheep and lambs are irrelevant to the mechanisms of cardiac arrest and drug molecules."
+        },
+        "2d08a9ac358821b8701fa18f48658e77cdbef433d075dbdb1c27bcb9c4dd32a5": {
+          "matches": true,
+          "reason": "Depicts a multi-generational family sitting together, suitable for illustrating the human context of sudden cardiac arrest affecting young lives."
+        },
+        "c6752e3cb10740ccb4aed438e64c893cc1a400b436613e3ddfbccfe188deb84a": {
+          "matches": true,
+          "reason": "The mechanical gears and moving parts effectively visualize the concept of a mechanical brake or regulation described in the script."
+        },
+        "20d7515cf26e22be33566b534fe378521fb32989a9a8b68d5634bbd15f749fac": {
+          "matches": true,
+          "reason": "Close-up of interlocking mechanical parts serves as a fitting visual metaphor for molecular mechanisms and braking action."
+        },
+        "d46e09083f928639075aa375b4daefc12016256c4b65d1466b4aa298c4e8dfa1": {
+          "matches": false,
+          "reason": "Features a prominent brand logo on the watch face, which violates the negative constraint against prominent logos."
+        },
+        "e52a71b4960aee73a53c0bb7036752cc00321829c7b85cf732bab5b341c4f982": {
+          "matches": true,
+          "reason": "Detailed watch mechanism B-roll works well to illustrate precision engineering and the regulatory brake concept."
+        },
+        "ab96e9f1ee9cab917b75606daab20de75e7fda88271e3c183b341311c7e928b1": {
+          "matches": true,
+          "reason": "The frame shows laboratory equipment being adjusted, which fits well as scientific B-roll for a medical research topic."
+        },
+        "e441f12ed64097e8a1c6664a5f645d9dca0eed27c2a919bdbb0bdf8b2f99b2c1": {
+          "matches": true,
+          "reason": "The shot of microscope and camera setup serves as meaningful scientific B-roll."
+        },
+        "3390e2e44fceedf5d5d90e562f5ccdb2e7f0bdb5e412dbe1a80fa1a5f14d4309": {
+          "matches": true,
+          "reason": "A scientist handling a petri dish under a microscope fits the pharmacological research context of the video."
+        },
+        "ff5e0320ca3ade7ee39ff36beec1eeabb864bc6ae7e284e482762449defad1ae": {
+          "matches": true,
+          "reason": "A scientist placing a glass slide under a microscope is relevant scientific B-roll illustrating laboratory research."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "edit_analysis": {
+        "video_sha256": "b9abdc99b213d114c7948abe1481f0d626e4aab93829ce58c96e1f8edec4a228",
+        "duration_seconds": 27.7,
+        "cut_times": [
+          4.988997,
+          9.837044,
+          14.85306,
+          19.05306,
+          22.965039
+        ]
+      },
+      "video_sha256": "b9abdc99b213d114c7948abe1481f0d626e4aab93829ce58c96e1f8edec4a228",
+      "completed_at": "2026-12-21T08:53:43.521015+00:00",
+      "source_story_urls": [
+        "https://www.sflorg.com/2026/12/bio12062601.html"
+      ],
+      "rendered_pixabay_creators": [
+        "Engin_Akyurt",
+        "Roque_dg",
+        "TungArt7",
+        "jellymarketing",
+        "lumosajans",
+        "u_u6puzc3oy8"
+      ]
     },
     "0b218719b2d7b598": {
       "title": "Three Texas teenagers develop a $1,000 brain-controlled bionic leg with 98.67% reported movement-intent a - The Times of India",
@@ -14012,11 +14108,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:35.624428+00:00",
+      "last_attempt_at": "2026-12-21T08:52:54.995497+00:00",
       "stock_reviews": {
         "7f3deca84fa368ea569de24351f8c363c71e96301af970b7666258defce64c1d": {
           "matches": true,
@@ -14133,9 +14229,18 @@
         "786e1b72d08daf3137a98cfa94903a33a84e454621e7674f528feac2939aa439": {
           "matches": false,
           "reason": "Shows a cracked egg yolk in a pan, which is unrelated to the topic of AI in biological research and genomics."
+        },
+        "79861dda2dae18a36dc3160630b43d9acd2fc907147914c83fe6d259634f1749": {
+          "matches": false,
+          "reason": "The city skyline is completely unrelated to the video topic about biology, cost curves, and artificial intelligence."
+        },
+        "38ee2f6ba92fe5ba845f5b6ba886207918cc9d0ea744ffa9f71954659af9d8bd": {
+          "matches": false,
+          "reason": "A pill dropping into a drinking glass is generic footage that does not relate to biological research, gene sequencing, or laboratory processes."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -19063,9 +19168,10 @@
       "discovered_at": "2026-12-16T01:47:27.110682+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9330b15076e2e7e2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:49.385679+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fa68e3ed31204676": {
       "title": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit - AFP.com",
@@ -19078,9 +19184,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:44.567501+00:00",
       "id": "fa68e3ed31204676",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:49.523837+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e946c19c7fca095c": {
       "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
@@ -19094,9 +19201,10 @@
       "discovered_at": "2026-12-16T01:47:31.295550+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e946c19c7fca095c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:49.663654+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d41f1aa9ba389cee": {
       "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
@@ -19110,9 +19218,10 @@
       "discovered_at": "2026-12-16T01:47:31.442154+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d41f1aa9ba389cee",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:49.806574+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "241bfb47ac1037c1": {
       "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon - Anadolu Ajansı",
@@ -19125,9 +19234,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:43.533413+00:00",
       "id": "241bfb47ac1037c1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:50.004300+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b80b624ce26c4d43": {
       "title": "US President Meets Prime Minister and Minister of Foreign Affairs - وزارة الخارجية القطرية",
@@ -19140,9 +19250,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:44.709772+00:00",
       "id": "b80b624ce26c4d43",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:50.137070+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f3631909f3244b5e": {
       "title": "Avengers: Doomsday Timeline To Remember: Every Post-Credit Scene, Easter Eggs, Missed Clues Explained - Mashable India",
@@ -19559,9 +19670,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:40.159418+00:00",
       "id": "e580e9a3e2ef2d9e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:47:51.430131+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:52:44.045402+00:00",
+      "blocker": "Script length outside target range: 39 words; need 54-90 for 30 seconds"
     },
     "bdd346f86efa7ed9": {
       "title": "Mechanical Gaming Microphone Market Forecast to 2035, Driven by Creator Economy and Premium Audio Demand - IndexBox",
@@ -19680,9 +19794,10 @@
       "discovered_at": "2026-12-16T01:54:31.813843+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2670313962f63982",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:48.478656+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "aad336bfab232f33": {
       "title": "The Latest: Trump meets China’s Xi over private dinner in his final scheduled event of the G20 - WTOP News",
@@ -19695,9 +19810,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:44.547508+00:00",
       "id": "aad336bfab232f33",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:48.635523+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "312701bfc94fc10b": {
       "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -19711,9 +19827,10 @@
       "discovered_at": "2026-12-16T01:54:31.245430+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "312701bfc94fc10b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:48.751317+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4140cd5d9d75092f": {
       "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
@@ -19727,9 +19844,10 @@
       "discovered_at": "2026-12-16T01:54:31.128436+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4140cd5d9d75092f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:48.879124+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0ca704c996b703cf": {
       "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo - BBC",
@@ -19742,9 +19860,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:44.380129+00:00",
       "id": "0ca704c996b703cf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:48.977778+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3aed6573e8bb0d10": {
       "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability - NPR",
@@ -19757,9 +19876,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:44.914768+00:00",
       "id": "3aed6573e8bb0d10",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.122904+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0f29152724d3ec55": {
       "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
@@ -19965,9 +20085,12 @@
       "discovered_at": "2026-12-16T01:54:41.054704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b72d44688771650c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.608358+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:51:04.094140+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "eb9635f6482c5ff0": {
       "title": "Teenager Self becomes second-youngest main-draw winner",
@@ -19981,9 +20104,86 @@
       "discovered_at": "2026-12-16T01:54:41.147837+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb9635f6482c5ff0",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:50.697325+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:51:34.663983+00:00",
+      "stock_reviews": {
+        "2a6f32408615a6dcb83265ab4a147406581433b1a948af7d17874d96b9914ee9": {
+          "matches": true,
+          "reason": "The frame shows a standard dartboard, which is directly relevant to the video topic about darts and Archie Self's match."
+        },
+        "2c79f07aab314b686fb67d3d2226240334445c0df99a1a2ec5a898a1e454daae": {
+          "matches": true,
+          "reason": "The frame shows a dartboard, which is meaningfully related to the darts topic of the video."
+        },
+        "ed653f7c9f315ad80a2aa261674663edf06b13e57957bc59f86d625c5f99d913": {
+          "matches": true,
+          "reason": "The frame shows a close-up of a dartboard, fitting well as B-roll for a video about a darts tournament."
+        },
+        "2ace1bfb52c43bb504bb0774eb28c8b212312c7ac73a8e9306a6680c9c4a98cb": {
+          "matches": true,
+          "reason": "The frame depicts a dartboard close-up, providing suitable illustrative B-roll for the darts video topic."
+        },
+        "630ec2fd4024eb4699dbbdb3608b5583c86ef366ccc71f117d8a023aee6f6036": {
+          "matches": false,
+          "reason": "The footage shows a marathon running event, which is unrelated to professional darts or Archie Self."
+        },
+        "06793861713c0c08ded7932dcb1f044d9fcbd0e011fc3d7401383f59932effee": {
+          "matches": false,
+          "reason": "The footage shows a crowd celebration with a flag, which does not relate meaningfully to the darts tournament or the subject."
+        },
+        "a53d3210ad1af215b18972fc62b94266830079d596d11b1eec8b93b259f791e1": {
+          "matches": false,
+          "reason": "The footage shows runners on a city street during a race, which is irrelevant to the topic of darts."
+        },
+        "2970afd64adf3c4555ff8a1d779cab0f6c5690e3e00fedbc5fdbd906a9158932": {
+          "matches": false,
+          "reason": "The footage displays people participating in a road running event, having no connection to darts or Archie Self."
+        },
+        "9a90793dde58feebc8e4219fee95ba5683e3382b18c746051c94ae7869c45046": {
+          "matches": true,
+          "reason": "The aerial shot of a stadium aligns well with the setting of a major sporting event like the darts championship."
+        },
+        "1aaaa15c39b5af7da23f428a616f1ed91de8791302c7f97efd6e96daaf16e7e5": {
+          "matches": true,
+          "reason": "The indoor stadium shot with a crowd fits the tournament setting mentioned in the video."
+        },
+        "ff625e7f78dbd59d8836edd1639d72bd746c7ebfdaa03f4a061e4559452555f6": {
+          "matches": true,
+          "reason": "An aerial top-down view of a stadium is relevant as general B-roll for a sports tournament."
+        },
+        "2208f08636e107044174b4f36eaaaff0e0845f0da127b7bd89f73a010a7398bf": {
+          "matches": true,
+          "reason": "An aerial panoramic view of a stadium near a river works effectively as B-roll representing a major sporting venue."
+        },
+        "a44360471eafb4ad721aa347e251a6bc3125d321e1e5ef968441f5ea2c41d5f1": {
+          "matches": true,
+          "reason": "The image shows a dart stuck in the bullseye of a dartboard, which is directly relevant to the topic of professional darts and matches the story context."
+        },
+        "763eddbc4b0bb95d5bf0d855bdb054a19c653d81cf2560425d0a1acb29822bbf": {
+          "matches": false,
+          "reason": "The image shows a person walking on a beach, which is completely unrelated to the topic of a teenager winning a darts tournament."
+        },
+        "132385666ce9ad640f0efc44036664822a797c88919455f54bf607c979008b62": {
+          "matches": false,
+          "reason": "The frame shows two people in an A-frame cabin toasting with wine, which is completely unrelated to the darts tournament and Archie Self's victory."
+        },
+        "eeacb0ba881c55ead1d9f8556ece5a51bcbc10f119f1881093ed8ec143c5ee22": {
+          "matches": true,
+          "reason": "The aerial view of fireworks over a city captures a celebratory atmosphere, which is fitting as illustrative B-roll for a major sporting victory."
+        },
+        "0fe0248bf7a773f6aa98ffd72a8a4bacfd2a707b0ec6ec3496dc5058fd25de9d": {
+          "matches": false,
+          "reason": "The frame depicts a cozy Christmas tree and fireplace setting, lacking any meaningful connection to professional darts or the news story about Archie Self."
+        },
+        "a650c554f1d336a0cd1eda5d4f9775056cf419e9b1d59b2542021159eea73892": {
+          "matches": false,
+          "reason": "The frame is completely black and contains no usable visual information or B-roll content."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "75b3a12502e511b1": {
       "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
@@ -19997,9 +20197,12 @@
       "discovered_at": "2026-12-16T01:54:41.247828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "75b3a12502e511b1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.792894+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:52:38.095992+00:00",
+      "blocker": "Script length outside target range: 36 words; need 54-90 for 30 seconds"
     },
     "0c6cd42852c4f47c": {
       "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
@@ -20045,51 +20248,380 @@
       "status": "QUEUED",
       "created_at": "2026-12-16T01:54:51.205851+00:00",
       "attempts": 0
+    },
+    "d30de8895a71880f": {
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T08:37:50+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:50:33.197496+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d30de8895a71880f",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:00.312222+00:00",
+      "attempts": 0
+    },
+    "85470eb13276d43f": {
+      "title": "US senator sees 'no indication' Trump interested in invading Cuba - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS3NHVUNIMnNsU2d6R3hMdWRzNTN3TWt5ZVU0WnAtNmhkREVNT1E0Nko0RGxKQklEdktEb251Z3ViSkJ4dTVUSTRTOUVIWl9pOGtXcGVwTzV3c2EyZVhuVFN6VFQ5UEFob1VHWkxCdE55RTd1ZzJKMjVRcEl4bXF2S1ZNY1RrQ0RoX2dScU1UX3VPMnI4bXdtalZ5ZlpxUXBsbkpaMw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T08:37:29+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:55.559992+00:00",
+      "id": "85470eb13276d43f",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:00.496668+00:00",
+      "attempts": 0
+    },
+    "c046d26ae6b3b098": {
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T08:28:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:50:33.365094+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c046d26ae6b3b098",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:00.659969+00:00",
+      "attempts": 0
+    },
+    "bdf6c76090ef9991": {
+      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T08:24:17+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:50:33.510706+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bdf6c76090ef9991",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:00.803095+00:00",
+      "attempts": 0
+    },
+    "859c47b8e1d8d7a9": {
+      "title": "U.S. Senate Sends College Sports Bill to President Trump - TAPinto",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzBoNEpkMFZ5R1U0eHRabFFCTHAwVTBrb0RIVDhYZHNoY2tuUHdsY3EyTUN5dE5veE9SZlFQVDR4NWpiNXBKaEVKUzUzVlZtdEsxTlFRWmNQVUNqQ3cwU3FQRmxRWHBCc3F6UFV6OTdGRXNoVWJXWjNDdGo4aEIyY3QyUG5ob1BOQ3dzcUtHUEVSaFR4RDlWSU5JNUJwc1gtLVhrM3NNQlhiYkJk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T07:39:17+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:53.550842+00:00",
+      "id": "859c47b8e1d8d7a9",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:00.940191+00:00",
+      "attempts": 0
+    },
+    "e3f680af00f78638": {
+      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - WSLS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajdkbGF3WDBGNTdIWU4zWFZmU2Jvb1NuOUhFSmdEZkgxSDZLR29ycXNMSDBHdHhBazhEWnVhd1pQdVg1M3BLWUVHSjNnd3ZNSWJpSnE1MFRTNlJENDNKN1h5cGlxNnlSV1pKNXNybUE2ZDJQa2NFRmgxbVFpR0NINWhaakdyOE16dlRCSmlRSW1BYWhWcHhsRkJ6RFZjMjRVZGRPeFRhdF9kbTUwWUtQNUpsMnEycjNvQkZkaVBzR0hCdw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T07:17:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:52.885152+00:00",
+      "id": "e3f680af00f78638",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:01.138216+00:00",
+      "attempts": 0
+    },
+    "44d2463fc2821d95": {
+      "title": "Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars - ScreenRant",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tdmljNlE5MC0yWFRQN3BMSGRRelNJamo2NVF1OENvaGh5Q0w0ZHRPbUlwOHVFSC1EV1cydk54cUp5RFgxSDZKekgwTGpIbm11SHV3RGJhMHBEUG1DelBqdHZuWmY0WGVnTFM4Yjc0M0wwaWNHWVpucEt3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:50:38.374213+00:00",
+      "id": "44d2463fc2821d95",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:01.377219+00:00",
+      "attempts": 0
+    },
+    "ccb5b309e9107c17": {
+      "title": "Avengers: Doomsday Ending Explained: The Table Is Set for Secret Wars in 4 Ways - ComicBook.com",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTJfV2ZmYnBleldLR3ZkUC0xWF9ablRWMmdzMEYyTFBJaWJhWVdQUzR2ZkVLYS1CcC1sSS1nUXA5eDE5QVFNV0FZYnp4MF91TmNTdEotVHRiczR5RkpUWldOSzBZQ2E2ZzU3bjF1ZDVHNkdtNmJkcVlnR0xCOFBLUlVzYWdaakt4U1lQVTNCOWQ1aDB4ZUQyaUI3Y2ZrNFlHY1lpTFY2WVMwdXNEclBOdjNzb0dJUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:50:38.770240+00:00",
+      "id": "ccb5b309e9107c17",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:01.581863+00:00",
+      "attempts": 0
+    },
+    "bb4e125baaf589bd": {
+      "title": "What Happens in the Avengers: Doomsday Post-Credits Scene? The Red Hulks, Dinosaurs and Secret Wars Clue Explained (Spoilers) - JubileeCast",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHBrSkhvcXFkRnNqN0ZsLVIwOVpvZFF2LTNBcVBXSHhzdWtFTndZR0JUMXRGZURRWUN4dnJyeUVmMkJxbF9DUHVHLVlIZU1nSGdlX2xsS1liRzRqakh6WkV6alVRQl9hRjZkWUh3RlBZTE9FWkJTXzNYT3lmZUdhcEl4ZE44LUxwcFNkMFZCSlZYSEp2TzcwN0NZZWo2dnJIWVYzdGdES3FPVTc3NVpnTG5nME44MWxCYUZ1NldKdWhVZ1RtVHdPd0preTAySlE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:50:39.493033+00:00",
+      "id": "bb4e125baaf589bd",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:01.869952+00:00",
+      "attempts": 0
+    },
+    "a5b9b5ad21cb940a": {
+      "title": "Why was Anthropic's 'Claude-led' CRISPR-like discovery controversial? What it means for the Conjectures - Nacionale",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPam5ETFR1ZGlqbUI3dnVlQnlRTHpQeWhkU0x4allMMU1DcmtraHZUVFU3OVRUd2l3RmtzUjA3N0NFLTRja3czTzlJS2dmaXQ5enRlQ0hBekhSNHNXR2ZCRDg2MXZDRWpCdFFhd1lyemMwc2xhRHIyMWpHNW1hN1YxLXZMcTlINGJ6SzhySWRELUZaUl9KSUJLVjhxaU1xRU5ULWhjd2x0Q01SdHFaOXoyN2xzMGhKQnZLODdV?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:50:47.425657+00:00",
+      "id": "a5b9b5ad21cb940a",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.101879+00:00",
+      "attempts": 0
+    },
+    "b47f80566a5428d4": {
+      "title": "4 Expert Predictions That Could Rewrite the Creator Economy Rules in 2027 - Inc.com",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFZJREdBbVdRaGszbWxNOUdkZ25Ibll4LVY1cVRYc1hUTTlpenI1RmQ2OHpkeWdpbEM4N1NyMzRnQ2ZCaThtSm53cWJZSVJJZkhDcVBUY3FKX08tS1duSHQ5ZjFEZWZYZkJsejBYME1MXzl5bkZ5cGw0NnRvOENlZXNRVURlUlR5?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:43.946668+00:00",
+      "id": "b47f80566a5428d4",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.284170+00:00",
+      "attempts": 0
+    },
+    "6d08465b7b299c2b": {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:44.427134+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6d08465b7b299c2b",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.437599+00:00",
+      "attempts": 0
+    },
+    "1860d703e5774b23": {
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:44.786914+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1860d703e5774b23",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.589204+00:00",
+      "attempts": 0
+    },
+    "23c80a1e14b23657": {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:44.969569+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "23c80a1e14b23657",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.757148+00:00",
+      "attempts": 0
+    },
+    "e134501b6e2cde9a": {
+      "title": "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery - Beinsure",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm1Nb0lHWkpjYXhVTkFUWVRVLW91SExzVF9JZ3NGUnJSMGZPSjZkeGxJbExZaURJSkZ5bUlVajZZeTZxQ0x6UzUwWEFvdjVDQjRMQVJiYXN6SHdfZ1lnOVFPWVdNVUFjc0VMam5CbXkweW9JOHBpV003MkFIa05VbTRleExqU1huRUNoSlRFa19wWGEwNnI2V0ZVOA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:46.954034+00:00",
+      "id": "e134501b6e2cde9a",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:02.966840+00:00",
+      "attempts": 0
+    },
+    "669671197a0485d7": {
+      "title": "Discovery of rust on the Moon backfires on biblical prophecies, but scientists offer a natural explanation - Gazeta Express",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS05XOU1xQUhNN3RxeHBHUmE5VFpaNWJUNVlSVi1FeTNHMms3OVU0SjVGWWZBVF9NemszeXBFVjM5SW5nNGc4allUQlBKbTZZR0ZjaURiM0pDYmx2aXVZeWVTLVlqTHA2S1lUSVN4UWxhQ2Ywd2N2a2dwYXpxa09ZOFhtaFpQV2xfbmdGTVlXQU40Sm1yOC1pUzF1WFY4Mmt0Q1BRNmt1c2VaWUhJM0xUektNb1lyUUV4a19LOVEtSU81LWVILTBvUzF0eENKaTZhWFE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:50:48.334422+00:00",
+      "id": "669671197a0485d7",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:03.223682+00:00",
+      "attempts": 0
+    },
+    "61f3dd176f4b5c53": {
+      "title": "Andrew Garfield Reveals Unusual Bonding Routine With Jude Law - BeritaJejaring.co.id",
+      "category": "sports",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBqMW1oSm1MWU5jc1RVUDdUTno3X24wRnlaV1EwcEFpeUtGSXFSS1IwSHdDWEh1MThWcE1QamVpQW1ZYVlzT0toVEN4YnNXNlNidFBzT0hTS0xPNHZyZWpHemxDc2xSYmpUckpfaVBCYUhKZw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:48.908809+00:00",
+      "id": "61f3dd176f4b5c53",
+      "status": "WAITING",
+      "created_at": "2026-12-21T08:51:03.408612+00:00",
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:52:51.676427+00:00",
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+    },
+    "e31bab802913aaf0": {
+      "title": "Music - Theories of musical meaning since the 19th century - Britannica",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRzFyM2VKV0JUTTNBUG82Q1ZiTFZiNVJ1bzlsMTdCbE1yZ2I5Uk9wRTJpVEtab0wwY1UtcEQwTEVXVzJaZDJoWVlxdXU1SVZFZ1VsNVpad3k1Y1c3TEptZWFHRTZVem42WWN4SWlLWk9pTzBCTUp0Ul9Gdkt1bGJ2T3ZXZXZFRTRyN1FxZjBDVTM?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:49.454992+00:00",
+      "id": "e31bab802913aaf0",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:03.565429+00:00",
+      "attempts": 0
+    },
+    "c8938d3484bf1e23": {
+      "title": "Watertown HS can't replace banned 'Flashdance,' but community theater can - Milwaukee Journal Sentinel",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWGNvVEhVdThYSG9vaS1BQXktOGlSQ1RmNTA5WTF2QUowQ3NLc2lmS0FLX3hHRVB3bEYyS1pIX2xvUTJOaEJvdXM0S3ZFU2ZPZHBQVFI5VkJWRW5OZDBUU0NScmdjeUVoNTVOckt2SDhDNjNNbHdhWU10R3VRVTk1cFlLTjd4SF9DeXFqV2N0Y0ZJX3UxdzJfU0o1cmszanpfQ2xCbEpjbWU3QW44d09IbjZ5RnFDcVBlZ0JWdDZkZHFJYkExUXlvRVg1SXVlSUk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:49.685326+00:00",
+      "id": "c8938d3484bf1e23",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:03.779203+00:00",
+      "attempts": 0
+    },
+    "19face142a29230e": {
+      "title": "Outlander is heading to the Spanish stage: a musical production is in the works - Winter is Coming",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR3B4OHByb2VjbWpEZmloUXZOZUpCZHVqbC1Eb3FaU1p3eU9SajNMUnl1VTZRczA2SGZkRFJzVGhuWU42b2phek0xVHpqLXhEZXNOWXhmeVp4bEhvTG1HN2U3cUdXYWVtSXlIOEYwUElsLXJtUXJ0OV9CTElpRDQ2ZW13Sm4?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:50:50.147563+00:00",
+      "id": "19face142a29230e",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:51:03.994346+00:00",
+      "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-15",
+    "day": "2026-12-21",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 29,
-    "pixabay": 26
+    "ai": 23,
+    "pixabay": 13
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 3,
   "content_batch": {
-    "category": "culture",
+    "category": "science",
     "completed": 3,
     "story_keys": [
-      "dangerous ai incident could be weeks away warns pm",
-      "tesla s self driving system approved for whole of eu",
-      "watch trying out south korea s free official ai chatbot"
+      "oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "scientists discover a hidden way to control blood sugar without insulin",
+      "how ryanozole selectively inhibits cardiac ryr2 channels"
     ],
     "media_hashes": [],
     "source_urls": [
-      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
+      "https://www.sflorg.com/2026/12/bio12062601.html"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-16T01:54:51.226580+00:00",
+    "started_at": "2026-12-21T08:51:04.022290+00:00",
     "attempted_ids": [
-      "db61f29d172e9041",
-      "2577ad08055d7af1"
+      "b72d44688771650c",
+      "eb9635f6482c5ff0",
+      "75b3a12502e511b1",
+      "e580e9a3e2ef2d9e",
+      "61f3dd176f4b5c53",
+      "ae46e29a32a57ae5",
+      "f8afcbd73d153658"
     ],
     "completed_ids": [
-      "db61f29d172e9041",
-      "2577ad08055d7af1"
+      "f8afcbd73d153658"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "db61f29d172e9041": 6,
-      "2577ad08055d7af1": 6
+      "b72d44688771650c": 0,
+      "eb9635f6482c5ff0": 8,
+      "75b3a12502e511b1": 3,
+      "e580e9a3e2ef2d9e": 3,
+      "61f3dd176f4b5c53": 2,
+      "ae46e29a32a57ae5": 2,
+      "f8afcbd73d153658": 5
     },
-    "finished_at": "2026-12-16T01:56:59.647514+00:00",
-    "attempted": 2,
-    "completed": 2,
+    "deferred_draft_ids": [
+      "eb9635f6482c5ff0"
+    ],
+    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
+    "categories_deferred": [
+      "sports",
+      "president",
+      "music",
+      "world_news",
+      "creators"
+    ],
+    "finished_at": "2026-12-21T08:53:43.550793+00:00",
+    "attempted": 7,
+    "completed": 1,
     "local_fallback": "not_needed",
-    "gemini_request_attempts": 12
+    "gemini_request_attempts": 23
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -20217,22 +20749,18 @@
       "started_at": "2026-12-16T01:57:02.942555+00:00",
       "message_id": 132,
       "completed_at": "2026-12-16T01:57:04.731826+00:00"
+    },
+    "2a4238344c89cb55e784ea96228cabc1fe471f9b1fe1933fdb6b57589b33aec3": {
+      "status": "DELIVERED",
+      "video_sha256": "b9abdc99b213d114c7948abe1481f0d626e4aab93829ce58c96e1f8edec4a228",
+      "started_at": "2026-12-21T08:53:45.685531+00:00",
+      "message_id": 135,
+      "completed_at": "2026-12-21T08:53:48.452260+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {
-    "science": {
-      "category": "science",
-      "completed": 2,
-      "story_keys": [
-        "oxford scientists discover a material that breaks a fundamental rule of solar energy",
-        "scientists discover a hidden way to control blood sugar without insulin"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-        "https://www.sciencedaily.com/releases/2026/11/261130075007.htm"
-      ]
-    },
     "movies": {
       "category": "movies",
       "completed": 1,
