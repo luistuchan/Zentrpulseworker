@@ -50,8 +50,17 @@ class ClipperRenderSmoke(unittest.TestCase):
             self.assertGreater(output.stat().st_size, 10000)
             self.assertEqual(quality["dimensions"], [1080, 1920])
             self.assertTrue(quality["audio"])
-            self.assertEqual(quality["foreground_coverage"], 1.0)
-            self.assertIn("no blurred padding", quality["layout"])
+            # A wide source with no confident speaker must retain its full scene.
+            # 1080 * 360/640 = 607.5 pixels, rounded to an even 608.
+            self.assertAlmostEqual(quality["foreground_coverage"], 608 / 1920, places=4)
+            scene = quality["scene_framing"][0]
+            self.assertEqual(scene["mode"], "adaptive_blurred_fill")
+            self.assertEqual(scene["foreground_width"], 1080)
+            self.assertEqual(scene["foreground_height"], 608)
+            self.assertEqual(scene["zoom_relative_to_fit"], 1.0)
+            self.assertEqual(scene["visible_source_fraction"], 1.0)
+            self.assertEqual(quality["framing"]["matte_check"], "passed")
+            self.assertIn("blurred fill", quality["layout"])
             self.assertEqual(quality["decode"], "passed")
 
 

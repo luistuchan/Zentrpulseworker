@@ -34,7 +34,8 @@ concurrency:
 
 jobs:
   process-videos:
-    if: ${{ github.event_name != 'schedule' || vars.PULSE_AUTORUN != '0' }}
+    # Explicit nonempty default prevents an unset flag from being treated as disabled.
+    if: ${{ github.event_name != 'schedule' || format('flag:{0}', vars.PULSE_AUTORUN || '1') != 'flag:0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -212,7 +213,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PREVIOUS_RESULT: ${{ needs.process-videos.result }}
-          AUTORUN: ${{ vars.PULSE_AUTORUN }}
+          AUTORUN: ${{ vars.PULSE_AUTORUN || '1' }}
           GAMEPLAY_URL: ${{ inputs.gameplay_url }}
         run: |
           set -euo pipefail
@@ -221,7 +222,11 @@ jobs:
             echo 'Continuation disabled by branch, configuration, or single-gameplay request.'
             exit 0
           fi
-          case "$PREVIOUS_RESULT" in success|failure) ;; *) echo "No continuation for $PREVIOUS_RESULT"; exit 0;; esac
+          case "$PREVIOUS_RESULT" in
+            success|failure) ;;
+            skipped) echo "::error::Production was unexpectedly skipped while automatic production is enabled."; exit 1;;
+            *) echo "No continuation for $PREVIOUS_RESULT"; exit 0;;
+          esac
           # Public repositories only, to avoid unexpected private runner charges.
           if [ "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" != PUBLIC ]; then
             echo 'Autonomous continuation disabled for non-public repository.'
