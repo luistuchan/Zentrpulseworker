@@ -13611,11 +13611,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:43.324190+00:00",
+      "last_attempt_at": "2026-12-21T09:01:50.839959+00:00",
       "stock_reviews": {
         "8c46a049f217b89960f944be342bb8b589866bcc9f040a6fce3eb9d1d89668f2": {
           "matches": true,
@@ -13762,7 +13762,8 @@
           "reason": "A frog swimming in a pond is completely unrelated to the topic of brain-controlled bionic limbs and cost reduction."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13874,11 +13875,11 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:10:44.126315+00:00",
+      "last_attempt_at": "2026-12-21T08:58:01.476028+00:00",
       "stock_reviews": {
         "ed1f0d0c1a93dd7d61855452b6d52cedd7a370cd791ca2ff92f9eeeaa5a26495": {
           "matches": true,
@@ -13951,9 +13952,90 @@
         "d9d2d856641d5260206052bdd304fee221f12b9f9f05e0f499e1cf703675ba50": {
           "matches": true,
           "reason": "The shot showing a magnifying glass inspecting details connects directly to the concept of hidden clues and repeat viewing."
+        },
+        "2f425f4c2596ac349e06c46966d1cbf6147f228a5b89a17b1d3777408ac18c6b": {
+          "matches": true,
+          "reason": "The frame shows people releasing balloons, including a bright red balloon, which directly illustrates the concept mentioned in the video context."
+        },
+        "46992022c58c07c7418aa2b7578cd373403bd58075b1dddecf8bd61c1a222416": {
+          "matches": true,
+          "reason": "The frame features hot air balloons on the ground, connecting to the visual motif of balloons referenced in the video explanation."
+        },
+        "f8c507d07524edad625d9ccde41946f86a9683f4a84e8bbff4aa819e01a3211e": {
+          "matches": false,
+          "reason": "The frame shows hot air balloons at a distance with no clear focus or prominent red balloon elements relevant to the specific discussion of red."
+        },
+        "a486a7c21d63e78e92654ba7bf0407bc793a8bef57c66eaa48f5aa73a1d01e46": {
+          "matches": false,
+          "reason": "The close-up shot of fire burner inside a hot air balloon basket is too dark and does not meaningfully illustrate the thematic discussion of red in the film."
+        },
+        "7083b34d3f24c7edcfd0ad7ef2aa0fba41027e8d165ba68904bebf9948ae8d13": {
+          "matches": false,
+          "reason": "The shot of someone playing a saxophone is unrelated to the topic of The Sixth Sense and the color red."
+        },
+        "96ee96c9c4fde66eb5a59d65ba808502e410f7e60592656d9910343d6eec2592": {
+          "matches": false,
+          "reason": "The shot of a saxophonist by the water at sunset is unrelated to the video topic."
+        },
+        "7192731773ea12ff21b35368baaa9ae5f30bcb4e79a07c430df0adfec5a05355": {
+          "matches": false,
+          "reason": "An antique clock and candle do not relate to the themes of the supernatural and the color red in The Sixth Sense."
+        },
+        "456ba2dbf8497c1437c89c67f3cab60ce5384b90ea93e881aaa2bd15560c1b3c": {
+          "matches": false,
+          "reason": "Shots of clocks and flowers are generic b-roll that do not connect to the specific discussion about M. Night Shyamalan's use of red."
+        },
+        "1fdb5cbe291924e443ff44c0d86919c1a4bf3368e01ba3e9889f2e4226601bf7": {
+          "matches": false,
+          "reason": "The image shows a rustic wooden door with a padlock, lacking any significant connection to the theme of the supernatural or the symbolic use of the color red in 'The Sixth Sense'."
+        },
+        "a8c586c9cde6961c74d17d6f4b7d9cba12bbeab31a687c3a2417e3de7557c582": {
+          "matches": false,
+          "reason": "The image depicts a small, mossy brick shed in the woods, which does not relate to the video's focus on ghost thrillers or the color red."
+        },
+        "f3020dd7ec8fade2480b63d6cc1d598cfabd6a570c6f6eec7016802647c10a6c": {
+          "matches": false,
+          "reason": "The image features a heavy wooden door set in a stone wall, but it lacks any contextual relevance to the discussion of the movie's hidden red symbolism."
+        },
+        "75c376d58ee1c05a6c0982e76b4081bfacefc48d4a699687baff4cc082153fe7": {
+          "matches": false,
+          "reason": "The image shows a wooden door covered in ivy, which is generic B-roll and does not meaningfully connect to the topic of supernatural signs or the color red."
+        },
+        "e2b7ecf991339fadd4d43b97862f36c013c86d6e26b09925b8309e130ad91aed": {
+          "matches": false,
+          "reason": "Generic footage of a wooden door with no meaningful connection to the topic of The Sixth Sense or the color red."
+        },
+        "8bcee90af7fc2f09f130c711b86de4eb59e40601bd3238651ff05a403b87a4c6": {
+          "matches": false,
+          "reason": "Generic office interior showing a closed door, unrelated to the movie theme or symbolism of red."
+        },
+        "e956664d86f3ef208462fd6f787065fe1f5bc2144f52045ba4d5e57c9a0eea53": {
+          "matches": false,
+          "reason": "Generic shot of a plain white indoor door, completely unrelated to the video topic."
+        },
+        "837b55761cc2bb5108fc76e3f103ac819af816f9291906a73c59323e71dd85c8": {
+          "matches": true,
+          "reason": "Features a woman wearing a bright pinkish-red sports top, fitting the discussion of carefully chosen bright red clothing details used in the movie to indicate the supernatural."
+        },
+        "63eff54eca00ebb0815d6a9e442dd0366ea6e2dd99de0ea0bd570bba0e8b3d6b": {
+          "matches": false,
+          "reason": "The footage of a generic coastal pathway and white building does not relate to The Sixth Sense or the thematic use of red."
+        },
+        "83af216d96be4dc60c66f72857e869bb3ae0111e742e86c017a953c3df90e62e": {
+          "matches": false,
+          "reason": "An overgrown ruined stone structure does not connect meaningfully to the topic of the color red in The Sixth Sense."
+        },
+        "74053345dcef2cb7bda46a38f123d9bb9a0189f6bec4d778373cdf1b747ce33d": {
+          "matches": false,
+          "reason": "An old wooden church door flanked by trees is generic architecture and lacks relevance to the specific film discussion."
+        },
+        "9f8d3befc1a0ac45b3bbd53938eacc3f1a9410a8734106d1ccd2bf267aa37b64": {
+          "matches": false,
+          "reason": "A small stone chapel in a field does not illustrate the hidden meaning of red or the supernatural themes of The Sixth Sense."
         }
       },
-      "recovery_reason": "Script length outside target range: 49 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 49 words; need 54-90 for 30 seconds",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -16254,11 +16336,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T05:26:46.422698+00:00",
       "id": "c02626fb3100ce1a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-13T05:26:59.676377+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:54.493244+00:00",
+      "last_attempt_at": "2026-12-21T08:57:01.173183+00:00",
       "stock_reviews": {
         "8b0cc2e5c0d5c6273bc2636a48ed0395f99678a23776a06fb94b645bca4c8acb": {
           "matches": true,
@@ -16419,9 +16501,74 @@
         "594d6b7bcffd04a6ba72b4c3bb79b7f5eb0885fb52714fd2ade8d56eed8451d5": {
           "matches": true,
           "reason": "An overhead shot of people writing and reviewing notes directly illustrates handwriting analysis and investigation."
+        },
+        "34907818b56ace679cf6dc911d09ad38ac8180c1bc7addd35db5f4602314b418": {
+          "matches": false,
+          "reason": "The footage shows tire tracks on a road, which is generic and unrelated to the JonBenét Ramsey ransom note investigation."
+        },
+        "d6a982c15e55f45afbbd8e5e40524102d3f00b49b10a6e386b7c20eeb013a71f": {
+          "matches": false,
+          "reason": "The footage depicts a classroom setting with students, which is unrelated to the true crime video topic."
+        },
+        "ecaa93b68b4b8e83952d43d8c930980bf21f3c7985451eae8c7bb3bb3632b0bc": {
+          "matches": false,
+          "reason": "The footage shows a historic European square, which does not meaningfully relate to the JonBenét Ramsey case."
+        },
+        "518c9a27083b7b68aecf8bea4ad1d6362f4f451adc79a1f68908863b2dbdc172": {
+          "matches": false,
+          "reason": "The footage displays tree trunks and brush in a wooded area, offering no relevant connection to the ransom note or investigation."
+        },
+        "a5b0a8bb55373c352251df54f061f442c239a2dd0cde44401ada6d88333ec383": {
+          "matches": false,
+          "reason": "This top-down overhead shot shows two people solving a jigsaw puzzle, which is irrelevant B-roll for a true crime story about a ransom note analysis."
+        },
+        "1943fe7e8293bc2036389dd015f01612abb2dc50a45e37bd329077e1ae3a423f": {
+          "matches": false,
+          "reason": "This close-up of a person putting together a jigsaw puzzle does not meaningfully relate to the JonBenét Ramsey ransom note investigation."
+        },
+        "30e06eb51632c1ee4e496d275b95a67acfc91c8a64420257098c3229cbb0a1b5": {
+          "matches": false,
+          "reason": "This shot of someone playing chess symbolizes strategy or a game, which is too generic and unrelated to the specific handwriting analysis and clues of the ransom note."
+        },
+        "5d27e0aa08b7a74007111b0f89e12335a8eaec68832daf9c40e63b14cc9e7293": {
+          "matches": false,
+          "reason": "This duplicate shot of a chess game is also generic and not meaningfully connected to the video topic about the JonBenét Ramsey ransom note."
+        },
+        "edb64ffe09e87251d73c6fcd3f6abcc147a95de417c5a5a10ceb79824ba8579a": {
+          "matches": false,
+          "reason": "Generic woodland footage unrelated to the JonBenet Ramsey case."
+        },
+        "5e3dee9f42434f007f0b78dd350252d1f6a8c5481b9158966cccb439570d3e1b": {
+          "matches": false,
+          "reason": "Random generic portrait shot, unrelated to the video topic."
+        },
+        "125d12c12b00e43ad04830f4a49d2cf12c035f5a40cbee0a7ba905e53852a275": {
+          "matches": false,
+          "reason": "An alarm clock on books does not relate to the ransom note or investigation."
+        },
+        "f11ee6ff0dcc4eafd3577ded47eeef06c5e78fd7dccb5b79f714c4fdc47c79f3": {
+          "matches": false,
+          "reason": "Generic bridge scene with no connection to the JonBenet Ramsey case."
+        },
+        "d0cdb11a6fc6f7ab4c8de5e3c6e9dafb97da7e1172f5632fd9af87407adc2d1e": {
+          "matches": false,
+          "reason": "This is video game gameplay footage, which is irrelevant and inappropriate B-roll for a true-crime documentary segment."
+        },
+        "33147fb425af444bb2d465e0311f07e33c974e96f203fe39b2824f640fc38a2c": {
+          "matches": false,
+          "reason": "This is an animated cartoon character on a green screen, which is visually unsuited and too casual for the serious true-crime topic."
+        },
+        "6f962ddce5623d78715618dcce8ff3e79af10d2ad4b379630e5d54784f76feec": {
+          "matches": true,
+          "reason": "A glowing red question mark on a black background effectively symbolizes the mystery and endless debate surrounding the ransom note clues."
+        },
+        "0ccfd6b00777ab8a73a193a2a6b4d88c142666de73f1aac36e0d72a48488f80e": {
+          "matches": true,
+          "reason": "An abstract pile of question marks with highlighted glowing pieces works well as symbolic B-roll representing conflicting clues and theories in the case."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Framing gate: persistent black matte; rerender or replace footage"
     },
     "e58d4b669a0e2120": {
       "title": "Scientists Discover Cancer Cells Help Each Other To Survive Chemotherapy - SciTechDaily",
@@ -19670,12 +19817,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:40.159418+00:00",
       "id": "e580e9a3e2ef2d9e",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:47:51.430131+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T08:52:44.045402+00:00",
-      "blocker": "Script length outside target range: 39 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 39 words; need 54-90 for 30 seconds"
     },
     "bdd346f86efa7ed9": {
       "title": "Mechanical Gaming Microphone Market Forecast to 2035, Driven by Creator Economy and Premium Audio Demand - IndexBox",
@@ -19893,9 +20040,78 @@
       "discovered_at": "2026-12-16T01:54:35.417323+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0f29152724d3ec55",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.271425+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T08:58:55.129324+00:00",
+      "stock_reviews": {
+        "827078666be17f82ef0a1f4f696a095e35fa174f8d55483f19df50206db24b48": {
+          "matches": true,
+          "reason": "The ground and pine needles depict outdoor terrain relevant to the difficult locations and hiking gear mentioned in the video."
+        },
+        "6a74f4581c53df31453045fe518ad12fffb9435e8826d0e9206545100e61a67a": {
+          "matches": true,
+          "reason": "The shot of someone walking along an outdoor trail connects well with the narrative about harsh shooting locations and hauling gear."
+        },
+        "7fa30de9479176dee822d4f2509d81f87bcce5a0c353537df87a385aacf1fc05": {
+          "matches": true,
+          "reason": "Walking legs on a dirt path directly relate to the storytelling line about hauling gear uphill and navigating difficult terrain."
+        },
+        "8c1d670f656fc72403b2b751628680ae854c9d77a311efb8d8c41ca63eb553c8": {
+          "matches": true,
+          "reason": "Feet walking on a path closely illustrate the segment about hiking and carrying equipment across difficult terrain."
+        },
+        "c48f819cc3025403cc612cdd0590fa505aad310419121db6006ec9e7d5b4aff9": {
+          "matches": true,
+          "reason": "The frame shows a close-up of a reel-to-reel audio recording machine, which meaningfully relates to the video's topic about a sound mixer."
+        },
+        "8c26cc71a32973125a8cc044174681a49c83ab4f09055b4390b6ecc59ed2a393": {
+          "matches": true,
+          "reason": "The frame shows a reel-to-reel audio recording machine, which relates well to the audio mixing and sound design theme of the video."
+        },
+        "8b6b1df3d5fbfdc8dca9ece7c5270f8916f17f9e9ffaf1155621f093cca0db65": {
+          "matches": true,
+          "reason": "The frame displays a reel-to-reel tape recorder in operation, fitting the context of sound mixing and audio work discussed in the video."
+        },
+        "39e1e6c76292aa47483856a01aeb63591ededf24ec3b68b365bd3aabdb719367": {
+          "matches": true,
+          "reason": "The frame shows vintage audio equipment, specifically a reel-to-reel tape deck, which is relevant to the profession of a sound mixer featured in the video."
+        },
+        "aac08a090ec3467563f3ab2be2e1b0b7c105bf99975056ca21468ae39bb8aca7": {
+          "matches": true,
+          "reason": "The shot depicts dark, stormy open water, which fits the nautical sequences and rough weather mentioned in the video."
+        },
+        "3a688c5fd9a11d3c3d48a6e7e31962c635b5ee2c46b10e5114d34684c0ff891e": {
+          "matches": true,
+          "reason": "The footage shows rough seas crashing against rocky cliffs under overcast weather, aligning well with the epic and treacherous outdoor conditions described."
+        },
+        "a08a252196deeebcc45013371d98178d384d8f8d99b84f89855a1c8cd867967e": {
+          "matches": true,
+          "reason": "The image shows waves crashing hard against rocky stone cliffs, matching the rugged and difficult terrain discussed in the story."
+        },
+        "d4d3eae4afeb952342ac3c2814053b4cf2e2626802a09052a9ca1427cb46547e": {
+          "matches": true,
+          "reason": "The scene displays stormy weather and heavy waves striking a coastline structure, fitting the turbulent oceanic theme of the video."
+        },
+        "9fd18e96ec9ddb079318a8d135813a50468cf40f1e8041ff83f42ae20134a4cf": {
+          "matches": true,
+          "reason": "The shot depicts figures on rocky shores near the sea during sunset, fitting the epic nautical and outdoor shooting theme."
+        },
+        "b838c3a3eda191a86a005479d53257bd18056b795f9c9306b02bffec1b4966df": {
+          "matches": true,
+          "reason": "The picturesque coastal scene with open water and rocky terrain directly relates to the nautical sequences and harsh outdoor locations described in the video."
+        },
+        "d604fad0fd51d17e5979696e54058a39ae4f957ae3119bc1635c9f71805aeec8": {
+          "matches": true,
+          "reason": "The crashing waves and coastal water scenery visually support the references to the open water, seasickness, and harsh sea elements."
+        },
+        "bbb01e55179895415ee4abfd51ea46269fb260e30017d4ab767933e264b4ed62": {
+          "matches": true,
+          "reason": "The calm open water and beach view tie into the video's focus on treacherous nautical sequences and sea settings."
+        }
+      },
+      "blocker": "Framing gate: persistent black matte; rerender or replace footage"
     },
     "332c620417e84ec6": {
       "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
@@ -19909,9 +20125,12 @@
       "discovered_at": "2026-12-16T01:54:35.636252+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "332c620417e84ec6",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:49.477159+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T09:00:03.939854+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "8fcaf46d049fcb7a": {
       "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
@@ -19925,9 +20144,58 @@
       "discovered_at": "2026-12-16T01:54:35.762085+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8fcaf46d049fcb7a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:49.596334+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T09:00:22.921535+00:00",
+      "stock_reviews": {
+        "c5a85ecd69558e87f0bb24403c8a0f6bbda3284bf9d71be90569f50224a17019": {
+          "matches": true,
+          "reason": "The vector illustration of a movie projector directly relates to the video's topic of television and film direction."
+        },
+        "73c8130ddf00137ea49e6df541579abab3b440b99207b21b33a8331c6646763f": {
+          "matches": true,
+          "reason": "The closeup shot of film equipment and celluloid film strip corresponds well with television production and direction."
+        },
+        "9abee12a419546dc79ebc7f3148ced929a022f0ecd0ab81b4a8c3742f43819b3": {
+          "matches": false,
+          "reason": "The abstract macro shot of iridescent patterns does not meaningfully relate to directing young actors or TV production."
+        },
+        "37300bbba24d808ec45688896b0c8fb1f50076deefaf9ceddda6394a5d65396e": {
+          "matches": false,
+          "reason": "A solid green screen is generic and unrelated to the specific topic of television direction and working with children."
+        },
+        "2925d880d06050fabd22359ec64ae53d84fbe3690c6872a4ccda53b242117fdb": {
+          "matches": true,
+          "reason": "The frame shows professional TV direction and camera equipment operation, which directly relates to the video topic about good TV direction."
+        },
+        "25c681ab6eb73348a1e258cc47c3b2f7482509630483f1603cac7023c8c8f17e": {
+          "matches": true,
+          "reason": "An 'On Air' studio sign is relevant to television production and direction."
+        },
+        "64c662af52f0b9c9a81e5d2890f7f5cf83a86751f6948ee3cd3bc2134c16fae6": {
+          "matches": false,
+          "reason": "The green screen background template is generic and not meaningfully related to the specific topic of directing child actors."
+        },
+        "cdbebec14090cc455c2d9c0e4bb878c048c9f32a2550f4ee0ae4c02f2b9bac1c": {
+          "matches": false,
+          "reason": "The abstract dark textured background is generic and unrelated to the video topic."
+        },
+        "239650cc9add2bb77ff5923e1d35bee121c38c71c2474d4fe47c60b2d29daab5": {
+          "matches": true,
+          "reason": "The shot of a young child's face directly relates to the video's focus on young actors and character direction."
+        },
+        "2f5b7db788b0cf942011d3c205692d6f6ddb5f7b336d94baad108082cfa2a788": {
+          "matches": true,
+          "reason": "Shows a young child interacting in a family or supportive setting, fitting the theme of working with young stars and parents."
+        },
+        "12e8232e0a2d28a01ad2eb8f5d7972eb6b5f3b9dde1709ec9e6a3410c0a72b02": {
+          "matches": false,
+          "reason": "Features adults in a romantic setting, which does not relate to the topic of directing young children in television."
+        }
+      },
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "58177af939090e48": {
       "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -20085,12 +20353,12 @@
       "discovered_at": "2026-12-16T01:54:41.054704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b72d44688771650c",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.608358+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T08:51:04.094140+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "eb9635f6482c5ff0": {
       "title": "Teenager Self becomes second-youngest main-draw winner",
@@ -20108,7 +20376,7 @@
       "created_at": "2026-12-16T01:54:50.697325+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:51:34.663983+00:00",
+      "last_attempt_at": "2026-12-21T09:01:49.048471+00:00",
       "stock_reviews": {
         "2a6f32408615a6dcb83265ab4a147406581433b1a948af7d17874d96b9914ee9": {
           "matches": true,
@@ -20183,7 +20451,7 @@
           "reason": "The frame is completely black and contains no usable visual information or B-roll content."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Per-run AI allowance reached; job saved for the next run"
     },
     "75b3a12502e511b1": {
       "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
@@ -20197,12 +20465,12 @@
       "discovered_at": "2026-12-16T01:54:41.247828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "75b3a12502e511b1",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.792894+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T08:52:38.095992+00:00",
-      "blocker": "Script length outside target range: 36 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 36 words; need 54-90 for 30 seconds"
     },
     "0c6cd42852c4f47c": {
       "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
@@ -20557,71 +20825,430 @@
       "status": "QUEUED",
       "created_at": "2026-12-21T08:51:03.994346+00:00",
       "attempts": 0
+    },
+    "4ce3d0e2ba6af6ef": {
+      "title": "Iran’s security establishment is taking over rationing and losing cover",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T08:03:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:56:28.140887+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4ce3d0e2ba6af6ef",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:56.980638+00:00",
+      "attempts": 0
+    },
+    "a9f0f07ab705897f": {
+      "title": "France's Macron could increase Ukraine support in final months of presidency - AzerNews",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KekpUQ2w2bDJIRDZvd1NBU2dhNE1LYnlaWFYtRjAwbWR2UWM3cDZld3E2WGYyVmw4YkgxNU5wZVhxM3F5TF9CVV9oNzNoSnk3dWpxRw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T06:16:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:52.642390+00:00",
+      "id": "a9f0f07ab705897f",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:57.175826+00:00",
+      "attempts": 0
+    },
+    "813a1f34f2314306": {
+      "title": "China confirms three MERS cases to WHO",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T07:58:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:56:28.242142+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "813a1f34f2314306",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:57.276322+00:00",
+      "attempts": 0
+    },
+    "6291d3d169c31a3d": {
+      "title": "How Israel turned Jordan’s water scarcity into political dependency",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T07:58:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T08:56:28.408067+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6291d3d169c31a3d",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:57.441612+00:00",
+      "attempts": 0
+    },
+    "95107cec789dd045": {
+      "title": "Vance spars with hecklers as he addresses Turning Point USA crowd - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3FfVkxTaHhzWTlmSXdSQ3A3M1pQRVd6U3k4SUNNVmZHSVpySE1hcmtMVlRLZER2ZWlLME1iSlRrb0kxc211eC1TS3pxRFpNa3ZIOWU3LV9UdEI4RDl5bmw2S3RxN2FQM2tKQU1vZUtqU2NzUEo0T0I1QVBjUGpYUjBWLUJINlQwR0p3MVF3UEtSLTdpamxFNC11VzRreG9hdTJjddIBqgFBVV95cUxQMnZENU9BcllSY1prTnN4aXh1eThqbEdMUThZVk9vSFJDc1VNWnBBbnFodEV5ZjFXMXJPV2FMb0JwaC1acWtGM3U0MmIxaWFPUWR2VHN3cjBYWDZFSGM2R2o4RG1ISU1OWldHbnktZ1JlSWZkSW9pdEg1WXNSOGM4RW1hVUhPbjZKVTNqSERBM2M5c0VHVGpwZVZ1cjk2UTUtSHFlYk9acTExUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T03:51:29+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:51.458655+00:00",
+      "id": "95107cec789dd045",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:57.686515+00:00",
+      "attempts": 0
+    },
+    "51559a1b48c09361": {
+      "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Awani International",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcHpfNmJ6X1RJbmZIT2hwcWFEaDhFX0JvS0h5OEFOTnZyd1ROYkJBMFRTQ29DbTZGaWN0S0doRUhrdTJmUHZKSzd0VEhXdXlYV0Y2NFh4V1NfWFhXaHFZYjBjdHBOZ1JLTG1ZdFNCRUw0UnpsOVBuWVBnTHZJWmRwNmJWOXdqaXc1T1VMeFdIdjUxVWlJdGU5ejU3dGJLNEJVMjlyd2NReXBNcXYzRzRHNjg0ckRnSkdu?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T01:47:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:53.270369+00:00",
+      "id": "51559a1b48c09361",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:57.909875+00:00",
+      "attempts": 0
+    },
+    "2e83aa0cd99b219f": {
+      "title": "Thor's Avengers: Doomsday Fate Explained & What His Secret Wars Story Could Be - ScreenRant",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVR0Y0ZoNl9SeWJOQlhzYzRhNjBZMGVqTkZaN0xkNWVrNjBqYUxZY2d4S01KVE9oV3h2N2hMb1NFWnNxbVhUQXcxejJNUVBJRk9aQm9MVmUwWm1LUXpvQ1A0MWpNTXRaMnptcTY4U19pemVtZ3Bmb3JPS3l6N21CYXhQdHREWXpZamFwXzdkMGQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:56:35.176914+00:00",
+      "id": "2e83aa0cd99b219f",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:58.112089+00:00",
+      "attempts": 0
+    },
+    "8c879382233d945c": {
+      "title": "Avengers: Doomsday Post-Credit Scene, Explained - How Are Hulk & Dinosaurs Connected To Secret Wars? - Koimoi",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmF1eVduSEItVjlCTmNKZ2xFYnlKdHo3RkRURHA0Zy1TZVpoeWFOMkNuNFBLNFlLRW8xc1lJUzkzMGlFZlU5UUozS1dTbTV5Z0w4aG9sVUpON3pHOTctc2JDTnVfWHl3X0U4dGF3cjJaa0JKOXRsSlQ4TDd2bWh2eGdTcXM4SmdBZF9rbWNfZ0RMejZxR1FXbklDSUR4eDBmaG44OUxoZHpCSTdNTjctUXBkWTRQRmFaOHhFcURkRGk0bmx6ZE5ZdklUazA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:56:35.766046+00:00",
+      "id": "8c879382233d945c",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:58.334639+00:00",
+      "attempts": 0
+    },
+    "a740b53fd0210b81": {
+      "title": "Avengers: Doomsday Post-Credits Scenes Explained: Red Hulks, Devil Dinosaur And What They Mean For Secret Wars - International Business Times Australia",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzg2Z3IyaE52VXVPYjBDZlZPMkhtUldxQ2dJamtiTE50TnpyZVNDTnlnX2EyWTZNMGJfX0I1WVBuTXpCRzhmYVYzRy1xTkpKS2hHWlY1NmZQbUdEdGhTajQwR0RkYmJDVVFqeXdhN19CZGQ3d3NqNE54ZmZpM2Nkb0JQZ19mdFV3aHc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T08:56:37.036865+00:00",
+      "id": "a740b53fd0210b81",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:58.649572+00:00",
+      "attempts": 0
+    },
+    "6eec44e877c4a81f": {
+      "title": "TikTok’s next original microdrama is a festive fright",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/tiktok-made-by-us-the-knock-christmas-horror-movie/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:38.704464+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6eec44e877c4a81f",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:58.776421+00:00",
+      "attempts": 0
+    },
+    "6b2d31e62361a97a": {
+      "title": "Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:38.947564+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6b2d31e62361a97a",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.003047+00:00",
+      "attempts": 0
+    },
+    "a48b1c4a5ea2aa4c": {
+      "title": "The “Creator Universe” shows the biggest YouTube channels of 2026 in every country",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:39.140997+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a48b1c4a5ea2aa4c",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.184369+00:00",
+      "attempts": 0
+    },
+    "416eaa0d60214ef6": {
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:40.453901+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "416eaa0d60214ef6",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.349691+00:00",
+      "attempts": 0
+    },
+    "147179f25bc8a7d9": {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:40.622562+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "147179f25bc8a7d9",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.506109+00:00",
+      "attempts": 0
+    },
+    "ff96f1076e85061e": {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:40.769014+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ff96f1076e85061e",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.640004+00:00",
+      "attempts": 0
+    },
+    "656ed9b50ce48ff3": {
+      "title": "New Zealand pull off last-gasp win over Australia",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:45.036283+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "656ed9b50ce48ff3",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.762609+00:00",
+      "attempts": 0
+    },
+    "1cdab71977209f86": {
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:45.212708+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1cdab71977209f86",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:56:59.924577+00:00",
+      "attempts": 0
+    },
+    "523d80e7711e9ac4": {
+      "title": "Professional & disciplined England is just what was needed - Agnew",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T08:56:45.376102+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "523d80e7711e9ac4",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.075164+00:00",
+      "attempts": 0
+    },
+    "452062ea85a67839": {
+      "title": "Introducing Claude Conjectures - Anthropic",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:41.178821+00:00",
+      "id": "452062ea85a67839",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.174756+00:00",
+      "attempts": 0
+    },
+    "977ac83ab103e924": {
+      "title": "“Molecular Movie” Reveals How Penicillin Is Made - Technology Networks",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlozd3FkZV9LME1Gd3ZLVmphQ0xzTnJnRmZyLUd5VkU4ZHdtTUM3Z1k5Y29LY3V2TEdhdEZaZFNtMUNFaGRJUDk2b2dpQTRHVFV2Tjk1dVRURjNraUNxNi1pTXJ5UnF4VC15YjBMVmoxVTZ6bEdLMlJfd3E0eGpnR0VLQWtRRFo4NWN4SGJlSk5LZmhTOG1iOTZMLTcwdUZCakNDWlZMUHpHWmxfaDdGaFlXNlQzbXByYkRiTVgwdUdVTzExdFlfZHNB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:41.346246+00:00",
+      "id": "977ac83ab103e924",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.332506+00:00",
+      "attempts": 0
+    },
+    "2d1439ce4c838886": {
+      "title": "Mount Sinai and University of Chicago Scientists Uncover Mechanism That Could Make Cancer Immunotherapy More Effective - Mount Sinai",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT3ktODJEZWZoRXVYcnFYZm40V0dGZWdUdV9jbUtUeE5rb1FCU1FaempqY3hEMVdGcU9yRjc0T09MQVlyTDhuNlJKMFlzMXpaSnpGMXhPOWlZZHV4UkRzWVp3SjlMWDc0MHpielBjc3ExUFgzZ3BnWXAxZFFtNEZLeEZLNXYzTWJTMDNRaU8wa1lWTGg0azR3cFVlRDl5eW9HYW5EVlFGVVdyZXllQkI2cmJXOFM4OEpHVm1pMXhQdGRYZFF3RTk2M0RqY1hvei11TGpnZnc5UnlzU3JQZ1FKZ0E5UTBqalBIWEgxcmMtUWg3WVFOekcwNw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:41.641691+00:00",
+      "id": "2d1439ce4c838886",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.610606+00:00",
+      "attempts": 0
+    },
+    "5d6ee0f0e95ec573": {
+      "title": "RESCENE’s Won faces conflicting criticism over performance and YouTube break - Chosunbiz",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQlBVeklOdDU4TC1seGtYelNJcnFDX1Y5Y3lhSV9GSkVNMmJHUVpWYXJJOHFzSmR3bWVNenVIOTlBanBtQkdIaVNDRUE2N3RxQ0QyUnZLdVoza0FQbUtDMjM3RWhRcjBvNWlYV1Y0Zy1jOG53Zjk1akNhZG1WVTcwNjZzTWtmMmpG0gGcAUFVX3lxTFAyNy05MHhiSzJuTDVDQ1BEZ3UtVk5JUjhTSkxmTDQ4SFdtMUZEbnJ6RTR1aDRqUGs3ekJIN0hUS1pWeGZ6aUI0eHJvcjQtREVkQWF6cXRmNmp5VmJfd3hqV1JlNWpReVFYUXJ1RFpOb3BQTlc1M0lTNU9GQ3dXWUVfVnd3M05DRHY1Z2JwZGpqX1pNZkdiMzhoVUhEQQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:46.873394+00:00",
+      "id": "5d6ee0f0e95ec573",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.804407+00:00",
+      "attempts": 0
+    },
+    "d791790d9483a7a4": {
+      "title": "Blue Square Marks 15 Years With 9 Million Visitors: Nol Universe's Hit-Driven Plan - 매일경제",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mcl90UWFBOWp5R2FVR3dqOG1wc2hjWEFBWFRoZU41WDE0aVlCejJ2Y29tLTZ0SXhjWmp2N2pLQ2hESk5jRDJYWGd3OTJLSVBqVVE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:47.078608+00:00",
+      "id": "d791790d9483a7a4",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:00.998753+00:00",
+      "attempts": 0
+    },
+    "c799ce9a60b560c9": {
+      "title": "Music festival - Britannica",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NeFhITFVYaDBzd3JLVmFRdUJlLWMwVko5Zk9XMDFRaFhkNXltMWVsSldBa3JUaHQ1YWFGRUlpWTFINVRWTFZzZ3YySHFQVlFrYkNIUFdzVkQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T08:56:47.155526+00:00",
+      "id": "c799ce9a60b560c9",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T08:57:01.071361+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-21",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 23,
-    "pixabay": 13
+    "ai": 55,
+    "pixabay": 37
   },
   "content_cycle_index": 3,
-  "content_batch": {
-    "category": "science",
-    "completed": 3,
-    "story_keys": [
-      "oxford scientists discover a material that breaks a fundamental rule of solar energy",
-      "scientists discover a hidden way to control blood sugar without insulin",
-      "how ryanozole selectively inhibits cardiac ryr2 channels"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-      "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
-      "https://www.sflorg.com/2026/12/bio12062601.html"
-    ]
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-21T08:51:04.022290+00:00",
+    "started_at": "2026-12-21T08:57:01.100657+00:00",
     "attempted_ids": [
-      "b72d44688771650c",
+      "c02626fb3100ce1a",
+      "d7edbc8ed07a1a32",
+      "0f29152724d3ec55",
+      "332c620417e84ec6",
+      "8fcaf46d049fcb7a",
       "eb9635f6482c5ff0",
-      "75b3a12502e511b1",
-      "e580e9a3e2ef2d9e",
-      "61f3dd176f4b5c53",
-      "ae46e29a32a57ae5",
-      "f8afcbd73d153658"
+      "0b218719b2d7b598"
     ],
-    "completed_ids": [
-      "f8afcbd73d153658"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "b72d44688771650c": 0,
-      "eb9635f6482c5ff0": 8,
-      "75b3a12502e511b1": 3,
-      "e580e9a3e2ef2d9e": 3,
-      "61f3dd176f4b5c53": 2,
-      "ae46e29a32a57ae5": 2,
-      "f8afcbd73d153658": 5
+      "c02626fb3100ce1a": 4,
+      "d7edbc8ed07a1a32": 8,
+      "0f29152724d3ec55": 8,
+      "332c620417e84ec6": 3,
+      "8fcaf46d049fcb7a": 9,
+      "eb9635f6482c5ff0": 0,
+      "0b218719b2d7b598": 0
     },
     "deferred_draft_ids": [
-      "eb9635f6482c5ff0"
+      "d7edbc8ed07a1a32"
     ],
-    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
+    "ai_pause_reason": "Per-run AI allowance reached; job saved for the next run",
     "categories_deferred": [
+      "movies",
+      "culture",
       "sports",
       "president",
       "music",
       "world_news",
-      "creators"
+      "creators",
+      "science"
     ],
-    "finished_at": "2026-12-21T08:53:43.550793+00:00",
+    "finished_at": "2026-12-21T09:01:52.734851+00:00",
     "attempted": 7,
-    "completed": 1,
-    "local_fallback": "not_needed",
-    "gemini_request_attempts": 23
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
+    "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -20773,5 +21400,5 @@
       ]
     }
   },
-  "local_query_cursor": 10
+  "local_query_cursor": 11
 }
