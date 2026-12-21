@@ -52,13 +52,19 @@ def archive(query, api):
     if not safe:
         return
     params = u.urlencode([('q','mediatype:movies AND ('+' AND '.join('(title:'+x+' OR description:'+x+')' for x in safe.split()[:3])+')'),
-        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('rows','8'),('output','json')])
+        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('rows','16'),('output','json')])
     data = api.json_http('https://archive.org/advancedsearch.php?'+params,retries=0)
-    for doc in data.get('response',{}).get('docs',[])[:5]:
+    for doc in sorted(data.get('response',{}).get('docs',[]),
+                      key=lambda d: not permitted_license(d.get('licenseurl')))[:10]:
         ident = doc.get('identifier','')
         if not re.fullmatch(r'[A-Za-z0-9_.-]+',ident) or not relevant(query,str(doc.get('title',''))+' '+str(doc.get('description',''))):
             continue
-        item = api.json_http('https://archive.org/metadata/'+u.quote(ident,safe=''),retries=0)
+        if doc.get('licenseurl') and not permitted_license(doc['licenseurl']):
+            continue
+        try:
+            item = api.json_http('https://archive.org/metadata/'+u.quote(ident,safe=''),retries=0)
+        except (api.Hold, api.Wait, ValueError, TypeError):
+            continue
         meta = item.get('metadata',{})
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
@@ -78,7 +84,8 @@ def archive(query, api):
             if not 0 < size <= 60_000_000:
                 continue
             yield {'provider':'Internet Archive','source_url':'https://archive.org/download/'+u.quote(ident,safe='')+'/'+u.quote(name,safe=''),
-                   'title':str(meta.get('title',ident)),'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
+                   'title':str(meta.get('title',ident)),
+                   'description':str(meta.get('description') or doc.get('description') or ''), 'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url}
             # Keep alternate encodes available when one lacks original audio.
 
@@ -112,7 +119,7 @@ def nasa(query, api):
         urls.sort(key=lambda x: (not any(k in x.lower() for k in ('~small','~medium','~mobile')),x))
         if urls:
             yield {'provider':'NASA','source_url':urls[0],'title':title,
-                   'attribution_url':'https://images.nasa.gov/details/'+u.quote(ident,safe=''),
+                   'description':description, 'attribution_url':'https://images.nasa.gov/details/'+u.quote(ident,safe=''),
                    'creator':'NASA '+meta['center'],'license':'Public domain (item description)',
                    'license_url':'https://www.nasa.gov/nasa-brand-center/images-and-media/'}
 
@@ -147,7 +154,7 @@ def gov_library(query, api):
                     if u.urlsplit(media).scheme!='https' or not (host=='loc.gov' or host.endswith('.loc.gov')) or not media.lower().endswith('.mp4'):
                         continue
                     yield {'provider':'Library of Congress','source_url':media,'title':title,
-                           'attribution_url':url,'creator':str(record.get('contributors','')),
+                           'description':description, 'attribution_url':url,'creator':str(record.get('contributors','')),
                            'license':rights[:500],'license_url':url}
                     break
 
@@ -213,17 +220,20 @@ def peertube(query, api):
         f = max(valid, key=lambda x: x.get('size', 0))
         license_url = 'https://creativecommons.org/licenses/by/4.0/'
         yield {'provider': 'PeerTube', 'source_url': f['fileUrl'],
-               'title': str(detail.get('name') or item.get('name') or query),
+               'title': str(detail.get('name') or item.get('name') or ''),
+               'description': str(detail.get('description') or item.get('description') or ''),
                'attribution_url': url, 'creator': str((detail.get('account') or {}).get('displayName', '')),
                'license': license_url, 'license_url': license_url}
 
 
-def discover(query, api):
+def discover(query, api, *, providers=None, deadline=None):
     # Cache successful searches and empty results to avoid repeated free requests.
-    for provider in (peertube, archive, pixabay_video, nasa, gov_library):
-        cache = api.WORK / 'public-media-v4' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+    for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
+        if deadline is not None and time.monotonic() >= deadline:
+            break
+        cache = api.WORK / 'public-media-v5' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         old = api.load(cache,{})
-        if old and time.time()-old.get('time',0)<86400:
+        if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
             yield from old.get('items',[])
             continue
         try:

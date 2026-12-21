@@ -2120,6 +2120,8 @@ def report(state, warnings):
         lines.append('Gemini requests by candidate: ' + json.dumps(run['ai_requests_by_candidate']))
     if run.get('local_fallback'):
         lines.append('Local fallback: ' + run['local_fallback'])
+        if run.get('local_fallback_diagnostics'):
+            lines.append('Local fallback diagnostics: ' + json.dumps(run['local_fallback_diagnostics']))
     if run.get('ai_pause_reason'):
         lines.append('Gemini-dependent jobs paused: ' + run['ai_pause_reason'])
     if run.get('pause_reason'):
@@ -2197,7 +2199,7 @@ def produce_batch(state, budget, target, reserve_local=False):
     max_ready = max(1, min(3, int(os.getenv('MAX_JOBS_PER_RUN', '3'))))
     max_attempts = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
     if reserve_local:
-        max_attempts -= 2
+        max_attempts -= 3
     deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
     if reserve_local:
         deadline -= min(240, max(30, int(os.getenv('PRODUCTION_SECONDS', '900')) // 3))
@@ -2405,10 +2407,41 @@ def produce_batch(state, budget, target, reserve_local=False):
 
 
 
-def produce_local_fallback(state, target, deadline):
+def local_fallback_eligible(media, query=''):
+    """Only the existing reuse-screened providers; never use unverified social clips."""
+    import public_media
+    provider = media.get('provider')
+    license_value = media.get('license_url') or media.get('license')
+    url = str(media.get('source_url') or '')
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
+        return False
+    if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')):
+        return False
+    if provider in ('PeerTube', 'Internet Archive'):
+        if not public_media.permitted_license(license_value):
+            return False
+    elif provider == 'NASA':
+        if (parsed.hostname not in ('images-assets.nasa.gov', 'images.nasa.gov')
+                or media.get('license') != 'Public domain (item description)'):
+            return False
+    elif provider == 'Library of Congress':
+        if (not (parsed.hostname == 'loc.gov' or parsed.hostname.endswith('.loc.gov'))
+                or not re.search(r'public domain', str(media.get('license') or ''), re.I)):
+            return False
+    else:
+        return False
+    title = str(media.get('title') or '')
+    description = str(media.get('description') or '')
+    return bool(title and (not query or public_media.relevant(query, title + ' ' + description))
+                and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
+
+
+def produce_local_fallback(state, target, deadline, *, api=None):
     """Separate review-only local route; never calls Gemini or changes editorial rotation."""
     import clipper
     import public_media
+    api = api if api is not None else __import__(__name__)
     info = state['last_run']
     if info.get('completed'):
         info['local_fallback'] = 'not_needed'
@@ -2422,74 +2455,97 @@ def produce_local_fallback(state, target, deadline):
         info['local_fallback'] = 'attempt_budget_exhausted'
         return
     info['local_fallback'] = 'started'
-    queries = ('science interview', 'science experiment', 'film interview', 'music interview',
-               'technology interview', 'space exploration', 'documentary interview',
-               'engineering demonstration', 'film production', 'music production',
-               'science lecture', 'cultural interview')
+    stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0}
+    # Resume a temporary failure before requesting new media. Never recycle held
+    # or already delivered excerpts, including alternate encodes of the same item.
+    used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
+                  if j.get('category') == 'local_fallback' and j.get('status') == 'REVIEW_REQUIRED'}
+    used_items.discard(None)
+    used_items.discard('')
+    seen = set()
+    def try_media(media, query=''):
+        nonlocal remaining
+        if remaining <= 0 or time.monotonic() >= deadline:
+            return False
+        stats['discovered'] += 1
+        if not local_fallback_eligible(media, query):
+            return False
+        url = media['source_url']
+        if url in seen or media.get('attribution_url') in used_items:
+            return False
+        seen.add(url)
+        stats['eligible'] += 1
+        job_id = hashlib.sha256(('local-fallback:' + url).encode()).hexdigest()[:16]
+        previous = state['jobs'].get(job_id, {})
+        if job_id in info['attempted_ids'] or (previous and
+                (previous.get('status') not in ('WAITING', 'PRODUCING') or previous.get('attempts', 0) >= 5)):
+            return False
+        if previous.get('status') == 'WAITING' and previous.get('last_attempt_at'):
+            try:
+                if datetime.fromisoformat(previous['last_attempt_at']) > datetime.now(timezone.utc) - timedelta(hours=1):
+                    return False
+            except (ValueError, TypeError):
+                pass
+        job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
+               'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
+               'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
+                   'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
+        if not clipper.editorial_allowed(job):
+            return False
+        state['jobs'][job_id] = job
+        info['attempted_ids'].append(job_id)
+        remaining -= 1
+        stats['attempted'] += 1
+        atomic_json(STATE / 'queue.json', state)
+        try:
+            clipper.process(job, target, api=api, budget=None)
+            folder = OUTPUT / job_id
+            review = load(folder / 'review.json', {})
+            if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()
+                    or review.get('video_sha256') != digest(folder / 'video.mp4')):
+                raise Hold('Local fallback has no matching review-ready MP4')
+            info['completed_ids'].append(job_id)
+            info['local_fallback'] = 'review_ready'
+            return True
+        except Wait as exc:
+            job.update(status='WAITING', blocker=str(exc))
+        except Hold as exc:
+            job.update(status='HOLD', blocker=str(exc))
+        except Exception as exc:
+            job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
+        finally:
+            info['attempted'] = len(info['attempted_ids'])
+            info['completed'] = len(info['completed_ids'])
+            info['finished_at'] = now()
+            atomic_json(STATE / 'queue.json', state)
+        return False
+
+    for job in list(state['jobs'].values()):
+        if job.get('category') == 'local_fallback' and job.get('status') in ('WAITING', 'PRODUCING'):
+            if try_media(job.get('media', {})):
+                return
+
+    queries = ('science interview', 'film interview', 'music interview', 'technology interview',
+               'astronaut interview', 'science lecture', 'documentary interview', 'engineering demonstration',
+               'filmmaker', 'astronaut', 'scientist', 'cultural interview')
     offset = int(state.get('local_query_cursor', 0)) % len(queries)
     queries = queries[offset:] + queries[:offset]
     state['local_query_cursor'] = (offset + 1) % len(queries)
+    providers = (public_media.peertube, public_media.archive, public_media.nasa, public_media.gov_library)
     for query in queries:
         if remaining <= 0 or time.monotonic() >= deadline:
             break
+        stats['queries'] += 1
         try:
-            for media in public_media.discover(query, __import__(__name__)):
+            for media in public_media.discover(query, api, providers=providers, deadline=deadline):
                 if remaining <= 0 or time.monotonic() >= deadline:
                     break
-                if (media.get('provider') not in ('PeerTube', 'Internet Archive')
-                        or not public_media.permitted_license(media.get('license_url') or media.get('license'))
-                        or not public_media.relevant(query, media.get('title', '') + ' ' + media.get('description', ''))):
-                    continue
-                url = media.get('source_url', '')
-                if not url.startswith('https://') or not urllib.parse.urlsplit(url).path.lower().endswith(('.mp4', '.webm', '.mkv')):
-                    continue
-                title = media.get('title', '')
-                if re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I):
-                    continue
-                job_id = hashlib.sha256(('local-fallback:' + url).encode()).hexdigest()[:16]
-                previous = state['jobs'].get(job_id, {})
-                if job_id in info['attempted_ids'] or (previous and (previous.get('status') not in ('WAITING', 'PRODUCING') or previous.get('attempts', 0) >= 5)):
-                    continue
-                if previous.get('status') == 'WAITING' and previous.get('last_attempt_at'):
-                    try:
-                        if datetime.fromisoformat(previous['last_attempt_at']) > datetime.now(timezone.utc) - timedelta(hours=1):
-                            continue
-                    except (ValueError, TypeError):
-                        pass
-                job = {**previous, 'id': job_id, 'title': title, 'category': 'local_fallback',
-                       'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
-                       'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media, 'rights_confirmed': True,
-                           'rights_note': 'Provider item-level reuse license; human review required'}}
-                if not clipper.editorial_allowed(job):
-                    continue
-                state['jobs'][job_id] = job
-                info['attempted_ids'].append(job_id)
-                remaining -= 1
-                atomic_json(STATE / 'queue.json', state)
-                try:
-                    clipper.process(job, target, api=__import__(__name__), budget=None)
-                    folder = OUTPUT / job_id
-                    review = load(folder / 'review.json', {})
-                    if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()
-                            or review.get('video_sha256') != digest(folder / 'video.mp4')):
-                        raise Hold('Local fallback has no matching review-ready MP4')
-                    info['completed_ids'].append(job_id)
-                    info['local_fallback'] = 'review_ready'
+                if try_media(media, query):
                     return
-                except Wait as exc:
-                    job.update(status='WAITING', blocker=str(exc))
-                except Hold as exc:
-                    job.update(status='HOLD', blocker=str(exc))
-                except Exception as exc:
-                    job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
-                finally:
-                    info['attempted'] = len(info['attempted_ids'])
-                    info['completed'] = len(info['completed_ids'])
-                    info['finished_at'] = now()
-                    atomic_json(STATE / 'queue.json', state)
         except (Hold, Wait, ValueError, TypeError):
             continue
-    info['local_fallback'] = 'no_review_ready_source'
+    info['local_fallback'] = ('deadline_exhausted' if time.monotonic() >= deadline else
+                              'attempt_budget_exhausted' if remaining <= 0 else 'no_review_ready_source')
 
 
 def produce_supplied_gameplay(state, budget, title, url):
@@ -2532,6 +2588,8 @@ def enforce_pulse_format(state):
     """Retire streamer clips without deleting history or completed drafts."""
     excluded = {'clipper', 'gaming', 'true_events'}
     for job in state['jobs'].values():
+        if (job.get('category') == 'local_fallback' and local_fallback_eligible(job.get('media', {}))):
+            continue
         if (job_category(job) in excluded or job.get('content_type') == 'clipper') and job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING', 'HOLD', 'FAILED'):
             job.update(status='HOLD', blocker='Excluded by Pulse editorial category policy')
     batch = state.get('content_batch')

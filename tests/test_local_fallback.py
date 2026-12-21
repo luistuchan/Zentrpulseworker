@@ -1,0 +1,92 @@
+import hashlib
+import tempfile
+import time
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import clipper
+import public_media
+from test_worker import w
+
+
+def media(name='first', **changes):
+    return {'provider': 'Internet Archive', 'source_url': f'https://archive.org/download/{name}/video.mp4',
+            'attribution_url': f'https://archive.org/details/{name}',
+            'title': 'A remarkable discovery', 'description': 'Science interview with a researcher',
+            'license_url': 'https://creativecommons.org/licenses/by/4.0/', **changes}
+
+
+def state():
+    return {'jobs': {}, 'last_run': {'attempted_ids': [], 'completed_ids': [], 'completed': 0}}
+
+
+class LocalFallbackTests(unittest.TestCase):
+    def test_metadata_and_rights(self):
+        self.assertTrue(w.local_fallback_eligible(media(), 'science interview'))
+        self.assertFalse(w.local_fallback_eligible(media(license_url='https://creativecommons.org/licenses/by-nc/4.0/'), 'science interview'))
+        self.assertFalse(w.local_fallback_eligible(media(provider='Pixabay'), 'science interview'))
+        self.assertFalse(w.local_fallback_eligible(media(description='unrelated'), 'science interview'))
+        self.assertTrue(w.local_fallback_eligible(media(provider='NASA',
+            source_url='https://images-assets.nasa.gov/a.mp4', license='Public domain (item description)'), 'science interview'))
+        self.assertFalse(w.local_fallback_eligible(media(provider='NASA', license='Public domain (item description)'), 'science interview'))
+
+    def test_provider_replacement_and_real_mp4_gate(self):
+        s = state()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def process(job, target, *, api, budget):
+                self.assertIsNone(budget)
+                if job['media']['source_url'] == media()['source_url']:
+                    raise w.Hold('Source has no original audio')
+                folder = root / job['id']
+                folder.mkdir()
+                video = folder / 'video.mp4'
+                video.write_bytes(b'mocked renderer output')
+                w.atomic_json(folder / 'review.json', {'video_sha256': w.digest(video)})
+                job['status'] = 'REVIEW_REQUIRED'
+            with patch.object(w, 'STATE', root), patch.object(w, 'OUTPUT', root), \
+                 patch.object(public_media, 'discover', return_value=iter([media(), media('second')])), \
+                 patch.object(clipper, 'process', side_effect=process), patch.object(w, 'ai') as ai:
+                w.produce_local_fallback(s, 30, time.monotonic() + 60, api=w)
+            self.assertEqual(s['last_run']['local_fallback'], 'review_ready')
+            self.assertEqual(s['last_run']['attempted'], 2)
+            self.assertEqual(s['last_run']['completed'], 1)
+            self.assertEqual(s['last_run']['local_fallback_diagnostics']['eligible'], 2)
+            ai.assert_not_called()
+
+    def test_pending_fallback_survives_normal_editorial_cleanup(self):
+        s = {'jobs': {'local': {'category': 'local_fallback', 'content_type': 'clipper',
+             'status': 'WAITING', 'media': media()},
+             'streamer': {'category': 'clipper', 'content_type': 'clipper', 'status': 'WAITING'}}}
+        w.enforce_pulse_format(s)
+        self.assertEqual(s['jobs']['local']['status'], 'WAITING')
+        self.assertEqual(s['jobs']['streamer']['status'], 'HOLD')
+
+    def test_fake_completion_rejected(self):
+        s = state()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def process(job, *args, **kwargs):
+                job['status'] = 'REVIEW_REQUIRED'
+            with patch.object(w, 'STATE', root), patch.object(w, 'OUTPUT', root), \
+                 patch.object(public_media, 'discover', return_value=iter([media()])), \
+                 patch.object(clipper, 'process', side_effect=process):
+                w.produce_local_fallback(s, 30, time.monotonic() + 60, api=w)
+            self.assertNotEqual(s['last_run']['local_fallback'], 'review_ready')
+            self.assertEqual(s['last_run']['completed'], 0)
+
+    def test_archive_preserves_search_description_and_skips_item_error(self):
+        class API:
+            Hold = w.Hold
+            Wait = w.Wait
+        api = API()
+        search = {'response': {'docs': [
+            {'identifier': 'broken', 'title': 'Science interview'},
+            {'identifier': 'good', 'title': 'A discovery', 'description': 'Science interview'}]}}
+        details = {'metadata': {'title': 'A discovery', 'licenseurl': 'https://creativecommons.org/licenses/by/4.0/'},
+                   'files': [{'name': 'video.mp4', 'size': '123'}]}
+        with patch.object(api, 'json_http', create=True, side_effect=[search, w.Wait('unavailable'), details]):
+            results = list(public_media.archive('science interview', api))
+        self.assertEqual(len(results), 1)
+        self.assertTrue(w.local_fallback_eligible(results[0], 'science interview'))
