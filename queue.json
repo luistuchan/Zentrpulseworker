@@ -13611,11 +13611,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T09:01:50.839959+00:00",
+      "last_attempt_at": "2026-12-21T18:00:15.805309+00:00",
       "stock_reviews": {
         "8c46a049f217b89960f944be342bb8b589866bcc9f040a6fce3eb9d1d89668f2": {
           "matches": true,
@@ -13760,10 +13760,26 @@
         "e2e05cf1f05fe4993d450864d8913304893514e4903d1ee2a0701b36cf51fbb9": {
           "matches": false,
           "reason": "A frog swimming in a pond is completely unrelated to the topic of brain-controlled bionic limbs and cost reduction."
+        },
+        "80662222c1c77c01101c945396bd309f7bcfa4a4c9bfe67c0a6f5555008b731d": {
+          "matches": true,
+          "reason": "This clip shows a person walking outdoors on a path, which usefully illustrates mobility and the future of movement discussed in the video."
+        },
+        "35636e2499cbaff7b615e7ae9bd7f96f654b6ea1e2a5d5528423605978ef98d2": {
+          "matches": false,
+          "reason": "This frame is heavily obstructed and unclear, making it unsuitable as B-roll."
+        },
+        "f9ee4bb68ddd8ca48ae6a2f0b050943576a7a8317c84235f5a5a3fe1a40eb513": {
+          "matches": true,
+          "reason": "This clip shows people walking outdoors in a snowy environment, fitting well with themes of mobility and walking."
+        },
+        "32261ee330b4042411983bb295a97bd784659802258fdcfead5d0e0e6b58fccb": {
+          "matches": true,
+          "reason": "This clip shows a walking path through a forest canopy, relating to the theme of mobility and walking."
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13875,11 +13891,11 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:58:01.476028+00:00",
+      "last_attempt_at": "2026-12-21T17:56:59.025834+00:00",
       "stock_reviews": {
         "ed1f0d0c1a93dd7d61855452b6d52cedd7a370cd791ca2ff92f9eeeaa5a26495": {
           "matches": true,
@@ -14032,10 +14048,54 @@
         "9f8d3befc1a0ac45b3bbd53938eacc3f1a9410a8734106d1ccd2bf267aa37b64": {
           "matches": false,
           "reason": "A small stone chapel in a field does not illustrate the hidden meaning of red or the supernatural themes of The Sixth Sense."
+        },
+        "38b2224b995591aa51e8d080e30b11a2b806bca5b8b36864d42b79a662329fd1": {
+          "matches": false,
+          "reason": "Generic landscape footage not meaningfully related to the movie The Sixth Sense or its color symbolism."
+        },
+        "824daf0cc2ba4266b6065eb91c12b5d0220abb202992d26ba0a1b8f9e51be9ad": {
+          "matches": false,
+          "reason": "Generic exterior town shot unrelated to the specific cinematic analysis of The Sixth Sense."
+        },
+        "c7a47b0dde2d9d21235ceb23f4e3828c336da6cb656b7ec5835c53eaa2e138aa": {
+          "matches": false,
+          "reason": "Generic view from a shaded interior to the outdoors, lacking any connection to the film analysis topic."
+        },
+        "46af531a7db777ad79797e0cc1996b89bdbac08e845bbe2726bd7f24a090c98d": {
+          "matches": false,
+          "reason": "This frame shows workers renovating a modern office building interior, which is unrelated to the topic of The Sixth Sense and ghost thrillers."
+        },
+        "aad2fc5bc8be453c7cbfaa63ceecb0b445e510b39ac0cd7d3eb39d2290720615": {
+          "matches": true,
+          "reason": "This frame shows an eerie, weathered building exterior that captures a suspenseful, ghost-thriller atmosphere suitable for illustrating a discussion about The Sixth Sense."
+        },
+        "fa37ec99c538becb7b49dca171208afd37d0a92cae9e2952ff36be8a350ca13a": {
+          "matches": false,
+          "reason": "This frame features the grand neoclassical facade of a public museum, which does not relate to the thriller genre or the specific themes of The Sixth Sense."
+        },
+        "0ba51ef15d978053d43e15820134b41f04e276dc2c972e0c2c4e78d0f6482cb8": {
+          "matches": true,
+          "reason": "This frame shows an eerie and abandoned building entrance with muted, tense tones fitting for the overall mysterious mood of The Sixth Sense."
+        },
+        "e50c455bdf28b39e29ab891cf5cb2e168dd880820b3d582ef3d47a75c28bedf0": {
+          "matches": true,
+          "reason": "The vector graphic of a film projector relates meaningfully to discussing filmmaking, movie analysis, and the film 'The Sixth Sense'."
+        },
+        "aacc7289f3c3f6cd03d85b424aa43056f290851baed0e27980985c2c0f5837bb": {
+          "matches": true,
+          "reason": "The shot of a film projector working with film reel is relevant as B-roll for discussing film analysis and details in 'The Sixth Sense'."
+        },
+        "d3c234cb8e6c7af89e61ee4c4956bd2b11a0642f6c6bba1e34a490ff5dcc48f1": {
+          "matches": false,
+          "reason": "An abstract close-up shot of bubbling liquid or crystal growth is generic and does not relate to the topic of the film 'The Sixth Sense' or its color motifs."
+        },
+        "fc0c9661eb5a635475fc7f4a09b4c9517828b13ac1d76c96e0f711c38074afc5": {
+          "matches": true,
+          "reason": "The footage showing a professional camera setup is acceptable as B-roll illustrating film production and cinematography discussed in the video."
         }
       },
       "recovery_reason": "Script length outside target range: 49 words; need 54-90 for 30 seconds",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -17926,9 +17986,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:24:10.747540+00:00",
       "id": "2590bda5264340cb",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-13T09:24:22.215929+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T17:58:33.587508+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "ecccf2fae52167bf": {
       "title": "Photos: Drought and war leave Darfur struggling for survival",
@@ -19413,9 +19476,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:34.969312+00:00",
       "id": "f3631909f3244b5e",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:47:50.342432+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-21T17:58:58.771899+00:00",
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted"
     },
     "aaa1ae06fb6f3f87": {
       "title": "Bouma Ending Explained: What really happens at Rose Villa? The shocking climax decoded - Mathrubhumi English",
@@ -20125,12 +20191,12 @@
       "discovered_at": "2026-12-16T01:54:35.636252+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "332c620417e84ec6",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.477159+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T09:00:03.939854+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "last_attempt_at": "2026-12-21T17:58:18.120603+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "8fcaf46d049fcb7a": {
       "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
@@ -20144,11 +20210,11 @@
       "discovered_at": "2026-12-16T01:54:35.762085+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8fcaf46d049fcb7a",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.596334+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T09:00:22.921535+00:00",
+      "last_attempt_at": "2026-12-21T17:57:47.408405+00:00",
       "stock_reviews": {
         "c5a85ecd69558e87f0bb24403c8a0f6bbda3284bf9d71be90569f50224a17019": {
           "matches": true,
@@ -20193,9 +20259,41 @@
         "12e8232e0a2d28a01ad2eb8f5d7972eb6b5f3b9dde1709ec9e6a3410c0a72b02": {
           "matches": false,
           "reason": "Features adults in a romantic setting, which does not relate to the topic of directing young children in television."
+        },
+        "66ab3d55b572857dad0a68e506d6eb72ab324b477b8b195c25a4a090725a7110": {
+          "matches": false,
+          "reason": "Generic footage of adults in a public street does not relate to directing children in television or emotional safety."
+        },
+        "c788d1edee4d5f4ffab647e2997a6a676a6f2da46df8f528ada6d6689b3f59dd": {
+          "matches": false,
+          "reason": "An out-of-focus shot of a young woman walking outdoors is generic and unrelated to the specific topic of TV direction and young actors."
+        },
+        "5f07e9217229bb4cb99d945fa5ba4cf1beacdea1727b83ef85a4f56a391c33b9": {
+          "matches": false,
+          "reason": "Footage of pedestrians walking near a gate at sunset is generic and does not meaningfully connect to the video topic."
+        },
+        "eb6afc9eed6f3fa11adf65d923e9a45156c9791b635ed84b0fd5123180f789c2": {
+          "matches": false,
+          "reason": "A close-up of a fireplace is generic B-roll that has no relation to directing children or television production."
+        },
+        "6ad28ce83a8a71c64109f001df21893d4e9d9734cb62bc89c120ed99a19884b6": {
+          "matches": true,
+          "reason": "The shot depicts a child being closely held and cared for by an adult, fitting the theme of emotional safety and working with young actors."
+        },
+        "c7211e4a63c24ffebc5aad5a24b6d85ac2552e62ebedfa3af7968ef45c134d00": {
+          "matches": false,
+          "reason": "The shot shows two adults sitting on a bench overlooking a city, which does not relate to young actors or children."
+        },
+        "2d7a84259ab86cb770cb5a8441a6430c8bf57af4c88e37052db35a4383cc2c73": {
+          "matches": true,
+          "reason": "The shot depicts a young child being held and supported by an adult outdoors, reflecting themes of guidance and care for young stars."
+        },
+        "3e048b3c9b24b87d0edd534d6714b3ee971d468d0dccff140494a039645a92e3": {
+          "matches": false,
+          "reason": "The shot shows an indoor fireplace and Christmas tree, which is unrelated to directing children or emotional safety in television."
         }
       },
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "58177af939090e48": {
       "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -20372,11 +20470,11 @@
       "discovered_at": "2026-12-16T01:54:41.147837+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb9635f6482c5ff0",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.697325+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T09:01:49.048471+00:00",
+      "last_attempt_at": "2026-12-21T17:59:19.044888+00:00",
       "stock_reviews": {
         "2a6f32408615a6dcb83265ab4a147406581433b1a948af7d17874d96b9914ee9": {
           "matches": true,
@@ -20449,9 +20547,53 @@
         "a650c554f1d336a0cd1eda5d4f9775056cf419e9b1d59b2542021159eea73892": {
           "matches": false,
           "reason": "The frame is completely black and contains no usable visual information or B-roll content."
+        },
+        "144b6de898ffb72386cbb7ce91d8c2a7549f73b232793f07dc6cd5544a432c27": {
+          "matches": false,
+          "reason": "The frame shows a generic fitness workout scene unrelated to darts or the specific story of Archie Self."
+        },
+        "dbf86007574c1f8e8f4fd7b13e65d86499694a5ae0142cef942fee125cc64410": {
+          "matches": false,
+          "reason": "The frame shows someone tying a sports shoe, which is generic athletic B-roll and lacks any meaningful connection to professional darts."
+        },
+        "773e276c4f66289057874a8bbe865131ca3385ee4678627c0a1b7567932d8ba8": {
+          "matches": false,
+          "reason": "The frame shows a gym setup in dim lighting, which is unrelated to the news story about darts player Archie Self."
+        },
+        "dcb052839daddc132603032fe1b20b359fce3813d8b92c036e9c6209959aad2b": {
+          "matches": false,
+          "reason": "The frame depicts a woman exercising in a gym, which does not relate to the topic of professional darts or Archie Self."
+        },
+        "5c56e359c88546c1e029014cf9dffa6145f71e0ad4db4fdc757ac46f3d0a8c89": {
+          "matches": false,
+          "reason": "The footage shows a woman walking outdoors and is completely unrelated to the news story about teenage darts player Archie Self."
+        },
+        "a7e8fecff28167da2ab9511f034aebc7c3e24a515db020c00d02d3efe0a34e56": {
+          "matches": false,
+          "reason": "The footage shows a woman looking at her phone wearing a face mask, which has no connection to darts or the topic of Archie Self."
+        },
+        "e855f96ae47bff85103d9c4fc9fdf32a35ae1a3458318767b9dfee894ebc50eb": {
+          "matches": false,
+          "reason": "Generic b-roll showing a hand on a chain-link fence, unrelated to darts or the specific athlete story."
+        },
+        "c120714d65c0e4cdc5a35e5fb9a4d31c23a0474608cb5ff60ea05c7a64260a7e": {
+          "matches": false,
+          "reason": "Shows a focused athlete training, but lacks any direct connection to darts or the featured teenager Archie Self."
+        },
+        "78d400342861204b31482890765a310447f08998544bc36d288d99059116498f": {
+          "matches": false,
+          "reason": "An out-of-focus silhouette in a doorway, which is too generic and unrelated to the story about darts."
+        },
+        "4309516974be27d669e72ce955a7dd8976dcdf97b2af29fc4b219fd0aa029398": {
+          "matches": false,
+          "reason": "A close-up shot of a sweating face, but it is generic athletic footage with no specific relevance to darts or Archie Self."
+        },
+        "6b913a70c87220ae8cf8ba11189d9de08d63eb6633068c4cfe7e063feca6f8d7": {
+          "matches": false,
+          "reason": "The frame shows a female athlete training, which is unrelated to the video topic about darts player Archie Self."
         }
       },
-      "blocker": "Per-run AI allowance reached; job saved for the next run"
+      "blocker": "All available video providers exhausted for s05: No matching Pixabay footage for s05: 9 hits for 'focused athlete', 9 hits for 'confident competitor', 9 hits for 'sports portrait'; inspect diagnostics in review artifact"
     },
     "75b3a12502e511b1": {
       "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
@@ -21197,43 +21339,379 @@
       "status": "QUEUED",
       "created_at": "2026-12-21T08:57:01.071361+00:00",
       "attempts": 0
+    },
+    "299130c188e741a1": {
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T17:47:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T17:56:29.082904+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "299130c188e741a1",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:55.655860+00:00",
+      "attempts": 0
+    },
+    "439df8da1e9efd53": {
+      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump - AP News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T17:25:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:50.455382+00:00",
+      "id": "439df8da1e9efd53",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:55.830153+00:00",
+      "attempts": 0
+    },
+    "c75e6b3f76016cc6": {
+      "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump - KTVN",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcy05bjRvQW92NENxRVZ2Z2pXRllLWWRYN25RdF94S0tvRzJRXy14TkJnRWF1YmZXZy16SDZJMXpVcFRWdU9XRGhlU2h1eUtPZWV2YjBZV0U3TjRrS1FiODdQNEdmQUJseE1VWVRPQUxfdi14ZTZWUGpMYkt0ZnNtdVZOckpJd3J6UnBvT21BMEtxN3lQekhWNXp0MGktVTFiRWQxanNMdDlEYUVSY0hiQXJ3VG56ZzZnY2VqaHJ2UEVBWjhKQjhlQVhzcG9IZXIyVjl0dk5TN0xOTFM3SFFVczJpdkVpTkktNGpRVGlnZ2Z4eTAwNFkxR0hpcw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T17:16:49+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:52.378375+00:00",
+      "id": "c75e6b3f76016cc6",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.008086+00:00",
+      "attempts": 0
+    },
+    "03e0fe1aa46b1a58": {
+      "title": "Russia accused of involvement in deadly Serbia factory blasts",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T17:08:05+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T17:56:31.436583+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "03e0fe1aa46b1a58",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.125092+00:00",
+      "attempts": 0
+    },
+    "64731f652f2aad27": {
+      "title": "Rory Stewart: The United States may no longer be on our side",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T17:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-21T17:56:31.556518+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "64731f652f2aad27",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.244233+00:00",
+      "attempts": 0
+    },
+    "d91494c4c09c2856": {
+      "title": "Melania Trump Accuses Congressman of Lying After He Suggests ‘Embarrassing’ Info About Her in Epstein Files - People.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXE0eW40NmVUU3NHcndzUWJBTVJqUGwyR1VYV2pTQ1ZJQUtoRml2TmhoWmpLaUNYMEhhNlo4UVhXaWFnbTVaY2JJbUhvejVka2k1RDRpNVVMa2lWdDhtbDRzWHhQcl9yVktDb09RZDZqd0twRWd0WXlFY21fN1JzTlp4bnNobzdCd0Z4dkVzblBzcVQwNzV4QXBlQnRIQlk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T16:26:11+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:54.065840+00:00",
+      "id": "d91494c4c09c2856",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.462442+00:00",
+      "attempts": 0
+    },
+    "8d91768426ca0576": {
+      "title": "Avengers: Doomsday Ending and Post-Credits Scenes Explained: What Every Twist Means for Avengers: Secret Wars - International Business Times Australia",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNTlYUklNZnhsSVJzaVlYWnd0eTZFOTFZZlYxaWFtcDIzWG5FWE5vSDFubUR5V3phN2liMGQ0UnpmVWlHb1lTN2VVQ1lzWWx1UlYySEQ3dEUxVXpCNHJJQ2p5R3BMaUdxTjA1ZkowWGFVNWU2WVhvcGFrR1VhalF1ODcwMnlHZFFldlBqT0hmQVhpYklXZDlTVQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T17:56:38.705073+00:00",
+      "id": "8d91768426ca0576",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.700353+00:00",
+      "attempts": 0
+    },
+    "dddb1b303b59fe60": {
+      "title": "‘Avengers: Doomsday’ Post-Credits Scene Explained: A Deep Dive Into Marvel’s Wild ‘Secret Wars’ Tease - Screen Realm",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHcyaGtyV2NYeXQtTmhGVmQyYm1QUlNVci1mdkJBcFhUSEpTTHNXUUR4VUQ0dG12ODRZTlNMbWhjQnpWZW5SZ09NZXNOS181ZGlhY1Rtamd6WmFyQ09VcWJaeWdkZXZLeUJQcXBsRlBDbThlcENNbm9UTEc2RHQ5QVhVTVlFTGVRVWNB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-21T17:56:39.658825+00:00",
+      "id": "dddb1b303b59fe60",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:56.891697+00:00",
+      "attempts": 0
+    },
+    "5ec44bd284dd0f25": {
+      "title": "Avengers: Doomsday Post-Credits Scenes Explain What Happens Before Secret Wars - NewsBreak: Local News & Alerts",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhWd2VELWNKbkpra1B2aGhNdUp0dHhQM0d1c3ItTkhnWHdQbV9UVXBxS3BaYkQxZVEtWUV0WUxwVFZDMjV1SXJBdmF2M2xDZDJiUmJScm1VN1RuTkRwM2p4dUxmX2J4bHJxZ2J3TUNRY1hqUHZYV2E0Z3dSTGZkT3dsVlV4cHRXWHVsZ2dEUzRDd2hZdHlDRm5wNTVwQi1OcGJhWFJBYU5MMVl4RXJiWHF1eU04Vjlkc2tEMjdEMUxRdWUxSkE3WllVUktOa1d5VVE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:34.893859+00:00",
+      "id": "5ec44bd284dd0f25",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.077407+00:00",
+      "attempts": 0
+    },
+    "1813db0ef3f6b6ef": {
+      "title": "TikTok wants you to spend the holidays in its DMs",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/tiktok-holiday-guide-dms-autocut/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:41.002433+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1813db0ef3f6b6ef",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.173947+00:00",
+      "attempts": 0
+    },
+    "2c57cfd9548cf652": {
+      "title": "Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/nathan-fielder-chipotle-you-can-see-everything-gift-card/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:41.198112+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2c57cfd9548cf652",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.352906+00:00",
+      "attempts": 0
+    },
+    "eb9986f48fc40103": {
+      "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:41.448281+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb9986f48fc40103",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.584094+00:00",
+      "attempts": 0
+    },
+    "27baa03baade27bf": {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:42.395303+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "27baa03baade27bf",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.734866+00:00",
+      "attempts": 0
+    },
+    "425f0b8e72653ca0": {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:43.107043+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "425f0b8e72653ca0",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.831473+00:00",
+      "attempts": 0
+    },
+    "cba572bd16ae795d": {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-21T17:56:43.283993+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cba572bd16ae795d",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:57.995424+00:00",
+      "attempts": 0
+    },
+    "3bf8ef87c5dc20f4": {
+      "title": "What is Radiation? - International Atomic Energy Agency",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51d1hlTU1EbmVQdnBrQkJUWDc1Nl9qS2Z3NTdDRzIyQkItRkZtVDVzbGxiZkhzRTJXb3VWclU5czF2RG9ORG9MRTAwN2RHZUxjR0VLLVItLTI3bnRQOWpvT2dVRQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:44.162892+00:00",
+      "id": "3bf8ef87c5dc20f4",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.097318+00:00",
+      "attempts": 0
+    },
+    "1ec4ce8699d276d5": {
+      "title": "New mechanism of drug resistance identified in epilepsy - BioWorld News",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGF0S0FLUmJ3QWRaVWljaUoyM3lKaUxDUXBaT1hlTmNqZU94d3NocXBzR25DSTg0TnlsNEZ0RTFLN0JvSU9zdHhYSjNhd0RRdWVWa19jZ0JNdG5lU2MzYVBEWXV1bmVWY1VkNnZjTWxQYzZQR0ZFYnVSUEROQWhaMEVWZUhmMERadFNtZ0d4T1FNVjF6c05lVnA5bzY?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:44.300569+00:00",
+      "id": "1ec4ce8699d276d5",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.227506+00:00",
+      "attempts": 0
+    },
+    "12d96d1cc40b4d03": {
+      "title": "10 stories that defined CWRU School of Medicine in 2026 - Case Western Reserve University",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ueUQzczc5VUNNZnJkN3JYZl8xZkpwTnVSQjNsLVZUMVMzYnNMblBLLWRWNXotcWxQN0JqRXJRUkU2N3R6bFRuSjQ0TjBBU1NuNGRESXl0dmN3YW1RRDlTcHV0MlpTY2lMaThsMGlvbW01WmVx?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:44.586989+00:00",
+      "id": "12d96d1cc40b4d03",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.384022+00:00",
+      "attempts": 0
+    },
+    "0f56674fc33114ca": {
+      "title": "Andrew Garfield Details His Bond With Jude Law on Wild Things - cwibc.co.id",
+      "category": "sports",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzYW0zRzBFeTZGSjhkM1NwRWhzbzB2QUQ5cVhqNmVjUkxxZ2VRT01CcFA2UHA4NWE5Z0NsRHJlclk2N3pIa1BsckpJTEV4YXctNjZqSUxfNmpWWl9pQVlYUVFn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:46.435160+00:00",
+      "id": "0f56674fc33114ca",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.516155+00:00",
+      "attempts": 0
+    },
+    "6239af61913d3b42": {
+      "title": "First Date announces cast for Wakefield production - Northern Arts Review",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3hxWjVuYm1GYmZuOUpLM3ozTUo4eUE2S3hmTXRidzFXRlBxS0lZOVVUSFdyNXRQcTNsRDVqcjhoenNzd3hiVnpZZV96YmNTa3dOY0tmaFl3VzNRN2tySTFNdm0wVE1SR3ZkNlNMNkpOTnZ4STRJMnN6WTFDZmFLUDMyTHdTRkRrbjZHUkRVR1RDUDhsSHFFUFFhdUxMQQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:47.997109+00:00",
+      "id": "6239af61913d3b42",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.647484+00:00",
+      "attempts": 0
+    },
+    "aec18ce9133eac96": {
+      "title": "Swan Lake ballet tickets in Palma de Mallorca 2027 - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVpaLVhLZWhPaF9IR21UdGlwRHQ5Y2Q4Ym00Q19US3R2Unp4S1pBb0RhZFBILVktZXJwRkdaX3hwQnZrRm9Ra0xTc010V2x0RjlVOUxhTDRJNmZ2Zkd2am00ZV9XV3RKZUM1TkhPX2tUQmkwaVFEaHRKOG9IbjZVQ28ycy1WQU43dW5lXy1DVkZ3Q0RNX2c?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:48.174564+00:00",
+      "id": "aec18ce9133eac96",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.764367+00:00",
+      "attempts": 0
+    },
+    "ad46d7b9b373b910": {
+      "title": "Qatar Al Thuraya nurtures talent and national identity among QF students - The Peninsula Qatar",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjktR0t0aEozdzZRRW53SjJ6SnBiakhMa2kwcEoyV3VycEtuNWlOOWYyc0x6TFRvbHlwOVRLZFY2LXhxdlVtUnZqeVNQbWxEa1IzTG9OTFIxalJuLVBHbWNvajFzSFd5VVZrQkZlTkdVZ2ZaWmVNTVVJalJWWlRhWW1wdEE1Z1Q1ZDhhYmM2cnM5a2Z4a1JoZG4zTXFCR1ljbEZZOUszYmR4a1NwNmo1NlBsRExlMzZ2UEg5Nm13?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-21T17:56:48.348637+00:00",
+      "id": "ad46d7b9b373b910",
+      "status": "QUEUED",
+      "created_at": "2026-12-21T17:56:58.927234+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-21",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 55,
-    "pixabay": 37
+    "ai": 75,
+    "pixabay": 44
   },
   "content_cycle_index": 3,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-21T08:57:01.100657+00:00",
+    "started_at": "2026-12-21T17:56:58.974556+00:00",
     "attempted_ids": [
-      "c02626fb3100ce1a",
       "d7edbc8ed07a1a32",
-      "0f29152724d3ec55",
-      "332c620417e84ec6",
       "8fcaf46d049fcb7a",
+      "332c620417e84ec6",
+      "2590bda5264340cb",
+      "f3631909f3244b5e",
       "eb9635f6482c5ff0",
       "0b218719b2d7b598"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "c02626fb3100ce1a": 4,
-      "d7edbc8ed07a1a32": 8,
-      "0f29152724d3ec55": 8,
+      "d7edbc8ed07a1a32": 3,
+      "8fcaf46d049fcb7a": 2,
       "332c620417e84ec6": 3,
-      "8fcaf46d049fcb7a": 9,
-      "eb9635f6482c5ff0": 0,
-      "0b218719b2d7b598": 0
+      "2590bda5264340cb": 3,
+      "f3631909f3244b5e": 3,
+      "eb9635f6482c5ff0": 5,
+      "0b218719b2d7b598": 1
     },
-    "deferred_draft_ids": [
-      "d7edbc8ed07a1a32"
-    ],
-    "ai_pause_reason": "Per-run AI allowance reached; job saved for the next run",
+    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted",
     "categories_deferred": [
       "movies",
       "culture",
@@ -21244,11 +21722,11 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-21T09:01:52.734851+00:00",
+    "finished_at": "2026-12-21T18:00:46.382469+00:00",
     "attempted": 7,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 32
+    "gemini_request_attempts": 20
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -21400,5 +21878,5 @@
       ]
     }
   },
-  "local_query_cursor": 11
+  "local_query_cursor": 0
 }
