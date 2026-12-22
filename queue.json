@@ -20707,12 +20707,13 @@
       "discovered_at": "2026-12-16T01:54:41.054704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b72d44688771650c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.608358+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:51:04.094140+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "last_attempt_at": "2026-12-22T22:20:49.564949+00:00",
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "eb9635f6482c5ff0": {
       "title": "Teenager Self becomes second-youngest main-draw winner",
@@ -20863,12 +20864,13 @@
       "discovered_at": "2026-12-16T01:54:41.247828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "75b3a12502e511b1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.792894+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:52:38.095992+00:00",
-      "recovery_reason": "Script length outside target range: 36 words; need 54-90 for 30 seconds"
+      "last_attempt_at": "2026-12-22T22:21:16.618153+00:00",
+      "recovery_reason": "Script length outside target range: 36 words; need 54-90 for 30 seconds",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "0c6cd42852c4f47c": {
       "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
@@ -21235,11 +21237,94 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:48.908809+00:00",
       "id": "61f3dd176f4b5c53",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:51:03.408612+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:52:51.676427+00:00"
+      "last_attempt_at": "2026-12-22T22:20:15.788340+00:00",
+      "stock_reviews": {
+        "271cb8053a7894f5951e66a3985ad2871759e164f8596cd3fb63201b39434bd0": {
+          "matches": false,
+          "reason": "Generic footage of ocean waves crashing on a beach, lacking any meaningful connection to the video topic about actors preparing for roles."
+        },
+        "8995ee120254553fa483009a9bc65fececf89461028f8375e32a39df6aac97f2": {
+          "matches": false,
+          "reason": "Generic landscape footage of a waterfall with a rainbow, unrelated to the story of actors bonding through makeup sessions."
+        },
+        "74e065d88ec6bb6f9666558c4064499d471aa66056fc34824d1620050f2c7f9b": {
+          "matches": false,
+          "reason": "Generic close-up of water washing over rocks, lacking relevance to the specific narrative context."
+        },
+        "08c4683057161bc4ffbfc1c2512e8e9d41751adabc893411af34e0a25b73b013": {
+          "matches": false,
+          "reason": "Generic scenic shot of a coastline and ocean horizon, unrelated to the video topic about Hollywood actors."
+        },
+        "fe7a2cfc896588c9e4eb87050a2d1111e9687975666de014223bd223cb8c95f0": {
+          "matches": true,
+          "reason": "The frame depicts a person using a spray bottle on hair, which directly relates to the makeup and tanning spray routine mentioned in the video context."
+        },
+        "b6c55ddde097a4dba019c2be221957c3d2ebbe5ad362d9408033a3df3b0e93ec": {
+          "matches": false,
+          "reason": "The frame shows ocean waves which do not meaningfully relate to the topic of actors bonding over makeup and spray tanning."
+        },
+        "4baa676570ea1d85ec6f7d8777d6f364d975ce12e854fada50a9d9aa64b560de": {
+          "matches": false,
+          "reason": "The frame shows a rocky shoreline at sunset, which is generic scenery unrelated to the video topic."
+        },
+        "f485ef648dd7207396ef054890305f92071b1422ccbc2f2a4f4ae078ccce34c5": {
+          "matches": false,
+          "reason": "The frame shows ocean water splashing against rocks, offering no connection to the subject of the video."
+        },
+        "b16a70ec15f4a7b3b8988e0f78efd92fc81635cf758afc4d197861c1016fba2f": {
+          "matches": true,
+          "reason": "The frame depicts a person applying makeup in front of a mirror, which relates to the video's mention of intensive makeup and preparation routines."
+        },
+        "215a59d35b227f972dd2fb9f1d9ceee1e1d842b4c7ffe0a1146fd40a84b0dea6": {
+          "matches": true,
+          "reason": "The shot shows a person doing makeup and looking into a mirror, fitting the context of the preparation and makeup sessions mentioned in the video."
+        },
+        "56c6e8b2f29c8b4b44eb8510d642d36296a85f62d96440c4f119095093c74831": {
+          "matches": true,
+          "reason": "The frame shows a person applying makeup with a clock in the background, illustrating the time-consuming preparation process discussed in the video."
+        },
+        "cf11d07e53a30537238c19feeefa122944dac2fd8ff392536420f3e009def8cb": {
+          "matches": false,
+          "reason": "The footage shows someone writing on a mirror with lipstick, which is unrelated to the specific makeup and tanning preparation routines described in the video context."
+        },
+        "8e10cfeb22d34fd14af999f520d5e5fea8699195b60e20a661627245b7d0dea9": {
+          "matches": false,
+          "reason": "The candidate shows a generic person looking in a mirror, which does not clearly illustrate the specific makeup and tanning routine mentioned in the video."
+        },
+        "6af1857ddfb2123c759ee22a439d9fa2936186ceaad0031cb62f73099ba75919": {
+          "matches": true,
+          "reason": "The candidate shows tanned legs by a pool, which fits well with the theme of tanning and skincare discussed in the video."
+        },
+        "7cd99e8986d1e7a0d9923814f4edf8ffc178d5c3d44389ac8d1a1af2e48aba50": {
+          "matches": true,
+          "reason": "The candidate shows someone applying lotion or tanning cream to their shoulder, which directly relates to the makeup and tanning routine mentioned in the narrative."
+        },
+        "85c5791cb7dd5c3c2c2f5e2e7236b5ea27783d99a92acda197940149f954a1dc": {
+          "matches": false,
+          "reason": "The candidate shows a person standing in front of a mirror in a bathroom in a generic manner, lacking direct relevance to the specific tanning routine."
+        },
+        "5d7193acbee1fc26b664fcc0588bb9cc244c0d074986746248db9ae1575d9e65": {
+          "matches": false,
+          "reason": "The footage shows a lone person on a bridge in a forest, which has no meaningful connection to actors Andrew Garfield and Jude Law preparing for their roles or getting spray tans."
+        },
+        "b2d3f42ba079bdd2d46875dfede3b9b1c4ead585018689c8bf6adfb6e8015ec9": {
+          "matches": false,
+          "reason": "The frame depicts people running in a street race or marathon, which is unrelated to the topic of actors bonding over makeup and spray tan routines."
+        },
+        "a845364beffdce6603c44783ddbbafa06c738b02343dabc7a8dbdb61f467a28f": {
+          "matches": false,
+          "reason": "This shows a person taking notes in a meeting or focus group setting, lacking any connection to the specific actors, movie preparation, or tanning routine mentioned in the video."
+        },
+        "55c0431266729070bf9d4883dc2ac319e282b25449b75680fdec4072b4389f6a": {
+          "matches": false,
+          "reason": "The footage features generic blurred pedestrians walking on a city street, which is completely unrelated to the specific celebrity bonding story."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "e31bab802913aaf0": {
       "title": "Music - Theories of musical meaning since the 19th century - Britannica",
@@ -24265,17 +24350,304 @@
       "video_sha256": "232a613951235e1e47f76098a7ee8d6aaed6c562b34b6ef44d28351b840351c8",
       "source_media_sha256": "c3234470e623db830f75cf6d3edbd895cd7f0073f85b44dcf953d46612333e03",
       "completed_at": "2026-12-22T22:16:43.862334+00:00"
+    },
+    "f4e71a4a06080fc5": {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T22:17:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:19:29.607609+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f4e71a4a06080fc5",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:12.877207+00:00",
+      "attempts": 0
+    },
+    "bab263dd4bfc51c1": {
+      "title": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza - Yahoo",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEMyU2F5OWpKb3ZaVS1OcUVSWno4WjB5V0Q0UGVKVWZDMFcxZkVjay03QUU3TWdBNkRQN2RCYm1rc19Ca1B3MWhIcWx0Ymk0UjE5dldaSjdaMVhOVDdEcGR4MTU3ZDg4TnpJd0QzbjBOOHJhNXJDNnJXNjZldWZybWx3YkFfWVNXRU5ZeA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:10:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:20:10.495664+00:00",
+      "id": "bab263dd4bfc51c1",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:13.096226+00:00",
+      "attempts": 0
+    },
+    "26a77ab68c48fd00": {
+      "title": "Are Hezbollah protests an existential fight?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:26:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:19:34.628764+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "26a77ab68c48fd00",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:13.225006+00:00",
+      "attempts": 0
+    },
+    "8fd358700f3e02a0": {
+      "title": "Blackouts and high prices dim Christmas in Cuba",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:21:46+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:19:34.768350+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8fd358700f3e02a0",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:13.362027+00:00",
+      "attempts": 0
+    },
+    "16d20bb0752faf1b": {
+      "title": "Trump says he will urge Israeli Prime Minister Eisenkot to reach deal with Syria - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLURPVk9IVkQ1Q043Snh5SHFFa01heWxPRHR0QnV5WEhZQmV5MXUwVW5FUmdJU3RlODlaZFFmNEdNSThzRGwtQUx6S0RtS1NKTUg3UmUzZnhVeDZaRFhFTzhKMjEzZE5oQzRWRk5VWTRLbDJBc0dlZzB5akVDSGpGOVhIcEFhcjl6aGVEN3BHS21US09NZmVBYzcyN25KdnJ2SVNuMml3bm40RmNPTllrdlp2NmJqXzg2Z1BLeHU0UQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T19:01:01+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:20:07.089175+00:00",
+      "id": "16d20bb0752faf1b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:13.637006+00:00",
+      "attempts": 0
+    },
+    "f898e4020ed3b609": {
+      "title": "Trump says Red Cross building to become part of White House complex - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2VsXzhWbHQtTm53Zjctci1EVVB3SjE0RWRDLW9WRlBlX2ZQZTc2SERvdkR0Y3lrYzBiekhjVW1rU0RiTm9XRjFCblJuQjYtVWlOYjVkaTdpeHVZcXg5bXNQOUVHeHpkeGYzWmVzYk1JQXRmUmtXeS1Cb3RlUWZHYVF4VzBaTlFrUU02Rw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T18:18:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:20:06.802209+00:00",
+      "id": "f898e4020ed3b609",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:13.853756+00:00",
+      "attempts": 0
+    },
+    "c625f097c629756d": {
+      "title": "Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:45.514535+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c625f097c629756d",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:14.088959+00:00",
+      "attempts": 0
+    },
+    "c11a96d4287cbc5b": {
+      "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:45.816267+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c11a96d4287cbc5b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:14.372174+00:00",
+      "attempts": 0
+    },
+    "696742e3734630cc": {
+      "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:46.100891+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "696742e3734630cc",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:14.641551+00:00",
+      "attempts": 0
+    },
+    "ed066e381804a04f": {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:56.547574+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ed066e381804a04f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:14.782799+00:00",
+      "attempts": 0
+    },
+    "f299f56524773bae": {
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:57.035740+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f299f56524773bae",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:15.004330+00:00",
+      "attempts": 0
+    },
+    "1d324c56712a77f1": {
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:57.242630+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1d324c56712a77f1",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:15.207290+00:00",
+      "attempts": 0
+    },
+    "3c519bd0e7d61ca7": {
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:59.406537+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3c519bd0e7d61ca7",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:15.365693+00:00",
+      "attempts": 0
+    },
+    "07e04b6d27f08ac7": {
+      "title": "Test your knowledge on men's World Cup nations",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c3326d1g7p4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:59.560627+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "07e04b6d27f08ac7",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:15.507521+00:00",
+      "attempts": 0
+    },
+    "13c2e5e4f49e734f": {
+      "title": "Can you name every club in the Premier League and EFL?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/ckge70rellxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:19:59.733057+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "13c2e5e4f49e734f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:20:15.669957+00:00",
+      "attempts": 0
+    },
+    "11cd3a652341b117": {
+      "id": "11cd3a652341b117",
+      "title": "Interview With Stan Lee's Superhuman A Disney+ Marvel Magneto",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T22:21:45.577701+00:00",
+      "created_at": "2026-12-22T22:21:45.577711+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/interview-with-stan-lees-superhuman-a-disney-marvel-magneto/Interview%20with%20Stan%20Lee%27s%20Superhuman%20-%20A%20Disney%2B%20Marvel%20Magneto.ia.mp4",
+        "title": "Interview With Stan Lee's Superhuman A Disney+ Marvel Magneto",
+        "description": "Interview with Stan Lee's Super human - Disney+ Marvel Magneto.<div><br /></div><div><p class=\"MsoNormal\"><span>Tell us something\nabout yourself?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>My name is Miroslaw\nMagola. I come from Poland and have been living and working as a freelance\nartist in Munich for a long time. I am interested in philosophy, artificial\nintelligence, science fiction in film and literature, consciousness research\nand art. My friends call me Magneto.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Sir David Frost was a\nBritish journalist and Television presenter, best known for his interview with\nRichard Nixons in the Watergate affair. On February 28th, 1996 I was on an ITV\nlive show in England with him, where he gave me the name Magnetic Man.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Stan Lee, the inventor\nof numerous superheroes from the Marvel Comics Cosmos, such as Spiderman, the\nX-Men, Iron Man, Thor, the Hulk, Ant-Man, the Fantastic Four, Black Panther,\nDaredevil, Doctor Strange, Scarlet Witch and Black Widow. In Stan Lee's\nSuperhumans television documentary, he gave me the name Mind Force. </span></p><p></p>\n\n<p class=\"MsoNormal\"><span>When and where did you\ndiscover your abilities?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I discovered the\nphenomenon of attracting metal objects by my hands and head while waiting for\nasylum in Neuburg an der Donau in 1987. I lived alone and had a lot of time to\nexperiment with my consciousness.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Describe your\nexperiments with consciousness?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I came to realize that\na special state of consciousness allows for interaction between the object and\nme. It is not sleeping, not meditation nor any other known state of\nconsciousness.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I can best describe\nthe state as follows: When I enter this state, I am surrounded by light. This\nis most comparable to the Northern Lights. And I am part of this light, this\nenergy - and I have no body.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I see this as the key\nto the special state of consciousness in which other people can also\ndemonstrate these abilities when they reach this state of light. Modern\nneuroscience and psychology speak of neuron and synapse activities.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I think that music is\nalso a fantastic way for a lot of people to relax and forget everything around\nthem. Likewise, art moves our imagination. Meditation elevates us to another\nstate of consciousness. But the world I speak of is something else.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Why are your\ndemonstrations interesting?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>In my demonstration I\nshow that I attract objects made of different materials like metal, plastic,\nglass, wood with my hands or my head. I lift these objects vertically off the\nfloor with the palm of my hand and move them vertically, horizontally or in a\ncircle. I also attach them to my head. According to the laws of physical\ngravitational force, this is not possible and only exists in science fiction\nimaginations.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Where did you present\nyour skills so far?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>In the 90s I held\npublic lectures, workshops and tried to confront many people with these\nabilities and asked them to imitate them. That's when I had the idea of\npresenting my abilities on Television shows or scientific TV programs. It was\nalso my thought to get a scientific explanations of my abilities and to share\nit around the world. I had the opportunity to be on very popular Television\nprograms in Germany, England, France, Russia and the USA.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>Have you convinced the\nscientists or the doubters of your abilities?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I see that the\nscientists and the doubters are also trying to imitate the phenomenon. They\nshow pictures on the internet or video clips on YouTube of placing objects on\ntheir stomachs, shoulders or backs while in a horizontal position so that\ngravity holds the object against their body. So the objects are not held by\ntheir own attraction, which is the phenomenon that cannot yet be explained.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>They place the objects\non the flat skin like on a table. They are also unable to lift objects off the\nfloor with their heads. They can't pick up the objects vertically off the\nground and, while being attached to their hands, shake them in any direction\nlike I do. It also means that they are unable to reach the state of\nconsciousness I have described.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>I tried to thoroughly\nresearch my discoveries with scientists and exchanged ideas with professors and\ndoctors in the fields of physics, psychology, genetics, biochemistry and\nothers. Some names and institutions are listed on my website. I have shown my\ndemonstrations to various scientific institutions under strictly controlled\nconditions. So far, they have not been able to find a plausible explanation for\nthe phenomenon, nor a concept that anybody can imitate it.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>How do you see the\nfuture for this phenomenon?</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>If we look at history,\nwe learn that whenever something new is discovered, it is always controversial\nand has critics and advocates.</span></p><p></p>\n\n<p class=\"MsoNormal\"><span>The internet connects\npeople worldwide. So many people around the world can see my live TV\nappearances. I am convinced that very soon a new generation will show that with\nmore developed technology and a more developed state of consciousness of\nhumanity such things can be seen as nothing out of the ordinary but as\nsomething quite natural.</span></p><p></p><br /></div>",
+        "attribution_url": "https://archive.org/details/interview-with-stan-lees-superhuman-a-disney-marvel-magneto",
+        "creator": "Miroslaw Magola",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 525.04,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "68d86e93a3fc6402": {
+      "id": "68d86e93a3fc6402",
+      "title": "One-Year Crew Talks About Start of #YearInSpace",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T22:30:12.540271+00:00",
+      "created_at": "2026-12-22T22:30:12.540286+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/E431YearCrewInterview150330720p/E43_1YearCrew_Interview_150330_720p.mp4",
+        "title": "One-Year Crew Talks About Start of #YearInSpace",
+        "description": "<p class=\"MsoNormal\"><span style=\"font-size:9pt;font-family:Arial, sans-serif;\">NASA astronaut Scott\nKelly and Russian cosmonaut Mikhail Kornienko answer questions about their\narrival aboard the International Space Station and the beginning of their\none-year mission in space on Monday, March 30, 2015. The two veteran\nspacefarers’ mission will collect scientific daw important to future human\nexploration of our solar system, and conduct experiments in biology and\nbiotechnology, Earth and space science, physical sciences, technology\nadvancement and human physiology that will provide benefits for humans on\nEarth.  Kelly and his twin brother, former astronaut Mark Kelly, also will\nparticipate in a set of experiments that use their unique identical genetic\nsequencing to help understand the effect of long-duration spaceflight on the\nhuman body. The interview was conducted by NASA spokesman Rob Navias.</span></p><p></p>",
+        "attribution_url": "https://archive.org/details/E431YearCrewInterview150330720p",
+        "creator": "Johnson Space Center",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 471.82,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
     "day": "2026-12-22",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 21,
-    "pixabay": 13
+    "ai": 30,
+    "pixabay": 20
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 6,
   "content_batch": {
-    "category": "sports",
+    "category": "president",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -24283,28 +24655,40 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T22:15:07.794231+00:00",
+    "started_at": "2026-12-22T22:20:15.706350+00:00",
     "attempted_ids": [
-      "423cc3360a1d50ff"
+      "61f3dd176f4b5c53",
+      "b72d44688771650c",
+      "75b3a12502e511b1",
+      "11cd3a652341b117",
+      "68d86e93a3fc6402"
     ],
-    "completed_ids": [
-      "423cc3360a1d50ff"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "review_ready",
-    "local_fallback_diagnostics": {
-      "queries": 1,
-      "discovered": 2,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 1,
-      "metadata_rejected": 0
+    "ai_requests_by_candidate": {
+      "61f3dd176f4b5c53": 6,
+      "b72d44688771650c": 0,
+      "75b3a12502e511b1": 3
     },
-    "finished_at": "2026-12-22T22:16:43.864016+00:00",
-    "gemini_request_attempts": 0
+    "attempted": 5,
+    "completed": 0,
+    "deferred_draft_ids": [
+      "61f3dd176f4b5c53"
+    ],
+    "categories_deferred": [
+      "sports"
+    ],
+    "finished_at": "2026-12-22T22:30:48.473471+00:00",
+    "local_fallback": "attempt_budget_exhausted",
+    "local_fallback_diagnostics": {
+      "queries": 12,
+      "discovered": 7,
+      "eligible": 2,
+      "attempted": 2,
+      "already_tried": 2,
+      "metadata_rejected": 3
+    },
+    "gemini_request_attempts": 9
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -24476,5 +24860,5 @@
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 6
+  "local_query_cursor": 7
 }
