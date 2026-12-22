@@ -22554,6 +22554,240 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Clipper source exceeds the 20-minute CPU/transcription limit"
+    },
+    "1d79c8c4161cf5d4": {
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T00:20:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:47:33.661684+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1d79c8c4161cf5d4",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:53.979336+00:00",
+      "attempts": 0
+    },
+    "5cbde98263775742": {
+      "title": "EU expresses dismay over U.S. chip curb vote, vows to seek relief - Los Angeles Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzhLX3d6QUNWekFBYnR6d0E4UFgtN1RMUXdWVHJLZFZrcktzV2RMaTV3Mm9wMDNsSlNQRm1FZ3RZUU4taTRTUmhNeVJxMXJfRGwwX1pUODVCaXp3Y0p6Yk5OTjJQbElXNUkyY3gyMWI0ZXRWclM3UjNsSVIyNzV3Qm5LNW5rXy1WbGdUV3JDckdlWmZLYW5EY0NWeTdWUXR5ZWJXUUk1WmkyWVlvSHA4ZnJfSQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T00:19:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:47:50.650030+00:00",
+      "id": "5cbde98263775742",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.102641+00:00",
+      "attempts": 0
+    },
+    "50c9888d4dd54305": {
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:47:33.770247+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "50c9888d4dd54305",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.209537+00:00",
+      "attempts": 0
+    },
+    "c1022839a0f86dab": {
+      "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war - NBC News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMERTMllhTFJMTVpSX1JlUThqVGZsZmRaMlFyelByTWZ4ZXJVU0oxWno4ZkFXYXdkX1h5NnNsNVBueXdSaG5na1BjWTcyQ05JZFVyNUpTbWg5dENSNTBtZEctaURMQ0pDZVUtOWFETU9tZGhFYTIxcjgtUHhRS3dqYkdCS3YtenVYWGdfR0tSOHF0bUpzWFJPT1Zrdm5za0Z6WGpEOVFXQ1ZGZUZVcTRaUFlJcHBKUTVxVzBVWW9pQ2psR1E2VEtxVVJpUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:46:12+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:47:50.522919+00:00",
+      "id": "c1022839a0f86dab",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.346861+00:00",
+      "attempts": 0
+    },
+    "bc482a18d396dfae": {
+      "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:42:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:47:33.953176+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bc482a18d396dfae",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.438022+00:00",
+      "attempts": 0
+    },
+    "fd6757477778eb81": {
+      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:29:11+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:47:52.431776+00:00",
+      "id": "fd6757477778eb81",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.553277+00:00",
+      "attempts": 0
+    },
+    "9760fb6d25a5a69f": {
+      "title": "Avengers: Doomsday Ending Explained - Does Steve And Peggy’s Son James Die? - Mashable",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUd3M2dYVm5ZX3p3MklxZjF6Qm5uZm1pSkU3T21lbWVLMGc2V2dOODdOb1NmdzVVbDZ1MVZtX2VEekxEeG9rVFNWakF1dkVJc1ptNUpmeVlQalQyY0VLNHFUM3AwdTJVbnpfZWhzS1ZNZ09FbHVqYjN2R2VHSUhsbjdjbXM4Y2tPTnFMLTN0cXN4Z19kOVZmenktNjF0R3lRMXhZaU95aC00WWw0SWM3dHVqRHhCdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:37.821850+00:00",
+      "id": "9760fb6d25a5a69f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.667315+00:00",
+      "attempts": 0
+    },
+    "16d852d3b2df0bbd": {
+      "title": "What DOOMSDAY’S Post-Credits Scene Reveals About SECRET WARS - Nerdist",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZk9Nc3VkLXh3WXVTQlVSRlFhUWRVaHBiOTM4ZFRGeUdSb1lHa3EtVU9SYWVwNnFRd3NwbDc4YVRzR0xOZEM5Z0dGTzJPY01pQ0RBdTJweTZsU2FxMXN6NTBxY1RZam9wUU13U3dJYk5RNmIzUmVBczZ1aWd4NVQ4UEFxQkNkZ0F6V0szMVB1OTZoVTNaMm5KMWZ3?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:38.210234+00:00",
+      "id": "16d852d3b2df0bbd",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.770320+00:00",
+      "attempts": 0
+    },
+    "4bfbd9fae930a30c": {
+      "title": "‘Avengers: Doomsday’ Fan Theory Reveals Why Doctor Doom Had to Get Rid of Spider-Man — One ‘No Way Home’ Scene May Explain Everything - JubileeCast",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMVUxZ2c5Wm5WMEp1U085US15a3Jidm95VXptOWdtaWJBTE1SODQybS1yellfXzdOTkllZHB2OWRGMGMtdWYxOVl4M3pOTUsyaHFnNmNtZzB6bjY4MUlvalNfSW03R2l2d1pWbWRjbk5rcmt3XzYwVE9LR3JRRlVwU2VkREpWWnhFc09jbmZPdUtTblpFVl9KSDB0T0FPRU5hY0t6T3dwbjA1Mmt1bTJwUU9WWTVaY0VTVG5iOG12RV91c2dibmhjM2NjZUFQcHlocG1qRHB1VzF0THpQcXVqdU9nMmN1amxDUVJxXy1ta001cVRMc0hSajN5VlBSckcxN0JEc0dweWYwM0l3MG56MHhqYjR2aTI4ME1OdQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:38.655083+00:00",
+      "id": "4bfbd9fae930a30c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:54.957823+00:00",
+      "attempts": 0
+    },
+    "cbc6a384400d6cb8": {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:45.881703+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cbc6a384400d6cb8",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.065594+00:00",
+      "attempts": 0
+    },
+    "b658fdf8fd450554": {
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:45.965540+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b658fdf8fd450554",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.146390+00:00",
+      "attempts": 0
+    },
+    "0e37aee6943c7cf9": {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:46.064600+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0e37aee6943c7cf9",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.241877+00:00",
+      "attempts": 0
+    },
+    "e82fe25e35a7c5d6": {
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:47.012942+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e82fe25e35a7c5d6",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.331009+00:00",
+      "attempts": 0
+    },
+    "9911ef57c0712ab6": {
+      "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:47.610950+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9911ef57c0712ab6",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.436963+00:00",
+      "attempts": 0
+    },
+    "7bd0b4903761ed71": {
+      "title": "England assistant Barry on Ipswich job shortlist",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:47:47.684796+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7bd0b4903761ed71",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:47:55.507562+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -22566,24 +22800,11 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T00:07:09.802871+00:00",
-    "attempted_ids": [
-      "8fcaf46d049fcb7a",
-      "4be373e6c969b387",
-      "2eaf715f2f305a4a",
-      "8de4a86ed5a99ce3",
-      "b2cd5bb518e16f4c",
-      "ce0ce350a06dcb5b"
-    ],
+    "started_at": "2026-12-22T00:47:55.528885+00:00",
+    "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "8fcaf46d049fcb7a": 0,
-      "4be373e6c969b387": 0,
-      "2eaf715f2f305a4a": 0,
-      "8de4a86ed5a99ce3": 0
-    },
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "ai_requests_by_candidate": {},
     "categories_deferred": [
       "movies",
       "culture",
@@ -22594,15 +22815,15 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-22T00:44:43.721488+00:00",
-    "attempted": 6,
+    "finished_at": "2026-12-22T00:47:55.591124+00:00",
+    "attempted": 0,
     "completed": 0,
-    "local_fallback": "deadline_exhausted",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 8,
-      "discovered": 3,
+      "queries": 12,
+      "discovered": 4,
       "eligible": 3,
-      "attempted": 2
+      "attempted": 0
     },
     "gemini_request_attempts": 0
   },
@@ -22767,5 +22988,5 @@
       ]
     }
   },
-  "local_query_cursor": 1
+  "local_query_cursor": 2
 }
