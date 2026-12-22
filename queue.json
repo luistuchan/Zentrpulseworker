@@ -20552,9 +20552,12 @@
       "discovered_at": "2026-12-16T01:54:37.938067+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "814ab701ac8d21cc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.044456+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:54:31.133786+00:00",
+      "blocker": "Editor rejected candidate: The source text lacks specific quotes, detailed arguments, or concrete causal links required to build a substantive, non-obvious explainer without resorting to speculation or outsi"
     },
     "9cf1c3b8f92869c1": {
       "title": "UK must build more data centres to support AI, says ex-PM Blair",
@@ -20568,9 +20571,12 @@
       "discovered_at": "2026-12-16T01:54:38.120102+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9cf1c3b8f92869c1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:50.145637+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:54:33.150176+00:00",
+      "blocker": "Script needs 6-28 scenes; received 5"
     },
     "1409b7fe382c302a": {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -20584,9 +20590,62 @@
       "discovered_at": "2026-12-16T01:54:38.228737+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1409b7fe382c302a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:50.248922+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:54:47.114029+00:00",
+      "stock_reviews": {
+        "afec307c9a7d3453d09a3066b2b6bc0e6b01b65f750bfa68c72280db8bfa711a": {
+          "matches": true,
+          "reason": "The footage shows a person using a smartphone, which is relevant to digital platforms and app usage."
+        },
+        "0fc769509b38a5421b9d56cb0991ee20a3acc1ede4f11b9b475633bb9436d06a": {
+          "matches": true,
+          "reason": "The close-up of hands typing on a phone relates well to social media usage and digital communication."
+        },
+        "6302cd78203d708688b644eee3a3c5424fb9ee18db6c86d98d34587694ad9328": {
+          "matches": true,
+          "reason": "Interacting with a mobile device connects directly to the theme of relying on apps and platforms."
+        },
+        "4e7248b38db0c4813c864c7c7bf708c3821a1c071ba47962e7b9c306cb6f8392": {
+          "matches": true,
+          "reason": "A person relaxing on a bed while checking their smartphone depicts personal digital engagement and app consumption."
+        },
+        "2188c1421cd0689bc2a19860ba5d0e408ac15ae04d6d2e989f8ef4049c673b44": {
+          "matches": true,
+          "reason": "The footage shows someone working on a laptop surrounded by charts and documents, effectively illustrating digital work and marketing tools affected by an outage."
+        },
+        "d0e471f410d14900a83bfc0227b4599a03e572f1cf435f5576096fff3d31a21e": {
+          "matches": true,
+          "reason": "The shot of a laptop displaying graphs and spreadsheets connects well to the discussion of digital marketing and platform dependence."
+        },
+        "7720e1e21e980f1307eddf25c3962b8584171cbc14d16904a94bab3a21cd5500": {
+          "matches": true,
+          "reason": "The smartphone screen displaying stock market data and financial numbers relates to the business impact of tech outages."
+        },
+        "0eed1b693f464a9319dce143935c46e3cf411fbbd9481c21ff776521744eda3a": {
+          "matches": true,
+          "reason": "Business professionals analyzing data charts on screens visually reinforce the theme of corporate reliance on digital platforms."
+        },
+        "acac56fb363777f3307b7fcf3d461ef0b6c82ce84a05d1e24c560bbf409ad02b": {
+          "matches": true,
+          "reason": "The keyboard close-up represents digital device usage and the technical nature of online platforms."
+        },
+        "e906b9b5db8cbac6baf8951f05e3416c479cd3d45bcd0cd3771ad72506fb842c": {
+          "matches": true,
+          "reason": "A person working on a laptop relates well to online activity and digital dependency."
+        },
+        "26c77addfbac588dad1c6782d1900121379305dd9b80719aeec735c2650500be": {
+          "matches": true,
+          "reason": "Shows someone using a laptop in a domestic/work setting, fitting the theme of digital life."
+        },
+        "75381a9cbcfe3c1a0c3ab03dc1182a79b6f46c42d4015f363bba13429a4d00a6": {
+          "matches": true,
+          "reason": "Displays computer monitors and digital workflows, directly relating to online services and platforms."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "0e4335196445080e": {
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
@@ -21036,9 +21095,12 @@
       "discovered_at": "2026-12-21T08:50:44.427134+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6d08465b7b299c2b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:02.437599+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:55:28.681274+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "1860d703e5774b23": {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -21052,9 +21114,66 @@
       "discovered_at": "2026-12-21T08:50:44.786914+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1860d703e5774b23",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:02.589204+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:55:55.460996+00:00",
+      "stock_reviews": {
+        "7fb24ff2cc1529bd0c28d7bf778012dfd983920a1809978bedde9c2b17d9a837": {
+          "matches": true,
+          "reason": "The frame shows a person playing a video game, which is relevant to a video about a game sequel."
+        },
+        "387bdda1c0bd0f07f711d40d2f17bccbb4d8d3f3c79a1ba9c53b7f42bc47b01b": {
+          "matches": true,
+          "reason": "The frame shows a person using a game controller, directly relating to the video topic about a video game."
+        },
+        "7901cc26ed63a3dbb5a563793f97d5b7508a7841908f5cd2e62c50637d478190": {
+          "matches": true,
+          "reason": "The frame depicts gameplay with a controller, fitting the video game context."
+        },
+        "e18b0c2c7619de99b0cb79fb188f6e4b57121958e60f00aaa3bd874156aa8dd3": {
+          "matches": true,
+          "reason": "The frame features someone playing with a gaming controller, perfectly illustrating the video game topic."
+        },
+        "9b543f2cdad832a60b749f4ecba5ff251c6edeb933a98d6f181a7d7b1cbe6f99": {
+          "matches": true,
+          "reason": "Shows someone working on a computer, fitting the context of game development and production."
+        },
+        "4c94252af983631f89df502077ab4e7273452111f998db422a20ba2bab20e1e1": {
+          "matches": true,
+          "reason": "Depicts someone typing on a laptop, relevant to software development and game creation."
+        },
+        "005148520c9a4610d2727e6ae3b83112272a1d23109721b8e7cf112e1a1cc24e": {
+          "matches": false,
+          "reason": "Abstract graphic of a glowing purple geometric sphere, which is too generic and unrelated to the specific video topic."
+        },
+        "982c340c3875a9c7b57b409871aa7e1f059cbc8bce454e8ddf98d5fde1768715": {
+          "matches": true,
+          "reason": "Displays video editing and production setup, representing game development and media creation."
+        },
+        "124dc6c2819740ee2bddb6f917998c321a8f8b93989d5d31b26ea3a8e3e2d812": {
+          "matches": true,
+          "reason": "The car driving on a dirt road aligns well with the action themes of a James Bond game context."
+        },
+        "584e63013eb605adbff2de285a56d4b776e43d8b21808467bbca6f3a825b5b26": {
+          "matches": true,
+          "reason": "The high-action dirt track and stunt driving fit the dynamic set pieces mentioned in the video."
+        },
+        "22a6afa3bb7b6d3355c7fc5bb1ff91876fa111211af2309dea07f60afcfc3ea1": {
+          "matches": false,
+          "reason": "A skate ramp is generic and does not meaningfully relate to the spy franchise or action game context."
+        },
+        "93672f2849bea989340da7e2ec85105ae827dc187ad154252a5630856aea6ab8": {
+          "matches": true,
+          "reason": "The motocross action track supports the theme of crazier action and spectacular set pieces."
+        },
+        "a103479967865eed7c817dbbf3f259c0e3b6ba90f44a9d5229ce95280a9cd2e6": {
+          "matches": true,
+          "reason": "The footage shows fast-paced action involving a motorcycle and stunt riding on dirt, which fits well with the video topic about a James Bond action game sequel featuring crazier action and spectacular set pieces."
+        }
+      },
+      "blocker": "Framing gate: persistent black matte; rerender or replace footage"
     },
     "23c80a1e14b23657": {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -21068,9 +21187,12 @@
       "discovered_at": "2026-12-21T08:50:44.969569+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "23c80a1e14b23657",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:02.757148+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T20:56:49.053186+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "e134501b6e2cde9a": {
       "title": "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery - Beinsure",
@@ -23549,47 +23671,378 @@
       "status": "QUEUED",
       "created_at": "2026-12-22T15:02:06.783165+00:00",
       "attempts": 0
+    },
+    "6a9c83c4b351bd6c": {
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:27:52+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T20:53:52.764006+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6a9c83c4b351bd6c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:26.897929+00:00",
+      "attempts": 0
+    },
+    "646bb38206769a45": {
+      "title": "Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director - SeafoodSource",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQTFtTzRpWUVYTDNIdmxkUDlSSk5sZFJpS3UxWC1wZlZyQ25EUXltczRHdmw3SW5VNTBRRERwZ2RQaGhLTVZ0TGVacnRjQXBvcGV3MGlpWWF4M3MzeUNjeEtUZVYtMUJSeHRRTmFVZHBnQW1sVTlEM3plMjYtWExoWF9HS3dDa2NaeDdOTGpNME9XY3Z6NFlZZFdiQUN6eURVT09JYk5mM1BkVDluY0tXVTdFZkZXbFhIRFdZTlgzaFE1Ni1DLTFfd3lhenBWX21TZ1JjOXkyZ2J6bzhsN2lwNldjYzRkN2c?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T19:33:30+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:21.729374+00:00",
+      "id": "646bb38206769a45",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:27.225464+00:00",
+      "attempts": 0
+    },
+    "80fb4ef1c3e02832": {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:04:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T20:53:47.346287+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "80fb4ef1c3e02832",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:27.370181+00:00",
+      "attempts": 0
+    },
+    "927463283405d6fc": {
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:01:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T20:53:52.958021+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "927463283405d6fc",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:27.561645+00:00",
+      "attempts": 0
+    },
+    "6e3c881cd4f3ff5e": {
+      "title": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem5lMURUaUxycEVndENVZjFiOHFpQ2tfbUROM3VzUWN0YVNzNW9hYmZ3U210TjduRy1Bellhc0ZjR2UyQ1NvNmJTOEpGNzk5eHo3N09NUDdXODJ5Uno0U09zRXFLZ1BqY0xNSVVlX1MtN1JWTnZOd0tscC1PM1JsYXNxWHJYSm5meElqMjlFRnI4YVVJTjZDcGdSUDN4ZFXSAaQBQVVfeXFMTk9KWU9BcUViNFA4WFN6STQzbzJvb1dlOWRFckVPR19vSEdKUmVGMHZLdFN5MFdkZW85UEt6VGlmM2dWQzAzSE11aXdKb2hSVGdGcDIwWHJpZVlseU85MllhcGZhekUyVThlUWZQR0tMdThKaFk3SzFKeENpMzBOcEFQdU82WlhCRHpDaXp0a3IzbzN4TGl4SUFFZVl0ZWlhYTFlVTM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T18:54:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:22.300728+00:00",
+      "id": "6e3c881cd4f3ff5e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:27.891704+00:00",
+      "attempts": 0
+    },
+    "ac38cfb78864cd79": {
+      "title": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library - CBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0F5QmpHc1FiTXlaNWltVWlOTmlmN21URmVRdm9KaGlJV1BvSy16bGhNMFo2ZWlieER1SHdDNWlhNGJvcVdUZ2ZNU0xINzZhRlBBMmxFMWlUV2ZVQ1BIcmQxSWUxbWVZeHVCYmRpNVlkWG5mQ1Awb3NPemd3LVlrUA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T18:34:53+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:21.137487+00:00",
+      "id": "ac38cfb78864cd79",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:28.132901+00:00",
+      "attempts": 0
+    },
+    "d55776ea7f4ece6a": {
+      "title": "‘Avengers: Doomsday’ Post-Credits Scene Explained: Why Every Theater Can Now Show It - Geek Vibes Nation",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFFWX01DUFRnVUtsUHFWNmtBalIzWXk1N3NwWWMwZjRjSnJMdHpSRXQ4NDJRUjBfX2Qxa3BPbkkzNXVMTmtfQXZvY0J2bmQ3dVMxTG5SaHZ5T3Y2Z25VWDR3S2tyUnZESWxZYXNRUG1ibUtQeVZsbWhTU3B3STdtMQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-22T20:53:58.354895+00:00",
+      "id": "d55776ea7f4ece6a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:28.389680+00:00",
+      "attempts": 0
+    },
+    "dfb389158406850c": {
+      "title": "“Misinfo-Wrapped” reveals the misleading and deceptive YouTube videos you watched this year",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/22/misinfo-wrapped-youtube-misinformation-recap-mit-media-lab/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:04.324904+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dfb389158406850c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:28.623669+00:00",
+      "attempts": 0
+    },
+    "16d348f8a95d873a": {
+      "title": "‘You Can See Everything’ hype is helping Chipotle launch a new ad campaign",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/18/nathan-fielder-chipotle-you-can-see-everything-gift-card/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:05.907255+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "16d348f8a95d873a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:28.822603+00:00",
+      "attempts": 0
+    },
+    "9b66b54ab42362ec": {
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:07.234777+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9b66b54ab42362ec",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:29.029743+00:00",
+      "attempts": 0
+    },
+    "c951e6a1bef77058": {
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:13.579433+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c951e6a1bef77058",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:29.261811+00:00",
+      "attempts": 0
+    },
+    "a2b67412e180b523": {
+      "title": "Brook to come out of retirement to face Eubank in Manchester",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:13.760614+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a2b67412e180b523",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:29.439009+00:00",
+      "attempts": 0
+    },
+    "e8859fc0ffe48fe3": {
+      "title": "Man Utd consider move for England striker Toney",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:13.906909+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e8859fc0ffe48fe3",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:29.581283+00:00",
+      "attempts": 0
+    },
+    "0b1a341417503831": {
+      "title": "What Does Childish Gambino’s “Letter Home” Mean? The 2011 Song Explained - RouteNote",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0kwbkNRZEJsWHV1MlVKYXZUQWtmVUxDRGlJUG5jbjN3WnN1ekFfRzRqOWtWX25mX0MyUWd3UlBFdndONGswaUs1Q0hNTm9OaWpYQ21xWTdnR05rWnJBRi1KcWNySjQ1M3FNOUlIMDFRajk5T2l5UGtBMl8yWUYwRWdmUnhDSnd1Tkh4cWVRNTloakZzU2FsMFpReWlMUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T20:54:15.927863+00:00",
+      "id": "0b1a341417503831",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:29.800685+00:00",
+      "attempts": 0
+    },
+    "9d4e1dbb68ba2b93": {
+      "title": "What the Heck Did I Just Witness in That Avengers: Doomsday Post-Credits Scene!? - IGN",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnlyLWNJd3NwWjN0UXlLWXhoQkt2bmUyUDlucWZqYVhFSndUYkV4dmJ0UDUzZ1Y2WEZyQzdXLWgxT2pLcVl4eUdRaGVvdVRXQnI4X2hjNkI3S1djaVI1VTFqc2tPdV9kUXpfTWxDaU1uMW43LXptbksxbjZITDBkb1JBRHdScVNRd2hSRHVqN2haaGY2RmYxNQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:00.878084+00:00",
+      "id": "9d4e1dbb68ba2b93",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:30.028281+00:00",
+      "attempts": 0
+    },
+    "ef7d7fadfc89b05e": {
+      "title": "‘Avengers: Doomsday’ Fans Spot Mysterious Scarlet Witch Clue in Post-Credits Scene — Is Wanda Already Fighting Back Against Doctor Doom? - JubileeCast",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaTZjTG1VMGpENGVVdnV4alVIdDZiZXE3MllXb0RFQlFiLUpVdnVxZWFQaVFvaWEwdklDMEVJMVp5djlOTkJOcFdqTmh6QnNmY3puN0JPWlJUTUNwMW1WUU04RjNESV9YdXhaTnpZTkp6WExVWVFCMm52WTRyWGhieUI4c1owRFdhcTlQd1M3YTRMeXE3NzRhU3lPYy1pRUx1ZHhEZkVraVpBR1ROYlBieUdneDZmUVhKTTh1c0FtbloyUXgxS2Y2QXVRT01LZHh1Y0NEbFQxcXBMSUxDVkNUbzhNUV8taGRmVkVuZmpIa1J1Z1V3RE9NbW1LdmgwRFZjUjd4bjRzb1kwMDZ0cl9saWs1eEVlbmZTVWhOaUNQRnZUdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:01.239810+00:00",
+      "id": "ef7d7fadfc89b05e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:30.387821+00:00",
+      "attempts": 0
+    },
+    "28fb5a8a9120441d": {
+      "title": "5 pills that could reverse ageing (including some you may already take) - BBC Science Focus Magazine",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rZkxPeWY1RFd5ZkxrVDdScFNveXgxRFItbW00NG53VTFnQkVoRGlZdFBNNmpzT2NPSVVSV0h2TzVqa3M0T3IzbXVCTk00UWlFVlM0WnJLTmR2ejBwVkZaZzcta2V1eVFVQ0xkRzJyeVRpamlIOGRN?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:11.385764+00:00",
+      "id": "28fb5a8a9120441d",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:30.639638+00:00",
+      "attempts": 0
+    },
+    "54f230ab6b2bd578": {
+      "title": "Was Ariana Grande’s “Baby I” Originally Written for Beyoncé? - RouteNote",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczU2OHRqYjNPNkNuUnpEbnRPWDh6dW91UE1pV3ZMejI4ZVYtNi15MmtjUVluSWFFMTh5YUVNM2k5bVFIbVZ0V0MzMk0tRURpWnM1QUN1ZHpMdC0zSkw2VldZVExhaS03NU1keUw3TS15UlBXajdlWVZuNEk3TjVxNnFPenFCTHJIUjZOYjRB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:15.317860+00:00",
+      "id": "54f230ab6b2bd578",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:30.826991+00:00",
+      "attempts": 0
+    },
+    "05f496e82572f777": {
+      "title": "Who Is North West? Age, Parents, Siblings and Music Career - poptvculture.com",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MVVRWbFRfcXFVY1NscjNhSlJTb3Q2d2taaGx3b0dKTl9IUzkxa2swbUdKZjY2Vnl1blNYLThDd21OY0E1QktYbG1xcDRwODF3TU4xWVNB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T20:54:17.510760+00:00",
+      "id": "05f496e82572f777",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T20:54:31.022702+00:00",
+      "attempts": 0
+    },
+    "9009002cc2edc41f": {
+      "id": "9009002cc2edc41f",
+      "title": "23 Medieval Warm Period Fact Vs Fiction",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T21:02:06.321678+00:00",
+      "created_at": "2026-12-22T21:02:06.321694+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/23medievalwarmperiodfactvsfiction/23_Medieval_Warm_Period_fact_vs_fiction.mp4",
+        "title": "23 Medieval Warm Period Fact Vs Fiction",
+        "description": "This video looks at the scientific research to answer three basic questions: 1) Was the Medieval Warm Period global? 2) Was it warmer than today? 3) And what does this all mean anyway? I examine the internet feud over the hockey stick and the various myths and misinterpretations about the Medieval Warm Period that seem to be rife on the Internet. My sources for the myths are blogs and videos; my sources for the facts are scientific papers. <br /><br />CORRECTION AT 5:51: The graph without recent temperatures is not the work of a blogger after all, it comes from the researchers themselves. This does not change the fact that this graph was used by the Daily Mail to incorrectly infer that the MWP was warmer than today, while the graph the researchers used to show recent temperatures was not shown. <br /><br />It is worth noting that a recent study could not find any evidence that the Medieval Warm Period was global (\"No evidence for globally coherent warm and cold periods over the preindustrial Common Era\" -- Nature, July 2019.) <br /><br />SOURCES <br /><br />0:45 Christopher Monckton interview with Michael Coren <br /><br />01:23 -- co2science.org/data/mwp/regions/northamerica.php <br />and <br />http://scienceandpublicpolicy.org/ima... <br /><br /><br />02:18 Ibid <br /><br />02:42 \"Global-scale temperature patterns and climate forcing over the past six centuries\" -- ----- Mann Bradley and Hughes, Nature 1998 <br /><br />02:50 \"Northern Hemisphere Temperatures During the Past <br />Millennium: Inferences, Uncertainties, and Limitations\" Mann Bradley and Hughes, American Geophysical Union. 1999 <br /><br />03:03 \"Hockey sticks, principal components, and spurious significance\" -- McIntyre and McKitrick, Geophysical Research Letters 2005 <br /><br />03:18 \"Surface Temperature Reconstructions for the Last 2,000 years\" National Academy of Sciences <br /><br />03:41 \"Ad Hoc Committee Report on the 'Hockey Stick' Global [sic] Climate Reconstruction\" -- Edward Wegman, published in Computational Statistics and Data Analysis 2008 <br /><br />\"Climate study gets pulled after charges of plagiarism\" http://www.usatoday.com/weather/clima... <br /><br />04:21 \"Proxy-based reconstructions of hemispheric and global surface temperature variations <br />over the past two millennia\" Mann et al, PNAS 2008 <br /><br />05:10 \"Orbital Forcing of Tree Ring Data\" Esper et al, Nature Climate Change 2012 <br /><br />05:20 Daily Mail story: http://www.dailymail.co.uk/sciencetec... <br /><br />06:23 \"A NEW RECONSTRUCTION OF TEMPERATURE VARIABILITY IN THE EXTRA-TROPICAL NORTHERN HEMISPHERE DURING THE LAST TWO MILLENNIA\" Lungqvist, Swedish Society for Anthropology and Geography 2010 <br /><br />07:00 \"Catastrophe Denied\" by Warren Myer <br /><br />07:37 \"Highly variable Northern Hemisphere temperatures reconstructed from <br />low- and high-resolution proxy data\" -- Moberg, Nature 2005 <br /><br />08:21 \"A 2000-YEAR GLOBAL TEMPERATURE RECONSTRUCTION <br />BASED ON NON-TREERING PROXIES\" -- Loehle 2007 <br /><br />08:28 Joannenova.com <br /><br />08:40 \"Correction to: A 2000-YEAR GLOBAL TEMPERATURE <br />RECONSTRUCTION BASED ON NON-TREE RING PROXIES\" Loehle 2008 <br /><br />08:50 Ibid <br /><br />09:01 http://www.skepticalscience.com/new-r... <br /><br />09:15 \"The Great Global Warming Swindle\" -- by Martin Durkin Channel 4 <br /><br />09:26 \"Global Warming Sunspots Explained\" by David Archibald <br /><br />09:31 \"Catastrophe Denied\" by Warren Myer <br /><br />09:35 \"The Truth About Global Warming\" by David Icke <br /><br />09:48 IPCC report, Chapter 7, 1990 <br />10:10 McIntyre <br /><br />10:19 \"High-resolution palaeoclimatology of the last millennium: a review of current <br />status and future prospects\" Jones et al, The Holocene, 2009 <br /><br />11:40 Global Warming (or is it Global Cooling)' http://rogerfromnewzealand.wordpress.... <br /><br />14:59 Joannenova.com <br /><br />17:24 \"Unstoppable Solar Cycles\" <br />https://www.youtube.com/watch?v=Cl4Pz1... <br /><br /><br />19:10 \"Extra-tropical Northern Hemisphere land temperature variability over the past 1000 years\" Cook et al., Quaternary Science Reviews 2004 <br /><br />19:24 \"Long-Term Aridity Changes in the Western United States\" -- Cook et al, Science 2004 <br />See also: \"Drought Reconstructions for the Continental United States\" -- Cook et al, Journal of Climate 2004 <br /><br />19:27 \"The 'Mediaeval Warm Period' drought recorded in Lake Huguangyan, tropical <br />South China\" -- Chu et al, The Holocene 2002 <br /><br />19:29 \"Amazonia suffered immense drought between 700-800 AD and 1000-1100 AD\" (Fire, Climate Change and Biodiversity in Amazonia: a Late Holocene Perspective. M. Bush. Phil. Trans. Royal Society. 2008. Archaeological Evidence for the Impact of Mega-Nino Events on Amazonia during the past two Millennia. B. Meggers. Smithsonian. 1994.) <br /><br />19:33 http://www.newscientist.com/movie/usmap <br /><br />19:45 \"Drought Under Global Warming: a review\" -- Aiguo Dai, Wiley Interdisciplinary Reviews: Climate Change 2011 <br />https://www2.ucar.edu/atmosnews/news/...",
+        "attribution_url": "https://archive.org/details/23medievalwarmperiodfactvsfiction",
+        "creator": "potholer54",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Clipper source exceeds the 20-minute CPU/transcription limit"
     }
   },
   "budget": {
     "day": "2026-12-22",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 1
+    "ai": 21,
+    "pixabay": 13
   },
-  "content_cycle_index": 4,
+  "content_cycle_index": 5,
   "content_batch": {
-    "category": "movies",
-    "completed": 3,
-    "story_keys": [
-      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
-      "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him",
-      "how good tv direction hones in on character especially really young characters"
-    ],
+    "category": "sports",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
-      "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-      "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T15:02:06.815978+00:00",
+    "started_at": "2026-12-22T20:54:31.056790+00:00",
     "attempted_ids": [
-      "8fcaf46d049fcb7a"
+      "814ab701ac8d21cc",
+      "9cf1c3b8f92869c1",
+      "1409b7fe382c302a",
+      "6d08465b7b299c2b",
+      "1860d703e5774b23",
+      "23c80a1e14b23657",
+      "9009002cc2edc41f"
     ],
-    "completed_ids": [
-      "8fcaf46d049fcb7a"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "8fcaf46d049fcb7a": 1
+      "814ab701ac8d21cc": 1,
+      "9cf1c3b8f92869c1": 3,
+      "1409b7fe382c302a": 8,
+      "6d08465b7b299c2b": 0,
+      "1860d703e5774b23": 8,
+      "23c80a1e14b23657": 0
     },
-    "finished_at": "2026-12-22T15:03:02.462112+00:00",
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "not_needed",
-    "gemini_request_attempts": 1
+    "deferred_draft_ids": [
+      "1409b7fe382c302a"
+    ],
+    "categories_deferred": [
+      "culture"
+    ],
+    "finished_at": "2026-12-22T21:02:10.964916+00:00",
+    "attempted": 7,
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
+    "local_fallback_diagnostics": {
+      "queries": 12,
+      "discovered": 7,
+      "eligible": 5,
+      "attempted": 1
+    },
+    "gemini_request_attempts": 20
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -23752,5 +24205,5 @@
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 4
+  "local_query_cursor": 5
 }
