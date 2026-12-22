@@ -12951,7 +12951,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -13065,8 +13065,7 @@
           "matches": false,
           "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -14145,7 +14144,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -14204,8 +14203,7 @@
           "matches": false,
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -14251,7 +14249,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -14382,8 +14380,7 @@
           "reason": "A pill dropping into a drinking glass is generic footage that does not relate to biological research, gene sequencing, or laboratory processes."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -15073,7 +15070,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-11T00:39:11.668319+00:00",
       "id": "4be373e6c969b387",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -15215,8 +15212,7 @@
           "matches": false,
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
-      },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      }
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -19496,13 +19492,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:35.167540+00:00",
       "id": "aaa1ae06fb6f3f87",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:47:50.530175+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T00:03:25.739302+00:00",
-      "stock_reviews": {},
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "stock_reviews": {}
     },
     "79e4525ea0d622a6": {
       "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
@@ -20310,11 +20305,11 @@
       "discovered_at": "2026-12-16T01:54:35.762085+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8fcaf46d049fcb7a",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-16T01:54:49.596334+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T00:07:09.858239+00:00",
+      "last_attempt_at": "2026-12-22T15:02:06.872011+00:00",
       "stock_reviews": {
         "c5a85ecd69558e87f0bb24403c8a0f6bbda3284bf9d71be90569f50224a17019": {
           "matches": true,
@@ -20455,10 +20450,47 @@
         "d52380d7af6815662c44c1ba81dcef725ac826434d88b8c4fbd72b26712a2e92": {
           "matches": false,
           "reason": "This frame shows an adult couple embracing outdoors in a city, which does not relate to the video topic of directing and protecting children on television sets."
+        },
+        "0721c150963fd1039e93fb7f08cb62511f915a372877accbca5199489412088a": {
+          "matches": true,
+          "reason": "The shot depicts video production monitors and editing equipment, which relates well to the topic of TV direction."
+        },
+        "bd583d1d741878585ce9eb60ed38d05a1325ee29904beb3e816d5b50b7406a46": {
+          "matches": false,
+          "reason": "This shows a man with sci-fi or digital interface overlays, which is unrelated to directing children in television."
+        },
+        "264a88731f9f9af346718844de902d2eae97b1d689bd4478e407cdc8cb516a01": {
+          "matches": false,
+          "reason": "A close-up of a hand tapping a tablet is too generic and lacks a meaningful connection to TV direction or the video narrative."
+        },
+        "b8a44fb8201778ccf7b773178023fa16e21093fca318a951f2efd5e31dee0bf3": {
+          "matches": false,
+          "reason": "Programming code on a screen is generic computer B-roll and does not relate to TV direction or character work."
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "edit_analysis": {
+        "video_sha256": "64e81731c0845ff15aa45439f0380e76f997a64eb149af7c613b29c74acd14a7",
+        "duration_seconds": 27.44,
+        "cut_times": [
+          7.821029,
+          19.531055
+        ]
+      },
+      "video_sha256": "64e81731c0845ff15aa45439f0380e76f997a64eb149af7c613b29c74acd14a7",
+      "completed_at": "2026-12-22T15:03:02.422845+00:00",
+      "source_story_urls": [
+        "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/"
+      ],
+      "rendered_pixabay_creators": [
+        "Coverr-Free-Footage",
+        "Engin_Akyurt",
+        "Kastillon",
+        "adege",
+        "adonyig",
+        "iddea_photo",
+        "ninosouza"
+      ]
     },
     "58177af939090e48": {
       "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -21081,12 +21113,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:48.908809+00:00",
       "id": "61f3dd176f4b5c53",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:51:03.408612+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:52:51.676427+00:00",
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+      "last_attempt_at": "2026-12-21T08:52:51.676427+00:00"
     },
     "e31bab802913aaf0": {
       "title": "Music - Theories of musical meaning since the 19th century - Britannica",
@@ -23284,44 +23315,281 @@
       "status": "QUEUED",
       "created_at": "2026-12-22T07:11:53.714606+00:00",
       "attempts": 0
+    },
+    "e2c0b7d5db2f2d34": {
+      "title": "Chilean police use water cannons against river pollution protesters",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T14:46:32+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T15:01:31.245961+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e2c0b7d5db2f2d34",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:04.311099+00:00",
+      "attempts": 0
+    },
+    "301de89f35706a76": {
+      "title": "Mexican president warns U.S. not to invade Cuba - CBS News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcVlOSllYYnpCcVlJcEhxX3ZGWHlqZ0paM2ZFeFNCZW5qUlZSM0plUVNEd215dGVzX2x2LThsZklVX3FSSU80UkVHc0h0d2ZmbWNGYjYyS1l1aC1uQjRsQ3VNWUV3X0FadG1OZkp4bmptcl8wSkRJSkJHRkE1aWNwMGxuU28zTVlzUWQ1R2dB?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T13:18:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T15:01:59.125182+00:00",
+      "id": "301de89f35706a76",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:04.454130+00:00",
+      "attempts": 0
+    },
+    "db86dda6b9104ff9": {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T14:38:28+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T15:01:26.442618+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "db86dda6b9104ff9",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:04.601845+00:00",
+      "attempts": 0
+    },
+    "c5c0a37d2e7d2c95": {
+      "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T14:37:56+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T15:01:31.421119+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c5c0a37d2e7d2c95",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:04.775905+00:00",
+      "attempts": 0
+    },
+    "71d91888c65a5b72": {
+      "title": "‘A tremendous journey’: Community College of Philadelphia’s first Black woman president was forged by mentorship - WHYY",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1VPNFEtRTM2WGZxcUNGNFp2ZE5qX1JXTmxBMFJEc3RUeFpWNU1qZ2d5QkE3S2d2MXBCaGdhOENIWWRnaTVGdmUtMXo0OEU4UENSQ1JmUDhyTkJ3V0FYajUwdlJOUFRac1hZVGdtemdnSEVnSFE2LWJVMEt3Nk85M3ZUeVFOOE9wdE9RSw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T10:44:52+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:02:00.376463+00:00",
+      "id": "71d91888c65a5b72",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.028458+00:00",
+      "attempts": 0
+    },
+    "ff38dd54d91cf586": {
+      "title": "Trump’s grip on Republicans weakened by Epstein veto - jiji press",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiUWE2dzJ6bHphRkNsaEI5bGU3Vlk4YTNlU3JVMFZaeTliODZibk9hLVZ4alpIQUFzR1ZON2cxcWlfUnl0M19UZFZlRngteEl0ZTk4?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T10:18:05+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T15:02:02.507767+00:00",
+      "id": "ff38dd54d91cf586",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.193824+00:00",
+      "attempts": 0
+    },
+    "e30a15183e2b3c16": {
+      "title": "What happens to Thor and Loki after Avengers: Doomsday? Their Secret Wars role explained - The Tab",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzkzRFA1ZHJrSjk4SmZBNC1ZZGU1Zkp1UnVGbC1ZcDhFSXRHdkhSUTdPSFBBRmdwNkY4ekY5dVl2aDFtczVSQnZ0OXMwOXhoMkowNi1jbFBLYzBfd3M1TWpZeWRReUhFU2NRZWxZekptdnl0UVg3Q0VBWXJXS2ZPNjdWQ2FQMW9YUmlDT05KU2tCd1ZNTW5QbThVTHozRENCYnNUYTZsemhzbWRSTC1GMU9odHF5WkxZQzNIMXFXbXUyYjNWU2Zr?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-22T15:01:37.097590+00:00",
+      "id": "e30a15183e2b3c16",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.417176+00:00",
+      "attempts": 0
+    },
+    "35515abe157fafce": {
+      "title": "Who Dies In ‘Avengers: Doomsday’? Every Death, Disappearance And Survivor Explained - Forbes",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQW10UlQ0dmo5N2NfS25yWExHdlEwS1RHMHVYeDNpVTFHM0RBc3J2bmdMVVlYaHBaVjQ3R2lZSmQwcEFRRVlkcjU0OEJsX2c1YlJfcVpBMXJvMEt6OGNhVl9RMU1ETk56MXg5LXBYN1pER2x3N1QyNVlvR2hObUl4eWdtOGpUanZoRmp6ZktnRmZnX1B5UDFVRGk3UkdvTHBYa3B0cjNlMmZnTVY5X1VtSWpQNlhCYk5DcHduVzdkdVRBT2g5WmlSLXdJZFNkdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:36.414555+00:00",
+      "id": "35515abe157fafce",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.617332+00:00",
+      "attempts": 0
+    },
+    "c10aa662a7065598": {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:49.867413+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c10aa662a7065598",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.751356+00:00",
+      "attempts": 0
+    },
+    "564ba30d41a9709d": {
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:50.464684+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "564ba30d41a9709d",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:05.875450+00:00",
+      "attempts": 0
+    },
+    "f6d34e771382a780": {
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:50.650892+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f6d34e771382a780",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:06.052286+00:00",
+      "attempts": 0
+    },
+    "b181be87eae08dac": {
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:52.476063+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b181be87eae08dac",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:06.219758+00:00",
+      "attempts": 0
+    },
+    "110babfbca782629": {
+      "title": "With Smith set to return, what are England's options?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:52.625137+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "110babfbca782629",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:06.358802+00:00",
+      "attempts": 0
+    },
+    "6a8c0cfd275f5dd4": {
+      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T15:01:52.800564+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6a8c0cfd275f5dd4",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:06.522127+00:00",
+      "attempts": 0
+    },
+    "4d4580a08b54d41b": {
+      "title": "Here’s What I Think Was Going On With Old Steve Rogers Given What We Know Now In Avengers: Doomsday - The Direct",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTFBXSGw2MU1fRW9jcHN4ZzR2eFdnTWthQmpIUTBDTnRDQkdQY1cxZEpSWHUxQ3RSVUlabmppVnIyUkpVUEY3dzJQamM2TmMwTVdqTnpWdjN2T0JnMzFUekk4bHZwUzJ1X2RUellOV3diZkR1dw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T15:01:38.268257+00:00",
+      "id": "4d4580a08b54d41b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T15:02:06.783165+00:00",
+      "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 96,
-    "pixabay": 62
+    "ai": 1
   },
-  "content_cycle_index": 3,
-  "content_batch": null,
+  "content_cycle_index": 4,
+  "content_batch": {
+    "category": "movies",
+    "completed": 3,
+    "story_keys": [
+      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
+      "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him",
+      "how good tv direction hones in on character especially really young characters"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
+      "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+      "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T07:11:53.745924+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
-    "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "categories_deferred": [
-      "movies",
-      "culture",
-      "sports",
-      "president",
-      "music",
-      "world_news",
-      "creators",
-      "science"
+    "started_at": "2026-12-22T15:02:06.815978+00:00",
+    "attempted_ids": [
+      "8fcaf46d049fcb7a"
     ],
-    "finished_at": "2026-12-22T07:11:53.827271+00:00",
-    "attempted": 0,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "local_fallback_diagnostics": {
-      "queries": 12,
-      "discovered": 6,
-      "eligible": 4,
-      "attempted": 0
+    "completed_ids": [
+      "8fcaf46d049fcb7a"
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "ai_requests_by_candidate": {
+      "8fcaf46d049fcb7a": 1
     },
-    "gemini_request_attempts": 0
+    "finished_at": "2026-12-22T15:03:02.462112+00:00",
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 1
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -23476,22 +23744,13 @@
       "completed_at": "2026-12-22T07:08:09.946704+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "637c8f1d24962759f6901e9b4b8787a76b8c1a704b6171c567ae56e352283974": {
+      "status": "UNCONFIRMED",
+      "video_sha256": "64e81731c0845ff15aa45439f0380e76f997a64eb149af7c613b29c74acd14a7",
+      "started_at": "2026-12-22T15:03:06.506078+00:00"
     }
   },
-  "deferred_content_batches": {
-    "movies": {
-      "category": "movies",
-      "completed": 2,
-      "story_keys": [
-        "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
-        "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
-        "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
-      ]
-    }
-  },
+  "deferred_content_batches": {},
   "local_query_cursor": 4
 }
