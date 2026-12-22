@@ -12951,11 +12951,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:53.267928+00:00",
+      "last_attempt_at": "2026-12-22T00:07:13.459108+00:00",
       "stock_reviews": {
         "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
           "matches": true,
@@ -13065,7 +13065,8 @@
           "matches": false,
           "reason": "The image shows a reel-to-reel audio machine, which has no connection to the topic of medical science, skeletal muscle, and glucose metabolism."
         }
-      }
+      },
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -13890,7 +13891,7 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
       "attempts": 5,
       "source_pipeline_version": 6,
@@ -14094,7 +14095,7 @@
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Candidate retry limit reached; replace with a fresh story"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -14144,11 +14145,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:48.311720+00:00",
+      "last_attempt_at": "2026-12-22T00:07:12.238058+00:00",
       "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds",
       "stock_reviews": {
         "5c5575b2309f412455e853d773af5554ebdc43d8da487bc0e06dcd4252549404": {
@@ -14203,7 +14204,8 @@
           "matches": false,
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
         }
-      }
+      },
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -15071,11 +15073,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-11T00:39:11.668319+00:00",
       "id": "4be373e6c969b387",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:43:44.723495+00:00",
+      "last_attempt_at": "2026-12-22T00:07:11.020473+00:00",
       "stock_reviews": {
         "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
           "matches": false,
@@ -15213,7 +15215,8 @@
           "matches": false,
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
         }
-      }
+      },
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -20311,7 +20314,7 @@
       "created_at": "2026-12-16T01:54:49.596334+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T00:01:11.615680+00:00",
+      "last_attempt_at": "2026-12-22T00:07:09.858239+00:00",
       "stock_reviews": {
         "c5a85ecd69558e87f0bb24403c8a0f6bbda3284bf9d71be90569f50224a17019": {
           "matches": true,
@@ -20455,7 +20458,7 @@
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "58177af939090e48": {
       "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -22212,56 +22215,396 @@
       "status": "QUEUED",
       "created_at": "2026-12-22T00:01:11.510944+00:00",
       "attempts": 0
+    },
+    "959979015e3d8f51": {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:02:47+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:06:37.268133+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "959979015e3d8f51",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:06.904139+00:00",
+      "attempts": 0
+    },
+    "a66273173331a198": {
+      "title": "US President Trump once again calls on the Fed to cut rates - Newsquawk",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcklFNk85VlltVG8zT3AtRlBCNDZXTFRHa3dNWU56XzUzSkg0dnNrZUcxSFZRdC01UmoxNFZTZWxLcWZlTFlDMFpFZ2lsdC1Ca2p1QWw4OWpXcVhYRlEzTkFVZW9oaDFGU3Yyam1hRU1MMkk3NlpXR0E3OTR6MzRzcUtWTVRSb1F1MUpwQi14NGhSWVhqOXctNXZjcw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T20:05:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:07:02.540535+00:00",
+      "id": "a66273173331a198",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.045055+00:00",
+      "attempts": 0
+    },
+    "2ff217722b9cc9b2": {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T22:52:24+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:06:36.321978+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2ff217722b9cc9b2",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.191795+00:00",
+      "attempts": 0
+    },
+    "af0924cdd1a0e492": {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T22:46:57+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:06:37.404214+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "af0924cdd1a0e492",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.337075+00:00",
+      "attempts": 0
+    },
+    "3b40cec56926442c": {
+      "title": "Iran issues horror WW3 threat to strike American bases across Middle East - Daily Express",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiaTc5TUJNSC01WHBPcFZBbVNrcEVoQ210Z2lBeGtyX2NtUS0yMmZPdnNpRW5CcTBVNVdfR2V1ODk3VVFXLURqYVdSZ1JGX3hINHhmZ3ZJb1V6WFNpYVZoWnNteHFrQ25qazBVVlJzUGw2SF84ZDhKN2FpdE5XdU3SAYQBQVVfeXFMTXphOW9FZ0NUQUtWcWRWTmNnOTFmX0tzMXpCZ0ZlVmF4Sk1jeTgzZmpGVzdmSnZUODc4djVONFhlZmVCVTRUMHpKVTQxMWtnZldfbHNGQ1h3djBFbVYwdUFZUkVQdW16WjBvckpFSEU5dEVia1drSmZEMWRlcUNKZGt3TG1r?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T18:05:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:07:04.743807+00:00",
+      "id": "3b40cec56926442c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.514490+00:00",
+      "attempts": 0
+    },
+    "45b728c4bfa2484c": {
+      "title": "Winter storm threatens holiday travel in US - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xXzhidmE1eFlRMVVBbS1nd2lTMlVOSzI3TVFxaF84UGx5QzV2U3J3R1RnME5hM2J6Z21mT2pNNFE2MmFpRVdVeVBxMEFZQ182X2w0T1BXNlc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T18:03:26+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:07:02.209762+00:00",
+      "id": "45b728c4bfa2484c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.614010+00:00",
+      "attempts": 0
+    },
+    "204bb348646fa49c": {
+      "title": "Stark Solutions? Doomsday's Shocking [Spoiler] Variant, Explained - Inverse",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9mdzQxeVJhOXZGdFExQm9TQXFieTQwNkZVVTh3SWJtRzB3aFhJQjQ0a3FaWmluYTgteDVEUFJDVVdSQ0dQVnJfbEw5VDRFOTlnbFVuWG5ZRWVLMno2VWRyXy16NWRTTVYzeW1SY19kNkJjdHpHc0E2U1dSdEliY0kxNkl6UHVVTGpRLVBTVHp1VDA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:45.277155+00:00",
+      "id": "204bb348646fa49c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.756018+00:00",
+      "attempts": 0
+    },
+    "9632815363f76c9e": {
+      "title": "Avengers: Doomsday's Most Confusing Moments Explained - Looper",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMWRPSjVHRV8yTkhWNWNtM2VTMFh6WktfaU5KbTZORURkWUN5X2ZELUFfVFhueThHNTQ1Z1ZrejBCTnZMUmhzY2xXalFicl94SXhBdTV4ZFZDZ2FIdVRNc09pYnhYcGNpTFVlVG0tOUpkUXNESm1iWE1TcXp3Q1UyUHBXeUZ2T1hRSXc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:45.616228+00:00",
+      "id": "9632815363f76c9e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:07.874093+00:00",
+      "attempts": 0
+    },
+    "6e1dafff7a592044": {
+      "title": "Avengers: Doomsday Easter Eggs: 10 Fun Hidden Scenes You Must Catch, From Kang's Helmet to Stan Lee's Nod - International Business Times Australia",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWN0RFBSY3JqZmVDOVkyaTVCVWwwU3RyOUJ3WDlTTGNydkJ5Q2tyc183a28zcVRSSDVDcUdUekE2TlBBOVRVaUMyUVozV0pyMmpuOVJoSVFHQlphUTJJSU9VRHg5ZGdYYWJHT2tHVnlxMzRPbEpDN0tmNDZQV2diTTBYNU9Dd3pHOFVRRF9R?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:45.890176+00:00",
+      "id": "6e1dafff7a592044",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.149196+00:00",
+      "attempts": 0
+    },
+    "452a58c350e68317": {
+      "title": "Tamara Joseph publishes 34-page document about the Ethan Klein affair, as he returns to H3 Podcast’s YouTube channel alone",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/17/tamara-joseph-ethan-klein-h3h3productions-hila-klein-h3-podcast-affair/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:51.790476+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "452a58c350e68317",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.381988+00:00",
+      "attempts": 0
+    },
+    "878ab858e63f195b": {
+      "title": "As sponsored post rates rose in 2026, the biggest creators got the biggest raises",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/17/sponsored-post-rates-influencer-marketing-upfluence/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:51.957976+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "878ab858e63f195b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.542644+00:00",
+      "attempts": 0
+    },
+    "aa9898fe880262c5": {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:58.498906+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "aa9898fe880262c5",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.657076+00:00",
+      "attempts": 0
+    },
+    "aae0d988dca0636a": {
+      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:58.623234+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "aae0d988dca0636a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.773985+00:00",
+      "attempts": 0
+    },
+    "4203e4a9ff56319e": {
+      "title": "'She's world-class' - Greaves' stock continues to rise",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:06:58.735923+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4203e4a9ff56319e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:08.880155+00:00",
+      "attempts": 0
+    },
+    "1a2234ec8fdfa656": {
+      "title": "Yale astrophysicist Priyamvada Natarajan urges students to embrace curiosity at Murty Science Spark event - The Times of India",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAJBVV95cUxPc3dBdjF4bzdfTXN6MmRiSUJ4eDRQMlZJX1VhR1JDN2NNdTFQb1dsQzdpX3VuZFI3YnozQ0Y2TWZIdVpxSTJkNjlVaXR3VGRjNm82SjBxV3BlOW1yQWF1MVE4aEVhTTN1cnR1RXVpT01uaUdwcHgzTGhiVkU0cDh3SGlTS3VmWW9jN3JkWXE4aDJsTUw5cDIyM2RpeFNlcWFYQ2ZTMjBROUhvcjhYR29sRTVjcGFkb3ZPSVpGUGJLOFRwX0o1dmpmY3FVcEFIcXFKbGZzcHZBOTAydVNVaHlncjM2WWRBbjRMRTJMNU52SEI2U3YtNGVGYTlrNjZETWIzcjJlQU9IMEJQbDZkNlVKcW9jMDNJVDEyVDBDNkpBak7SAaYCQVVfeXFMT01iQ0g1LUxaWUlwc3BhdkhUcDZwYlhpZkxMVkd5UU9PS3ByU1dyZkFfSFRiNWhFZkFpVTRxdXBPYmJ4ZUFVY2NTOUlHQzFBeG1aOWtkT2hyNGVCdlpDTHlNejdna0ZEbDJOY3FhZmVIc0xTdWxvQ25KYThYTGhUX1NjU3pudlFNaDBXeU1NMHF5Y2dIaVVBQjd2Mml0OEIwaEw1OTVoZUtNZ2lSUGpXdDlwRVpNaDZ4VG9mU2FhWlEyT25zRWJLaW5EdGFjUWhCVW9aUVJKVkxmWDloWFdlTUtaSWo0Wkw1Q1N5Vy1QNi1xbktjcnNyLU84aWE3U0pURkxkcklJdkEyWjdBT2ZZU09LRTVoX1liazFRREdoS0VuZTd1TzFR?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:06:56.089468+00:00",
+      "id": "1a2234ec8fdfa656",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:09.115128+00:00",
+      "attempts": 0
+    },
+    "55ede8643f6f852d": {
+      "title": "Seafloor spreading | Evidence & Process - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Hby1TamRWd2lHM3ZxLTVia0NKUi1YWGw4a2xNR2tLOG5JeEo2WE9CaWhjZjFYRlg3a0pSenhMT1N2TG1taUtFNWdEY1pKOExVTm5RWFVEMmJQMzRoNk55akVtVQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:06:56.190470+00:00",
+      "id": "55ede8643f6f852d",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:09.214881+00:00",
+      "attempts": 0
+    },
+    "805c2eb46b286e38": {
+      "title": "Cosmic microwave background | Electromagnetic Radiation & Big Bang Theory - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpcnJwMDFtM0xGWUxlWXQ3cS02ZE9Oa0FmQ1RmOVFSbWM4ZnZOUjA2clRmaVVLcy1ITGhQbGJMQnItWlBzYms2aDNDYUdZM1JMS3VXS0g2NWxUWDFHUGdrRHdNVEk1S2cyYkYyU1A4Zw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:06:56.529433+00:00",
+      "id": "805c2eb46b286e38",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:09.370694+00:00",
+      "attempts": 0
+    },
+    "912dc793c3a4fbe4": {
+      "title": "Swan Lake in Stuttgart - tickets for United Classic Ballet at Liederhalle - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkI3ajdEVE5GN1FUM0lCZThkNTZ2Um82X1FXUHRSVEhlNlk2SU9EV3UtSzB6aWc4V2laZEdDZlJjYVRmNDBsWEI0Vk9aenBZamltcVE0b0lYdlptT0JVdTFlaDZHXzRsNlFQN1dEMGhNM0ZyUXBZNExPb1VNZ2Y0d2hUYWt5SHd6azU5V09jel9QYzNY?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:07:01.021033+00:00",
+      "id": "912dc793c3a4fbe4",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:09.542441+00:00",
+      "attempts": 0
+    },
+    "0919d1b65ee397e0": {
+      "title": "Carpenter Brut's 2027 European tour cancellation over insufficient ticket sales and automatic refunds for fans - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYmg3aUlYMVRidlNWV1lPVVQ0VFhfYWF3TlJtdXFJXzlJOVFFai1mQnkwLWo2czBIVnY3QjNMT2tWdzF0Q2w0TzlHdVJEdFR1Q1huV1Z0SlVnb2RJc3hoN3VHS2MxVFZQaENQWlJrVEpmeVJFbjU4NEdVVjB4MHVFNXBjdFpoSnBCUnZSZFdhWWc3WDFyamIzY3hLZjB6WU5HdVB6OFFpd1JUYUhGLUhhanl5eGw4dw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:07:01.254230+00:00",
+      "id": "0919d1b65ee397e0",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:07:09.773309+00:00",
+      "attempts": 0
+    },
+    "b2cd5bb518e16f4c": {
+      "id": "b2cd5bb518e16f4c",
+      "title": "Def Con 27 Conference - Brent Stone - Reverse Engineering  17+ Cars in Less than 10 Minutes",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T00:12:10.398257+00:00",
+      "created_at": "2026-12-22T00:12:10.398272+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://peertube.dsmouse.net/static/web-videos/a1918c4c-eeec-4ca7-9bc0-edc05a310349-480.mp4",
+        "title": "Def Con 27 Conference - Brent Stone - Reverse Engineering  17+ Cars in Less than 10 Minutes",
+        "description": "Brent provides a live demonstration reversing engineering 17 or more unknown passenger vehicle CAN networks in under 10 minutes using new automated techniques. These unsupervised techniques are over 90% accurate and consistent when tested using production CAN networks and different driving conditions. He then introduces the Python and R code used for the demo and posted to his public GitHub repository at https://github.com/brent-stone/CAN_Reverse_Engineering. The Dissertation explaining how the code works is also posted.\n\nBrent Stone\nDr. Brent Stone is a Cyber officer with the U.S. Military. His professional experience includes 10 years of IT and cyber work in North America, the Middle East, and Asia. The focus of his PhD research was developing AI methods to help security researchers overcome the 'security through obscurity' used in the automotive industry. He presented initial findings at the 2018 IEEE Connected and Automated Vehicles Symposium and is an active member of the Open Garage's car hacking group. He holds a B.S. in Computer Science from West Point, M.S. in IT security from Carnegie-Mellon, and PhD in Computer Science from the Air Force Institute of Technology.\n\nGithub: https://github.com/brent-stone",
+        "attribution_url": "https://peertube.dsmouse.net/videos/watch/a1918c4c-eeec-4ca7-9bc0-edc05a310349",
+        "creator": "mouse",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "ce0ce350a06dcb5b": {
+      "id": "ce0ce350a06dcb5b",
+      "title": "Fatal Flight audiobook: Chapter Two: Airborne at Last (4/14)",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T00:14:46.686429+00:00",
+      "created_at": "2026-12-22T00:14:46.686446+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-765mTZAv6QI/765mTZAv6QI.mp4",
+        "title": "Fatal Flight audiobook: Chapter Two: Airborne at Last (4/14)",
+        "description": "Download this audiobook, view the figures in the print version, or read the appendices at http://www.engineerguy.com/airship. Fatal Flight: The True Story of Britain's Last Great Airship is written by Bill Hammack and read by the author.<br /><br />Fatal Flight brings vividly to life the year of operation of R.101, the last great British airship—a luxury liner three and a half times the length of a 747 jet, with a spacious lounge, a dining room that seated fifty, glass-walled promenade decks, and a smoking room. The British expected R.101 to spearhead a fleet of imperial airships that would dominate the skies as British naval ships, a century earlier, had ruled the seas. The dream ended when, on its demonstration flight to India, R.101 crashed in France, tragically killing nearly all aboard.<br /><br />    Combining meticulous research with superb storytelling, Fatal Flight guides us from the moment the great airship emerged from its giant shed—nearly the largest building in the British Empire—to soar on its first flight, to its last fateful voyage. The full story behind R.101 shows that, although it was a failure, it was nevertheless a supremely imaginative human creation. The technical achievement of creating R.101 reveals the beauty, majesty, and, of course, the sorrow of the human experience.<br /><br />    The narrative follows First Officer Noel Atherstone and his crew from the ship’s first test flight in 1929 to its fiery crash on October 5, 1930. It reveals in graphic detail the heroic actions of Atherstone as he battled tremendous obstacles. He fought political pressures to hurry the ship into the air, fended off Britain’s most feted airship pilot, who used his influence to take command of the ship and nearly crashed it, and, a scant two months before departing for India, guided the rebuilding of the ship to correct its faulty design. After this tragic accident, Britain abandoned airships.<br /><br />    Set against the backdrop of the British Empire at the height of its power in the early twentieth century, Fatal Flight portrays an extraordinary age in technology, fueled by humankind’s obsession with flight.<br /><br />This audio recording is released under a Creative Commons Attribution ShareAlike Non-Commercial License.<br /><br />Book Metadata<br />Publisher Articulate Noise Books | info@articulatenoise.com<br />Hardcover | ISBN 978-1-945441-01-1<br />eBook | ISBN 978-1-945441-02-8<br />Paper | ISBN 978-1-945441-03-5 <br />Audiobook | ISBN 978-1-945441-04-2<br />Audience 01 — General Trade<br />Subjects<br />HIS015070 HISTORY / Europe / Great Britain / 20th Century<br />TEC002000 TECHNOLOGY & ENGINEERING / Aeronautics & Astronautics<br />TEC056000 TECHNOLOGY & ENGINEERING / History<br />SCI034000 SCIENCE / History",
+        "attribution_url": "https://archive.org/details/youtube-765mTZAv6QI",
+        "creator": "engineerguy",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Clipper source exceeds the 20-minute CPU/transcription limit"
     }
   },
   "budget": {
     "day": "2026-12-21",
     "reset_timezone": "America/Los_Angeles",
     "ai": 96,
-    "pixabay": 60
+    "pixabay": 62
   },
   "content_cycle_index": 3,
-  "content_batch": {
-    "category": "movies",
-    "completed": 2,
-    "story_keys": [
-      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
-      "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
-      "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
-    ]
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T00:01:11.542532+00:00",
+    "started_at": "2026-12-22T00:07:09.802871+00:00",
     "attempted_ids": [
       "8fcaf46d049fcb7a",
-      "d7edbc8ed07a1a32",
-      "332c620417e84ec6",
-      "aaa1ae06fb6f3f87"
+      "4be373e6c969b387",
+      "2eaf715f2f305a4a",
+      "8de4a86ed5a99ce3",
+      "b2cd5bb518e16f4c",
+      "ce0ce350a06dcb5b"
     ],
-    "completed_ids": [
-      "332c620417e84ec6"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "8fcaf46d049fcb7a": 7,
-      "d7edbc8ed07a1a32": 3,
-      "332c620417e84ec6": 7,
-      "aaa1ae06fb6f3f87": 4
+      "8fcaf46d049fcb7a": 0,
+      "4be373e6c969b387": 0,
+      "2eaf715f2f305a4a": 0,
+      "8de4a86ed5a99ce3": 0
     },
-    "deferred_draft_ids": [
-      "8fcaf46d049fcb7a"
-    ],
     "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "finished_at": "2026-12-22T00:03:47.445949+00:00",
-    "attempted": 4,
-    "completed": 1,
-    "local_fallback": "not_needed",
-    "gemini_request_attempts": 21
+    "categories_deferred": [
+      "movies",
+      "culture",
+      "sports",
+      "president",
+      "music",
+      "world_news",
+      "creators",
+      "science"
+    ],
+    "finished_at": "2026-12-22T00:44:43.721488+00:00",
+    "attempted": 6,
+    "completed": 0,
+    "local_fallback": "deadline_exhausted",
+    "local_fallback_diagnostics": {
+      "queries": 8,
+      "discovered": 3,
+      "eligible": 3,
+      "attempted": 2
+    },
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -22409,6 +22752,20 @@
       "telegram_height": 1920
     }
   },
-  "deferred_content_batches": {},
-  "local_query_cursor": 0
+  "deferred_content_batches": {
+    "movies": {
+      "category": "movies",
+      "completed": 2,
+      "story_keys": [
+        "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
+        "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
+        "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+      ]
+    }
+  },
+  "local_query_cursor": 1
 }
