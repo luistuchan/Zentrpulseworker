@@ -13611,7 +13611,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:39:47.770335+00:00",
       "id": "0b218719b2d7b598",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:39:53.635201+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -13778,8 +13778,7 @@
           "reason": "This clip shows a walking path through a forest canopy, relating to the theme of mobility and walking."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "6961ab548be2e3d3": {
       "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
@@ -13891,11 +13890,11 @@
       "headline_score": 2,
       "discovered_at": "2026-12-10T12:06:23.092550+00:00",
       "id": "d7edbc8ed07a1a32",
-      "status": "HOLD",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:06:32.548323+00:00",
-      "attempts": 4,
+      "attempts": 5,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T17:56:59.025834+00:00",
+      "last_attempt_at": "2026-12-22T00:02:02.935842+00:00",
       "stock_reviews": {
         "ed1f0d0c1a93dd7d61855452b6d52cedd7a370cd791ca2ff92f9eeeaa5a26495": {
           "matches": true,
@@ -14094,8 +14093,8 @@
           "reason": "The footage showing a professional camera setup is acceptable as B-roll illustrating film production and cinematography discussed in the video."
         }
       },
-      "recovery_reason": "Script length outside target range: 49 words; need 54-90 for 30 seconds",
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Script planning reached its three-request limit"
     },
     "e45cf63b1711a21d": {
       "title": "Why Does Ava Max’s “Kings & Queens” Sound Like Bon Jovi? The Original Song Explained - RouteNote",
@@ -19494,9 +19493,13 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:35.167540+00:00",
       "id": "aaa1ae06fb6f3f87",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:47:50.530175+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-22T00:03:25.739302+00:00",
+      "stock_reviews": {},
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "79e4525ea0d622a6": {
       "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
@@ -20191,12 +20194,106 @@
       "discovered_at": "2026-12-16T01:54:35.636252+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "332c620417e84ec6",
-      "status": "HOLD",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-16T01:54:49.477159+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T17:58:18.120603+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "last_attempt_at": "2026-12-22T00:02:17.988750+00:00",
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "stock_reviews": {
+        "a587baa015459c6a53f03920e32029d4da28f600b32272970e9dc0419913f820": {
+          "matches": true,
+          "reason": "Shows people writing and collaborating, fitting the concept of a creative writing process or corporate planning for a movie."
+        },
+        "77a6dea8ed3e0007e07c6a65f9589388e136ce32732aed92cda8886a11cd4d3f": {
+          "matches": true,
+          "reason": "Depicts someone working at a desk, suitable as general B-roll for a corporate or production discussion."
+        },
+        "d62f8918ca4526551f0da44e1f8bd3ec900af922f37cc6a8bcf605c0671eb233": {
+          "matches": true,
+          "reason": "Shows a team working together in an office setting, aligning with discussions about corporate rescue missions and production."
+        },
+        "d4f48291c8b9fb17035ad465f6d572e54c1d3bcc67ab3943a2f067ddb505141c": {
+          "matches": true,
+          "reason": "Close-up of typing on a keyboard, relevant to scriptwriting or post-production work."
+        },
+        "a5d3bfdbcc059f40326ed279fed7b53ba97561ee9d2410f5d7c7bf172b425d62": {
+          "matches": true,
+          "reason": "The metalworking and industrial setting conceptually fits the themes of armor and creation in the video."
+        },
+        "cb51c7ebffb9dece725b531b942348fcc0cc063664c3c37734c635b4df0623f8": {
+          "matches": false,
+          "reason": "An abandoned medical mask on a bench is generic and unrelated to the Marvel Cinematic Universe review."
+        },
+        "c0f69f6818d920da46d9f931aa80feaa45d0e869243764f635e2edcbea08f9e2": {
+          "matches": false,
+          "reason": "A medical mask left on a playground slide is generic and unrelated to the video topic."
+        },
+        "a9f6af967349a47c7a2a4e81329f0fffc73a2416ce2443907936805eb456aed3": {
+          "matches": false,
+          "reason": "An empty subway escalator is generic footage unrelated to Avengers Doomsday or Robert Downey Jr."
+        },
+        "023d28132fc2cff7f7397b1a34c198c3116d1b586714d8493ad966b9208b26af": {
+          "matches": false,
+          "reason": "Candidate 1 is a solid green screen backdrop, which lacks meaningful context related to the video topic."
+        },
+        "80f57472c415fde09ed0d7718299f1e5badf55247fcaf2b5ce3713cefbbc9dad": {
+          "matches": false,
+          "reason": "Candidate 2 shows abstract dark textures that do not meaningfully relate to the Marvel Cinematic Universe or Avengers Doomsday."
+        },
+        "d605d4c789a26404b880f836fc46e842aae95f2d318996bf306402766f626a1f": {
+          "matches": false,
+          "reason": "Candidate 3 is an abstract pastel gradient animation that has no connection to the video topic."
+        },
+        "adfd9150217c245a5f3cc24990e3b6b51c41095e9d81ed7f06d0e4fe98b758e0": {
+          "matches": false,
+          "reason": "Candidate 4 is a generic digital tunnel animation that does not meaningfully illustrate the Avengers or filmmaking context."
+        },
+        "e244fd54bb20ac5bf331106d2bed9151a0f76ee66611a71417c5bc1bf09ce739": {
+          "matches": true,
+          "reason": "Shows a computer workstation setup suitable for post-production and digital editing work relevant to the video topic."
+        },
+        "f5183ee05df5b49c66feccec96679405f82213bd13852b65c7b679688c17ee48": {
+          "matches": true,
+          "reason": "Depicts video editing software and multiple monitors in use, fitting the theme of post-production and digital effects."
+        },
+        "22331e6df86f3655019c1a788c8d8f75dc3cd54a4f2e4163407c7a8e589e0d7d": {
+          "matches": false,
+          "reason": "Shows a close-up of a tablet being used to edit a portrait photo, which is unrelated to movie production or the video topic."
+        },
+        "f6a05acf02f6c9ec7d4da32ba28457e0e5ef369d383c811fd3b941880931aef1": {
+          "matches": true,
+          "reason": "The opening red theatre curtains fit well as illustrative b-roll for a movie review video topic."
+        },
+        "207fc39172d8ca09a2eca3fb14409b1cb40c15ffd230767c3799d0b24ea721e1": {
+          "matches": true,
+          "reason": "The animated projector graphic is a suitable, relevant piece of cinema-related b-roll for a movie review."
+        },
+        "ac5e039b2b544a39a6cf02a8ddabfae891cecd3f7172d68fbb68e8c69080dcfa": {
+          "matches": false,
+          "reason": "The generic aerial city view is too disconnected and unrelated to the specific topic of an Avengers movie review."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "16adc04a54cc0abe31664e7605ccfe3ac16c15a7a73c889d5b1e0e10f16992d4",
+        "duration_seconds": 28.51,
+        "cut_times": [
+          14.543685
+        ]
+      },
+      "video_sha256": "16adc04a54cc0abe31664e7605ccfe3ac16c15a7a73c889d5b1e0e10f16992d4",
+      "completed_at": "2026-12-22T00:03:25.709526+00:00",
+      "source_story_urls": [
+        "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+      ],
+      "rendered_pixabay_creators": [
+        "BoVibol",
+        "HeLLuX",
+        "Life-Of-Vids",
+        "messden",
+        "ninosouza",
+        "u_dtemfv9uhm"
+      ]
     },
     "8fcaf46d049fcb7a": {
       "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
@@ -20210,11 +20307,11 @@
       "discovered_at": "2026-12-16T01:54:35.762085+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8fcaf46d049fcb7a",
-      "status": "HOLD",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:49.596334+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T17:57:47.408405+00:00",
+      "last_attempt_at": "2026-12-22T00:01:11.615680+00:00",
       "stock_reviews": {
         "c5a85ecd69558e87f0bb24403c8a0f6bbda3284bf9d71be90569f50224a17019": {
           "matches": true,
@@ -20291,9 +20388,74 @@
         "3e048b3c9b24b87d0edd534d6714b3ee971d468d0dccff140494a039645a92e3": {
           "matches": false,
           "reason": "The shot shows an indoor fireplace and Christmas tree, which is unrelated to directing children or emotional safety in television."
+        },
+        "9895e47000a66434099cc6ef99559230bec4566f3eace5793779c0961eb4f72a": {
+          "matches": true,
+          "reason": "The vintage television set visually connects to the overall video topic of TV direction and production."
+        },
+        "c3dd94c8d530a54434df396b5b5050137ccf9e219096f44644de279c49f77e2b": {
+          "matches": false,
+          "reason": "Abstract blue pixel pattern is too generic and lacks a meaningful connection to television direction or the story."
+        },
+        "8726ed44af6f90706d0433cbfa4b6c5d025ff13b5dc2092f1a826637c3d63ff7": {
+          "matches": true,
+          "reason": "The static on an old television screen fits the theme of television direction and broadcast production."
+        },
+        "47716cf5bf626a73199b0770822bfc7445681224198e5351ee6a2fe0a41be40b": {
+          "matches": false,
+          "reason": "Colorful digital glitch art is overly abstract and does not meaningfully relate to the specific video content about directing young actors."
+        },
+        "dbbe54003e3166b888c416f30e93f44a69fecc202b0834200e7de3e6583f0079": {
+          "matches": true,
+          "reason": "The frame shows a bee on a flower, directly illustrating the bee sting metaphor mentioned in the narration."
+        },
+        "fdf8b96508437de9f463e6a66342944ec7dc0b364238ab75b7ec64f857078877": {
+          "matches": true,
+          "reason": "The shot features a bee on a flower, appropriately representing the bee sting metaphor from the script."
+        },
+        "942d1cc9ce2b0410e5e01a207fee84ab3d04f2f6289643c08a7598ae17cbe0b8": {
+          "matches": true,
+          "reason": "The frame depicts a bee on a flower, which visually supports the reference to a bee sting in the voiceover."
+        },
+        "95f79569fc738829c8cea155fccde2f2f03c86ad0fcb78c9e728f1ca512489ed": {
+          "matches": true,
+          "reason": "The video displays a bee on a sunflower, fittingly illustrating the bee sting concept discussed in the video."
+        },
+        "af11b271acaa477be0be4aa22a054dc25458e2ecc2cf1d7d45449bb43d9dc2ea": {
+          "matches": true,
+          "reason": "The field of red flowers visually connects to the discussion of imagining a bee sting and metaphors used in directing children."
+        },
+        "2e2df910678df120d5daf166c3bb20c98d746d001c8d79f12478f3303bd68dbb": {
+          "matches": false,
+          "reason": "A close-up of wheat stalks is generic nature B-roll that does not meaningfully relate to the topic of TV direction or working with children."
+        },
+        "984ee0b436a7e6587400f859e04b8750b01ddb993b357b4542eda710135e1071": {
+          "matches": false,
+          "reason": "Yellow flowers in a field are generic and do not sufficiently relate to the specific narrative about child direction and safety measures."
+        },
+        "b16cb3bc748a3301fdf88243fa73fa221c7a6a59cc2f18fbebaa21dc6af57eac": {
+          "matches": false,
+          "reason": "An aerial view of a sunflower field is generic outdoor footage with no direct connection to television direction or the specific storyline."
+        },
+        "ca86360956412a21536056577d3540bd0c3bf7c0de2a0d2d72d4723929817b2b": {
+          "matches": true,
+          "reason": "The shot depicts an adult holding a young child, which visually connects to the narration about keeping young actors grounded and safe."
+        },
+        "7064288fa290303eb151bfba87c5a95d182342b5c3c3a4b92e8d2567b551b6e3": {
+          "matches": true,
+          "reason": "This frame continues the scene of an adult holding and comforting a young child, directly relating to the theme of grounding young actors safely."
+        },
+        "cd2d3ee525b6c4079490a069d398fdf99440076d37e2788cba68b3a97b88ada2": {
+          "matches": true,
+          "reason": "The image shows an adult holding a child's hands carefully in a winter setting, effectively illustrating the care and safety measures discussed in the video."
+        },
+        "d52380d7af6815662c44c1ba81dcef725ac826434d88b8c4fbd72b26712a2e92": {
+          "matches": false,
+          "reason": "This frame shows an adult couple embracing outdoors in a city, which does not relate to the video topic of directing and protecting children on television sets."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "58177af939090e48": {
       "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -21678,55 +21840,428 @@
       "status": "QUEUED",
       "created_at": "2026-12-21T17:56:58.927234+00:00",
       "attempts": 0
+    },
+    "4a07bab7e9adda8c": {
+      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:43:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:00:36.291120+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4a07bab7e9adda8c",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:07.155184+00:00",
+      "attempts": 0
+    },
+    "d41ccf9866e462bd": {
+      "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up - CBS News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR25STEJQaFVvd2kzc0J3V290b2xOdWdwRGZOQnhPRS1vNWF6SlZtczQ2Qm0xbHEzU0ZTZDlPZ3NVRVg0c3pPSS1lX1V2cEktOWoyVTM4STRwd3ZyMkdRSW50QXZ5bHA4U0c1bW9IY29rbkpNRjAwMXFsZ28zdFVxYXJ3MUJwY1IzclRyRWxhQ2IxZkdnZzBreFpWUmhjLXhR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T22:23:49+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:01:00.719990+00:00",
+      "id": "d41ccf9866e462bd",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:07.406292+00:00",
+      "attempts": 0
+    },
+    "ea0d0a99897b0c51": {
+      "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:42:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:00:36.451767+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ea0d0a99897b0c51",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:07.559140+00:00",
+      "attempts": 0
+    },
+    "082468ea73843a9f": {
+      "title": "Iraq condemns drone strike amid suspicion of assassination",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:38:01+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T00:00:36.609739+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "082468ea73843a9f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:07.708555+00:00",
+      "attempts": 0
+    },
+    "029f0ca67cec8eb8": {
+      "title": "USCCB president urges US, Cuba to 'actively engage in honest dialogue' for Cuban people's sake - Detroit Catholic",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdEtHTFVnZDdkRFpjaVNXQkJMdEdNNTh3ckpCOG9kWkdyd21yTzNlRG01eklLYTFNb3laNEpDOURHVlI1V2RJcFlJZWI3R2ZobkRWT21TODhTbVF4b0ZZeXJPb19peVc0QURIak9Va2N1Z0JlcUI3WjRZSjZJZDdRZUZuQ1VDZ1NMMEpEeVRMU0pIdUM0ZWpuM1BTTVdLVEduc0NFMlBaU2ppclh1V2llR185NmFodV9tY19mbkdQeG11WlA3ZEE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T20:03:45+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:01:01.548793+00:00",
+      "id": "029f0ca67cec8eb8",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:07.962383+00:00",
+      "attempts": 0
+    },
+    "93b5796aaa5050f5": {
+      "title": "Top News, Latest headlines, Latest News, World News & U.S News - upi.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xNk1RajZubXhCWDdiVFNRa0FITmt4dGdvMDl0aGZpMkxCclhmNi1USERSbzc3OGtNX2ZqTXd4WEpWT1JGWlpsUlJMRTJnZVV1LW9QbmtLS2tGZEZMQnNCN1VqZ09HWlhtQnI4dTlMNW55NFRybmVLTDc5M0xwdw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T19:12:38+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:01:02.521284+00:00",
+      "id": "93b5796aaa5050f5",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:08.127546+00:00",
+      "attempts": 0
+    },
+    "16cb282d5cae3b09": {
+      "title": "A Major MCU Character Returns in the Final Scene of Avengers: Doomsday, but What Does This Mean for Secret Wars? - IGN",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXJYWERPcS12RUdnZ2x5d3V3UFJhZnRjdjd1WXgwaEllMzMtU1JuUW1iZjVJd0lrVGQ3X3hLVFRkakhDVmFxLTdfS1J0M25xcm5UbUlGLTN6Mmt2WjlWcGxyUmRPbldFV0dRRnNXaXRHdVYwYnFWQzRwaUlqOTNBTk91T3JTWVRZ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:40.937560+00:00",
+      "id": "16cb282d5cae3b09",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:08.398134+00:00",
+      "attempts": 0
+    },
+    "556401faa68ef12d": {
+      "title": "'Avengers: Doomsday' is full of secret cameos and Easter eggs. These are the biggest surprises. - Yahoo",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcmNmWFBZdmVqejZlaHo4SFA4b2hBVjMtVEZJTHlMeTJTMUtJbHlVUzdYbTBJZDBnSjA1SEE5QXhQNmtBanUzZVQxNmZwYktsYjUwZThpRmlvMERuaVU5TE4yQmJjTFJsYkFFWko4MHBHYU92RzBZOE9ZOGMwTkg3Y2kzS09MN1JYbnJMcVhXTmYwYzBsNENhdVBzSTVpZENEaFEtLVZlM3N5QldYN2toTldyMmoxc0p4SEk1RmFLRmJaM2pyLXJ5TW1YdnlraG13cWxsamVwZ2k4NUJJMS1NVzhkSl9qbW9aOE5J?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:41.311098+00:00",
+      "id": "556401faa68ef12d",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:08.628944+00:00",
+      "attempts": 0
+    },
+    "a5af9db2d2f76c48": {
+      "title": "What is Battleworld in Avengers: Doomsday? Decoding Doctor Doom's world, hidden Easter eggs and major Secr - The Economic Times",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingJBVV95cUxNVDB5NU1JQTFFVU1HUDVGVlM0R3kxUEk2TmFHRGtUTTV5Zi01VVJLalAwWTFwQ0ZGd09xQzh4SkVsc3E4VTQ5UzV3RzY2c21vaGdLRFViWXJGNmNzOTN3cmpfVEx1Sk9SVHhLbElSUDB5cTlmY0ZCUTdoVTBSQzd1WkdRd3JIcWVqUDk4eXBHQjhGNm5xVkJpLWY3TzFCb01peUM2WnFhay1LUkpRUTdfekViU21FYW9KZW81d05VRjJ4eEU5Um5fcGJiMWZmcVZJenkwbnRSNGpXRnYzT0hFQTEyZUpaMEg3QWZjYUJtaXNJU2lpZlFVWjRHQkY1UFdUSWZKNjlrMWNIczVCdWtEOE5kdi1OczFHdTR6QUFR0gGjAkFVX3lxTE1EMVZBY1l5R1N0YUlfQ0ZxWGZiU0pxWklFUzk4R3NCYW5UNnB5VHhncGI2S1E1NktEVEJmVnpSMGZmbWhSbW1kMEM3RUNHOFhqek42T0dVZ3VaY3ktX1dUQk0xWnFlZ0NFWkotMDFkN3FGWlRiY0xldUxhMzRSUnVLUE9vdVdFaHVPVFBJa01jbFhLZEVWWHpPZEdTa0xrcDV1UmI0cHZkVU5VRzMyZERNdzExZi10NS1nSEdmZ3R2TlprZUUxXzJXTFhDUkMwUURBLWFzOFgxT050TEVJdkczNHl5RlJicXpRdTBJQTg3a1VFZnVEak5qem1neTBuWkJJbWx1LTVJNXJ0VlpLQmp2TEJ3WlZPcUV5ZWdETWJDVFBtMA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:42.178018+00:00",
+      "id": "a5af9db2d2f76c48",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:08.908104+00:00",
+      "attempts": 0
+    },
+    "eb249f43cafc4d3b": {
+      "title": "Top 5 Branded Videos of the Week: MrBeast haters, hooligans, and homicide",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/21/top-five-branded-mrbeast-gta-mrballen/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:48.527006+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb249f43cafc4d3b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.078666+00:00",
+      "attempts": 0
+    },
+    "361abe866f037acb": {
+      "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/20/2026",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:48.687495+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "361abe866f037acb",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.231072+00:00",
+      "attempts": 0
+    },
+    "086aceeec2c4a790": {
+      "title": "YouTube is making collaborations more visible on channels that don’t belong to the video owner",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/21/youtube-collaboration-visibility-default-setting/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:48.924483+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "086aceeec2c4a790",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.451078+00:00",
+      "attempts": 0
+    },
+    "6ee5480bc4a144ab": {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:49.814924+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6ee5480bc4a144ab",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.628787+00:00",
+      "attempts": 0
+    },
+    "02801f9685855e98": {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:49.987062+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "02801f9685855e98",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.790794+00:00",
+      "attempts": 0
+    },
+    "a2178def230ecb29": {
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:51.617598+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a2178def230ecb29",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:09.930683+00:00",
+      "attempts": 0
+    },
+    "7797cba2ec024027": {
+      "title": "Vietnamese startup uses AI to accelerate scientific discovery. - Vietnam.vn",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHRhLXlMYnNCNi00S0ZHcDc2Rnd2NkJyZFhUNHA4bHc3bVJqNTRvMm4tNkJkTF84LVRSMENnR05qYVdJN3h0UkNQUFVLVWNJNVNwa3dzRlE0cWVYOFRmeU95NDc4WDVsbW9zNGFTd2tONlZMZnM4WERLOXpzdFVkYjln?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:54.369136+00:00",
+      "id": "7797cba2ec024027",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.113663+00:00",
+      "attempts": 0
+    },
+    "34a99a3853af9573": {
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:56.178403+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "34a99a3853af9573",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.277667+00:00",
+      "attempts": 0
+    },
+    "69a770c411fa7271": {
+      "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:56.316139+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "69a770c411fa7271",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.405927+00:00",
+      "attempts": 0
+    },
+    "575c59ed72f82dfd": {
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T00:00:56.503943+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "575c59ed72f82dfd",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.580846+00:00",
+      "attempts": 0
+    },
+    "f4fcc8a3aea7fc2e": {
+      "title": "Process Reality, Agency, and the Return of Organicism - Science and Culture Today",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHR5N3hCUTVLdTVwZ2ZnR0dld3N4b19JaExYMHZNTUVlVnFKcnFjVklnWkJqVTBXT1k4bGRoM2E4OEtTTFVudzY5UjJESUxNdXl3QWJOcjJtdHVlQTVqYUhlbHJKVGxGQldvQWFVUEdRRDQwSERwcXlKaDYyd25OQWw1cjNwb2hIa0Z2ZXNTcVVIblhw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:00:53.145459+00:00",
+      "id": "f4fcc8a3aea7fc2e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.771901+00:00",
+      "attempts": 0
+    },
+    "06ec44b2288306f9": {
+      "title": "25 inventions that changed the world - Live Science",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE41VGxYeTN6QW11Q0EwN1JfTVhINl8ycVZkRjlOSEs3cTJHZGZGblNvWnBVMWZQT0ZZSWw3aDlRTUZoanVrQlN2c3N5OFoyNkJQOWRQZkduUzNiaTlWbU8zUFViMTFHR2ZSVjZPY0MtMVVMZmZzT1MwaUhn?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:00:53.726742+00:00",
+      "id": "06ec44b2288306f9",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:10.899361+00:00",
+      "attempts": 0
+    },
+    "81a23658ac5d87b2": {
+      "title": "Glee Revival Targets 2027 Production With Original Cast Interest - cwibc.co.id",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PQ1JZYTRWS0pVZV9NbTdEZU1KQUd4emJ5WVRmVE55X0Q0SVZfYjRDd05OMmp5a2Fqa0s0Zk1tekxjYXhsdzBmRVZXUy10OTcyWExaWEM3bDBhS2RpYkFXUjRXZEI?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:00:58.631634+00:00",
+      "id": "81a23658ac5d87b2",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:11.087517+00:00",
+      "attempts": 0
+    },
+    "5cf4f9ad6acdd74b": {
+      "title": "Swan Lake in Parma: tickets for Tchaikovsky's ballet with Fondazione Arena di Verona at Teatro Regio - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZi1MeDhNTzBEVHdBWXVSZTJfbWFzZGxOYWtETENfQ0FoczFXRWExaVJpSEZHUU1kQmtHZzgtMkxNU1JvcVdMVUVMSWQ0a25OSzdyWjRxdnRhMkpUNERvMHExbC1TdEVLelA4VGxsOG90Q1l0VGVCNVU5SjQ1Mzg4UlVzSmpkX3M?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:00:58.919367+00:00",
+      "id": "5cf4f9ad6acdd74b",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:11.358271+00:00",
+      "attempts": 0
+    },
+    "919d0b1fdcb54079": {
+      "title": "Dellafuente announces five Madrid concerts in 2027 - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcmFhS2NfWXM0MEFpMUwwcVpLUTFXd2hnYnh6V1pDeXlkUExuNDN5bXU3eFBJSG9hNHhMVjFVOGk0OXJLY3dYZE1xaklDaHY0c1pYVEt1SGJTV2pQTjZpSi0wWXE4a2xwTk5pY2lwdTdkRGVFVHJadF9kUGxqcWpYd2tMYUxzNnJDTl94WDNqQ0lQaEFnRGpJamQ0X014UDdhb2hZcTFBWGRPemRLazl4RTNRY242VFE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T00:00:59.082911+00:00",
+      "id": "919d0b1fdcb54079",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T00:01:11.510944+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-21",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 75,
-    "pixabay": 44
+    "ai": 96,
+    "pixabay": 60
   },
   "content_cycle_index": 3,
-  "content_batch": null,
+  "content_batch": {
+    "category": "movies",
+    "completed": 2,
+    "story_keys": [
+      "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind",
+      "avengers doomsday review robert downey jr tries to destroy the marvel cinematic universe in a movie so bad you ll wish the superheroes let him"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
+      "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-21T17:56:58.974556+00:00",
+    "started_at": "2026-12-22T00:01:11.542532+00:00",
     "attempted_ids": [
-      "d7edbc8ed07a1a32",
       "8fcaf46d049fcb7a",
+      "d7edbc8ed07a1a32",
       "332c620417e84ec6",
-      "2590bda5264340cb",
-      "f3631909f3244b5e",
-      "eb9635f6482c5ff0",
-      "0b218719b2d7b598"
+      "aaa1ae06fb6f3f87"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "332c620417e84ec6"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
+      "8fcaf46d049fcb7a": 7,
       "d7edbc8ed07a1a32": 3,
-      "8fcaf46d049fcb7a": 2,
-      "332c620417e84ec6": 3,
-      "2590bda5264340cb": 3,
-      "f3631909f3244b5e": 3,
-      "eb9635f6482c5ff0": 5,
-      "0b218719b2d7b598": 1
+      "332c620417e84ec6": 7,
+      "aaa1ae06fb6f3f87": 4
     },
-    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted",
-    "categories_deferred": [
-      "movies",
-      "culture",
-      "sports",
-      "president",
-      "music",
-      "world_news",
-      "creators",
-      "science"
+    "deferred_draft_ids": [
+      "8fcaf46d049fcb7a"
     ],
-    "finished_at": "2026-12-21T18:00:46.382469+00:00",
-    "attempted": 7,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
-    "gemini_request_attempts": 20
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "finished_at": "2026-12-22T00:03:47.445949+00:00",
+    "attempted": 4,
+    "completed": 1,
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 21
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -21863,20 +22398,17 @@
       "completed_at": "2026-12-21T08:53:48.452260+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "f9ccac974e90506165cf161425240b33f9b998848c5acbf5cf5663bef52bbc1e": {
+      "status": "DELIVERED",
+      "video_sha256": "16adc04a54cc0abe31664e7605ccfe3ac16c15a7a73c889d5b1e0e10f16992d4",
+      "started_at": "2026-12-22T00:03:49.779406+00:00",
+      "message_id": 137,
+      "completed_at": "2026-12-22T00:03:53.010962+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
-  "deferred_content_batches": {
-    "movies": {
-      "category": "movies",
-      "completed": 1,
-      "story_keys": [
-        "i was today years old fans notice hidden clue in home alone that reveals why kevin got left behind"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html"
-      ]
-    }
-  },
+  "deferred_content_batches": {},
   "local_query_cursor": 0
 }
