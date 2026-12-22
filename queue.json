@@ -23083,6 +23083,207 @@
       "video_sha256": "a890bf655cc00c59a119de4a99742cbc32725185b7dbc29b40a26e1b3559aa65",
       "source_media_sha256": "030a961b266750629290d2dd2382a5a3a0d5482e962c7a3e177412aafecab30d",
       "completed_at": "2026-12-22T07:08:04.623074+00:00"
+    },
+    "a4775ed33664a80a": {
+      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T05:06:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T07:11:21.077962+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a4775ed33664a80a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:51.814972+00:00",
+      "attempts": 0
+    },
+    "e6c177de2d7906c7": {
+      "title": "Trump sued over 'Lake America' name change by upstate NY governments - USA Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVBWOTJvVUVkMUZnWWpmYzVXdDhQOFNIR2tWY1ZjeVM4OEVCU0Z5RUtqbzg4N3VuWmdXQ1owUFRmQVpnWS1ObGdxV1pxYmNqQ1A1TVpOLVRwU2ZvTHRWQlYtbnVRVmFyOWh6aV9aeXhES3ZpVHRURE9GbW5GYXYxTVdmWHdhUjFUS2YyUDRoVkhxbkZSdldhRFdTNXNLV3N6WGhETEhn?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T23:17:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:46.772229+00:00",
+      "id": "e6c177de2d7906c7",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.000881+00:00",
+      "attempts": 0
+    },
+    "3ddca182300863c5": {
+      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T05:05:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T07:11:21.250914+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3ddca182300863c5",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.165958+00:00",
+      "attempts": 0
+    },
+    "099751e52fea4cc0": {
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T05:00:41+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T07:11:21.406728+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "099751e52fea4cc0",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.316020+00:00",
+      "attempts": 0
+    },
+    "4d0474e4acfcc5e3": {
+      "title": "SpaceX successfully catches booster after Starship rocket launch - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLeGE4SmF4TFpzNzZ0T1NJQmNkQlBkUHhVdDVmOVpUeGRoMnRNWXhORHdwYmNyM0QtZmY2d0lzRUdBeHBydVU5a2hpLTF6cmZrb0VwQ3hzR2E?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T22:13:31+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:49.691064+00:00",
+      "id": "4d0474e4acfcc5e3",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.471704+00:00",
+      "attempts": 0
+    },
+    "d06012787d88a8a3": {
+      "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-21T22:01:46+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:50.179836+00:00",
+      "id": "d06012787d88a8a3",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.686991+00:00",
+      "attempts": 0
+    },
+    "3bc3c7366002db1e": {
+      "title": "Stark Solutions Explained: Which Tony Stark Is Back? - EkSukoon",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzRIbkZnNU5tOER2WE15UFo4aGhjcGh0T2puTkw5NzJyTVBRUFRvNlA3ZG1zREc2WHd5RUR2TDNxOHRDY0NTZ3h6NXNRZUxZRkNQMTh4aHNRQmxsaDZyZHFNYTJJdVpfRXBCd1g2cVJKSnV6RUp1dzhNRUdIZnhrVFBmMHQwVDhHajBjdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T07:11:30.697833+00:00",
+      "id": "3bc3c7366002db1e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.829254+00:00",
+      "attempts": 0
+    },
+    "91a8db5d386c1481": {
+      "title": "Burnley under transfer embargo for late accounts",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T07:11:41.526809+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "91a8db5d386c1481",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:52.952689+00:00",
+      "attempts": 0
+    },
+    "221ced08a7d79189": {
+      "title": "Buzz off! Swarm of bees stops game in Benin",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T07:11:41.643189+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "221ced08a7d79189",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:53.063902+00:00",
+      "attempts": 0
+    },
+    "c32112720fde856a": {
+      "title": "Hurdles and one-handed catches in NFL plays of the week",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T07:11:41.783918+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c32112720fde856a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:53.198550+00:00",
+      "attempts": 0
+    },
+    "896d99e1f5f98c9a": {
+      "title": "What’s Doom’s Deal in Avengers: Doomsday? - Vulture",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajRwRWpNOGhLRnFuOGZuX1NiY2JhQlVvdDF0Q21QSVZDRjNOTEUtbTdLbklYT1c1aXgzVy1yTktRRU4yUFVEbTZ4Mjk0YXVtVkNTLWNsUWVxZW1ZTGxfUVJnVVNyZWlPN0o0dXN3QzlIVlR6SFZoYXZXOGNEQ1hMNTNILTc3TkxGdHlJRWVpclZuMXpXS3QwaHlBR2N6dXdZa2s2a2Z1aWo4YnAtU2h2NWZ1MlU?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:24.998213+00:00",
+      "id": "896d99e1f5f98c9a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:53.318717+00:00",
+      "attempts": 0
+    },
+    "d0f422b3eafd4f03": {
+      "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY - Nerdist",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taHNQZDdnWFJmeHZTR2h3N3dkZ3ByeGpSVFJtSkdWcXE1N2tXdV80VElEN3YzR3YyRlpGUTVucTgya3NhM29qcThpYTRtUDU3UzlaOW5yazl0SFdncllldEFpSTlrMWNQQUI2cW8tVUZxX1VGYWhTbHMzUXhpT3c?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:25.126139+00:00",
+      "id": "d0f422b3eafd4f03",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:53.441837+00:00",
+      "attempts": 0
+    },
+    "e3eff04209855796": {
+      "title": "Rewriting Physics Laws to Test AI? 13 Cutting-Edge Models Challenged Across 22 Simulated Worlds – Top Pass Rate Hits Only 73% - 36Kr",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90b3FuSkZlZGJwdDVVU08ySi1YWU1oeVlyYW9FSWlkc19wcUJlYkdvQ3p4Ujh6dGVwV0EwTVYyVVhqVXhXU21lSWJDRkRIXy1ETk5R?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T07:11:37.568624+00:00",
+      "id": "e3eff04209855796",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T07:11:53.714606+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -23095,14 +23296,9 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T07:05:32.297054+00:00",
-    "attempted_ids": [
-      "aae64e42d5794eaa",
-      "7c0e3989ce7e438b"
-    ],
-    "completed_ids": [
-      "7c0e3989ce7e438b"
-    ],
+    "started_at": "2026-12-22T07:11:53.745924+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
     "categories_deferred": [
@@ -23115,15 +23311,15 @@
       "creators",
       "science"
     ],
-    "finished_at": "2026-12-22T07:08:04.629508+00:00",
-    "attempted": 2,
-    "completed": 1,
-    "local_fallback": "review_ready",
+    "finished_at": "2026-12-22T07:11:53.827271+00:00",
+    "attempted": 0,
+    "completed": 0,
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 8,
-      "discovered": 5,
-      "eligible": 5,
-      "attempted": 2
+      "queries": 12,
+      "discovered": 6,
+      "eligible": 4,
+      "attempted": 0
     },
     "gemini_request_attempts": 0
   },
@@ -23297,5 +23493,5 @@
       ]
     }
   },
-  "local_query_cursor": 3
+  "local_query_cursor": 4
 }
