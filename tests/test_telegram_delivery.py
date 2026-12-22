@@ -44,3 +44,28 @@ class TelegramDeliveryTests(unittest.TestCase):
                 with self.assertRaises(tg.w.FramingHold):
                     tg.deliver({'jobs': {}})
                 send.assert_not_called()
+
+
+    def test_uncertain_upload_does_not_block_other_drafts_or_retry(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for name in ('a', 'b'):
+                video = root / 'output' / name / 'video.mp4'
+                video.parent.mkdir(parents=True)
+                video.write_bytes(name.encode())
+                tg.w.atomic_json(video.parent / 'review.json',
+                                 {'status': 'REVIEW_REQUIRED', 'video_sha256': tg.w.digest(video)})
+            state = {'jobs': {}}
+            with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
+                 patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
+                 patch.object(tg.w, 'framing_quality'), \
+                 patch.object(tg, 'upload', side_effect=[tg.w.Hold('Unconfirmed'),
+                    {'ok': True, 'result': {'message_id': 8, 'video': {'width': 1080, 'height': 1920}}}]) as send:
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver(state)
+                self.assertEqual(send.call_count, 2)
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver(state)
+                self.assertEqual(send.call_count, 2)
+                self.assertEqual({entry['status'] for entry in state['telegram_deliveries'].values()},
+                                 {'DELIVERED', 'UNCONFIRMED'})

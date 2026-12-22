@@ -2189,20 +2189,32 @@ def current_batch(state, excluded=()):
     return batch
 
 
-def produce_batch(state, budget, target, reserve_local=False):
+def candidate_limit():
+    # A production invocation must never burn more than five candidate attempts.
+    return max(1, min(5, int(os.getenv('MAX_CANDIDATES_PER_RUN', '5'))))
+
+
+def new_run():
+    return {'started_at': now(), 'attempted_ids': [], 'completed_ids': [],
+            'model': os.getenv('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
+            'ai_requests_by_candidate': {}, 'attempted': 0, 'completed': 0}
+
+
+def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False, deadline=None):
     """Finish up to three different stories, trying bounded replacements for holds."""
     batch = current_batch(state)
-    attempted, completed = [], []
-    state['last_run'] = {'started_at': now(), 'attempted_ids': attempted, 'completed_ids': completed,
-                         'model': os.getenv('GEMINI_MODEL', 'gemini-3.5-flash-lite'),
-                         'ai_requests_by_candidate': {}}
+    if not reuse_run:
+        state['last_run'] = new_run()
+    attempted = state['last_run']['attempted_ids']
+    completed = state['last_run']['completed_ids']
     max_ready = max(1, min(3, int(os.getenv('MAX_JOBS_PER_RUN', '3'))))
-    max_attempts = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    max_attempts = candidate_limit()
     if reserve_local:
-        max_attempts -= 3
-    deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
+        max_attempts = max(1, max_attempts - 2)
+    if deadline is None:
+        deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
     if reserve_local:
-        deadline -= min(240, max(30, int(os.getenv('PRODUCTION_SECONDS', '900')) // 3))
+        deadline -= min(300, max(30, int(os.getenv('PRODUCTION_SECONDS', '900')) // 2))
     def priority(job):
         folder = WORK / job['id']
         progress = len({p.name[:3] for p in folder.glob('s[0-9][0-9].*') if p.name.endswith(('.mp4', '.selected.json'))}) if folder.exists() else 0
@@ -2263,7 +2275,7 @@ def produce_batch(state, budget, target, reserve_local=False):
                 if (not batch or batch['completed'] >= BATCH_SIZE or len(completed) >= max_ready
                         or len(attempted) >= max_attempts or time.monotonic() >= deadline):
                     break
-                if job_category(job) != batch['category'] or job['status'] not in ('QUEUED', 'PRODUCING', 'WAITING'):
+                if job['id'] in attempted or job_category(job) != batch['category'] or job['status'] not in ('QUEUED', 'PRODUCING', 'WAITING'):
                     continue
                 if job.get('attempts', 0) >= 5:
                     job.update(status='HOLD', blocker='Candidate retry limit reached; replace with a fresh story')
@@ -2411,6 +2423,9 @@ def local_fallback_eligible(media, query=''):
     """Only the existing reuse-screened providers; never use unverified social clips."""
     import public_media
     provider = media.get('provider')
+    seconds = public_media.media_seconds(media.get('duration_seconds'))
+    if media.get('has_audio') is False or (seconds is not None and not 20 <= seconds <= 1200):
+        return False
     license_value = media.get('license_url') or media.get('license')
     url = str(media.get('source_url') or '')
     parsed = urllib.parse.urlsplit(url)
@@ -2437,7 +2452,7 @@ def local_fallback_eligible(media, query=''):
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
 
 
-def produce_local_fallback(state, target, deadline, *, api=None):
+def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=None):
     """Separate review-only local route; never calls Gemini or changes editorial rotation."""
     import clipper
     import public_media
@@ -2449,17 +2464,24 @@ def produce_local_fallback(state, target, deadline, *, api=None):
     if time.monotonic() >= deadline:
         info['local_fallback'] = 'deadline_exhausted'
         return
-    limit = max(5, min(10, int(os.getenv('MAX_CANDIDATES_PER_RUN', '9'))))
+    limit = candidate_limit()
     remaining = limit - len(info['attempted_ids'])
+    if max_attempts is not None:
+        remaining = min(remaining, max_attempts)
     if remaining <= 0:
         info['local_fallback'] = 'attempt_budget_exhausted'
         return
     info['local_fallback'] = 'started'
-    stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0}
+    stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0,
+                                                'already_tried': 0, 'metadata_rejected': 0}
     # Resume a temporary failure before requesting new media. Never recycle held
     # or already delivered excerpts, including alternate encodes of the same item.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
                   if j.get('category') == 'local_fallback' and j.get('status') == 'REVIEW_REQUIRED'}
+    # Alternate encodes of a known overlong source do not solve its runtime.
+    used_items.update(j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
+                      if j.get('category') == 'local_fallback'
+                      and '20-minute CPU/transcription limit' in str(j.get('blocker', '')))
     used_items.discard(None)
     used_items.discard('')
     seen = set()
@@ -2469,16 +2491,18 @@ def produce_local_fallback(state, target, deadline, *, api=None):
             return False
         stats['discovered'] += 1
         if not local_fallback_eligible(media, query):
+            stats['metadata_rejected'] += 1
             return False
         url = media['source_url']
         if url in seen or media.get('attribution_url') in used_items:
+            stats['already_tried'] += 1
             return False
         seen.add(url)
-        stats['eligible'] += 1
         job_id = hashlib.sha256(('local-fallback:' + url).encode()).hexdigest()[:16]
         previous = state['jobs'].get(job_id, {})
         if job_id in info['attempted_ids'] or (previous and
                 (previous.get('status') not in ('WAITING', 'PRODUCING') or previous.get('attempts', 0) >= 5)):
+            stats['already_tried'] += 1
             return False
         if previous.get('status') == 'WAITING' and previous.get('last_attempt_at'):
             try:
@@ -2492,6 +2516,7 @@ def produce_local_fallback(state, target, deadline, *, api=None):
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
         if not clipper.editorial_allowed(job):
             return False
+        stats['eligible'] += 1
         state['jobs'][job_id] = job
         info['attempted_ids'].append(job_id)
         remaining -= 1
@@ -2527,7 +2552,11 @@ def produce_local_fallback(state, target, deadline, *, api=None):
 
     queries = ('science interview', 'film interview', 'music interview', 'technology interview',
                'astronaut interview', 'science lecture', 'documentary interview', 'engineering demonstration',
-               'filmmaker', 'astronaut', 'scientist', 'cultural interview')
+               'filmmaker', 'astronaut', 'scientist', 'cultural interview',
+               'short science talk', 'researcher explains', 'science demonstration',
+               'museum interview', 'engineering interview', 'space station interview',
+               'scientist discusses', 'public lecture excerpt', 'science question answer',
+               'technology demonstration', 'short documentary', 'historian interview')
     offset = int(state.get('local_query_cursor', 0)) % len(queries)
     queries = queries[offset:] + queries[:offset]
     state['local_query_cursor'] = (offset + 1) % len(queries)
@@ -2815,8 +2844,21 @@ def main():
             raise Hold('TARGET_SECONDS must be between 20 and 70')
         try:
             production_deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
-            batch = produce_batch(state, budget, target, reserve_local=True)
-            produce_local_fallback(state, target, production_deadline)
+            # Recover on the next watchdog run before expensive Gemini work can
+            # consume the entire window. Both paths share a single five-candidate cap.
+            previous_run = state.get('last_run', {})
+            local_first = bool(previous_run and not previous_run.get('completed'))
+            if local_first:
+                state['last_run'] = new_run()
+                window = max(30, (production_deadline - time.monotonic()) * .65)
+                produce_local_fallback(state, target, min(production_deadline, time.monotonic() + window),
+                                       max_attempts=max(1, candidate_limit() - 2))
+                batch = current_batch(state)
+                if not state['last_run']['completed']:
+                    batch = produce_batch(state, budget, target, reuse_run=True, deadline=production_deadline)
+            else:
+                batch = produce_batch(state, budget, target, reserve_local=True, deadline=production_deadline)
+                produce_local_fallback(state, target, production_deadline)
             if state.get('last_run', {}).get('categories_deferred'):
                 warnings.append('Stalled categories tried: ' +
                                 ', '.join(state['last_run']['categories_deferred']))
@@ -2839,5 +2881,6 @@ if __name__ == '__main__':
         (OUTPUT / 'status.md').write_text('# ZENTR Pulse blocked\n\n' + str(exc) + '\n')
         print('Worker blocked: ' + str(exc))
         raise SystemExit(1)
+
 
 

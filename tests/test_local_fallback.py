@@ -31,6 +31,22 @@ class LocalFallbackTests(unittest.TestCase):
             source_url='https://images-assets.nasa.gov/a.mp4', license='Public domain (item description)'), 'science interview'))
         self.assertFalse(w.local_fallback_eligible(media(provider='NASA', license='Public domain (item description)'), 'science interview'))
 
+    def test_metadata_rejects_long_and_silent_sources(self):
+        self.assertFalse(w.local_fallback_eligible(media(duration_seconds=1201)))
+        self.assertFalse(w.local_fallback_eligible(media(duration_seconds='00:25:30')))
+        self.assertFalse(w.local_fallback_eligible(media(has_audio=False)))
+        self.assertTrue(w.local_fallback_eligible(media(duration_seconds='00:02:30')))
+
+    def test_candidate_cap_and_fallback_reservation(self):
+        s = state()
+        s['last_run']['attempted_ids'] = ['a', 'b', 'c', 'd']
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', return_value=iter([media(), media('second')])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Not usable')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic() + 60, api=w)
+        self.assertEqual(process.call_count, 1)
+        self.assertEqual(len(s['last_run']['attempted_ids']), 5)
+
     def test_provider_replacement_and_real_mp4_gate(self):
         s = state()
         with tempfile.TemporaryDirectory() as tmp:
@@ -90,3 +106,4 @@ class LocalFallbackTests(unittest.TestCase):
             results = list(public_media.archive('science interview', api))
         self.assertEqual(len(results), 1)
         self.assertTrue(w.local_fallback_eligible(results[0], 'science interview'))
+

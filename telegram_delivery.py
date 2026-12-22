@@ -45,6 +45,7 @@ def deliver(state):
     if missing:
         raise w.Hold('Telegram configuration missing: '+', '.join(missing))
     sent = 0
+    problems = []
     ledger = state.setdefault('telegram_deliveries', {})
     for review_path in sorted(w.OUTPUT.glob('*/review.json')):
         review = w.load(review_path, {})
@@ -62,22 +63,31 @@ def deliver(state):
             print('Telegram: draft already delivered')
             continue
         if prior.get('status') == 'UNCONFIRMED':
-            raise w.Hold('Prior Telegram delivery unconfirmed; inspect chat before retrying')
+            problems.append('Prior Telegram delivery unconfirmed; inspect chat before retrying')
+            continue
         # Recheck real pixels and playback geometry immediately before upload,
         # including previously generated drafts submitted via manual delivery.
         w.framing_quality(video)
         ledger[key] = {'status': 'UNCONFIRMED', 'video_sha256': sha, 'started_at': w.now()}
         w.atomic_json(w.STATE / 'queue.json', state)
         title = review.get('plan', {}).get('title', 'ZENTR Pulse video draft')
-        result = upload(token, chat, video, title+'\nDraft for your review. Not published.')
+        try:
+            result = upload(token, chat, video, title+'\nDraft for your review. Not published.')
+        except w.Hold as exc:
+            # An uncertain upload may have actually arrived. Preserve the ledger
+            # and send other independent drafts, but never silently mark success.
+            problems.append(str(exc))
+            continue
         if result.get('ok') is not True:
             ledger[key]['status'] = 'REJECTED'
             ledger[key]['error_code'] = result.get('error_code')
             w.atomic_json(w.STATE / 'queue.json', state)
-            raise w.Hold('Telegram rejected delivery; HTTP '+str(result.get('error_code', 'unknown')))
+            problems.append('Telegram rejected delivery; HTTP '+str(result.get('error_code', 'unknown')))
+            continue
         message = result.get('result', {})
         if not message.get('message_id') or not message.get('video'):
-            raise w.Hold('Telegram response did not confirm a video message')
+            problems.append('Telegram response did not confirm a video message')
+            continue
         video_receipt = message['video']
         ledger[key].update(status='DELIVERED', message_id=message['message_id'], completed_at=w.now(),
                            telegram_width=video_receipt.get('width'), telegram_height=video_receipt.get('height'))
@@ -88,6 +98,8 @@ def deliver(state):
         print('TELEGRAM VIDEO DELIVERED: message '+str(message['message_id']) +
               '; dimensions '+str(video_receipt.get('width'))+'x'+str(video_receipt.get('height')))
         sent += 1
+    if problems:
+        raise w.Hold('; '.join(dict.fromkeys(problems)))
     return sent
 
 if __name__ == '__main__':
@@ -98,3 +110,4 @@ if __name__ == '__main__':
     except w.Hold as exc:
         print(str(exc))
         raise SystemExit(2)
+

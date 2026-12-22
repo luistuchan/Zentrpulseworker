@@ -47,6 +47,20 @@ def commons(query, api):
                'license':license_name,'license_url':license_url}
 
 
+def media_seconds(value):
+    """Provider duration metadata can be decimal seconds or HH:MM:SS."""
+    try:
+        parts = str(value).split(':')
+        if len(parts) > 3:
+            return None
+        total = 0.0
+        for part in parts:
+            total = total * 60 + float(part)
+        return total if 0 < total < float('inf') else None
+    except (TypeError, ValueError):
+        return None
+
+
 def archive(query, api):
     safe = ' '.join(re.findall(r'[a-zA-Z0-9]+',query))[:100]
     if not safe:
@@ -86,7 +100,9 @@ def archive(query, api):
             yield {'provider':'Internet Archive','source_url':'https://archive.org/download/'+u.quote(ident,safe='')+'/'+u.quote(name,safe=''),
                    'title':str(meta.get('title',ident)),
                    'description':str(meta.get('description') or doc.get('description') or ''), 'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
-                   'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url}
+                   'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url,
+                   'duration_seconds': media_seconds(f.get('length') or f.get('duration') or meta.get('runtime')),
+                   'has_audio': False if str(f.get('audio_codec', '')).lower() in ('none', 'no audio') else None}
             # Keep alternate encodes available when one lacks original audio.
 
 
@@ -223,7 +239,8 @@ def peertube(query, api):
                'title': str(detail.get('name') or item.get('name') or ''),
                'description': str(detail.get('description') or item.get('description') or ''),
                'attribution_url': url, 'creator': str((detail.get('account') or {}).get('displayName', '')),
-               'license': license_url, 'license_url': license_url}
+               'license': license_url, 'license_url': license_url,
+               'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio')}
 
 
 def discover(query, api, *, providers=None, deadline=None):
@@ -231,7 +248,7 @@ def discover(query, api, *, providers=None, deadline=None):
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:
             break
-        cache = api.WORK / 'public-media-v5' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+        cache = api.WORK / 'public-media-v6' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         old = api.load(cache,{})
         if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
             yield from old.get('items',[])
@@ -359,3 +376,4 @@ def publisher_leads(topics, api):
                        'discovered_at':api.now(),
                        'media':{**media,'attribution_url':final,'license':'unverified',
                                 'rights_note':'Publisher or social link; verify permission and access before production'}}
+
