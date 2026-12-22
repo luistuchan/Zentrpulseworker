@@ -20571,12 +20571,12 @@
       "discovered_at": "2026-12-16T01:54:38.120102+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9cf1c3b8f92869c1",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.145637+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T20:54:33.150176+00:00",
-      "blocker": "Script needs 6-28 scenes; received 5"
+      "recovery_reason": "Script needs 6-28 scenes; received 5"
     },
     "1409b7fe382c302a": {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -21095,12 +21095,12 @@
       "discovered_at": "2026-12-21T08:50:44.427134+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6d08465b7b299c2b",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:51:02.437599+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T20:55:28.681274+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "1860d703e5774b23": {
       "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -21187,12 +21187,12 @@
       "discovered_at": "2026-12-21T08:50:44.969569+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "23c80a1e14b23657",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:51:02.757148+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T20:56:49.053186+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "e134501b6e2cde9a": {
       "title": "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery - Beinsure",
@@ -23988,6 +23988,283 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Clipper source exceeds the 20-minute CPU/transcription limit"
+    },
+    "6b757a727e82a66e": {
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:34:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:14:32.310965+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6b757a727e82a66e",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:05.025852+00:00",
+      "attempts": 0
+    },
+    "07da4820acf9cbd2": {
+      "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWXSAa4BQVVfeXFMUFF0eXpLTVA4S1BfQTcwYXdQQjhER3dFU0NUMjVCeHpPLXpvRlBURHByQUI0YUIzRFVmMDZRZlYyMF9jSlVIMG85d0o5TDRBbTZtcWpUSi1sdXFxOWxMZGFBMEVkNzlFMjQxZmRQU2hyakt0THNGNWdxWngxbkZKZkw3NzdjNVNfSW9zeVQ3Uy1oSk1PUmc4NTFMTmlNbnZ2cGVWS1lrZkRtZFMxV3ZR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:48:45+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:14:59.005935+00:00",
+      "id": "07da4820acf9cbd2",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:05.356754+00:00",
+      "attempts": 0
+    },
+    "7e4ded6d10752af0": {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:32:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:14:27.336417+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7e4ded6d10752af0",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:05.559840+00:00",
+      "attempts": 0
+    },
+    "80499536e9a61f6f": {
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:31:52+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-22T22:14:32.510881+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "80499536e9a61f6f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:05.756426+00:00",
+      "attempts": 0
+    },
+    "99b84e7c43a06028": {
+      "title": "Trump says his foundation buying Red Cross HQ for White House annex - The Australian",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORDU3UV9ja0JHTXd5dldIRldmYVpCUHRBTkxkc3ZOX0JLU0NsNktha21neFhTZmFGTEY4bmU2V2NlVjFlMkZiZ1M1Tm9zcWRrSlhaTWNXV3NaQWMxOVlFNEJrUzFRRTJBVmJNbDdpSUxxd29CUmFOSkZMWWhXYUI2alNNYmo5TjhYeVlPa01FVU83Y1RpOEVjeWx6U0xjYU04djVCajJWWXV6OGRZbmY0ajlSbVpwQnJlOXJVcVNGdDRiQWFHZHBKbzdIN0pSV1NLUnJ3Njk0WElaeW84ZG51UGlqb1hGU1QxcURNaEpEZC15RGM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:26:26+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:15:01.613076+00:00",
+      "id": "99b84e7c43a06028",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:05.965143+00:00",
+      "attempts": 0
+    },
+    "3ce0a2d3e660bd93": {
+      "title": "New Israel PM in US to befriend Trump, talk Iran - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE02Z0JnZFdZek1TUzhrZ2l2d2hVeF8zR2NIZlVzdVVnZy1LSXRORldFenNWS2l6Z3BJYkMxWGwzMmlVTkVJcFZmUFUzdzBMb3I1UlZIM0dLZnFLa1lCU2tKTjFVT1JXYXptUWxOR0RlZ3FhUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T20:05:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:14:56.668340+00:00",
+      "id": "3ce0a2d3e660bd93",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.111339+00:00",
+      "attempts": 0
+    },
+    "edb029a05931f9ea": {
+      "title": "Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:43.252884+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "edb029a05931f9ea",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.316160+00:00",
+      "attempts": 0
+    },
+    "830b3d65d928440f": {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:50.448610+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "830b3d65d928440f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.491828+00:00",
+      "attempts": 0
+    },
+    "d62e9cf8117816d1": {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:50.586792+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d62e9cf8117816d1",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.626074+00:00",
+      "attempts": 0
+    },
+    "2096cb0958731fee": {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:50.700998+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2096cb0958731fee",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.738295+00:00",
+      "attempts": 0
+    },
+    "07fa96aa66fcd44f": {
+      "title": "Anderson celebrates birthday with win over Smith",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:52.057386+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "07fa96aa66fcd44f",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:06.866422+00:00",
+      "attempts": 0
+    },
+    "4b4893c08ad25a43": {
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:52.196284+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4b4893c08ad25a43",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:07.001242+00:00",
+      "attempts": 0
+    },
+    "31cd7635a00fddc3": {
+      "title": "Ipswich close to appointing England assistant Barry",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-22T22:14:52.626717+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "31cd7635a00fddc3",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:07.140559+00:00",
+      "attempts": 0
+    },
+    "df9b599f310285b8": {
+      "title": "Avengers: Doomsday Post-Credit - The Savage Land Story - Mashable India",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2dNRGhoNWdtNGFLX0JseWQ4cFNuQjZRRHFlWmJodEJIU0F0NjFBdE5SQ3BOc0FpTFhBNnVubGNDd1JpN25scWdYZnktY2lBUnR3c0tEU3N3NlVNVVIwYnBWY2FXV2pPMXRBaE54TGh6bGpmMFBOZzBNemlNVWxDWjM0N1ZwRi02Y2d4dUV4ZW5vc3A0cVltOVJQcDU?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:14:40.583590+00:00",
+      "id": "df9b599f310285b8",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:07.308530+00:00",
+      "attempts": 0
+    },
+    "1e073abafd074c6a": {
+      "title": "Avengers: Doomsday Easter Eggs: 10 Comic Book References And Links To The Wider MCU — Spoilers - ComicBookMovie.com",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQlR5M3UtUE5wSXlsZjhZTjBTc3dFZ2xCZl9oZU91ZmVNTGdaOEdMZjhrZTIyd1ZxSXdEQkczWnloQUtoTF80cVRuSWJyRGV1VmNnWnluM2U1cXRjSGFJNmUzRjc1T0tjWmRidXI5MnVHbUNOMVZyZnVpS0RsSXJiSzY1VV9mUzZrdjItVTdoc1Nzbm14allLc0x5SFU3bW82Nk5qakx5dTZpRUJZNTMyZ1l0Q3NBSHgxaWFFR3lmclVNSzRNWHJXTnkzWFZqMndpR21BMW8wb1hURWFpT0QyMWU2eUw3YVU?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:14:40.847796+00:00",
+      "id": "1e073abafd074c6a",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:07.565629+00:00",
+      "attempts": 0
+    },
+    "6591f5931bdb3218": {
+      "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You Missed! - YouTube - Howl.link",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00cGR4dFNwVk1aZ3RrZ0RQQkRqa1Nqb1QxS1pWVVk1MkxqdGJuYUVCWGxKY002RE9aZFBF?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-22T22:14:41.943111+00:00",
+      "id": "6591f5931bdb3218",
+      "status": "QUEUED",
+      "created_at": "2026-12-22T22:15:07.760747+00:00",
+      "attempts": 0
+    },
+    "423cc3360a1d50ff": {
+      "id": "423cc3360a1d50ff",
+      "title": "5/22/2023 Update ~ \"Physics as Information Processing\" at Active Inference Journal",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T22:15:23.993857+00:00",
+      "created_at": "2026-12-22T22:15:23.993871+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/5222023-update-physics-as-information-processing-at-active-inference-journal/youtube_cxJuA012HvM.mp4",
+        "title": "5/22/2023 Update ~ \"Physics as Information Processing\" at Active Inference Journal",
+        "description": " At the Active Inference Journal, we are eagerly seeking contributors who would\nlike to help improve the transcripts, named entities list, and topics\ndiscussed in the ongoing Chris Fields course “Physics as Information\nProcessing” <a href=\"https://coda.io/@active-inference-ins...\" rel=\"ugc nofollow\">https://coda.io/@active-inference-ins...</a> . If you are already\nplanning to spend time on this course, we hope you’ll consider working with\nthe Journal as well! This is a unique opportunity to build editorial skills &amp;\nmake high-leverage Open Science contributions to the Active Inference\necosystem. Specifically, this work entails listening carefully to the course\nlectures, and making corrections to the AI-generated transcript (from\nAssemblyAI). For example, for the transcript of the first Lecture, see\n<a href=\"https://github.com/ActiveInferenceIns....\" rel=\"ugc nofollow\">https://github.com/ActiveInferenceIns....</a> We are also building out the list of\npeople and topics named <a href=\"https://github.com/ActiveInferenceIns...\" rel=\"ugc nofollow\">https://github.com/ActiveInferenceIns...</a> which will\nimprove the scholarship and relevance of the work. All transcripts and\nmaterials related to the course will be published open source (e.g. see\nearlier work by the Journal on Mark Solms livestreams:\n<a href=\"https://zenodo.org/record/7267746)\" rel=\"ugc nofollow\">https://zenodo.org/record/7267746)</a> so that this content can be archived,\ncitable, and translated into different languages. We have synchronous meetings\nfor the Journal in the Institute Discord on Mondays at 13 UTC; most of the\nwork is done asynchronously via the Github links above. If you are interested\nin participating in the Journal on this project, please let us know by joining\nthe Journal channel in our Discord, or emailing <a href=\"mailto:ActiveInference@gmail.com\" rel=\"ugc nofollow\">ActiveInference@gmail.com</a> .\n<a href=\"https://www.activeinference.org/\" rel=\"ugc nofollow\">https://www.activeinference.org/</a>\n\n\nCSID: 458b38a622d0e66f\n\nContent Managed by ContentSafe.co",
+        "attribution_url": "https://archive.org/details/5222023-update-physics-as-information-processing-at-active-inference-journal",
+        "creator": "archiveuser4084jfcl",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 190.22,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "232a613951235e1e47f76098a7ee8d6aaed6c562b34b6ef44d28351b840351c8",
+      "source_media_sha256": "c3234470e623db830f75cf6d3edbd895cd7f0073f85b44dcf953d46612333e03",
+      "completed_at": "2026-12-22T22:16:43.862334+00:00"
     }
   },
   "budget": {
@@ -24006,43 +24283,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T20:54:31.056790+00:00",
+    "started_at": "2026-12-22T22:15:07.794231+00:00",
     "attempted_ids": [
-      "814ab701ac8d21cc",
-      "9cf1c3b8f92869c1",
-      "1409b7fe382c302a",
-      "6d08465b7b299c2b",
-      "1860d703e5774b23",
-      "23c80a1e14b23657",
-      "9009002cc2edc41f"
+      "423cc3360a1d50ff"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "423cc3360a1d50ff"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "814ab701ac8d21cc": 1,
-      "9cf1c3b8f92869c1": 3,
-      "1409b7fe382c302a": 8,
-      "6d08465b7b299c2b": 0,
-      "1860d703e5774b23": 8,
-      "23c80a1e14b23657": 0
-    },
-    "deferred_draft_ids": [
-      "1409b7fe382c302a"
-    ],
-    "categories_deferred": [
-      "culture"
-    ],
-    "finished_at": "2026-12-22T21:02:10.964916+00:00",
-    "attempted": 7,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "ai_requests_by_candidate": {},
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 12,
-      "discovered": 7,
-      "eligible": 5,
-      "attempted": 1
+      "queries": 1,
+      "discovered": 2,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 1,
+      "metadata_rejected": 0
     },
-    "gemini_request_attempts": 20
+    "finished_at": "2026-12-22T22:16:43.864016+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -24202,8 +24464,17 @@
       "status": "UNCONFIRMED",
       "video_sha256": "64e81731c0845ff15aa45439f0380e76f997a64eb149af7c613b29c74acd14a7",
       "started_at": "2026-12-22T15:03:06.506078+00:00"
+    },
+    "5758212d66d305450433cd38850299544c0a4cc5cc138f6cd67f0114d32aef38": {
+      "status": "DELIVERED",
+      "video_sha256": "232a613951235e1e47f76098a7ee8d6aaed6c562b34b6ef44d28351b840351c8",
+      "started_at": "2026-12-22T22:16:45.558231+00:00",
+      "message_id": 140,
+      "completed_at": "2026-12-22T22:16:47.671805+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 5
+  "local_query_cursor": 6
 }
