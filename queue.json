@@ -20580,9 +20580,94 @@
       "discovered_at": "2026-12-16T01:54:36.740049+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "58177af939090e48",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.730281+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T21:03:38.575540+00:00",
+      "stock_reviews": {
+        "1a84823d26b2923ed05d6e8587172dcc2db014defd88cdf81b46e8b87c11863c": {
+          "matches": true,
+          "reason": "Shows a person working on a laptop, which relates to content creation and managing a YouTube channel."
+        },
+        "fe4aca8445b6a18be0282d769ed3ea047e87050f966093fdfe1413ba1957aa62": {
+          "matches": true,
+          "reason": "Shows a creator working with video editing and streaming setups, which is relevant to video channel banners."
+        },
+        "1739d3ffef35e4154b9182790810a13d5f2e00dc3fc5fe0a0838aa37c3839397": {
+          "matches": true,
+          "reason": "Shows a digital creator or editor working at a desk in an office environment, fitting the video context."
+        },
+        "e50d17d2f3d6e9f115d657feeb9178766d1c31856579fda7802712ea31b568f6": {
+          "matches": true,
+          "reason": "Shows a close-up of a laptop setup used for content creation and managing digital profiles."
+        },
+        "d06a104539efaa129bc9e6246a4996341ff25a70f21084170278b0e18edbfe44": {
+          "matches": true,
+          "reason": "The frame shows hands using a mobile device, which is relevant to creators managing profiles and mobile viewing of YouTube channel banners."
+        },
+        "4b93027c244cc27d0db94effb6b57c678b4fa42ab80d3ebc03c99cd87c47a52a": {
+          "matches": true,
+          "reason": "The close-up of typing on a keyboard relates well to content creation and managing YouTube channels on desktop devices."
+        },
+        "80ecf39e4d57ccd0a8aa37384fba39fc7256e7639aff45262a7aee439078c734": {
+          "matches": true,
+          "reason": "The shot depicts typing on a keyboard, fitting the context of content creators working on their channels and uploading videos."
+        },
+        "e57267d4fea4acbcd78028dd4ab1c0434ba31e299154cb18ac6b4c2e72e38d4a": {
+          "matches": true,
+          "reason": "This frame is identical to candidate 3 and appropriately depicts typing, relating to the digital creation process mentioned in the video."
+        },
+        "9825b49a7803ddbb79b5b72e17d6c737d115a1f50101a6232efcfbc60d659e9a": {
+          "matches": false,
+          "reason": "Pottery making is unrelated to YouTube channel banners."
+        },
+        "c1e3e5d65b2e580e82dcba2d37a8afb05b0b9fe2cf6270a6cf89164b0cf10a5f": {
+          "matches": false,
+          "reason": "An abstract sparkling liquid surface is generic and unrelated to YouTube features."
+        },
+        "2d52f4293aae3243b9c71833584dbca1634a515895781f4c6a5265458e9e6472": {
+          "matches": true,
+          "reason": "A music creator working at a computer and keyboard fits the context of content creators and personal branding on YouTube."
+        },
+        "651dde71fb709503ba65657bb66763298c1b33bafb5b3ba70bd59570634d538a": {
+          "matches": false,
+          "reason": "A man with a microphone is unrelated to YouTube channel banners."
+        },
+        "83cb6cec8fef6b228130ce385795717518a2bf8ba6764dfe2733b08ec5d40fe8": {
+          "matches": false,
+          "reason": "Shows a close-up of stock trading charts on a mobile phone, which is unrelated to YouTube channel banners."
+        },
+        "43c15cd9e432ac157c6bf70b8b50731cdb53be14cc705a294edbf9dbb1ccffce": {
+          "matches": false,
+          "reason": "Shows a blank or empty gray abstract frame that lacks any meaningful relation to the video topic."
+        },
+        "bda8bc488aa884b4b32661080e137fdbadebf8b79a9bdf1737ea4f250b1d6c87": {
+          "matches": false,
+          "reason": "Shows a person working on a laptop with stock market data, which does not relate to YouTube video banners for creators."
+        },
+        "2f9497b2f0e0c0244e763df373161f4fe3a32b9852660151aa8ecc71a6cc8e80": {
+          "matches": false,
+          "reason": "Shows a medical ECG heart monitor printing out results, which is completely unrelated to YouTube channel profile banners."
+        },
+        "18efee0543679c6f11df797a6b0d19b4636262dab4b74a78ea735b795801dabe": {
+          "matches": true,
+          "reason": "Shows a laptop displaying charts and digital content, relating to online video and creator tools."
+        },
+        "e60a39f29152d32b4903116aa0cc8d5431d9261ac53d707edb79814569a22464": {
+          "matches": true,
+          "reason": "Shows professionals reviewing digital data and analytics dashboards, relevant to creators optimizing content."
+        },
+        "d78f32e20fb17dc5a4ef5afd55745f8e79421bbc1e859baab586c9ce818cde85": {
+          "matches": true,
+          "reason": "Shows a desk setup with charts and a laptop, fitting the context of content creation and strategy."
+        },
+        "62bbeb4423ceb37fc629fa22d5f20e7082eca987e99a075a8f01b8e74e7979d8": {
+          "matches": false,
+          "reason": "A timelapse of a flower blooming is completely unrelated to YouTube channel banners and video branding."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "981f4b5c35d91e2e": {
       "title": "2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights",
@@ -20596,9 +20681,12 @@
       "discovered_at": "2026-12-16T01:54:36.871675+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "981f4b5c35d91e2e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-16T01:54:49.848121+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T21:04:33.514413+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "c5ca719d1fa4baa5": {
       "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
@@ -21021,7 +21109,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:55.559992+00:00",
       "id": "85470eb13276d43f",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:00.496668+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -21108,7 +21196,7 @@
           "reason": "The scene displays legal scales and law books in a courtroom or office setting, which fails to represent the political and international relations topics covered in the video segment."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c046d26ae6b3b098": {
       "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
@@ -21636,9 +21724,10 @@
       "discovered_at": "2026-12-21T08:56:28.140887+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4ce3d0e2ba6af6ef",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:56.980638+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a9f0f07ab705897f": {
       "title": "France's Macron could increase Ukraine support in final months of presidency - AzerNews",
@@ -22013,9 +22102,10 @@
       "discovered_at": "2026-12-21T17:56:29.082904+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "299130c188e741a1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:55.655860+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "439df8da1e9efd53": {
       "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump - AP News",
@@ -22028,9 +22118,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:50.455382+00:00",
       "id": "439df8da1e9efd53",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:55.830153+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c75e6b3f76016cc6": {
       "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump - KTVN",
@@ -22043,9 +22134,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:52.378375+00:00",
       "id": "c75e6b3f76016cc6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:56.008086+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "03e0fe1aa46b1a58": {
       "title": "Russia accused of involvement in deadly Serbia factory blasts",
@@ -22059,9 +22151,10 @@
       "discovered_at": "2026-12-21T17:56:31.436583+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "03e0fe1aa46b1a58",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:56.125092+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "64731f652f2aad27": {
       "title": "Rory Stewart: The United States may no longer be on our side",
@@ -22075,9 +22168,10 @@
       "discovered_at": "2026-12-21T17:56:31.556518+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "64731f652f2aad27",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:56.244233+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d91494c4c09c2856": {
       "title": "Melania Trump Accuses Congressman of Lying After He Suggests ‘Embarrassing’ Info About Her in Epstein Files - People.com",
@@ -22090,9 +22184,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:54.065840+00:00",
       "id": "d91494c4c09c2856",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:56.462442+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8d91768426ca0576": {
       "title": "Avengers: Doomsday Ending and Post-Credits Scenes Explained: What Every Twist Means for Avengers: Secret Wars - International Business Times Australia",
@@ -22414,9 +22509,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:01:01.548793+00:00",
       "id": "029f0ca67cec8eb8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:07.962383+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "93b5796aaa5050f5": {
       "title": "Top News, Latest headlines, Latest News, World News & U.S News - upi.com",
@@ -22429,9 +22525,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:01:02.521284+00:00",
       "id": "93b5796aaa5050f5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:08.127546+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "16cb282d5cae3b09": {
       "title": "A Major MCU Character Returns in the Final Scene of Avengers: Doomsday, but What Does This Mean for Secret Wars? - IGN",
@@ -22739,9 +22836,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:07:02.540535+00:00",
       "id": "a66273173331a198",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:07.045055+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2ff217722b9cc9b2": {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -22786,9 +22884,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:07:04.743807+00:00",
       "id": "3b40cec56926442c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:07.514490+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "45b728c4bfa2484c": {
       "title": "Winter storm threatens holiday travel in US - BBC",
@@ -22801,9 +22900,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:07:02.209762+00:00",
       "id": "45b728c4bfa2484c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:07.614010+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "204bb348646fa49c": {
       "title": "Stark Solutions? Doomsday's Shocking [Spoiler] Variant, Explained - Inverse",
@@ -26238,16 +26338,385 @@
       "status": "QUEUED",
       "created_at": "2026-12-23T08:03:26.824817+00:00",
       "attempts": 0
+    },
+    "c3f6145d4880e33d": {
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T20:29:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T20:57:34.011727+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c3f6145d4880e33d",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.034025+00:00",
+      "attempts": 0
+    },
+    "c2303d0e3110c6ac": {
+      "title": "President Trump is turning up the pressure on Cuba - WBFF",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWjN4Y2hUWFRia28wRXR1X0p6UVZZQUludDlNQ29lVzJPSEltX0l4TlJ4dVczT2lmZGRuRFdnSGRiUi1yVUtqM1A4aDZ4aWZxOWMwZWhnd1BkQ0hpMWl3YTVxWnJCWWl0OFBfb203U21VaVNwUFV1a3FwQ1Z0SWlCNTExUjRyZU1hcC1fMlBkUEpyZ3ExUGgtNWhKUExJNGlaRFRaRDAwQlBoMFJ0WnZWdHFkMHhOR1RwVWFILTBSQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T19:38:44+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:49.490621+00:00",
+      "id": "c2303d0e3110c6ac",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.122740+00:00",
+      "attempts": 0
+    },
+    "a1cac9b6ed81265c": {
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T20:01:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T20:57:34.083948+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a1cac9b6ed81265c",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.193908+00:00",
+      "attempts": 0
+    },
+    "355f47cf0448fcf1": {
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T19:50:40+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T20:57:34.205666+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "355f47cf0448fcf1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.313206+00:00",
+      "attempts": 0
+    },
+    "800a8b43ffd9444a": {
+      "title": "‘Criminal Consequences’—President Trump Lands Gianni Infantino in Political Hot Water - Sports Illustrated",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUZOSkFjaWdWTG10S2R2NzJ3dXhzMTlDV2trbU9pek5seHp0a0djTnBhcEpfMlBEQkdNWFhmRzl1azNVX1A4cklUSEZXVWNvRTdBVlBBXzg0VTJUb3dqclFCRGFIUHdQN2trVmtwV2FneUJpa3RDaGVtdDNnRmJVOWZYcks?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T19:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:48.846540+00:00",
+      "id": "800a8b43ffd9444a",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.463372+00:00",
+      "attempts": 0
+    },
+    "5c2c3bd2dcd5857d": {
+      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T18:56:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:50.342226+00:00",
+      "id": "5c2c3bd2dcd5857d",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.588242+00:00",
+      "attempts": 0
+    },
+    "d176cf50ebc111ed": {
+      "title": "‘Avengers: Doomsday’ Directors Just Dropped a Major ‘Secret Wars’ Clue Hiding in Plain Sight - Collider",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTG5WN2xjUXEyR1BmYmhzbkVVR0lNUEpseC1Jd3ZFd3VScEFlTlV1SW9sQW5KdV9MaGZibU5pNlZXRDUyV2RnS044RlJSZDJzUEQ1UnJxcUJ3NDM3cTdpYS1Ccnk3SmhRVEpRQnlaZDUtV3p6dlYzbC1YSV9mN1cyZA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:36.561034+00:00",
+      "id": "d176cf50ebc111ed",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.737438+00:00",
+      "attempts": 0
+    },
+    "a071dca33a48b7dc": {
+      "title": "What Is a Card Rip? Pack Rips vs Card Breaks Explained - Everything-PR",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdjdBd1NWUWFKR3czSjFJczhXVTNGM0pJbGF2LWxlZW1yMVU1TFpoN1FKczJXS3BJZUR6Y2NsaUxXQm9zQi1nY29FaHNXaEcxb2l4bWdBaw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:40.248325+00:00",
+      "id": "a071dca33a48b7dc",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.842874+00:00",
+      "attempts": 0
+    },
+    "de319739aa205e78": {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:40.925670+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "de319739aa205e78",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:52.941511+00:00",
+      "attempts": 0
+    },
+    "5be8a2f8ba0ebb35": {
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:41.209382+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5be8a2f8ba0ebb35",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.054176+00:00",
+      "attempts": 0
+    },
+    "0a82a8fc6daf76b4": {
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:44.639331+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0a82a8fc6daf76b4",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.139218+00:00",
+      "attempts": 0
+    },
+    "606caed769f8dc72": {
+      "title": "Doumbe charges Paul at chaotic weigh-in",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:44.709732+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "606caed769f8dc72",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.207585+00:00",
+      "attempts": 0
+    },
+    "008f25e517f253f8": {
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T20:57:44.785990+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "008f25e517f253f8",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.281611+00:00",
+      "attempts": 0
+    },
+    "b19105bddc914b8e": {
+      "title": "\"Cheap\" knowledge accelerated by large models - 36Kr",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TNUMwTXV1aDdKelNfVWNoOTdOY1hQUGRkb3NPRlg4Sm1uaTRpd3ZnX3N6ZzRsaUpsSG9jV290SXNBS2JLbS1QNGRBN1h1eEpxeG5R?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:42.707712+00:00",
+      "id": "b19105bddc914b8e",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.359979+00:00",
+      "attempts": 0
+    },
+    "49529f3d5e4e551e": {
+      "title": "Research May Explain How Adult Brains Quickly Learn New Information - Mirage News",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM04tekJDbmwyVkNwR2tlcjRHR2h1SzNnUm1CbE91V1QzWURDdjEyT3NFSDdLLTJnYTJqTWtmbTZsajVrbkh0QU5wRVJjblNqU05mYXkzbGcyUnNxb0RnWVNOeHQ4ZmJmZEhDWDh0VFY0Yklra0FjS2hMYkFHaHNwQmEyb3BmRldt?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:43.018948+00:00",
+      "id": "49529f3d5e4e551e",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.483439+00:00",
+      "attempts": 0
+    },
+    "4121d42e074b38c1": {
+      "title": "Maillard reaction - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83VU1EZXpUNm5xTjNUWVEwamx5T0R1UktpV214ejY4eFlTSUdoUjBJRmlqQk50UWYtejBFOW4yM1lEZ2c2QVpQc2xWUHZkd0pEblZteWJucXU4LU16d1pxcmlB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:43.070865+00:00",
+      "id": "4121d42e074b38c1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.534356+00:00",
+      "attempts": 0
+    },
+    "59282123f98b732e": {
+      "title": "Remembering Vancouver burlesque icon Burgundy Brixx - The Georgia Straight",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVklaZUFWejBKWkpPelVvbzBGejIwVG9SdXNfZnk1aVBST1ZvQnUtb1hpTGJFOVZOWi1xOWlMN2JyMkhhRWFNM3ZqRkZiWEo4VXl4OExaX1V1Y29aZElZd2plRk5LcmdOblZmb0dRcmUydEVMMklzaUxfdkhCdkhPa0txRGN1cUMz?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:45.659971+00:00",
+      "id": "59282123f98b732e",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.639903+00:00",
+      "attempts": 0
+    },
+    "61c74533b5fdb783": {
+      "title": "Shen Yun San Jose: Tickets for the Live Stage Show - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFZ1STg1aUZWRVRCZFQ5MF9wOXhUdXJxSWNRWTltSmNFZVdXTkhHeEYxM09iVHZDTHQwUlhPRGRPaUtXSjBpakZMSnpJTWltakwxTm1VMXNtYnFjTEdUS0tpUTdKY0tObzJBMTZteHQyeDhMNDNVbzZubGhPR21kUjlhMU9sQnRXVWJ0VV9nbDlpWFpk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:45.903603+00:00",
+      "id": "61c74533b5fdb783",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.742079+00:00",
+      "attempts": 0
+    },
+    "017bca8c4b8ca4f1": {
+      "title": "Swan Lake Tickets in Unna - Classical Ballet Performance - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVpzQ1lQZWhUZzlPQ2FhbmJTU2toZEhpM1UtTHhvNkRPeWtvRVV4NXlsNHFjLWE5LUxpTGRaOHpLbUNDMHh4NXJkMWJpSlhoYmFnOEEyRVQzaEFvNk5naXhzYTdpOWhMSmdNck1YWnpzRnpGMmVXOUJTaUhIWGFfZ3cxTzhXSDJPQ2RhUTh5cDBNbXFlT3ZXRmhVRQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T20:57:46.345594+00:00",
+      "id": "017bca8c4b8ca4f1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T20:57:53.848018+00:00",
+      "attempts": 0
+    },
+    "b1dbe4730503dc24": {
+      "id": "b1dbe4730503dc24",
+      "title": "FLUORIDE:   WHAT Is It  &  WHY It's In Our Water",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T20:59:22.503915+00:00",
+      "created_at": "2026-12-23T20:59:22.503929+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-9wCjgfhT9Yw/9wCjgfhT9Yw.webm",
+        "title": "FLUORIDE:   WHAT Is It  &  WHY It's In Our Water",
+        "description": "MUST READ:<br />*This is the SMOKING GUN folks*<br />PROOF that Health Canada has no scientific evidence supporting the supposed safety or efficacy of water fluoridation. A May 26, 2014 response to a Freedom of Information Request.<br /><br />http://www.fluoridefreepeel.ca/wp-content/uploads/2014/06/Health-Canada-FOI-Response-Letter-June2014.pdf<br /><br />Environmental Science Engineering Magazine-Sep-Oct-2012<br />Does Artificial Water Fluoridation Mean No Golden Years For The Elderly<br />http://cof-cof.ca/wp-content/uploads/2012/10/Sheldon-Thomas-Does-Artificial-Water-Fluoridation-Mean-No-Golden-Years-For-The-Elderly-Environmental-Science-Engineering-Magazine-Sep-Oct-2012.pdf<br /><br /><br />Helping you understand the facts behind water fluoridation.<br /><br /><br />10 Facts About Fluoride<br />http://www.fluoridealert.org/articles/fluoride-facts/<br /><br />Fluoridation: The Overdosing of America<br />http://www.icnr.com/articles/fluoride-presentation.html<br /><br />Fluoride Linked to #1 Cause of Death in New Research<br /><br />New research reveals a startling new finding: fluoride is likely contributing to the epidemic of cardiovascular disease by stimulating calcification of the vascular system, including the coronary arteries.<br />http://www.infowars.com/fluoride-linked-to-1-cause-of-death-in-new-research/<br />http://www.ncbi.nlm.nih.gov/pubmed/21946616<br /><br />FLUORIDATION: Mind Control of the Masses - by Ian E. Stephen (1995)<br />http://www.bibliotecapleyades.net/salud/salud_fluor06.htm<br />(Anyone interested in a PDF file of this Nexus article(s), send me a PM with your email address)<br /><br />Material Safety Data Sheet -Sodium fluoride MSDS<br />http://www.sciencelab.com/msds.php?msdsId=9927595<br /><br />Material Safety Data Sheet - Fluosilicic acid MSDS<br />http://www.sciencelab.com/msds.php?msdsId=9924083<br /><br />FLUORIDE OVERDOSE: National Institutes of Health - POISON CONTROL<br />http://www.nlm.nih.gov/medlineplus/ency/article/002650.htm<br /><br />Fluoride Action Network<br />http://www.fluoridealert.org/<br /><br />Scientific Facts on the Biological Effects of Fluorides<br />http://www.all-natural.com/fleffect.html<br /><br />Why EPA'S Headquarters Union of Scientists Opposes Fluoridation<br />http://www.nofluoride.com/epa_hirzy_letter.htm<br /><br />FLUORIDE ... The Aging Factor<br />How to Recognize and Avoid the Devastating Effects of Fluoride<br />John A. Yiamouyiannis, Ph.D. (1943-2000)<br />https://afamildura.files.wordpress.com/2013/06/yiamouyiannis_ocr-1.pdf<br /><br />Dr. John McDougall interview with Dr. John Yiamouyannis - 3/10/96 (MP3)<br />http://maebrussell.com/Fluoride/DrJohnYiamouyannis.mp3<br /><br />NEXUS MAGAZINE: THE GREATEST \"SCIENTIFIC\" FLUORIDE FRAUD YET?<br />http://www.nofluoride.com/nexus_article.cfm<br /><br />50 Reasons to Avoid Fluoridation<br />http://www.fluoridealert.org/50-reasons.htm<br /><br />Fluoridation:<br />Governmentally Approved Poison<br />http://www.arthritistrust.org/Articles/Fluoride.pdf<br /><br />Fluoride does not reduce cavities and does causes brittle bones and a soft brain<br />http://harmonyhealth.wordpress.com/2008/02/29/floride-does-not-reduce-cavitie...<br /><br />Fluoride: A Chronological History<br />http://www.infiniteunknown.net/2010/10/31/fluoride-a-chronological-history/<br /><br />``  If FLUORIDE gets into the river, it`s a pollutant.  If it gets into the lake, it`s a pollutant, but if it goes right into your drinking water system, it`s not a pollutant.   That`s amazing....``<br />-----Dr. J. William Hirzy,  E.P.A.",
+        "attribution_url": "https://archive.org/details/youtube-9wCjgfhT9Yw",
+        "creator": "DianeDi",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 492.19,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "17b2228884f1717c": {
+      "id": "17b2228884f1717c",
+      "title": "FLUORIDE:   WHAT Is It  &  WHY It's In Our Water",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T20:59:40.720262+00:00",
+      "created_at": "2026-12-23T20:59:40.720279+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-9wCjgfhT9Yw/9wCjgfhT9Yw.mp4",
+        "title": "FLUORIDE:   WHAT Is It  &  WHY It's In Our Water",
+        "description": "MUST READ:<br />*This is the SMOKING GUN folks*<br />PROOF that Health Canada has no scientific evidence supporting the supposed safety or efficacy of water fluoridation. A May 26, 2014 response to a Freedom of Information Request.<br /><br />http://www.fluoridefreepeel.ca/wp-content/uploads/2014/06/Health-Canada-FOI-Response-Letter-June2014.pdf<br /><br />Environmental Science Engineering Magazine-Sep-Oct-2012<br />Does Artificial Water Fluoridation Mean No Golden Years For The Elderly<br />http://cof-cof.ca/wp-content/uploads/2012/10/Sheldon-Thomas-Does-Artificial-Water-Fluoridation-Mean-No-Golden-Years-For-The-Elderly-Environmental-Science-Engineering-Magazine-Sep-Oct-2012.pdf<br /><br /><br />Helping you understand the facts behind water fluoridation.<br /><br /><br />10 Facts About Fluoride<br />http://www.fluoridealert.org/articles/fluoride-facts/<br /><br />Fluoridation: The Overdosing of America<br />http://www.icnr.com/articles/fluoride-presentation.html<br /><br />Fluoride Linked to #1 Cause of Death in New Research<br /><br />New research reveals a startling new finding: fluoride is likely contributing to the epidemic of cardiovascular disease by stimulating calcification of the vascular system, including the coronary arteries.<br />http://www.infowars.com/fluoride-linked-to-1-cause-of-death-in-new-research/<br />http://www.ncbi.nlm.nih.gov/pubmed/21946616<br /><br />FLUORIDATION: Mind Control of the Masses - by Ian E. Stephen (1995)<br />http://www.bibliotecapleyades.net/salud/salud_fluor06.htm<br />(Anyone interested in a PDF file of this Nexus article(s), send me a PM with your email address)<br /><br />Material Safety Data Sheet -Sodium fluoride MSDS<br />http://www.sciencelab.com/msds.php?msdsId=9927595<br /><br />Material Safety Data Sheet - Fluosilicic acid MSDS<br />http://www.sciencelab.com/msds.php?msdsId=9924083<br /><br />FLUORIDE OVERDOSE: National Institutes of Health - POISON CONTROL<br />http://www.nlm.nih.gov/medlineplus/ency/article/002650.htm<br /><br />Fluoride Action Network<br />http://www.fluoridealert.org/<br /><br />Scientific Facts on the Biological Effects of Fluorides<br />http://www.all-natural.com/fleffect.html<br /><br />Why EPA'S Headquarters Union of Scientists Opposes Fluoridation<br />http://www.nofluoride.com/epa_hirzy_letter.htm<br /><br />FLUORIDE ... The Aging Factor<br />How to Recognize and Avoid the Devastating Effects of Fluoride<br />John A. Yiamouyiannis, Ph.D. (1943-2000)<br />https://afamildura.files.wordpress.com/2013/06/yiamouyiannis_ocr-1.pdf<br /><br />Dr. John McDougall interview with Dr. John Yiamouyannis - 3/10/96 (MP3)<br />http://maebrussell.com/Fluoride/DrJohnYiamouyannis.mp3<br /><br />NEXUS MAGAZINE: THE GREATEST \"SCIENTIFIC\" FLUORIDE FRAUD YET?<br />http://www.nofluoride.com/nexus_article.cfm<br /><br />50 Reasons to Avoid Fluoridation<br />http://www.fluoridealert.org/50-reasons.htm<br /><br />Fluoridation:<br />Governmentally Approved Poison<br />http://www.arthritistrust.org/Articles/Fluoride.pdf<br /><br />Fluoride does not reduce cavities and does causes brittle bones and a soft brain<br />http://harmonyhealth.wordpress.com/2008/02/29/floride-does-not-reduce-cavitie...<br /><br />Fluoride: A Chronological History<br />http://www.infiniteunknown.net/2010/10/31/fluoride-a-chronological-history/<br /><br />``  If FLUORIDE gets into the river, it`s a pollutant.  If it gets into the lake, it`s a pollutant, but if it goes right into your drinking water system, it`s not a pollutant.   That`s amazing....``<br />-----Dr. J. William Hirzy,  E.P.A.",
+        "attribution_url": "https://archive.org/details/youtube-9wCjgfhT9Yw",
+        "creator": "DianeDi",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 492.2,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "1cf2e84189d2a2ed": {
+      "id": "1cf2e84189d2a2ed",
+      "title": "Interview with Bill Blair, Little League Historian",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T21:03:13.362931+00:00",
+      "created_at": "2026-12-23T21:03:13.362949+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Weldon-BillBlairInterview135/Weldon-BillBlairInterview135.mp4",
+        "title": "Interview with Bill Blair, Little League Historian",
+        "description": "Interview with Bill Blair on http://ClubHouseGAS.com",
+        "attribution_url": "https://archive.org/details/Weldon-BillBlairInterview135",
+        "creator": "",
+        "license": "http://creativecommons.org/licenses/by/2.0/",
+        "license_url": "http://creativecommons.org/licenses/by/2.0/",
+        "duration_seconds": 503.3,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
     "day": "2026-12-23",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 3
+    "ai": 14,
+    "pixabay": 8
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 2,
   "content_batch": {
-    "category": "creators",
+    "category": "science",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -26255,35 +26724,36 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T08:03:26.851849+00:00",
+    "started_at": "2026-12-23T20:57:53.873195+00:00",
     "attempted_ids": [
-      "d30de8895a71880f",
-      "c046d26ae6b3b098",
-      "bdf6c76090ef9991"
+      "b1dbe4730503dc24",
+      "17b2228884f1717c",
+      "1cf2e84189d2a2ed",
+      "58177af939090e48",
+      "981f4b5c35d91e2e"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "d30de8895a71880f": 0,
-      "c046d26ae6b3b098": 0,
-      "bdf6c76090ef9991": 3
+      "58177af939090e48": 8,
+      "981f4b5c35d91e2e": 3
     },
-    "attempted": 3,
+    "attempted": 5,
     "completed": 0,
-    "categories_deferred": [
-      "world_news"
-    ],
-    "finished_at": "2026-12-23T08:05:20.210294+00:00",
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 24,
-      "discovered": 23,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 18,
-      "metadata_rejected": 5
+      "queries": 12,
+      "discovered": 15,
+      "eligible": 3,
+      "attempted": 3,
+      "already_tried": 11,
+      "metadata_rejected": 1
     },
-    "gemini_request_attempts": 3
+    "finished_at": "2026-12-23T21:04:45.377567+00:00",
+    "categories_deferred": [
+      "creators"
+    ],
+    "gemini_request_attempts": 11
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -26482,5 +26952,5 @@
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 12
+  "local_query_cursor": 13
 }
