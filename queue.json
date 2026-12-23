@@ -21003,9 +21003,12 @@
       "discovered_at": "2026-12-21T08:50:33.197496+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d30de8895a71880f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:00.312222+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T08:03:26.891453+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "85470eb13276d43f": {
       "title": "US senator sees 'no indication' Trump interested in invading Cuba - Yeni Safak English",
@@ -21119,9 +21122,12 @@
       "discovered_at": "2026-12-21T08:50:33.365094+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c046d26ae6b3b098",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:00.659969+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T08:04:06.191305+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "bdf6c76090ef9991": {
       "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
@@ -21135,9 +21141,12 @@
       "discovered_at": "2026-12-21T08:50:33.510706+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bdf6c76090ef9991",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:00.803095+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T08:04:37.501717+00:00",
+      "blocker": "Insufficient evidence sources for this content type"
     },
     "859c47b8e1d8d7a9": {
       "title": "U.S. Senate Sends College Sports Bill to President Trump - TAPinto",
@@ -21659,9 +21668,10 @@
       "discovered_at": "2026-12-21T08:56:28.242142+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "813a1f34f2314306",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:57.276322+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6291d3d169c31a3d": {
       "title": "How Israel turned Jordan’s water scarcity into political dependency",
@@ -21675,9 +21685,10 @@
       "discovered_at": "2026-12-21T08:56:28.408067+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6291d3d169c31a3d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:57.441612+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "95107cec789dd045": {
       "title": "Vance spars with hecklers as he addresses Turning Point USA crowd - ABC News - Breaking News, Latest News and Videos",
@@ -25990,17 +26001,253 @@
       "video_sha256": "75eb6564898fa7aa34dd8b34cc642f4b3b2f37c9706b024dfd48279daf9cb787",
       "source_media_sha256": "14ce34553abbc615913109432b61026779b030d6ec342152387ff499fb87e0de",
       "completed_at": "2026-12-23T07:59:00.947387+00:00"
+    },
+    "1675a92e0ee4bfbe": {
+      "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T07:23:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T08:02:52.949147+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1675a92e0ee4bfbe",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:24.818044+00:00",
+      "attempts": 0
+    },
+    "b3ac9251ae1b51da": {
+      "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu - CBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZTTBOMnF0VDBmdkRrWlBBVWRhblNWbWZQUlQ1RkQ0YXhjaHotd1FwMS02aWUwTmZGc0twZW5GZzZiZnlVWXlXOXZsQ1pEb3R5Q0NYaUVHdHVJOHdydk5JWXNkZUlUVFlBa1pmdV9uMA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T06:39:18+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T08:03:21.108771+00:00",
+      "id": "b3ac9251ae1b51da",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:24.981016+00:00",
+      "attempts": 0
+    },
+    "82838ded8dc9b9c9": {
+      "title": "Pakistan launches deadly air raids on Afghanistan",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T07:05:53+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T08:02:53.052612+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "82838ded8dc9b9c9",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.083965+00:00",
+      "attempts": 0
+    },
+    "1c0946a29aef9ae5": {
+      "title": "Mexican fisherman says SpaceX is hurting his catch",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T06:43:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T08:02:53.295109+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1c0946a29aef9ae5",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.184203+00:00",
+      "attempts": 0
+    },
+    "40bb8c6625e408a6": {
+      "title": "Trump says 'no immediate plan' for new military action against Iran - CNBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTE81Nm0yZTBVU09EUE45bGlKLS1vX1REQi1wVDJGTjJRckhzLVE0cndmWGpkanpDUW9wdzM5Q2VrbzZyOGpUQ19FZFhJWkozR1RyTmllZC1OMG1acEp3NlhFNkZLQWNkU2ZzamVWcFAwUS1XRHVuR3k2Q2tn0gF_QVVfeXFMTXNXRzdDY1dfSjJ2MklwalRGcl9FdmkyemRiN3pNNXZIX0M0SFVPTnZqR0hqOXFPTzF2a1ZxSTN3MTU3UG5mOEhNcmxPWTRjbGZNeWJTTlhIR2ZqSk11X2Y0aXdSazZtTHd0cHc5U2tDN2VFaTNSUjVKbDNkTkN6MA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T02:46:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T08:03:18.739846+00:00",
+      "id": "40bb8c6625e408a6",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.325603+00:00",
+      "attempts": 0
+    },
+    "aa2aee587b0e3038": {
+      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran - KGW",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbXZabEE2b1RGTjdHcWI4dHBLZUJXU1RBb2Z6eFU1OGZvZUpQT2lrRGFadllKSy1TNENJWFBGbUZyQW0xQlIwR3hJbU1rTFdCcVlFTXlIUzI2SWhxeXhhWFNfSHUwQ2F4UWphR2hYT1dhZ0NqdWRSdHdueFpTcWtoRjhnYkpVaWZ4MTh1ZlFMSHhJRXBTejhwYkVpRWtCa0V5b0I4VkhMUzJOdXFBSUR1N2drR1RYS2JQclNyWXBNRjYtek4xNmttY2FVb0RLRkNWWUkxMTJSYTdLNWM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T02:31:46+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T08:03:20.449662+00:00",
+      "id": "aa2aee587b0e3038",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.520374+00:00",
+      "attempts": 0
+    },
+    "30aba1539ec75548": {
+      "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:00.538943+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "30aba1539ec75548",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.736956+00:00",
+      "attempts": 0
+    },
+    "31fabca27fcc3b69": {
+      "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:00.743944+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "31fabca27fcc3b69",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:25.934975+00:00",
+      "attempts": 0
+    },
+    "65205e5ac0867bcf": {
+      "title": "Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:00.876733+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "65205e5ac0867bcf",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.063120+00:00",
+      "attempts": 0
+    },
+    "ac7be158c788f14c": {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:09.076129+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ac7be158c788f14c",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.176207+00:00",
+      "attempts": 0
+    },
+    "f181cc28c9825c74": {
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:12.045706+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f181cc28c9825c74",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.295082+00:00",
+      "attempts": 0
+    },
+    "3cb54704970f5ce2": {
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:12.221653+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3cb54704970f5ce2",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.466959+00:00",
+      "attempts": 0
+    },
+    "cd6dc2dd03d92927": {
+      "title": "Santillan given record seven-year ban over doping offences",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:14.164308+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cd6dc2dd03d92927",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.586155+00:00",
+      "attempts": 0
+    },
+    "5c86ee58473b6846": {
+      "title": "Sunderland want Amad return - Wednesday's gossip",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:15.226542+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5c86ee58473b6846",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.681514+00:00",
+      "attempts": 0
+    },
+    "b169eaaa143d15e9": {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T08:03:15.567968+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b169eaaa143d15e9",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T08:03:26.824817+00:00",
+      "attempts": 0
     }
   },
   "budget": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 60,
-    "pixabay": 40
+    "ai": 3
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 1,
   "content_batch": {
-    "category": "world_news",
+    "category": "creators",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -26008,28 +26255,35 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T07:54:47.489018+00:00",
+    "started_at": "2026-12-23T08:03:26.851849+00:00",
     "attempted_ids": [
-      "eee01d63424e10bc"
+      "d30de8895a71880f",
+      "c046d26ae6b3b098",
+      "bdf6c76090ef9991"
     ],
-    "completed_ids": [
-      "eee01d63424e10bc"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "review_ready",
-    "local_fallback_diagnostics": {
-      "queries": 13,
-      "discovered": 12,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 9,
-      "metadata_rejected": 2
+    "ai_requests_by_candidate": {
+      "d30de8895a71880f": 0,
+      "c046d26ae6b3b098": 0,
+      "bdf6c76090ef9991": 3
     },
-    "finished_at": "2026-12-23T07:59:00.954275+00:00",
-    "gemini_request_attempts": 0
+    "attempted": 3,
+    "completed": 0,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-23T08:05:20.210294+00:00",
+    "local_fallback": "no_review_ready_source",
+    "local_fallback_diagnostics": {
+      "queries": 24,
+      "discovered": 23,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 18,
+      "metadata_rejected": 5
+    },
+    "gemini_request_attempts": 3
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -26228,5 +26482,5 @@
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 11
+  "local_query_cursor": 12
 }
