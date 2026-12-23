@@ -20942,9 +20942,94 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:55.559992+00:00",
       "id": "85470eb13276d43f",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:51:00.496668+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T01:31:43.101200+00:00",
+      "stock_reviews": {
+        "93aa23085978bf7a59a55b3a97b5364c0f3db9fdfdc5ba738b30768d2d8df9ab": {
+          "matches": false,
+          "reason": "The frame shows a person playing an acoustic guitar, which is completely unrelated to US-Cuba political tensions and military discussions."
+        },
+        "e24b88377869c365918bcf3386c413b2d0bf67d5bba94413102435775680651c": {
+          "matches": false,
+          "reason": "The frame depicts a person operating a music synthesizer or keyboard, which has no connection to the video topic about US-Cuba relations."
+        },
+        "953c9ebef84a7ac82aee71066fd6bac54bc0d6025b6330521d58e22df0c8babf": {
+          "matches": false,
+          "reason": "The frame shows someone playing a digital keyboard in a studio setting, unrelated to international politics or Cuba."
+        },
+        "1d841e363ecf1dcff4ead3d6bcc0d9607ec1b29f08c5e069ccf48adf66b1f9a9": {
+          "matches": true,
+          "reason": "The frame shows a panel discussion with podcasters using microphones, which can suitably illustrate political news commentary and discussion related to the video topic."
+        },
+        "86ce1430523323d09b5cfafc8b24fbd193e1d027e951d167ecba6badd9e5d7a1": {
+          "matches": false,
+          "reason": "Shows a generic city skyline (Nashville) unrelated to US-Cuba relations or Washington politics."
+        },
+        "bded52c68bf36e7f2aa0617fe8b623a7b70083a98c487756db54a0ff151f7d1c": {
+          "matches": true,
+          "reason": "Shows the US Capitol building, which effectively illustrates statements by US senators and government policy discussions regarding Cuba."
+        },
+        "20d203b7f9c3e790a161011461f11998eb49ab4f21018e66bca2e7699894dc45": {
+          "matches": false,
+          "reason": "Shows a generic street view with heavy traffic, not meaningfully related to the political context of the video."
+        },
+        "dd6a4640e54c28fbf9ff46a98955310ec044f9ad44237ab52a021c36be6d51cd": {
+          "matches": true,
+          "reason": "Shows the interior of a government capitol building, relevant to the political setting and legislative discussions mentioned in the script."
+        },
+        "fa4faa95566d288b5a33eb692499b7174af4fc94fc80cfd33e966ab454151c70": {
+          "matches": false,
+          "reason": "This is generic b-roll of a busy city street at night, unrelated to US-Cuba diplomatic tensions."
+        },
+        "25cf62171eca84e055b127bfc6d3e7e57923a9ffb79d22e8a3d8a219e0deb815": {
+          "matches": false,
+          "reason": "This candidate shows generic highway traffic at night, unrelated to the story about Cuba."
+        },
+        "3466a94bc59c30517368d5e3370950b1bb81e11ad5a51aa7273388fdf553fa1b": {
+          "matches": false,
+          "reason": "This is generic abstract street footage reflecting neon lights and does not relate to the video topic."
+        },
+        "6416fb1dcb9f9690c5fb36679fb3524c7973407eae17b967843defc9b0c1dce2": {
+          "matches": false,
+          "reason": "This shows an unspecific couple walking outdoors, unrelated to political news about Cuba and the US."
+        },
+        "129c5d54034296dfae00ae442788a243b7a06fb2f1344b824d0afc108573c195": {
+          "matches": false,
+          "reason": "Shows a European church tower with an unrelated flag, which is irrelevant to US-Cuba relations."
+        },
+        "139cfd4b4ef04ac526420d902a83ec5be81a7811a61e75b477461a49bd87904a": {
+          "matches": false,
+          "reason": "Shows an Italian flag, which is unrelated to the US-Cuba video topic."
+        },
+        "7f1b79bf71ed555ef15abd9551c65d6f170d36dc66f87e76c26b80cd8c5e0927": {
+          "matches": true,
+          "reason": "Shows the US flag, which appropriately represents the United States in the context of US-Cuba bilateral discussions."
+        },
+        "5bb0610ced6da2dc92765c3a1da50c7c035bb95feee0a1aa69e017cdebfcdd8b": {
+          "matches": false,
+          "reason": "Shows people celebrating with a Nigerian flag, which is unrelated to Cuba or the United States."
+        },
+        "aef9b24c2c3d833afa0acb6f286aa9c14ad9ab429c41e250ca5a5aceb62e1c64": {
+          "matches": false,
+          "reason": "The video discusses international diplomacy, military intervention, and geopolitical tensions between the US and Cuba, whereas the image shows a generic legal setting with a gavel and a judge/lawyer, which does not appropriately illustrate the topic."
+        },
+        "449c90efffbd6d5a7b7c694e56401d18cd28ba3dcd6afa11b192f255626b29ec": {
+          "matches": false,
+          "reason": "The image features a legal document signing scene with a gavel, which is irrelevant to the news context concerning US-Cuba diplomatic relations and potential military action."
+        },
+        "ee418557bf76c378ca5951bc01da0e5b676b084cfed0595129a65effa344b95d": {
+          "matches": false,
+          "reason": "This close-up shot of a judge's gavel is generic legal imagery that does not connect meaningfully to geopolitical tensions or foreign policy discussions regarding Cuba."
+        },
+        "ede928817863860d8d421855f244da645285b036b76b752ab9db638f701e3b8a": {
+          "matches": false,
+          "reason": "The scene displays legal scales and law books in a courtroom or office setting, which fails to represent the political and international relations topics covered in the video segment."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "c046d26ae6b3b098": {
       "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
@@ -20989,9 +21074,90 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:53.550842+00:00",
       "id": "859c47b8e1d8d7a9",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:51:00.940191+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T01:32:57.136276+00:00",
+      "stock_reviews": {
+        "0328489584eb874969ea3ba766887a3a2d780b7c23c0001e43cb32ed60ca19df": {
+          "matches": false,
+          "reason": "Generic city skyline shot that does not meaningfully relate to college sports reform or federal legislation."
+        },
+        "104cf3a9bb1fe6bcbad212a2052353aaf2735482e75380ba12ec94f927ba551a": {
+          "matches": true,
+          "reason": "An assortment of US currency effectively illustrates the athlete payment, Name, Image, and Likeness rules, and financial aspects of the college sports bill."
+        },
+        "4817ece7e955dcfeaef490fd25858ca61af9d81615e87e2256c4a02980c28f48": {
+          "matches": true,
+          "reason": "A person counting cash relates directly to the athlete payments and financial reforms discussed in the legislation."
+        },
+        "f65ab8a36ecd7708d1d86dac43fd3c3bff1885b79777f368559c821a24dd91e1": {
+          "matches": true,
+          "reason": "A government building at night serves as appropriate B-roll for legislation being sent to Washington for executive action."
+        },
+        "d40748fc32d305801520aa98a8aad1eecfad98cb80ee84bab344224c475b2bb3": {
+          "matches": false,
+          "reason": "The footage shows people standing outdoors, which is generic and lacks any meaningful connection to college sports legislation or Senate voting."
+        },
+        "550aaca0850391c09b1e606d5ae1be0e803c2f5f7267b52f2f7f6b422f131e5d": {
+          "matches": false,
+          "reason": "The 3D graphic displaying '2020' with a U.S. flag pattern is outdated and irrelevant to current college sports legislation."
+        },
+        "6d627663563ea788d5595112126f38334f3cbdbfc279335493521771f5e6da5a": {
+          "matches": false,
+          "reason": "The 'Vote Here' sign relates to general elections rather than Senate legislative votes on college sports."
+        },
+        "93081d8b32b26520f93e6d17a91a1cdecc7a34d647399b70addc9c417f1837b0": {
+          "matches": false,
+          "reason": "The 'Vote Today' graphic with U.S. patriotic elements is too generic for a specific story about a Senate bill regarding college sports."
+        },
+        "d8d9fb3d44c5860e4299b67caab86ba8c603a21a8ee9ee236ced718574363a80": {
+          "matches": true,
+          "reason": "The shot depicts a legal or legislative discussion over documents, fitting for a story about a major federal bill passing."
+        },
+        "918ba6b1e116c26b5c36de17661950525272e162a83eded702c707e3bb8cb731": {
+          "matches": true,
+          "reason": "The scene shows signing legislation or official documents, which aligns well with a bill heading to the president for final action."
+        },
+        "0c2432b54bba19f52ae6bf7bfafad1acbebebdcf705bf358e940a7004d252edd": {
+          "matches": true,
+          "reason": "A close-up of a gavel is a standard and effective B-roll representation for lawmaking and passing legislation."
+        },
+        "0b648307dc15ce551f27c2ebcd7587033c809d401ba63b5a892d290dac33aead": {
+          "matches": true,
+          "reason": "The imagery of a law books setting with scales of justice and a gavel visually supports a news story about federal legislation and statutory reform."
+        },
+        "a2c4b21d4c3017f91b3d24007e210838742a6888496f619463e2491fb88e0648": {
+          "matches": true,
+          "reason": "The frame depicts athletes training in a gym setting, which is relevant to college sports and athletic reform."
+        },
+        "7df000784ec13df6fb3328bff3b0e61a497392f47519a4895ea072d0b48ed161": {
+          "matches": true,
+          "reason": "The frame shows a combat athlete training in a ring, fitting the broad theme of college sports and athletics."
+        },
+        "6e7e4484fcc33909025a4c52ccec4177d9fce6b0468212a238a4e2d6891719bf": {
+          "matches": true,
+          "reason": "The frame features a soccer ball, which relates generally to sports and athletics covered in the video topic."
+        },
+        "bab2933582e1f9e1c5b7d5748bd55f1c523735d3a23b0c9d8a0af9324d42d6b8": {
+          "matches": true,
+          "reason": "An aerial view of a sports field directly relates to the topic of college sports reform."
+        },
+        "2c606d98a2db7e7bd1f335b0cda112cd818f90e923d806f750750aa25ae6769d": {
+          "matches": true,
+          "reason": "An aerial view showing athletic fields and surrounding landscape is relevant to college sports."
+        },
+        "4c25d85006f6438d521b9472f31a38cf8ac5faec46e60a56e43194f5e2f89d95": {
+          "matches": false,
+          "reason": "A close-up shot of trees and a park bench is generic and does not meaningfully relate to college sports legislation."
+        },
+        "e3607ba11b9ebb8739bb2846649917685a55695ecc1adfe3589ac2fc79967315": {
+          "matches": true,
+          "reason": "An aerial shot of sports fields is contextually appropriate for a video about college sports."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "e3f680af00f78638": {
       "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - WSLS",
@@ -21004,9 +21170,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:52.885152+00:00",
       "id": "e3f680af00f78638",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:01.138216+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T01:34:12.521562+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "44d2463fc2821d95": {
       "title": "Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars - ScreenRant",
@@ -24962,17 +25131,281 @@
       "video_sha256": "cfb9ea05fb83a5999e62ca04b44814e111b5a0f34b91d7595e26185e7e9e020e",
       "source_media_sha256": "2388528f805ed1c7c3e29f784d2fd5949f7a573490015573fcb77b89ae204f40",
       "completed_at": "2026-12-23T01:28:12.014511+00:00"
+    },
+    "403543143b04d40f": {
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T01:20:45+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:31:10.892221+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "403543143b04d40f",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.361004+00:00",
+      "attempts": 0
+    },
+    "c8cfa1807ae26af1": {
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Yahoo",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVhkWFR0eV9TRG92azQ0MHZIWVlwN0c4ekREbTNuemktOU5wVTc0ZzhkbEUxdUdyakxWNHVOZWFZN0Z2Z0JGcEdLR0xOU3VjOUNJaFFrT1ZKX2ZnVkIzRHRnb293TU1kZFJxYmZXdXhNenFZOVMydEl1YWlyT1U3Vm5pVVp5OEEtXzFWcElPRHVTSGFCd2Q3NDFzX0M?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T23:48:13+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:31:40.751644+00:00",
+      "id": "c8cfa1807ae26af1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.507457+00:00",
+      "attempts": 0
+    },
+    "dc37c535d0424551": {
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:33:28+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:31:11.189030+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dc37c535d0424551",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.607824+00:00",
+      "attempts": 0
+    },
+    "a380318a470c26f4": {
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:18:25+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:31:11.299210+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a380318a470c26f4",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.718260+00:00",
+      "attempts": 0
+    },
+    "87fb4dca3a916917": {
+      "title": "Trump confirms deal to sell Red Cross headquarters to Trump library foundation - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1OU5rMWhyN1FuUVdnMlQ0MWdLSXU3T1p2U0F2OU5uUXNockk4N0FJVVp4QlFaRzd3akxtcVlZd1RBWGtVb0RUZkVhSkdmQS1WVVc4WGpYSGFRbHM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T23:41:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:31:38.110413+00:00",
+      "id": "87fb4dca3a916917",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.847765+00:00",
+      "attempts": 0
+    },
+    "8269e84597b67781": {
+      "title": "Trump is caught between China and Congress on chip control bill - CBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2NhOFdHWjQ3ZDhNVV9wT2xTUGtpbmFKTFF5RlBCcXVvVmNSeElqU25pQVphOFh1NmtzeDJSbVNiTF9sOFJMUmNVS2pKcTNjVmxibzdoTEdfZ3RJVnRHOGx0VGhFRjJ3MmFRY3BNdmN4dnNIT3FNb0tmbGR6clI3T2pFbDZsVXJXbTdRSG90QQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T23:16:05+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:31:41.131007+00:00",
+      "id": "8269e84597b67781",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:41.959693+00:00",
+      "attempts": 0
+    },
+    "1a911a2fcf91d422": {
+      "title": "‘Mr. Irrelevant’ Review: David Corenswet Proves His Movie Star Potential in a Very Likable Football Weepie",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/movies/mr-irrelevant-review-david-corenswet-movie-star-potential-1235238585/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:20.125545+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1a911a2fcf91d422",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.120581+00:00",
+      "attempts": 0
+    },
+    "61bf5f09337e8389": {
+      "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/craft/why-hallmark-christmas-movies-are-shot-in-winnipeg-canada-1235237843/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:20.265485+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "61bf5f09337e8389",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.254082+00:00",
+      "attempts": 0
+    },
+    "90e38ce315baf514": {
+      "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/box-office/cinema-united-report-2026-34-percent-see-6-films-year-gen-z-1235238508/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:20.442774+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "90e38ce315baf514",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.428717+00:00",
+      "attempts": 0
+    },
+    "f6722c0ee861c835": {
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261220024128.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:30.627190+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f6722c0ee861c835",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.551622+00:00",
+      "attempts": 0
+    },
+    "d5c5db693c827362": {
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261219225145.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:30.736578+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d5c5db693c827362",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.660330+00:00",
+      "attempts": 0
+    },
+    "e5d5a0f678f04040": {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:30.873137+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e5d5a0f678f04040",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.793036+00:00",
+      "attempts": 0
+    },
+    "38f2363c0827d6e1": {
+      "title": "Ireland's Sharpe appeals for return of stolen medals",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:33.180815+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "38f2363c0827d6e1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.881357+00:00",
+      "attempts": 0
+    },
+    "657708376e185d02": {
+      "title": "NBA approves new franchise in Las Vegas",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:33.352779+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "657708376e185d02",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:42.952747+00:00",
+      "attempts": 0
+    },
+    "d3888f4081c67594": {
+      "title": "Real Madrid's Bellingham given freedom of Dudley",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:31:33.434329+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d3888f4081c67594",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:31:43.034285+00:00",
+      "attempts": 0
+    },
+    "ec63684dcb34b723": {
+      "id": "ec63684dcb34b723",
+      "title": "8 Signs of An Abusive Parent",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T01:37:22.606850+00:00",
+      "created_at": "2026-12-23T01:37:22.606868+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/5f435035-d9bb-4fab-96e2-30728df8a878-1080.mp4",
+        "title": "8 Signs of An Abusive Parent",
+        "description": "Do you struggle with emotional abuse in your family? Do you have abusive parents? It’s a really hard question to answer. No one wants to think their parents are abusive, but many parents are. Hundreds of thousands of kids around the world struggle with familial abuse every year. The problem is... most kids don’t know what abuse actually looks like.  In the video, let's look at the signs that your parents are not treating you the way they should, to help you understand the markers of emotional abuse and mental abuse.\r\n",
+        "attribution_url": "https://diler.tube/videos/watch/d3cf630b-d1c9-4566-927b-50938567e96a",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 284,
+        "has_audio": true,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "84ae425f2d3096830d5205ee548b57223b280facf71550edaa55e60f29a879f6",
+      "source_media_sha256": "43c96cbb7f5c630085efb8ca2371fe9fc827b899746aa8506d9339d3868cfba8",
+      "completed_at": "2026-12-23T01:37:57.969058+00:00"
     }
   },
   "budget": {
     "day": "2026-12-22",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 30,
-    "pixabay": 20
+    "ai": 48,
+    "pixabay": 32
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 7,
   "content_batch": {
-    "category": "president",
+    "category": "music",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -24980,28 +25413,42 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T01:25:38.525592+00:00",
+    "started_at": "2026-12-23T01:31:43.057930+00:00",
     "attempted_ids": [
-      "d28a79abf560c28f"
+      "85470eb13276d43f",
+      "859c47b8e1d8d7a9",
+      "e3f680af00f78638",
+      "ec63684dcb34b723"
     ],
     "completed_ids": [
-      "d28a79abf560c28f"
+      "ec63684dcb34b723"
     ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 1,
+    "ai_requests_by_candidate": {
+      "85470eb13276d43f": 7,
+      "859c47b8e1d8d7a9": 8,
+      "e3f680af00f78638": 3
+    },
+    "attempted": 4,
     "completed": 1,
+    "deferred_draft_ids": [
+      "85470eb13276d43f",
+      "859c47b8e1d8d7a9"
+    ],
+    "categories_deferred": [
+      "president"
+    ],
+    "finished_at": "2026-12-23T01:37:57.970886+00:00",
     "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 9,
-      "discovered": 9,
+      "queries": 13,
+      "discovered": 11,
       "eligible": 1,
       "attempted": 1,
-      "already_tried": 3,
-      "metadata_rejected": 5
+      "already_tried": 6,
+      "metadata_rejected": 4
     },
-    "finished_at": "2026-12-23T01:28:12.020524+00:00",
-    "gemini_request_attempts": 0
+    "gemini_request_attempts": 18
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -25179,8 +25626,17 @@
       "completed_at": "2026-12-23T01:28:17.584997+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "ed0d8b3ac9887571d17b1fcf2d4f59577bd0ddc0f38190688b9ac771b2dd3fa1": {
+      "status": "DELIVERED",
+      "video_sha256": "84ae425f2d3096830d5205ee548b57223b280facf71550edaa55e60f29a879f6",
+      "started_at": "2026-12-23T01:37:59.632173+00:00",
+      "message_id": 142,
+      "completed_at": "2026-12-23T01:38:02.929492+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 8
+  "local_query_cursor": 9
 }
