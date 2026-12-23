@@ -12576,11 +12576,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:29:22.086733+00:00",
+      "last_attempt_at": "2026-12-23T01:42:18.001651+00:00",
       "stock_reviews": {
         "aef25125f0b619c00e6d93c633a0cf808e02deab609567be3839b5e862061a5d": {
           "matches": true,
@@ -12619,7 +12619,8 @@
           "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
         }
       },
-      "recovery_reason": "Script length outside target range: 52 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 52 words; need 54-90 for 30 seconds",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -13114,11 +13115,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.587521+00:00",
       "id": "51cacd6044bf299f",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-13T08:27:22.977968+00:00",
+      "last_attempt_at": "2026-12-23T01:41:42.119413+00:00",
       "stock_reviews": {
         "b9af6dd18c3e07b263e38c9dd8663522c924e5a1da156248815acefa59d6541a": {
           "matches": true,
@@ -13223,9 +13224,82 @@
         "232e3331ced8f4a5e92e1681ad311a20d8fa0d56bd6ad4b351794393dd393820": {
           "matches": true,
           "reason": "An outdoor gathering and public performance setting works well as illustrative B-roll for live concert events."
+        },
+        "1186a3e18ddcdcbffcf7afa6df1b36389da6f4953336784c6c28dc267de5eafe": {
+          "matches": true,
+          "reason": "Shows a concert stage with lighting and a crowd, which fits the topic of Fred again.. live shows."
+        },
+        "ae338f0f9dd7b456d18c4e6303c14f80103760e83ce25a40e4a56d331323cc40": {
+          "matches": true,
+          "reason": "Depicts a live concert performance with a band and enthusiastic crowd, matching the music concert context."
+        },
+        "325ee45c9280ef107455b239593c37d9de4f5a0b83a6b7c639419ef25923cb69": {
+          "matches": true,
+          "reason": "Shows a DJ performing with turntables, fitting the electronic music artist context of Fred again.."
+        },
+        "9d97b485ff7eeca1b26d0d58a121f9abf704ef2aff6677e13247de67f1b2a31a": {
+          "matches": true,
+          "reason": "Shows a massive concert crowd from an elevated perspective, directly relating to the large crowds mentioned in the video."
+        },
+        "85d990d39ea5689c920e778d71ee3d9c321ca7e2fbd97390b953c18283a2d87c": {
+          "matches": true,
+          "reason": "This city skyline shot serves as fitting B-roll for large concert settings in major cities."
+        },
+        "6eb4c6131a0df30c4dfa2f01c44f23896b946f8eacfeed40dc22b6b1e215e56f": {
+          "matches": true,
+          "reason": "The aerial view of a major metropolitan infrastructure and port is appropriate B-roll for large concert locations."
+        },
+        "e74bc8d44ca8cb0a58b71c3c100167cd8f75210cbb2f8d04ab0acdd9647212b7": {
+          "matches": true,
+          "reason": "This skyline view of a major metropolis works well as B-roll for concerts in India and elsewhere."
+        },
+        "a61661ceacb7b4dc44307d0908ab0f02699f80a1135354c56ab5c589710454a9": {
+          "matches": true,
+          "reason": "The dense urban cityscape shot provides acceptable B-roll for major concert tour cities."
+        },
+        "3280bd3b79146ed4db6b1280e1f8ef10b8f21500abf1591565093a606f76503a": {
+          "matches": true,
+          "reason": "Shows a music studio setup which is meaningfully related to the electronic artist theme of the video."
+        },
+        "fb3fb88320fad4ae0fb2a3ededad66690d95f215cd18576f542c0655e9caf62f": {
+          "matches": true,
+          "reason": "Shows a musician working in a studio setting, fitting the broader context of an electronic artist preparing music."
+        },
+        "873f11aae496b4f5357d9215f075f135971ec5ab8c5fae2f7546f24d068a7a0e": {
+          "matches": true,
+          "reason": "Close-up of a music controller and keyboard, relating directly to the musician and electronic artist subject."
+        },
+        "d391e730dea281e64ee93ca1fb4a3d48c6224400c3d9d22993725bca55c93e2d": {
+          "matches": true,
+          "reason": "Detailed shot of music production hardware, relevant to the artistic process and overall video topic."
+        },
+        "69dade82c0e0eddf8faa68a10ba4d164e85317a8c4fdf75fc4dd6210c1d58dd3": {
+          "matches": false,
+          "reason": "The frame shows generic cocktail drinks being prepared, which does not meaningfully relate to the artist Fred again.. or his concerts in India."
+        },
+        "34f6ce6562e254a2b7521478a8e0d7ea3da9885b2fd6bd29034ec5242d74514f": {
+          "matches": false,
+          "reason": "The aerial view shows a generic crowded beach and pier, lacking any direct or meaningful connection to the topic of Fred again.. performing in India."
+        },
+        "b8b32204608605f425f85b267effe7a11aefcfae59a5532a5f8383206d22ab9b": {
+          "matches": true,
+          "reason": "The frame shows a cold, condensation-covered glass of golden beverage, which serves as suitable illustrative B-roll for the mention of Monkey Shoulder whisky brand partnership in the video."
+        },
+        "e482bc470fc2211b22b32425d01e4f60479e6a1cd37d29244ff2c9fb350999f9": {
+          "matches": true,
+          "reason": "The footage shows a drummer performing live music, which is relevant to a concert and music tour news story."
+        },
+        "afd9bd7a9ebd382897bc729088bd3f1c18ebe9f1d9f40c03a885b815acdf37bc": {
+          "matches": true,
+          "reason": "The footage shows someone playing an electric guitar, fitting well as B-roll for a music concert and artist news segment."
+        },
+        "a01788dddbe60970c946bc4ad5415412fcc791a1a241d65b1e9cff74a6841b1e": {
+          "matches": true,
+          "reason": "The footage features a musician playing an acoustic guitar during a live performance setup, relevant to the concert-themed video."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "38240a4c5a47e58b": {
       "title": "The Nigerian girls filming their way back to school",
@@ -14515,9 +14589,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:27.632941+00:00",
       "id": "a00988d6635ff933",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:33.393742+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-23T01:42:24.691944+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "5f395ae519e72744": {
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -21170,12 +21247,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:52.885152+00:00",
       "id": "e3f680af00f78638",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:51:01.138216+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T01:34:12.521562+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "44d2463fc2821d95": {
       "title": "Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars - ScreenRant",
@@ -25395,17 +25472,304 @@
       "video_sha256": "84ae425f2d3096830d5205ee548b57223b280facf71550edaa55e60f29a879f6",
       "source_media_sha256": "43c96cbb7f5c630085efb8ca2371fe9fc827b899746aa8506d9339d3868cfba8",
       "completed_at": "2026-12-23T01:37:57.969058+00:00"
+    },
+    "716c9319d445c353": {
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:40:54.816196+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "716c9319d445c353",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:38.899352+00:00",
+      "attempts": 0
+    },
+    "f7c4aa21e6c08f97": {
+      "title": "Trump expects Israel to return Syrian territory following talks with Gadi Eisenkot - UkrMedia News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlTTA5Tld4R3NfSWh1dWVyUThrMXFWMlFseklGQ1R4UkROUjRmTVA1Q2RxSjFBaHVyQjNSU2kxeE9OblNFMzUtcDZwVGJpRDZTN2o0MWxFNDdvX1FiWEplZmxWRldEX0doMVhYdWhzSXBkUFdqT29aVTFjNG4?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T01:32:17+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:41:37.810886+00:00",
+      "id": "f7c4aa21e6c08f97",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:39.186096+00:00",
+      "attempts": 0
+    },
+    "2b64b4eec2021888": {
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T22:55:17+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:40:54.997146+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2b64b4eec2021888",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:39.362902+00:00",
+      "attempts": 0
+    },
+    "0494a171c3043f93": {
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T22:36:31+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:40:55.207168+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0494a171c3043f93",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:39.572110+00:00",
+      "attempts": 0
+    },
+    "cd793eee1150dd93": {
+      "title": "Trump has first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T22:12:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:41:31.857630+00:00",
+      "id": "cd793eee1150dd93",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:39.980990+00:00",
+      "attempts": 0
+    },
+    "5598b77bda93913d": {
+      "title": "8 rumors about presidential libraries, examined - Snopes",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zUnlxTkVIektjdmlvRHk3TFdNTFFiMG1OVHVWeHNtWTNPWW9PZVdxRUVKQmhCYWFrVTlrT2FhaE1HUzM2dzE2a2VFUkpBLTJyeFZqaFBibFBGQnRaQ3dVX3VZcUVLZE5ZQWFYWWpwb1hlSmFpRXpGcA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-22T21:36:53+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:41:33.116240+00:00",
+      "id": "5598b77bda93913d",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:40.145998+00:00",
+      "attempts": 0
+    },
+    "cd7ec39f767e0b8e": {
+      "title": "Forget the Full Orchestra: How the ‘Wicker’ Score Found Magic in Recorders",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:08.068670+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cd7ec39f767e0b8e",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:40.354192+00:00",
+      "attempts": 0
+    },
+    "e13bf0c1f50e87fb": {
+      "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:08.345124+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e13bf0c1f50e87fb",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:40.622339+00:00",
+      "attempts": 0
+    },
+    "2740613a21fac9a3": {
+      "title": "The ‘Dune: Part Three’ Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:08.695400+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2740613a21fac9a3",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:40.961498+00:00",
+      "attempts": 0
+    },
+    "e027a418a9f0afff": {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:20.613297+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e027a418a9f0afff",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.146977+00:00",
+      "attempts": 0
+    },
+    "7efe405547d5ccfd": {
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:20.816393+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7efe405547d5ccfd",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.347758+00:00",
+      "attempts": 0
+    },
+    "f07612c4911400df": {
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:21.021537+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f07612c4911400df",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.547973+00:00",
+      "attempts": 0
+    },
+    "4de3270687daf2e3": {
+      "title": "Ruiz leaves Brighton after only four months",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:24.592743+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4de3270687daf2e3",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.687946+00:00",
+      "attempts": 0
+    },
+    "f82b157bd5284112": {
+      "title": "Bellingham on 'unconditional love' for hometown Dudley",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:24.904977+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f82b157bd5284112",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.841822+00:00",
+      "attempts": 0
+    },
+    "071d2bf0fed9a18c": {
+      "title": "Patriots beat Chiefs after dramatic late touchdown",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:41:25.246509+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "071d2bf0fed9a18c",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:41:41.999792+00:00",
+      "attempts": 0
+    },
+    "f5f155e128e45b9d": {
+      "id": "f5f155e128e45b9d",
+      "title": "Evolution of the Rio Grande Valley",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T01:43:41.461521+00:00",
+      "created_at": "2026-12-23T01:43:41.461533+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/edu.nmsu.rio/edu.nmsu.rio_512kb.mp4",
+        "title": "Evolution of the Rio Grande Valley",
+        "description": "New Mexico State University<br /><br /><br /><br />Evolution of the Rio Grande Valley<br /><br />Video furnished by Media Productions, New Mexico State University. Noncommercial use only. For over half a century, scientists have been studying the soils of the  Rio Grande River Valley, one of the first desert river valleys to ever be decoded. The knowledge and techniques developed there are used by researchers all over the world as a basis for understanding other desert soils and landscapes.  Leland H. Gile, a soil scientist from the Desert Soil Geomorphology Project, demonstrates how the presence of calcium carbonates helps determine the progressive aging of terraces within the river valley. Dr. Greg Mack, a researcher at New Mexico State University, explains why volcanic ash provides another clue to the age and development of area landforms.  Learn how scientists used their knowledge of the valley's climate history and the draining of Lake Cabeza de Vaca, together with various soil dating techniques to decode this region. Join geologist, Debbie Caskey, as she turns back time and guides us through the evolution of the Rio Grande Valley.<br /><br />",
+        "attribution_url": "https://archive.org/details/edu.nmsu.rio",
+        "creator": "New Mexico State University",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 755.79,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "af22523c01bacc31": {
+      "id": "af22523c01bacc31",
+      "title": "Demonstration of data broadcast over HF using Mercury modem and HERMES-Broadcast",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T01:48:18.827112+00:00",
+      "created_at": "2026-12-23T01:48:18.827126+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://media.tube.tchncs.de/videos/954bcbdf-0e59-4bde-af2b-0b3a853d13fc-480.mp4",
+        "title": "Demonstration of data broadcast over HF using Mercury modem and HERMES-Broadcast",
+        "description": "Demonstration of data broadcast over HF using Mercury modem and HERMES broadcast technology based on RaptorQ codes.\r\n\r\nhttps://www.rhizomatica.org/hermes\r\nhttps://github.com/Rhizomatica/hermes-broadcast",
+        "attribution_url": "https://tube.tchncs.de/videos/watch/c3cd54da-8d77-4282-9bca-e1c2e21e9682",
+        "creator": "Rhizomatica",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 500,
+        "has_audio": true,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
     "day": "2026-12-22",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 48,
-    "pixabay": 32
+    "ai": 60,
+    "pixabay": 40
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 0,
   "content_batch": {
-    "category": "music",
+    "category": "world_news",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -25413,42 +25777,40 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T01:31:43.057930+00:00",
+    "started_at": "2026-12-23T01:41:42.037304+00:00",
     "attempted_ids": [
-      "85470eb13276d43f",
-      "859c47b8e1d8d7a9",
-      "e3f680af00f78638",
-      "ec63684dcb34b723"
+      "51cacd6044bf299f",
+      "32839eaf71358833",
+      "a00988d6635ff933",
+      "f5f155e128e45b9d",
+      "af22523c01bacc31"
     ],
-    "completed_ids": [
-      "ec63684dcb34b723"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "85470eb13276d43f": 7,
-      "859c47b8e1d8d7a9": 8,
-      "e3f680af00f78638": 3
+      "51cacd6044bf299f": 9,
+      "32839eaf71358833": 3,
+      "a00988d6635ff933": 0
     },
-    "attempted": 4,
-    "completed": 1,
+    "attempted": 5,
+    "completed": 0,
     "deferred_draft_ids": [
-      "85470eb13276d43f",
-      "859c47b8e1d8d7a9"
+      "51cacd6044bf299f"
     ],
     "categories_deferred": [
-      "president"
+      "music"
     ],
-    "finished_at": "2026-12-23T01:37:57.970886+00:00",
-    "local_fallback": "review_ready",
+    "finished_at": "2026-12-23T01:48:52.907555+00:00",
+    "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
       "queries": 13,
-      "discovered": 11,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 6,
+      "discovered": 13,
+      "eligible": 2,
+      "attempted": 2,
+      "already_tried": 7,
       "metadata_rejected": 4
     },
-    "gemini_request_attempts": 18
+    "gemini_request_attempts": 12
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -25638,5 +26000,5 @@
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 9
+  "local_query_cursor": 10
 }
