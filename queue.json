@@ -20707,13 +20707,12 @@
       "discovered_at": "2026-12-16T01:54:41.054704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b72d44688771650c",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.608358+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T22:20:49.564949+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "eb9635f6482c5ff0": {
       "title": "Teenager Self becomes second-youngest main-draw winner",
@@ -20864,13 +20863,12 @@
       "discovered_at": "2026-12-16T01:54:41.247828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "75b3a12502e511b1",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.792894+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T22:21:16.618153+00:00",
-      "recovery_reason": "Script length outside target range: 36 words; need 54-90 for 30 seconds",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "0c6cd42852c4f47c": {
       "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
@@ -24637,6 +24635,333 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "5469cc6dbadb3ed1": {
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T01:08:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:24:54.628235+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5469cc6dbadb3ed1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:34.952544+00:00",
+      "attempts": 0
+    },
+    "e72d340220a134c9": {
+      "title": "Trump says no Iran plans after meeting new Israel PM - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHBCS1RkSGZHNVFjRGthcUxmSUJvWVpfcmpzQUJRMngwM0ZSYzRvVUpqN1VRNUw5U3JOYUxHTmRLRWJMSlp6amhTRjlCb3pWYUFvZFVxeFZ5OVFFdUVQSENrOVlLZ0h1dUxjSkZGM0NXODFQTWVINzktNHFwSGtfbw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T01:19:43+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:25:28.616549+00:00",
+      "id": "e72d340220a134c9",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:35.132911+00:00",
+      "attempts": 0
+    },
+    "9ce86d0dcdd0e7ce": {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T01:08:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:24:48.557951+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9ce86d0dcdd0e7ce",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:35.376824+00:00",
+      "attempts": 0
+    },
+    "7c1ea6197afe4dd4": {
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:47:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T01:24:54.790828+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7c1ea6197afe4dd4",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:35.536690+00:00",
+      "attempts": 0
+    },
+    "53dcbf8261fa094b": {
+      "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting - Sky News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTm8ySV9CX0xJSVpPRHByMm96WEJaazBTUzc0YjVKbk50OVhDYTZsd2EtOVA4ak8wTUM2QWNzcUw3VGlIYUsyYkJVMXcyWXRNdHJQV0pQOF95VGwwZVZYbEMzRk9jOWJjQUF6MnpjZEx6VWc5VlMwY3Vod25QclRFR0VHMi1leDlRcnR6Z3FwUHdHdW8ybzhXRFFqbWNjcGptT1pXd3pEcFBrRzcwMVFNQ1N1RWkxYzR3bU9KUEMtWUd4UQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:33:45+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:25:28.881754+00:00",
+      "id": "53dcbf8261fa094b",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:35.789868+00:00",
+      "attempts": 0
+    },
+    "d19c3857c4eb7c59": {
+      "title": "New Israeli PM and Trump discuss Iran, Syria and other regional issues in first meeting - NBC News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T00:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:25:25.866859+00:00",
+      "id": "d19c3857c4eb7c59",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:36.058486+00:00",
+      "attempts": 0
+    },
+    "b6dd681ea10e8144": {
+      "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since Covid",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:06.115545+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b6dd681ea10e8144",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:36.272398+00:00",
+      "attempts": 0
+    },
+    "87d2cdd0cf4ad01a": {
+      "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:06.374431+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "87d2cdd0cf4ad01a",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:36.521824+00:00",
+      "attempts": 0
+    },
+    "3e3d8813c6cf26dd": {
+      "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/craft/why-avengers-doomsday-vfx-looks-so-bad-1235237845/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:07.360234+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3e3d8813c6cf26dd",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:36.719239+00:00",
+      "attempts": 0
+    },
+    "101d2530176e490d": {
+      "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:08.214935+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "101d2530176e490d",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:36.891760+00:00",
+      "attempts": 0
+    },
+    "efefedfd523a81cc": {
+      "title": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:08.454574+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "efefedfd523a81cc",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.126584+00:00",
+      "attempts": 0
+    },
+    "f09943a2f10b8820": {
+      "title": "Why TV prices are beating inflation",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:10.793617+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f09943a2f10b8820",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.241706+00:00",
+      "attempts": 0
+    },
+    "7ebe203f96860e41": {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:16.252875+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7ebe203f96860e41",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.430744+00:00",
+      "attempts": 0
+    },
+    "a9c4fe8f39fb90bd": {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:18.506978+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a9c4fe8f39fb90bd",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.656858+00:00",
+      "attempts": 0
+    },
+    "fff239e1ef0cc1d4": {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:18.730956+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fff239e1ef0cc1d4",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.874996+00:00",
+      "attempts": 0
+    },
+    "cbc4c883ef843964": {
+      "title": "How many Wimbledon champions do you know?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/tennis/articles/cx21gvgrykko?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:21.283019+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cbc4c883ef843964",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:37.996367+00:00",
+      "attempts": 0
+    },
+    "43d4ffcac83fa110": {
+      "title": "Could you recall every F1 world drivers' champion?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/formula1/articles/c7094g8p4wwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:21.427002+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "43d4ffcac83fa110",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:38.134445+00:00",
+      "attempts": 0
+    },
+    "cb18610ed4c9fc1f": {
+      "title": "Golf genius? Name every European Masters winner",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/golf/articles/cn53qlz0y6vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T01:25:21.574807+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cb18610ed4c9fc1f",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:38.277260+00:00",
+      "attempts": 0
+    },
+    "e4d3f1cdbc576125": {
+      "title": "Every Apple Music Hall Performance So Far, From Elton John to Baby Keem - Complex",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSms1cmREekN6Qi1GcHdQTjJEUEdwZVU3ZHE2VkhDOUhQRllFbE84SDNCdEoxa0RGeV9pZHlJQXdKY1FDMjdOSXFUMW15NHhKTTZrUFJyc0xfNkJKOEhMNzRDZlU0c3h6WE1rWTh3S01BN054M255LVZ6TVhDV09RMURRa2I?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T01:25:22.543876+00:00",
+      "id": "e4d3f1cdbc576125",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T01:25:38.490227+00:00",
+      "attempts": 0
+    },
+    "d28a79abf560c28f": {
+      "id": "d28a79abf560c28f",
+      "title": "William Denson: Mauthausen Cliff Catapult",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T01:27:26.474894+00:00",
+      "created_at": "2026-12-23T01:27:26.474906+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/william-denson-mauthausen-cliff-catapult/William%20Denson%20Cliff%20Catapult.mp4",
+        "title": "William Denson: Mauthausen Cliff Catapult",
+        "description": "William Denson retells the story how primarily Jewish prisoners were thrown down the Mauthausen quarry and catapulted from trees.<br /><br />Lieutenant Colonel William Denson served as the Chief Prosecutor and Chief of Counsel representing the United States in the prosecution of Nazi war criminals at the Dachau War Crimes Trials in 1945, acting in the same capacity at the Mauthausen, Flossenbürg, and Buchenwald Trials.<br /><br />Video source: United States Holocaust Memorial Museum, \"Oral history interview with William Denson,\" Tape 8 of 8, RG Number: RG-50.030.0268, August 25, 1994, https://collections.ushmm.org/search/catalog/irn504748",
+        "attribution_url": "https://archive.org/details/william-denson-mauthausen-cliff-catapult",
+        "creator": "",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 214.4,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "cfb9ea05fb83a5999e62ca04b44814e111b5a0f34b91d7595e26185e7e9e020e",
+      "source_media_sha256": "2388528f805ed1c7c3e29f784d2fd5949f7a573490015573fcb77b89ae204f40",
+      "completed_at": "2026-12-23T01:28:12.014511+00:00"
     }
   },
   "budget": {
@@ -24655,40 +24980,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-22T22:20:15.706350+00:00",
+    "started_at": "2026-12-23T01:25:38.525592+00:00",
     "attempted_ids": [
-      "61f3dd176f4b5c53",
-      "b72d44688771650c",
-      "75b3a12502e511b1",
-      "11cd3a652341b117",
-      "68d86e93a3fc6402"
+      "d28a79abf560c28f"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "d28a79abf560c28f"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "61f3dd176f4b5c53": 6,
-      "b72d44688771650c": 0,
-      "75b3a12502e511b1": 3
-    },
-    "attempted": 5,
-    "completed": 0,
-    "deferred_draft_ids": [
-      "61f3dd176f4b5c53"
-    ],
-    "categories_deferred": [
-      "sports"
-    ],
-    "finished_at": "2026-12-22T22:30:48.473471+00:00",
-    "local_fallback": "attempt_budget_exhausted",
+    "ai_requests_by_candidate": {},
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 12,
-      "discovered": 7,
-      "eligible": 2,
-      "attempted": 2,
-      "already_tried": 2,
-      "metadata_rejected": 3
+      "queries": 9,
+      "discovered": 9,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 3,
+      "metadata_rejected": 5
     },
-    "gemini_request_attempts": 9
+    "finished_at": "2026-12-23T01:28:12.020524+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -24857,8 +25170,17 @@
       "completed_at": "2026-12-22T22:16:47.671805+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "c03ef45be48f4e47d218baf0e60c9dd7af594335557232ee7ed6a2f5116fc171": {
+      "status": "DELIVERED",
+      "video_sha256": "cfb9ea05fb83a5999e62ca04b44814e111b5a0f34b91d7595e26185e7e9e020e",
+      "started_at": "2026-12-23T01:28:14.335337+00:00",
+      "message_id": 141,
+      "completed_at": "2026-12-23T01:28:17.584997+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 7
+  "local_query_cursor": 8
 }
