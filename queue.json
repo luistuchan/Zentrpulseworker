@@ -12576,7 +12576,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
       "attempts": 3,
       "source_pipeline_version": 6,
@@ -12619,8 +12619,7 @@
           "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
         }
       },
-      "recovery_reason": "Script length outside target range: 52 words; need 54-90 for 30 seconds",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -14589,12 +14588,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:27.632941+00:00",
       "id": "a00988d6635ff933",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:06:33.393742+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T01:42:24.691944+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
     },
     "5f395ae519e72744": {
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -21151,7 +21150,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:53.550842+00:00",
       "id": "859c47b8e1d8d7a9",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:00.940191+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -21234,7 +21233,7 @@
           "reason": "An aerial shot of sports fields is contextually appropriate for a video about college sports."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e3f680af00f78638": {
       "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - WSLS",
@@ -21247,12 +21246,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:52.885152+00:00",
       "id": "e3f680af00f78638",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:51:01.138216+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T01:34:12.521562+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "44d2463fc2821d95": {
       "title": "Avengers: Doomsday’s Post-Credits Scene Explained: What That Wild Final Moment Means For Secret Wars - ScreenRant",
@@ -21642,9 +21642,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:52.642390+00:00",
       "id": "a9f0f07ab705897f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:57.175826+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "813a1f34f2314306": {
       "title": "China confirms three MERS cases to WHO",
@@ -21689,9 +21690,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:51.458655+00:00",
       "id": "95107cec789dd045",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:57.686515+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "51559a1b48c09361": {
       "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Awani International",
@@ -21704,9 +21706,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:53.270369+00:00",
       "id": "51559a1b48c09361",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:57.909875+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2e83aa0cd99b219f": {
       "title": "Thor's Avengers: Doomsday Fate Explained & What His Secret Wars Story Could Be - ScreenRant",
@@ -25759,6 +25762,234 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "d965d81873fec6af": {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T07:21:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T07:54:01.325480+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d965d81873fec6af",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:44.748970+00:00",
+      "attempts": 0
+    },
+    "c0311604ba0857a4": {
+      "title": "Philippine Congress Swiftly Confirms Sotto as New Vice President After Expelling Duterte - U.S. News & World Report",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOThFNllwcndvbkFaekJPMHdzMjdvMGJ0eTFxbHdsakdEY3FqZkhrazZBS2JzSVBtS3J0ck5zT0dxY29rM1lyUmJNeFFJVUIwWFBIN1hwdzhhbUZHSGFZZVEtQjBHVVZRYkhIWUl6LXd3d2c4NlpwM3dRanJzaXFWc2NPY1hXUmVjSnY5NTlJYlhyMTloUnk1OFVTdTZfM00xc285Z1p5LTlac05mcVE3M3BxdE1aZzVzYW8xUDcwSzdkUVdtMko1ckhzM3BGMkhJUGsxVGFsLUxmUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T07:32:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T07:54:42.965035+00:00",
+      "id": "c0311604ba0857a4",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:45.052938+00:00",
+      "attempts": 0
+    },
+    "eb8f6339e83bb073": {
+      "title": "Afghan Taliban says 12 killed in Pakistani air strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T07:05:53+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T07:54:06.931303+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb8f6339e83bb073",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:45.218599+00:00",
+      "attempts": 0
+    },
+    "cd546de68a23df44": {
+      "title": "Trump meets Israeli Prime Minister Eisenkot in Miami | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWktaaXpNTnBkUGtrZWVUWkl5dndGb2hBUHVWOVUwMnlRbU1nSGd6QXZNVWV5bk1fT2RjTXNTMzVBTFJxLVAtZTJ0LTVJZE82aml3bkJMZlh5UWRDbENnNHdLenlMeWx3aUN3QVI1MElaR281OHRwZFV4VUhHWnJRd29IYnlIZmtkZ2NhWGJRY0dJWFl2QVE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T06:54:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T07:54:38.485162+00:00",
+      "id": "cd546de68a23df44",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:45.477559+00:00",
+      "attempts": 0
+    },
+    "c9e857d40207ffd1": {
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T06:49:52+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-23T07:54:07.169686+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c9e857d40207ffd1",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:45.698594+00:00",
+      "attempts": 0
+    },
+    "f48b884f8afb4f06": {
+      "title": "Trump names energy official Jarrod Agen as White House communications director - Yahoo",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcm5HX0R3dXpWazl1VzM2OWxKV2ttUnl5U25rSmZybU42SHVkd0puMUJZa1lmcE9OTFJMWFkxYzBDSHJ5M1F6TkZzXy00TFFkN0xRcDdLamMtZU1LZ1FZUVN1X0k1dGxYeVRWa0tMNzdEVm5JbzJQOVlqOXpTa1E1WTV0cVFqeF8xQVlOQ0xpZ2dPM0RucXNz?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T04:20:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T07:54:43.968920+00:00",
+      "id": "f48b884f8afb4f06",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:45.943777+00:00",
+      "attempts": 0
+    },
+    "bd5926618e6a2759": {
+      "title": "Avengers Doomsday Post-Credits Scene Explained From Red Hulk to Captain America's Fate Ahead of Secret Wars - Sacnilk",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEpTb0Y1SFRUeTFfaC1XUlRjMzd4Z1VKSE5rcTdXWS1MOFpYeVJVUGM2VzU4bTMyQnE0ZHJNUzh4ODFCVlhpOV85OEJCVGpQWU1MNzV6MWpVdXNjcUM2cEVabERiYkh4UWpWdWs2M2JHRzJtU3c2UXVrUU1mblZaSFlKbDFhZDhobGpvZUgxRGQxVmNpd2VKOW9MbkdqVVUyVU14QXlkc0NlcmpfVkQ0dkl0UW9PR3FDVWNNUm13cmNTa09hUXhzMUhrSlgzUzhM?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-23T07:54:17.487462+00:00",
+      "id": "bd5926618e6a2759",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:46.263555+00:00",
+      "attempts": 0
+    },
+    "496a3df85dd2a852": {
+      "title": "Ray Gunn Explained: Ending, Songs & True Meaning - Auralcrave",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2hTd0VMS244YkhFZjVMVVl1MlhoYjdzSEhPa3JHYUVDU20xNUx0a1RoY0tLenhRUGVpTi1mdHBKaVI0RDNGUVZpblRSRWtYS2JlVFRGaktQSk0xWkdRSWY1U3E1anI3U1A1YnJnZ25raXJpWUpFMEpKakVpTmxKRXA0VXVHRUFQWGtjLXYwY25oOVNlS3lHd1FjRllkNWVjV2cyVFpNN1ZvOUpBd2dQSzlEWGtJMnlLQ0FHMF9YZlc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T07:54:18.125783+00:00",
+      "id": "496a3df85dd2a852",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:46.432137+00:00",
+      "attempts": 0
+    },
+    "2260c6bf24c6f8f0": {
+      "title": "Avengers Doomsday Post-Credits Scenes: Is Tony Stark REALLY Alive? Red Hulk On Dinosaurs Explained - Times Now",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTWpyN0NITlYzQ2lyRjAwZzlIaG4taDRWdDIyNWxWd2JaS3NQVmRpMEhXU1Z6elNHbmtKVGgxckZCTXdNX2syY09USlpXTUJjZVRsN0FSdUxUZXdTbERGSllrejJHVXBDQWRKU1hSd1FsSHp4YjFpckpqUmxGdk12NEMzTFNHRXFiSWRUNXBUUWlOZXg4TEtESU45T0NEbWp0cnN5Rk1Za2RQeC16Nk5KaHZlUlZfTUhmY1ltN1VmVVk2ZTRObXVEQThobU40MWNydFktWG1QeWdlZGVNMEdaeDJNaFRNRGlBNEVJWmxpSEJ5Y0RJTFdGaW15UElfRXcwZUpRWUU2NG9xMkxBVGdZRm5ZUnczZ9IBmwJBVV95cUxPSk9iTUhRRmpVbjFLUU5jT3dHX3YyemRXYVRtQkRfRW1rNkwyZnp5ajUxU1p3NW16Um52UTdISW5QaDRfU1Npd3VRZnVYdzlDVzhod2gxLXZ2eG4xYVUyeXFlTnVYZ1hzSm1LLXVpNnNXbmdVcjJucDBhMDVMQzJ6OGhyd1hiM0JuRmJpdUZRN0RqWjBMeFQzR0xiRGtIRWk5VWdCYm5fRG9PeXJ4UGotNUs5LU9jYlVVelZQd29UUUhsUTFzTjNYby1HRVpyM0EwV1RfLXloRDFYSGlBWG16emZVbTRaWWNicW04VktYWTRFYmQxQWpIdHZlTFFoTjh5RlgtLW12YVJENWZqd1EycmY3RGNfOFVTYUkw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T07:54:18.436027+00:00",
+      "id": "2260c6bf24c6f8f0",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:46.733354+00:00",
+      "attempts": 0
+    },
+    "da6ac9fd8701db6a": {
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T07:54:28.368993+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "da6ac9fd8701db6a",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:46.931885+00:00",
+      "attempts": 0
+    },
+    "e876c41bf59b4a1c": {
+      "title": "Who am I? Plus today's other quizzes",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T07:54:29.278681+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e876c41bf59b4a1c",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:47.052105+00:00",
+      "attempts": 0
+    },
+    "c7ad0548b2409eb2": {
+      "title": "NBA approves new Las Vegas franchise worth reported $13bn",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-23T07:54:30.746682+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c7ad0548b2409eb2",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:47.222226+00:00",
+      "attempts": 0
+    },
+    "54b98028b7738987": {
+      "title": "Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow - Medtruth",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-23T07:54:26.862359+00:00",
+      "id": "54b98028b7738987",
+      "status": "QUEUED",
+      "created_at": "2026-12-23T07:54:47.449326+00:00",
+      "attempts": 0
+    },
+    "eee01d63424e10bc": {
+      "id": "eee01d63424e10bc",
+      "title": "The Army-Navy Screen Magazine 24",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T07:58:07.708181+00:00",
+      "created_at": "2026-12-23T07:58:07.708194+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/TheArmy-NavyScreenMagazine24/01%20The%20Sergeant%20Shows%20Em%20How.mp4",
+        "title": "The Army-Navy Screen Magazine 24",
+        "description": "<b>The Army-Navy Screen Magazine Number 24, 1944</b>\n<ul><li><i>01 The Sergeant Shows Em How</i>: Short film about the construction of U.S. Army training aids, including a mock German town and an oversize carburetor.</li>\n<li><i>02 A Few Quick Facts</i>: Short animated film that illustrates various statistics about the war. Includes a cameo from Private Snafu re: diarrhea.</li>\n<li><i>03 Attack On The Marshalls</i>: Short film about the USMC invasion of the Marshall Islands.</li>\n<li><i>The Army-Navy Screen Magazine 24 1944: the entire newsreel.</i></li></ul>\nThe Army-Navy Screen Magazine was produced by the U.S. Army Signal Corps Pictorial Service, under the supervision of Col. Frank Capra, who came up with the idea. It was released twice a month and shown to military troops as a 20-minute newsreel.<br /><br />\"<a href=\"http://www.archives.gov/press/press-releases/2007/nr07-80.html\" rel=\"ugc nofollow\">By the end of the war, the Army-Navy Screen Magazine reached an enormous weekly audience of 4.2 million. It had become for American soldiers all over the world a communal experience that greatly influenced their perception of the war.</a>\"<br /><br />It featured short documentary films, news from back home, and short training films like Dr. Seuss' Private Snafu cartoons.   I've uploaded the entire Screen Magazine and also each segment as a separate file (some editions are comprised of 1 long film, though). <br /><br /><a href=\"http://research.archives.gov/description/36190\" rel=\"ugc nofollow\">Description at the National Archives</a>: \"Reel 1, Part 1 shows a replica of a fortified town in Germany and other visual aids used for training purposes. Part 2 (animation) depicts characteristics of the average U.S. soldier, problems of military supply, and the contracting of diarrhea by Pvt. Snafu who refused to wash his mess gear. Part 3, the 4th Marines and 7th Inf. Div. land in the Marshall Islands. Japanese ships are strafed from the air. Gun-camera footage shows Japanese planes being shot down. (Reel 2) Japanese installations, including an airfield, are strafed. Invasion craft heads for the beach under naval gunfire. Troops land and advance using flamethrowers. Japanese surrender and receive food and medical care.\"<br /><br />As always, any error or typo is mine and if you enjoy my uploads or if you intend to make $ or otherwise profit from these files, please consider making a donation to a veteran's charity of your choice and/or Archive.org itself. Thanks. :)",
+        "attribution_url": "https://archive.org/details/TheArmy-NavyScreenMagazine24",
+        "creator": "United States. Army Signal Corps’ Army Pictorial Service",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 193.64,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "75eb6564898fa7aa34dd8b34cc642f4b3b2f37c9706b024dfd48279daf9cb787",
+      "source_media_sha256": "14ce34553abbc615913109432b61026779b030d6ec342152387ff499fb87e0de",
+      "completed_at": "2026-12-23T07:59:00.947387+00:00"
     }
   },
   "budget": {
@@ -25777,40 +26008,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T01:41:42.037304+00:00",
+    "started_at": "2026-12-23T07:54:47.489018+00:00",
     "attempted_ids": [
-      "51cacd6044bf299f",
-      "32839eaf71358833",
-      "a00988d6635ff933",
-      "f5f155e128e45b9d",
-      "af22523c01bacc31"
+      "eee01d63424e10bc"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "eee01d63424e10bc"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "51cacd6044bf299f": 9,
-      "32839eaf71358833": 3,
-      "a00988d6635ff933": 0
-    },
-    "attempted": 5,
-    "completed": 0,
-    "deferred_draft_ids": [
-      "51cacd6044bf299f"
-    ],
-    "categories_deferred": [
-      "music"
-    ],
-    "finished_at": "2026-12-23T01:48:52.907555+00:00",
-    "local_fallback": "attempt_budget_exhausted",
+    "ai_requests_by_candidate": {},
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
       "queries": 13,
-      "discovered": 13,
-      "eligible": 2,
-      "attempted": 2,
-      "already_tried": 7,
-      "metadata_rejected": 4
+      "discovered": 12,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 9,
+      "metadata_rejected": 2
     },
-    "gemini_request_attempts": 12
+    "finished_at": "2026-12-23T07:59:00.954275+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -25997,8 +26216,17 @@
       "completed_at": "2026-12-23T01:38:02.929492+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "659079bc1a0f24cf3c523b862a43b93708b460a5cb764b34f9200b053591137e": {
+      "status": "DELIVERED",
+      "video_sha256": "75eb6564898fa7aa34dd8b34cc642f4b3b2f37c9706b024dfd48279daf9cb787",
+      "started_at": "2026-12-23T07:59:03.551903+00:00",
+      "message_id": 143,
+      "completed_at": "2026-12-23T07:59:07.400509+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 10
+  "local_query_cursor": 11
 }
