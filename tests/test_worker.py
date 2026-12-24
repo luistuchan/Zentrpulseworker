@@ -147,6 +147,40 @@ class WorkerTests(unittest.TestCase):
         plan, sources = fixture()
         self.assertIs(w.validate_plan(plan, sources, 20), plan)
 
+    def test_sparse_narration_requires_visual_only_beats(self):
+        plan, sources = fixture()
+        with self.assertRaises(w.Hold):
+            w.validate_plan(plan, sources, 20, sparse=True)
+        for scene in plan['scenes'][1:]:
+            scene['narration'] = ''
+        self.assertIs(w.validate_plan(plan, sources, 20, sparse=True), plan)
+        plan['scenes'][0]['narration'] = ''
+        with self.assertRaises(w.Hold):
+            w.validate_plan(plan, sources, 20, sparse=True)
+
+    def test_narration_coverage_is_measured_not_just_word_count(self):
+        scenes = [{'narration': 'Watch this.'}, {'narration': ''}, {'narration': ''}]
+        with patch.object(w, 'duration', side_effect=[3, 4.5, 4.5]):
+            coverage = w.narration_coverage(scenes, ['a', 'b', 'c'])
+        self.assertEqual(coverage['spoken_scene_fraction'], .25)
+        with patch.object(w, 'duration', side_effect=[8, 1, 1]):
+            with self.assertRaises(w.Hold):
+                w.narration_coverage(scenes, ['a', 'b', 'c'])
+
+    def test_visual_only_beat_never_calls_tts_and_has_no_captions(self):
+        if not w.shutil.which('ffmpeg') or not w.shutil.which('ffprobe'):
+            self.skipTest('FFmpeg unavailable')
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            scene = {'id': 's02', 'narration': ''}
+            with patch.object(w, 'speech', side_effect=AssertionError('Unexpected TTS')):
+                audio, seconds = w.narration(scene, folder, {})
+            self.assertAlmostEqual(seconds, w.VISUAL_ONLY_SECONDS, places=2)
+            self.assertTrue(audio.exists())
+            sub = folder / 's02.ass'
+            w.captions('', seconds, sub)
+            self.assertNotIn('Dialogue:', sub.read_text())
+
     def test_fabricated_quote_rejected(self):
         plan, sources = fixture()
         plan['claims'][0]['evidence'][0]['quote'] = 'Fabricated quote not in the source text.'
