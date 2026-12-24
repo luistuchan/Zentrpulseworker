@@ -120,3 +120,26 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertEqual(len(results), 1)
         self.assertTrue(w.local_fallback_eligible(results[0], 'science interview'))
 
+
+    def test_english_metadata_is_preferred_and_known_other_language_rejected(self):
+        self.assertFalse(w.local_fallback_eligible(media(language={'id': 'fr'})))
+        self.assertTrue(w.local_fallback_eligible(media(language='eng')))
+        self.assertTrue(w.local_fallback_eligible(media(language=None)))
+        self.assertLess(public_media.source_priority(media(language='en')),
+                        public_media.source_priority(media(language=None)))
+
+    def test_bank_retains_untried_alternatives_and_skips_failed_item_encodes(self):
+        s = state()
+        s['jobs']['old'] = {'category': 'local_fallback', 'content_type': 'clipper',
+                            'status': 'HOLD', 'blocker': 'Source spoken language is not confidently English',
+                            'media': media('old')}
+        alternate = media('alternate', attribution_url=media('old')['attribution_url'])
+        unknown = media('unknown')
+        english = media('english', language='en')
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', return_value=iter([alternate, unknown, english])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Not usable')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w, max_attempts=1)
+        self.assertEqual(process.call_args.args[0]['media']['source_url'], english['source_url'])
+        self.assertEqual([item['media']['source_url'] for item in s['local_source_bank']], [unknown['source_url']])
+
