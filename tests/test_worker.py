@@ -147,25 +147,24 @@ class WorkerTests(unittest.TestCase):
         plan, sources = fixture()
         self.assertIs(w.validate_plan(plan, sources, 20), plan)
 
-    def test_sparse_narration_requires_visual_only_beats(self):
+    def test_editorial_narration_has_no_scene_quota(self):
         plan, sources = fixture()
-        with self.assertRaises(w.Hold):
-            w.validate_plan(plan, sources, 20, sparse=True)
-        for scene in plan['scenes'][1:]:
-            scene['narration'] = ''
-        self.assertIs(w.validate_plan(plan, sources, 20, sparse=True), plan)
-        plan['scenes'][0]['narration'] = ''
-        with self.assertRaises(w.Hold):
-            w.validate_plan(plan, sources, 20, sparse=True)
+        # Fully narrated, one quiet beat, quiet opening, and mostly quiet are all valid.
+        for silent_indices in ((), (2,), (0,), (1, 2, 3, 4, 5), (0, 1, 2, 3, 4, 5)):
+            candidate = copy.deepcopy(plan)
+            for i in silent_indices:
+                candidate['scenes'][i]['narration'] = ''
+            self.assertIs(w.validate_plan(candidate, sources, 20, sparse=True), candidate)
 
-    def test_narration_coverage_is_measured_not_just_word_count(self):
+    def test_narration_coverage_reports_without_a_quota(self):
         scenes = [{'narration': 'Watch this.'}, {'narration': ''}, {'narration': ''}]
         with patch.object(w, 'duration', side_effect=[3, 4.5, 4.5]):
             coverage = w.narration_coverage(scenes, ['a', 'b', 'c'])
         self.assertEqual(coverage['spoken_scene_fraction'], .25)
         with patch.object(w, 'duration', side_effect=[8, 1, 1]):
-            with self.assertRaises(w.Hold):
-                w.narration_coverage(scenes, ['a', 'b', 'c'])
+            coverage = w.narration_coverage(scenes, ['a', 'b', 'c'])
+        self.assertEqual(coverage['spoken_scene_fraction'], .8)
+        self.assertNotIn('maximum_fraction', coverage)
 
     def test_visual_only_beat_never_calls_tts_and_has_no_captions(self):
         if not w.shutil.which('ffmpeg') or not w.shutil.which('ffprobe'):
