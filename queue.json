@@ -15052,7 +15052,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:48.074000+00:00",
       "id": "6ce5638131c68849",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-10T12:18:55.873928+00:00",
       "attempts": 4,
       "source_pipeline_version": 6,
@@ -15103,8 +15103,7 @@
           "reason": "The frame shows small toy robots interacting with toy blocks and a stuffed animal on a table, which is completely unrelated to the video topic of semiconductor research."
         }
       },
-      "recovery_reason": "Evidence quote not found in fetched source",
-      "blocker": "Script length outside target range: 51 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 51 words; need 54-90 for 30 seconds"
     },
     "f8a8c7e5bdd39bec": {
       "title": "Anyma Announces Warsaw 2027 Concert With ÆDEN, His New Audiovisual Spectacle at Bemowo Airport - KarloBag.eu",
@@ -19723,12 +19722,70 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:35.167540+00:00",
       "id": "aaa1ae06fb6f3f87",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:47:50.530175+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T00:03:25.739302+00:00",
-      "stock_reviews": {}
+      "last_attempt_at": "2026-12-24T08:03:07.914147+00:00",
+      "stock_reviews": {
+        "071e439b10dd90ebf2adff356b6f52fd0439554ddd8955637c8f95b8aa2a357c": {
+          "matches": true,
+          "reason": "This frame features metallic coins and spinning movement that can visually represent the metal friction and hypnotic themes mentioned in the video context."
+        },
+        "d5d1390a92b3bcc47e8568d26bcfa1a239e697d81f8f2b7a6a76c9c680c3a0ea": {
+          "matches": false,
+          "reason": "The frame shows a single blurry circular object on a plain background, lacking clear context or relation to the video topic."
+        },
+        "9c6a095eda4dd1baca0113b17a6500917f9ed8ac926847ba48a9a4fbb38f6816": {
+          "matches": false,
+          "reason": "The frame shows an overhead shot of scattered coins on burlap, which is too generic and lacks a meaningful connection to the specific narrative of the film."
+        },
+        "a00309196e85b93adabd85d7d5811948a83e48befadff1780681dab22acb0fa5": {
+          "matches": false,
+          "reason": "This close-up of miscellaneous coins is too generic and does not meaningfully illustrate the specific plot points or themes of the video."
+        },
+        "8741d28cd7f10fe4544e9396d3b671d4a064f209b4d86978d870dd6157c8b1df": {
+          "matches": false,
+          "reason": "The hamster on a wire rack has no connection to the film Bouma or its plot points."
+        },
+        "f2a573deea06a7abe282b51530277323eb3507709f377439ed0a3afb4ab2c98f": {
+          "matches": false,
+          "reason": "An internal piano mechanism is irrelevant to the video context about Rose Villa and mind control."
+        },
+        "720d1fa72c5e0c33639e540b423ec8ec842a1c3cefaaaa37e84c3488ec2fc105": {
+          "matches": false,
+          "reason": "A small key on a table is too generic and lacks a meaningful connection to the video's specific narrative."
+        },
+        "2ac85ea999a9c3f44a3805bb15a0343810f808bc9946b506420a494755c6a781": {
+          "matches": false,
+          "reason": "An empty corner of a metal structure against a green screen is generic and uninformative."
+        },
+        "18e16270ef4b99144231fea61d9efd61948c8f30c2b2a11b7a91836c2bf8f19e": {
+          "matches": false,
+          "reason": "The image shows a plain wooden surface, which is too generic and lacks any meaningful connection to the video's theme about Rose Villa, mysteries, or the film's plot."
+        },
+        "b74478dd708f461097a7f295398c0d2ae71f8c5991f6d9eac807e876fe04868b": {
+          "matches": false,
+          "reason": "The image shows cryptocurrency coins being examined under a magnifying glass, which is completely unrelated to the film Bouma or the horror mystery plot discussed in the video."
+        },
+        "1cab8b7c95d3220223ccd817795d5c0544a966485c7e7f2c4a7c72ea533abc4b": {
+          "matches": false,
+          "reason": "Generic close-up of a kitchen knife blade with no direct or meaningful relation to the movie review or specific plot points."
+        },
+        "af19f36f213a3e661d7209800cf1c95d9b357675f342619a693ddd0360022b62": {
+          "matches": false,
+          "reason": "Generic footage of cutting food in a kitchen, unrelated to the themes or plot points of the video."
+        },
+        "2542e1015cb174f080197363092c5a5ee03b50f322402f716f64c33009409379": {
+          "matches": false,
+          "reason": "Generic footage of food preparation, unrelated to the narrative or themes discussed in the video."
+        },
+        "8041f40a7b3e006c0da9eb949500785994d44045cfedeaeb829b2ab29021c53a": {
+          "matches": false,
+          "reason": "Generic cooking footage showing a red onion being chopped, irrelevant to the video's horror/thriller plot summary."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "79e4525ea0d622a6": {
       "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
@@ -23565,9 +23622,10 @@
       "discovered_at": "2026-12-22T07:05:03.556069+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "68ad405ccd7ffcf3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:29.831073+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9f1daff31c6c6874": {
       "title": "Why Israel's new PM is heading to the White House - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -23580,9 +23638,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T07:05:25.432277+00:00",
       "id": "9f1daff31c6c6874",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:30.041348+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7cb9130405a8aeeb": {
       "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
@@ -23596,9 +23655,10 @@
       "discovered_at": "2026-12-22T07:05:03.702916+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7cb9130405a8aeeb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:30.190920+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7e4f5f688d050e15": {
       "title": "UN appoints caretaker chief as search for Guterres successor stalls",
@@ -23612,9 +23672,10 @@
       "discovered_at": "2026-12-22T07:05:03.843296+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7e4f5f688d050e15",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:30.333734+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e6d45301541b7f0d": {
       "title": "Bill Maher's Latest Praise Of Trump Not Being A ‘Deliberate Racist’ Is A Head Scratcher - Yahoo",
@@ -23627,9 +23688,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:05:28.263749+00:00",
       "id": "e6d45301541b7f0d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:30.526732+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "27a3353d7bd58017": {
       "title": "Eisenkot heads to Florida to save U.S.-Israel military aid deal - Ticker News",
@@ -23861,9 +23923,10 @@
       "discovered_at": "2026-12-22T07:11:21.077962+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a4775ed33664a80a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:51.814972+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e6c177de2d7906c7": {
       "title": "Trump sued over 'Lake America' name change by upstate NY governments - USA Today",
@@ -23893,9 +23956,10 @@
       "discovered_at": "2026-12-22T07:11:21.250914+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3ddca182300863c5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:52.165958+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "099751e52fea4cc0": {
       "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
@@ -23909,9 +23973,10 @@
       "discovered_at": "2026-12-22T07:11:21.406728+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "099751e52fea4cc0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:52.316020+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4d0474e4acfcc5e3": {
       "title": "SpaceX successfully catches booster after Starship rocket launch - BBC",
@@ -24986,9 +25051,12 @@
       "discovered_at": "2026-12-22T22:19:45.514535+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c625f097c629756d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:14.088959+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T08:05:15.684585+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "c11a96d4287cbc5b": {
       "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
@@ -25002,9 +25070,78 @@
       "discovered_at": "2026-12-22T22:19:45.816267+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c11a96d4287cbc5b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:14.372174+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T08:05:26.853043+00:00",
+      "stock_reviews": {
+        "e1065102cebf6873b14f5e4dafffc8cefbb8ec698630e416d3e37757805d29d3": {
+          "matches": true,
+          "reason": "Shows a person interacting with a mobile phone, fitting the context of discovering fake videos on social media apps."
+        },
+        "9da31489fe13847ec816731603d34722fced2ee1352c5b10e3b565a8d79b6d45": {
+          "matches": true,
+          "reason": "Depicts a person looking at a device screen, relating well to reviewing video content or digital replicas."
+        },
+        "ca639685c7f8927115f99e55bb9e298798d470f5bb77a6b298396ad87b351e50": {
+          "matches": false,
+          "reason": "The shot is entirely out of focus and does not clearly illustrate any relevant subject matter."
+        },
+        "d2f35dd2af9e86d28b75c4c2dafb9a2ea46a40856d092d5753e5cdd14cb81603": {
+          "matches": true,
+          "reason": "Shows a close-up of a person using a smartphone, which corresponds to the topic of finding videos on mobile apps."
+        },
+        "c2c562d7082e70bf68ad3ce64554bccebed58848d175145bd92145d4a7262e65": {
+          "matches": true,
+          "reason": "This shot of a public monument and government-style architecture relates well to lawmakers and legislation discussed in the video."
+        },
+        "b23af586f1bb87f146832f82233cc6ab28a6fd3c6aea0310dff651f1b364e8c2": {
+          "matches": true,
+          "reason": "This architectural shot of a government or public building serves as good b-roll for lawmakers and policy discussions."
+        },
+        "6ebbb21e15055c0495f5798113570516cd21baa87fd61b63c90479dd0e87fb40": {
+          "matches": true,
+          "reason": "This building exterior shot works well as b-roll representing government or legislative settings."
+        },
+        "0ef6830b7d3d3a3bb9c8a87c44fba9ad3d089f973bdd7b824960f8f1044eed8d": {
+          "matches": true,
+          "reason": "This shot of a government building with a flag works well as illustrative b-roll for lawmakers and legislation."
+        },
+        "db98afcf9d3e3a19235aef138d0fc22eb32b2917a3d91dbec4b36d9a8ce66ddc": {
+          "matches": false,
+          "reason": "An isolated red cat in front of a green screen is completely irrelevant to Georgia's film industry, tax credits, or AI deepfakes."
+        },
+        "ea30ea37baf5d0a25d25747af434c51cc9620ac900b4600c1ba133621f546577": {
+          "matches": false,
+          "reason": "An abstract, microscopic-looking blue circular pattern does not relate to filmmaking, legislation, or digital impersonation."
+        },
+        "d259536010bab4682afbb32771c96a7331d97a44dd02fe2590a13ff680faed55": {
+          "matches": true,
+          "reason": "A vintage camera relates well to the overarching topic of the film industry, video creation, and recording technology discussed in the video."
+        },
+        "2b3cf50804028c6a3416ef57cd76d6c385a07f7136388051f31a643a9fb02856": {
+          "matches": true,
+          "reason": "A camera monitor showing footage on set directly relates to video production and the film industry context of the story."
+        },
+        "fa7b63d9579c012f513ffae320f933cf68d3a09973b9d9558a7c5b628ecedd84": {
+          "matches": false,
+          "reason": "Shows a person working on a laptop with financial charts, which does not relate to the topic of AI, film tax incentives, or digital impersonation."
+        },
+        "eb1b47947e3e760710d5199b827be10899c9cf44b3434fd5896c99a4a76839ff": {
+          "matches": false,
+          "reason": "Shows people reviewing documents and looking at a laptop, which is too generic and unrelated to the specific video narrative about film tax incentives and AI."
+        },
+        "081bc699bd2f255713c2fd5ce5a0c7bee93e7a03515e29b5cc8a3de8cfccbca6": {
+          "matches": true,
+          "reason": "Illustrates financial concepts and money handling, which supports the narrative regarding tax credits, financial leverage, and economic incentives in the film industry."
+        },
+        "3340a2c3aa61186ade7ab27a5d546f4ea4731d0e561fd08ae6e0aaa5efc47743": {
+          "matches": true,
+          "reason": "Shows cash, a calculator, and a coffee cup, visually representing financial calculations and incentives relevant to the discussion of film tax credits."
+        }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "696742e3734630cc": {
       "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
@@ -25018,9 +25155,12 @@
       "discovered_at": "2026-12-22T22:19:46.100891+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "696742e3734630cc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:14.641551+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T08:06:14.973306+00:00",
+      "blocker": "Script length outside target range: 45 words; need 54-90 for 30 seconds"
     },
     "ed066e381804a04f": {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -25273,9 +25413,12 @@
       "discovered_at": "2026-12-23T01:25:06.115545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b6dd681ea10e8144",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:36.272398+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T08:06:23.183039+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "87d2cdd0cf4ad01a": {
       "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
@@ -27707,17 +27850,236 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T01:45:23.412646+00:00",
       "attempts": 0
+    },
+    "ae8a901cacee6b90": {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T07:48:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T07:55:12.933280+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ae8a901cacee6b90",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:44.424498+00:00",
+      "attempts": 0
+    },
+    "8c0aea3137265ca5": {
+      "title": "Trump calls Christmas truce between Ukraine and Russia crucial step toward peace - UkrMedia News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLWoyQTltdFRhTk54TWVyUDF1bW1qUnF4Z2ZOSnFCTWNBYXhNMzF2TVJWSGRHZWJzZTNteHo1QW1IbmFpVEtvNWZsRnZtSFJ2U3haTW5IeGRxS3ZkZmZkQm52Y29rSXdob1J4RWhGS3lER01mLVJ2RVVrS3pxRGhKZEE3VWZ0RWVu?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T07:48:47+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T07:55:43.473726+00:00",
+      "id": "8c0aea3137265ca5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:44.615603+00:00",
+      "attempts": 0
+    },
+    "2c9218324387e8fe": {
+      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T07:33:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T07:55:17.122726+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2c9218324387e8fe",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:44.767303+00:00",
+      "attempts": 0
+    },
+    "4580b067371508ae": {
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T07:13:41+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T07:55:17.279257+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4580b067371508ae",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:44.917502+00:00",
+      "attempts": 0
+    },
+    "55dabfde233290f9": {
+      "title": "Asian stocks track Wall Street higher as tech enjoys bounce - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmF4OGxDS0VBVmhHUjAyV0JITXg1U1RHdnR2ZjVSTGtGd21JM3hVSW9yMk5fbkhtYl93Nnd1ZXJ0NUMwbFNpd2pRRjdPZmhxV0ItS0dySDBuMWRvekpWdGFEX1dFa2tPYjZ3cGNBYVlNaEVIOWJzNFRxTnVrMk1kSUp5TVFLS3lnd0hUQ2dGa2N3NGtyUWJwWXd5SXpqT2RkMHFyZ1hwQl9Xdw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T02:23:39+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T07:55:42.411764+00:00",
+      "id": "55dabfde233290f9",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:45.061401+00:00",
+      "attempts": 0
+    },
+    "ed2af02b844830fc": {
+      "title": "Trump warns Iran to 'behave' or face further US action - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1ExdVNaeFUxVVVGTDNmRXptMndnZ1Q5NzVhUTZVWHZ2ZXkzUFlKVC1mQVdLT3dyX085a0YxRWlPRjBEaHJaWEQ5OFVrd1dRdG9Bc3BSMDNDMzJZZlMxcHZqeGN6RndPaXd4SVM0LTFYSWNJd3F1NXRhb2dsYndJYUF3U25pTkRUWjNFWVZZOU5rcnFXV1V5NEFhY2hMTVVtZ2c?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T21:47:14+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T07:55:39.222132+00:00",
+      "id": "ed2af02b844830fc",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:45.205534+00:00",
+      "attempts": 0
+    },
+    "34eada3759f390fb": {
+      "title": "‘Anything but Ghosts’ Trailer: Curry Barker’s ‘Obsession’ Horror-Comedy Follow-Up Is Finally Revealed",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:26.958613+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "34eada3759f390fb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:45.389945+00:00",
+      "attempts": 0
+    },
+    "ce26195655e483f5": {
+      "title": "With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:27.208431+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ce26195655e483f5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:45.621308+00:00",
+      "attempts": 0
+    },
+    "7d5f5aac4ee6e632": {
+      "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:27.408211+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7d5f5aac4ee6e632",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:45.807102+00:00",
+      "attempts": 0
+    },
+    "89f06d2934306050": {
+      "title": "Discovery of a new antibiotic in Saskatchewan targeting tuberculosis bacteria with an unprecedented mechanism - arabcanadanews.ca",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdjJPaVFmNVZkcFdNMjVxdkVnWUE5SXFaUUdfbUZrTlhTTThHSTRBOEV4V1JWWkdLQ1dVdGxoalFQQnVUZjllaTkyZ0pJLW4zOFgxQzVPU19rSFUyekJWRVFyWXV2Mmdsbk5OWEpUbWd6a1RpYkoyRm5sMmNMdDI0OXZfTmtBMDZGaS1aajhTSzVZUFExSUlaQVg3WkZZb0FIWkVRUmFXWGpCdFpLbnJuSGlvV1lJLTFEdjkzNWxiNzY0RDBCX2VDNXNCQ09ZQjhzY3lFdDM4R210OTFLRm1r?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:33.926219+00:00",
+      "id": "89f06d2934306050",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:46.045230+00:00",
+      "attempts": 0
+    },
+    "8dfc663d07b1d6fb": {
+      "title": "Premier League cult heroes - tell us your stories",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:35.165889+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8dfc663d07b1d6fb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:46.151068+00:00",
+      "attempts": 0
+    },
+    "66deae476ba93973": {
+      "title": "Are female athletes being left behind in battle for brand power?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:35.411652+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "66deae476ba93973",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:46.284955+00:00",
+      "attempts": 0
+    },
+    "bb9661608b2a31e5": {
+      "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cmdeen04w042o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T07:55:35.644881+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bb9661608b2a31e5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:46.414027+00:00",
+      "attempts": 0
+    },
+    "92130d63d43d57e6": {
+      "title": "Shen Yun Zürich: Tickets for Dance and Music - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYmd5Mm84NHc2b2MzeDBzU3lDc1duWXhLQnIzZ01pMVFoQmV5dTlwWVp2QkV0MUtkNFI1dWg1aTlXakxLS3FBbnVOZjRURXBwRkoxdnJ0bkwtMEdCSFdVN2s2QW9HTURnd2M2d2MwVlJUd1dTTUtNcmtzdktnSHJXaThBMzVHRElLRkdfRw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T07:55:38.064748+00:00",
+      "id": "92130d63d43d57e6",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T07:55:46.531648+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-23",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 29,
-    "pixabay": 21
+    "ai": 50,
+    "pixabay": 32
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 4,
   "content_batch": {
-    "category": "movies",
+    "category": "culture",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -27725,38 +28087,42 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T01:45:23.447978+00:00",
+    "started_at": "2026-12-24T07:55:46.563705+00:00",
     "attempted_ids": [
-      "8de4a86ed5a99ce3",
-      "b9a7a8bb6c1095e0",
-      "6ce5638131c68849"
+      "aaa1ae06fb6f3f87",
+      "c625f097c629756d",
+      "c11a96d4287cbc5b",
+      "696742e3734630cc",
+      "b6dd681ea10e8144"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "8de4a86ed5a99ce3": 5,
-      "b9a7a8bb6c1095e0": 0,
-      "6ce5638131c68849": 3
+      "aaa1ae06fb6f3f87": 5,
+      "c625f097c629756d": 3,
+      "c11a96d4287cbc5b": 7,
+      "696742e3734630cc": 3,
+      "b6dd681ea10e8144": 3
     },
-    "attempted": 3,
+    "attempted": 5,
     "completed": 0,
-    "deferred_draft_ids": [
-      "8de4a86ed5a99ce3"
-    ],
-    "categories_deferred": [
-      "science"
-    ],
-    "finished_at": "2026-12-24T01:46:36.772183+00:00",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 15,
+      "discovered": 17,
       "eligible": 0,
       "attempted": 0,
-      "already_tried": 12,
+      "already_tried": 14,
       "metadata_rejected": 3
     },
-    "gemini_request_attempts": 8
+    "deferred_draft_ids": [
+      "aaa1ae06fb6f3f87"
+    ],
+    "categories_deferred": [
+      "movies"
+    ],
+    "finished_at": "2026-12-24T08:06:32.808095+00:00",
+    "gemini_request_attempts": 21
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -27996,5 +28362,5 @@
       ]
     }
   },
-  "local_query_cursor": 15
+  "local_query_cursor": 16
 }
