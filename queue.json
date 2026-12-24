@@ -12580,7 +12580,7 @@
       "created_at": "2026-12-08T04:20:45.742608+00:00",
       "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T21:00:32.317168+00:00",
+      "last_attempt_at": "2026-12-24T22:49:34.142728+00:00",
       "stock_reviews": {
         "aef25125f0b619c00e6d93c633a0cf808e02deab609567be3839b5e862061a5d": {
           "matches": true,
@@ -12700,7 +12700,7 @@
         }
       },
       "recovery_reason": "Evidence quote not found in fetched source",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -15218,7 +15218,7 @@
       "created_at": "2026-12-10T12:18:56.152461+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T21:01:23.396027+00:00",
+      "last_attempt_at": "2026-12-24T22:49:37.775954+00:00",
       "stock_reviews": {
         "f8c4204a1f69a1649cc73e47a3d08f25e3bb792f1689ec132de09200e1698cb0": {
           "matches": false,
@@ -15297,7 +15297,7 @@
           "reason": "An exterior view of a large white mosque is culturally and contextually unrelated to musical theater venues in South Korea."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "eb129eddc128e9d5": {
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
@@ -26029,7 +26029,7 @@
       "created_at": "2026-12-23T01:25:35.789868+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T20:43:18.939597+00:00",
+      "last_attempt_at": "2026-12-24T22:49:04.249811+00:00",
       "stock_reviews": {
         "b48b32250d344c646d294b8459f2c9f223198b46a3ed0332c6c5e92e0dadd950": {
           "matches": false,
@@ -26112,7 +26112,7 @@
           "reason": "AI-generated or heavily stylized surreal beach scene with purple and blue stones, completely unrelated to the news story."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "d19c3857c4eb7c59": {
       "title": "New Israeli PM and Trump discuss Iran, Syria and other regional issues in first meeting - NBC News",
@@ -30753,6 +30753,147 @@
       "video_sha256": "61d9df3f3d3be86311cba0f377d951fe49efb341f5c665712500235c3f5af724",
       "source_media_sha256": "ef39a0b2e414ae45ea31707cf647139af06115ecb5d0bac850b7e46d6365a158",
       "completed_at": "2026-12-24T22:46:03.652795+00:00"
+    },
+    "8f41ed9bc0f6cd9d": {
+      "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T22:08:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:48:12.865761+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8f41ed9bc0f6cd9d",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:01.979426+00:00",
+      "attempts": 0
+    },
+    "86de46223c934680": {
+      "title": "President Trump says he will review Cuba military action within weeks, NBC News reports - WLRN",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTgxbTVBTVEtWUg0cXRRT3Nfd1pSRl9qVWFrUG9fbEtlbmNhdS1DSWxrVnljdDloNUppNDc3cjBxNWpEWC1rMDZGZjJjSlRxUEY3YlNPNVMwazFXZWFzTXM5M2liN1lySzJGUzFqaHp6VGtKdkl0R1BxTnE3RFo1SFEtTTRKU2t1Z1k4eUY3b2ZsWklvd1Voc2JBTlRvaFhoMS1OOHNhM21GT2puWDdDN2k1d05NdkoxSjFVOA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:05:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:48:55.457837+00:00",
+      "id": "86de46223c934680",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:02.272385+00:00",
+      "attempts": 0
+    },
+    "8257903fa80c11fd": {
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T17:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:48:15.556239+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8257903fa80c11fd",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:02.440443+00:00",
+      "attempts": 0
+    },
+    "56eb254798ff2933": {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T16:58:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:48:08.337861+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "56eb254798ff2933",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:02.683040+00:00",
+      "attempts": 0
+    },
+    "8f44ecea4759edbf": {
+      "title": "Former Trump Defense Secretary Mark Esper calls Iran's demands for fully reopening Strait of Hormuz 'ridiculous' - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDNBcHcxUnVELUVFUG51R1RSTDgwNFJxbVpaNjlMcTFobUs3eHNJTFNIQ0ltQ2t0SnlCU1c3ZWlHMFBfLTdGd0FyU19kdFpjV0dadExjTzQ0YWdYc1RlcHU2a2ptUGJUQ1Y4YW1vODJsYjZtZVhCdUI1Tmg5VEU2S1MyLUVuOTAwVnZRLTFFSEtXMDJ5cDBpM0lNeTlVc09QOUlB0gGoAUFVX3lxTE54T1dsbzlwbGJqeTNoaWRhTC1PUUxHZF9WVXNwY2NISlRPTFhfcXVGOVp5Q3o0a0pUaEs0TkkyemU0bTZrRTlyaTRLcHJiUFVPdmhTalBQTFpEMndLRGY3UE1ra2VXVVVuRFoyczVHVWRNM0VNV0VYM0ItZjVITk1UbXpLeW93bDhfV01jcl9ZVDY2T0oyR3pid3FYaG1ycjAzUEhWdmR6SA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:35:34+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:48:55.930434+00:00",
+      "id": "8f44ecea4759edbf",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:03.149020+00:00",
+      "attempts": 0
+    },
+    "88e2d71f64780a9c": {
+      "title": "Experts say Trump's plan to license Patriot missiles for Ukraine could take years - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1dxWXh0VTZONzR0WU1oNkx2cU5pUHN6bkhqMWtGS1M3WmpSWVVHaGIzS2c4ZDI3a0hPTGxyRks1V3hRbGh4Q3BDWlZjWHNGMVpsMC1kZ2pIVUltSjJPTzVSZlhUY2NjRXRubXNSbGkyMExDSEhqdFJ5a2YxSlNVTjBWdU9HUmRnajJ3dnN5aXJ6ZW5lWXJGbnU4VFF2QjNXYlRYaW4tMHVEUdIBrwFBVV95cUxPaHNja3FVUEliUzczM01zSTVtWGNhS2dVdUd0c0RNLXluRTE3eU9DTVNmODZpcUFIQTZFa3QzeTMxN1VSckFqTUhEVGxjMjBUWV9zR25IcXJicHBFX0NiNUxHc2RlaDNCajFiYVE1b2JaM3d6Z2FpanNOYnAzeER5blJPSkh6VTBVMEY5Z29UZ0VBcUtPeDFxaTl4MGV1RGsxQUpvdkxoQ3Y3NVlIX1Fr?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:06:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:49:01.776304+00:00",
+      "id": "88e2d71f64780a9c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:03.543269+00:00",
+      "attempts": 0
+    },
+    "15cf5a1af7c8dbe0": {
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:48:45.071229+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "15cf5a1af7c8dbe0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:03.742838+00:00",
+      "attempts": 0
+    },
+    "cf677eb9b46c6706": {
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:48:49.621466+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cf677eb9b46c6706",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:03.977622+00:00",
+      "attempts": 0
+    },
+    "879578e6604ee923": {
+      "title": "Saracens sign England and Lions prop Sinckler",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:48:49.785102+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "879578e6604ee923",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:49:04.138216+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -30761,9 +30902,9 @@
     "pixabay": 45,
     "ai": 96
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 0,
   "content_batch": {
-    "category": "president",
+    "category": "world_news",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -30771,39 +30912,34 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T22:42:47.978540+00:00",
+    "started_at": "2026-12-24T22:49:04.188336+00:00",
     "attempted_ids": [
-      "aaa1ae06fb6f3f87",
-      "1cdab71977209f86",
-      "523d80e7711e9ac4",
-      "10baf6f79c2edaaa",
-      "626d52750e7ee287"
+      "53dcbf8261fa094b",
+      "32839eaf71358833",
+      "13624010b1453f64"
     ],
-    "completed_ids": [
-      "626d52750e7ee287"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "aaa1ae06fb6f3f87": 0,
-      "1cdab71977209f86": 0,
-      "523d80e7711e9ac4": 0
+      "53dcbf8261fa094b": 0,
+      "32839eaf71358833": 0,
+      "13624010b1453f64": 0
     },
-    "attempted": 5,
-    "completed": 1,
+    "attempted": 3,
+    "completed": 0,
     "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "categories_deferred": [
-      "movies",
-      "culture",
-      "sports"
+      "president",
+      "music"
     ],
-    "finished_at": "2026-12-24T22:46:03.658563+00:00",
-    "local_fallback": "review_ready",
+    "finished_at": "2026-12-24T22:49:39.598134+00:00",
+    "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 6,
-      "discovered": 3,
-      "eligible": 2,
-      "attempted": 2,
-      "already_tried": 1,
+      "queries": 8,
+      "discovered": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 0,
       "metadata_rejected": 0
     },
     "gemini_request_attempts": 0
@@ -31088,6 +31224,6 @@
       ]
     }
   },
-  "local_query_cursor": 48,
+  "local_query_cursor": 56,
   "local_source_bank": []
 }
