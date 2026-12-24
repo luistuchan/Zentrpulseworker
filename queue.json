@@ -25302,12 +25302,13 @@
       "discovered_at": "2026-12-22T22:14:32.310965+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6b757a727e82a66e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:15:05.025852+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T21:25:16.355209+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "07da4820acf9cbd2": {
       "title": "Trump administration's deal to sell Red Cross HQ to president's library for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
@@ -25358,9 +25359,10 @@
       "discovered_at": "2026-12-22T22:14:32.510881+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "80499536e9a61f6f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:15:05.756426+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "99b84e7c43a06028": {
       "title": "Trump says his foundation buying Red Cross HQ for White House annex - The Australian",
@@ -25590,9 +25592,10 @@
       "discovered_at": "2026-12-22T22:19:29.607609+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f4e71a4a06080fc5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:12.877207+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bab263dd4bfc51c1": {
       "title": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza - Yahoo",
@@ -26707,9 +26710,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:41:31.857630+00:00",
       "id": "cd793eee1150dd93",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:41:39.980990+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5598b77bda93913d": {
       "title": "8 rumors about presidential libraries, examined - Snopes",
@@ -26722,9 +26726,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:41:33.116240+00:00",
       "id": "5598b77bda93913d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:41:40.145998+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cd7ec39f767e0b8e": {
       "title": "Forget the Full Orchestra: How the ‘Wicker’ Score Found Magic in Recorders",
@@ -30275,6 +30280,267 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "3a539cebdc6b126c": {
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T21:29:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:33:38.532168+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3a539cebdc6b126c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:12.583606+00:00",
+      "attempts": 0
+    },
+    "973072e69fadc983": {
+      "title": "Trump says will not veto US chip export control bill: NBC News - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxNek1RQWJ5TUVqZmgyOTF3ODA0NE5obFVjMDFqS2hkRnNGVzA3THBEdXByLXIxVXJwU0dwdzl5cnNMaUw0TGZnNkN2bEVXRW5jRHd1NFFLUk9udDVGR2VLTjNfelUzYUhwT1d6UVN2U0ZkVHNXYmZ3MmVMelBnLWpGRDN2QkVxNS14LVRfOXdwU1EwSzdkdUJfS0o3VGNPQVF2bWxFY1ExOWhhOVVO?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:57:40+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:34:07.686263+00:00",
+      "id": "973072e69fadc983",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:12.761574+00:00",
+      "attempts": 0
+    },
+    "890043d641cf4e01": {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T21:22:33+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:33:34.570442+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "890043d641cf4e01",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:12.915169+00:00",
+      "attempts": 0
+    },
+    "fe2a520d2bc43944": {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:56:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:33:34.412874+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fe2a520d2bc43944",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:13.132629+00:00",
+      "attempts": 0
+    },
+    "ba18c29aabe38301": {
+      "title": "Trump rolls out the red carpet for China's Xi - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGhNWkFqcWg4OTNGajNwZWp3c19YcVhVc0twakFaem9UeEVFV3JmN1NGcFNvUzZhcVJLeGdST1dpQk82ZU5CeE1mWUZwb1YwdG5yRE54bm1FNkp4Q0x2R28xUDlaTEpNeGE3V0VVZDBDVXJUcVNVY3Z4WXFWZm9hUVlSUE5aSzTSAYwBQVVfeXFMTTMzT09IVlpfa0kwbThBbGVfQm9YOUZ5bndiOWdHcGZyTk9EVVpzRHIwdFNOS0xTTjJ5UnU5NWNtMTJ5d2dfTWhfa3pjYVFneXo5amc2RHN5X1l1QW52RU9ZbnAxVXhKaklBakI1U05CeVFiNW05Mlkwb1NKWjNURzdNY1hyY2FUOHRRTUM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T09:52:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:34:09.450189+00:00",
+      "id": "ba18c29aabe38301",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:13.350375+00:00",
+      "attempts": 0
+    },
+    "96fd129f99dc4228": {
+      "title": "Vice President JD Vance and second lady Usha Vance welcome 4th child - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa29qcG5Mdi1aX3F1dGxsLUNkeTlFVUo2QXo0RmxIWlVEeUFFdml2TTY4dEc1cE1fQ3hmdU0xME9jYnozcmx4bV95YVpON3JWd2NuMGt0cUdiRW1qN20xOTQzc3o5YXhjam1xQ2ZFSVphdDlTZHVOejN4dFYtQ29weVM4U1ZaZFlZeGtzQWdLbTVCLVF0MEHSAZsBQVVfeXFMT0hfNTh1cjNEWHdrUkswdEJyUThBLWxmSXkzMVZ0ZjNvQk1ORndWb0lvdDQwTEpJc1BZWmwySHZsS2ozZXZ1T2tkNWU2czBWcC11TGhhYkZZQXAxWFlrTEVxSTQzalZ6eHItU0dJUW1SZTBfTnFPZjNLejZ1dUdQVExZWDlqT3VHNDRNVW54V2duOVpOZE1fN1pKRzg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T07:45:13+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:34:11.529128+00:00",
+      "id": "96fd129f99dc4228",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:13.603245+00:00",
+      "attempts": 0
+    },
+    "5e676258657a2ff5": {
+      "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:33:46.320961+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5e676258657a2ff5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:13.820380+00:00",
+      "attempts": 0
+    },
+    "78428d8026d4a9a9": {
+      "title": "Internet slang of 2026: The viral words and phrases, explained. - Mashable",
+      "category": "culture",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VdGR6cHgwNFhGMGV0c3NVTF9pczNwMjI3VlpOcUZTN0FlRXh0ZWZIdDhweEVhLVFPem9aRkN5VGJOcUcxQktTY3AxZFNNZ1N3X1J2TENnZ2VyOUVmN01pTHI5Zw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:33:52.231990+00:00",
+      "id": "78428d8026d4a9a9",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:13.983184+00:00",
+      "attempts": 0
+    },
+    "f8fea07be4f7bdb0": {
+      "title": "Quiz: Can you guess our EFL festive footballers XI?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:34:03.324171+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f8fea07be4f7bdb0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:14.107320+00:00",
+      "attempts": 0
+    },
+    "6b826a109c0b005d": {
+      "title": "Will you beat our mega football nicknames quiz?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:34:03.445473+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6b826a109c0b005d",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:14.225749+00:00",
+      "attempts": 0
+    },
+    "8354b211b5b2a2f0": {
+      "title": "Name every team who has played in the Premier League",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:34:03.584072+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8354b211b5b2a2f0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:34:14.361411+00:00",
+      "attempts": 0
+    },
+    "d3be46b6a56bf096": {
+      "id": "d3be46b6a56bf096",
+      "title": "MIT Physics: Exploding Wire and Resistivity",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T22:36:32.117482+00:00",
+      "created_at": "2026-12-24T22:36:32.117492+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/c593f2e2-3247-4ab9-8149-273d480e10e0-720.mp4",
+        "title": "MIT Physics: Exploding Wire and Resistivity",
+        "description": " In this video, Natalia Guerrero from MIT K12 Videos demonstrates a high-voltage physics experiment involving a capacitor and an exploding iron wire. She explains the mechanics of how energy is stored in a capacitor, the role of potential difference, and why the resistance of a thin iron wire leads to an explosion when the stored energy is released.",
+        "attribution_url": "https://diler.tube/videos/watch/3792aa49-1d34-4b51-9b08-28950b79d7e4",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 146,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "7453cff927b1d00d": {
+      "id": "7453cff927b1d00d",
+      "title": "Fringe width in Young's double slit experiment ｜ Wave optics ｜ Physics ｜ Khan Academy",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T22:36:41.083561+00:00",
+      "created_at": "2026-12-24T22:36:41.083573+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/ee8a2f0e-5039-4960-8858-32ae1d0e69ab-720.mp4",
+        "title": "Fringe width in Young's double slit experiment ｜ Wave optics ｜ Physics ｜ Khan Academy",
+        "description": "Fringe width is the distance between two consecutive bright spots (maximas, where constructive interference take place) or two consecutive dark spots (minimas, where destructive interference take place). Let's derive an expression for the linear and angular fringe width. \r\n",
+        "attribution_url": "https://diler.tube/videos/watch/a90cfc33-735d-45b6-b102-1d52a0405e0b",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 723,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Output still contains persistent black borders; reject rather than deliver"
+    },
+    "02a4db220374cc29": {
+      "id": "02a4db220374cc29",
+      "title": "Brian Cox School Experiments： machine learning - industry video",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T22:39:01.701595+00:00",
+      "created_at": "2026-12-24T22:39:01.701607+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/b2370cc0-ec17-45e1-8bbc-994db1fad358-480.mp4",
+        "title": "Brian Cox School Experiments： machine learning - industry video",
+        "description": "The Royal Society has produced a new set of videos and resources, presented by Professor Brian Cox, based around new and emerging STEM technologies. In this video, we visit Unitary at the Science Museum to find out about their cutting-edge work on online content moderation through AI.",
+        "attribution_url": "https://diler.tube/videos/watch/5f19352d-f8de-4787-b532-b9b4ab7d8244",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 527,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "470a66b1d254f07dc8a0d110e842766953fcbad22e5aceb0196e48221f3724f0",
+      "source_media_sha256": "24577d195f2d8f69ca05c93d298f496dc49237388a6f86eb0768160a06ac3d34",
+      "completed_at": "2026-12-24T22:39:43.084126+00:00"
     }
   },
   "budget": {
@@ -30293,38 +30559,30 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T21:29:10.658805+00:00",
+    "started_at": "2026-12-24T22:34:14.399530+00:00",
     "attempted_ids": [
-      "2c1cbf44686fb5bd",
-      "964a45efba1f5c89",
-      "d05572202918bf6e",
-      "c5ca719d1fa4baa5",
-      "8de4a86ed5a99ce3"
+      "d3be46b6a56bf096",
+      "7453cff927b1d00d",
+      "02a4db220374cc29"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "02a4db220374cc29"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "c5ca719d1fa4baa5": 4,
-      "8de4a86ed5a99ce3": 0
-    },
-    "attempted": 5,
-    "completed": 0,
-    "local_fallback": "attempt_budget_exhausted",
+    "ai_requests_by_candidate": {},
+    "attempted": 3,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 6,
+      "queries": 5,
       "discovered": 7,
       "eligible": 3,
       "attempted": 3,
-      "already_tried": 3,
-      "metadata_rejected": 1
+      "already_tried": 2,
+      "metadata_rejected": 2
     },
-    "finished_at": "2026-12-24T21:32:22.122250+00:00",
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "categories_deferred": [
-      "creators",
-      "science"
-    ],
-    "gemini_request_attempts": 4
+    "finished_at": "2026-12-24T22:39:43.089243+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -30556,6 +30814,17 @@
       "completed_at": "2026-12-24T15:57:16.561982+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "f205c738499745a445141b8c34101fd0e08c6cbdd14bedf1b1bc7d4209b7679b": {
+      "status": "DELIVERED",
+      "video_sha256": "470a66b1d254f07dc8a0d110e842766953fcbad22e5aceb0196e48221f3724f0",
+      "started_at": "2026-12-24T22:39:45.034893+00:00",
+      "message_id": 158,
+      "completed_at": "2026-12-24T22:39:48.829832+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
@@ -30584,5 +30853,5 @@
       ]
     }
   },
-  "local_query_cursor": 37
+  "local_query_cursor": 42
 }
