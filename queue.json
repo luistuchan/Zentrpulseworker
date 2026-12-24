@@ -20966,11 +20966,11 @@
       "discovered_at": "2026-12-16T01:54:38.228737+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1409b7fe382c302a",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-16T01:54:50.248922+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T20:54:47.114029+00:00",
+      "last_attempt_at": "2026-12-24T15:55:27.840813+00:00",
       "stock_reviews": {
         "afec307c9a7d3453d09a3066b2b6bc0e6b01b65f750bfa68c72280db8bfa711a": {
           "matches": true,
@@ -21019,9 +21019,44 @@
         "75381a9cbcfe3c1a0c3ab03dc1182a79b6f46c42d4015f363bba13429a4d00a6": {
           "matches": true,
           "reason": "Displays computer monitors and digital workflows, directly relating to online services and platforms."
+        },
+        "0ed846ebfac7c34ae78cc9d8a070316ecf57606356fe5c8b0b2a5e6e544256f1": {
+          "matches": true,
+          "reason": "The footage shows someone typing on a computer, which fits the general context of internet outage, digital platforms, and online activity."
+        },
+        "dc6855da69581dba6636e5dfe12f35f24ef3ba2fc3be32f12164a9e3372f358d": {
+          "matches": false,
+          "reason": "The frame is completely black, so it is unusable as B-roll."
+        },
+        "c2018c51a652bbc952e44ffe61700d449577c687fc2a5f30f18a4af53809af09": {
+          "matches": true,
+          "reason": "Hands typing on a laptop keyboard relate well to digital communication and platform reliance."
+        },
+        "416c55b461d09cea133cba3f5a654c37f99d555cacf2125a69a126bdf59ac965": {
+          "matches": true,
+          "reason": "A close-up of a search bar on a screen fits the theme of online tools, reporting issues, and internet browsing."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "edit_analysis": {
+        "video_sha256": "ae374aa53e64bd48a8773eff0760d450df1809dcb5f5ac0114d8ab2fda4b13f9",
+        "duration_seconds": 28.62,
+        "cut_times": [
+          9.388997
+        ]
+      },
+      "video_sha256": "ae374aa53e64bd48a8773eff0760d450df1809dcb5f5ac0114d8ab2fda4b13f9",
+      "completed_at": "2026-12-24T15:55:49.656304+00:00",
+      "source_story_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "rendered_pixabay_creators": [
+        "Amorn_mimi",
+        "Coverr-Free-Footage",
+        "DespiertaYa",
+        "cipnt",
+        "mephala1980",
+        "u_9cdufm6xxs"
+      ]
     },
     "0e4335196445080e": {
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
@@ -22128,9 +22163,12 @@
       "discovered_at": "2026-12-21T08:56:40.453901+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "416eaa0d60214ef6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:59.349691+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T15:55:49.679633+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "147179f25bc8a7d9": {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -22144,9 +22182,86 @@
       "discovered_at": "2026-12-21T08:56:40.622562+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "147179f25bc8a7d9",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:56:59.506109+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T15:56:02.784124+00:00",
+      "stock_reviews": {
+        "513fc85f7ccaf37e760378de0c0310de3126a184484c3592307630c2f094d6e6": {
+          "matches": true,
+          "reason": "The frame shows a spiderweb in nature, which visually connects to biological themes and scientific discovery."
+        },
+        "20cda344358cd9ba06aec0c9c9235c84ebb1591671a574d3f2dc20c15eb21dc6": {
+          "matches": false,
+          "reason": "This is a close-up portrait of a woman, which is generic and unrelated to biological AI discoveries."
+        },
+        "74d36739596b7c68c434ac316b0e247c7990a52432ae5ac6a8c6aafa6143916c": {
+          "matches": false,
+          "reason": "This is a close-up portrait of a woman touching her hair, unrelated to the video topic."
+        },
+        "a0853b597cc2ef2b7e45435d917781e8adcb1c214b0bd2bf4d5aea5be5f4da60": {
+          "matches": true,
+          "reason": "The frame features a spider on a web, fitting well as biological B-roll for the story."
+        },
+        "33e4c2cedbcc5b11d1e21f6dd72fa6e34250329d0f09911ffe571a08266472ca": {
+          "matches": true,
+          "reason": "Shows computer code and software development, which is relevant to AI and algorithmic discovery."
+        },
+        "021e08473b52daf6fb903c95c6ed36ee8ae44c820c09c115111df5c1a4b82e4d": {
+          "matches": true,
+          "reason": "Displays code on a screen, fitting the theme of AI research and data processing."
+        },
+        "7cbb7efe6b84ac8938b1a825070b8deae212f0e36613c67cb8008401c21457a0": {
+          "matches": true,
+          "reason": "Depicts programming code and data structures, aligning well with the topic of autonomous AI agents and genomic data analysis."
+        },
+        "582ba96e5eb0935793045d8184cb7cf68b8d6f16f7d32d8910ff70b1844a3dfd": {
+          "matches": true,
+          "reason": "Shows a programmer reflecting on code, representing AI development and research."
+        },
+        "18b907b162bdd925544c2b5003bda369490319f4f17f57da15352087ab484ea5": {
+          "matches": true,
+          "reason": "Server rack and cables fit the context of advanced computing, servers, and AI processing."
+        },
+        "b36819f988c557a61cd3f0952545493ef93e02a86d23a62e48ec0f04015e652a": {
+          "matches": true,
+          "reason": "A medical or scientific workspace with computers and data visualization relates well to biological research and AI discoveries."
+        },
+        "b11799a0ec79b9079cc222d0730283e282727873546f9104f6937cd9e8646337": {
+          "matches": true,
+          "reason": "A laptop showing code or terminal output relates to software and AI agent operations."
+        },
+        "bfbcbd3a1bc2aefdf4f361529270072f1c1c8d28eadc5dfa3ba9c235dfb289bd": {
+          "matches": true,
+          "reason": "Close-up of hands typing on a keyboard fits the general theme of researchers and engineers interacting with technology."
+        },
+        "cf637b6875318349a1761dddedf75d9acc3d0196e2b9280a5fb49d5e425355e4": {
+          "matches": true,
+          "reason": "The frame shows a scientist examining samples under a microscope, which effectively illustrates biological research and investigation related to the video topic."
+        },
+        "7a67867b15f81711de25c589b06f45b8214743f85fcf33e5c4cf2984213c06f3": {
+          "matches": true,
+          "reason": "The frame depicts laboratory work with a microscope slide, which is relevant to biological discoveries and scientific investigation."
+        },
+        "39b12a762667cb566004a5255135ed6c56c0f148c58e650f180be22950fc5b85": {
+          "matches": true,
+          "reason": "The frame features a researcher working in a laboratory setting with petri dishes, providing fitting B-roll for biological research."
+        },
+        "3c2c2abad6bde12db0382971678f91537ec493c38353f7c9fdd2befc8fd8855f": {
+          "matches": true,
+          "reason": "The frame shows a close-up of a laboratory microscope, serving as appropriate and clean B-roll for a scientific topic."
+        },
+        "fc70b3adc10ceec2d93d87fd45fd92c3edfe7cb9cbf1a51a0f19300ee96808f1": {
+          "matches": true,
+          "reason": "The candidate shows someone using a computer, which is relevant to AI and genomic data processing."
+        },
+        "72d3766ab9aeb4282fa92f7a8ea5ea3f00d30d1f94d69a9f63931c94c8fecbf3": {
+          "matches": true,
+          "reason": "The candidate depicts a researcher in a lab setting, which connects well with biological discoveries and scientific research."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "ff96f1076e85061e": {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -22160,9 +22275,12 @@
       "discovered_at": "2026-12-21T08:56:40.769014+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ff96f1076e85061e",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:56:59.640004+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T15:56:48.883773+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "656ed9b50ce48ff3": {
       "title": "New Zealand pull off last-gasp win over Australia",
@@ -24130,9 +24248,10 @@
       "discovered_at": "2026-12-22T15:01:31.245961+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e2c0b7d5db2f2d34",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:04.311099+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "301de89f35706a76": {
       "title": "Mexican president warns U.S. not to invade Cuba - CBS News",
@@ -24145,9 +24264,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T15:01:59.125182+00:00",
       "id": "301de89f35706a76",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:04.454130+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "db86dda6b9104ff9": {
       "title": "China and EU criticise US move to restrict AI chip exports",
@@ -24161,9 +24281,10 @@
       "discovered_at": "2026-12-22T15:01:26.442618+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "db86dda6b9104ff9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:04.601845+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c5c0a37d2e7d2c95": {
       "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
@@ -24177,9 +24298,10 @@
       "discovered_at": "2026-12-22T15:01:31.421119+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c5c0a37d2e7d2c95",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:04.775905+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "71d91888c65a5b72": {
       "title": "‘A tremendous journey’: Community College of Philadelphia’s first Black woman president was forged by mentorship - WHYY",
@@ -24192,9 +24314,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T15:02:00.376463+00:00",
       "id": "71d91888c65a5b72",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:05.028458+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ff38dd54d91cf586": {
       "title": "Trump’s grip on Republicans weakened by Epstein veto - jiji press",
@@ -24207,9 +24330,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T15:02:02.507767+00:00",
       "id": "ff38dd54d91cf586",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T15:02:05.193824+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e30a15183e2b3c16": {
       "title": "What happens to Thor and Loki after Avengers: Doomsday? Their Secret Wars role explained - The Tab",
@@ -25051,12 +25175,12 @@
       "discovered_at": "2026-12-22T22:19:45.514535+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c625f097c629756d",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-22T22:20:14.088959+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:05:15.684585+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "c11a96d4287cbc5b": {
       "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
@@ -25070,7 +25194,7 @@
       "discovered_at": "2026-12-22T22:19:45.816267+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c11a96d4287cbc5b",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-22T22:20:14.372174+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -25141,7 +25265,7 @@
           "reason": "Shows cash, a calculator, and a coffee cup, visually representing financial calculations and incentives relevant to the discussion of film tax credits."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "696742e3734630cc": {
       "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
@@ -25155,12 +25279,12 @@
       "discovered_at": "2026-12-22T22:19:46.100891+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "696742e3734630cc",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-22T22:20:14.641551+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:06:14.973306+00:00",
-      "blocker": "Script length outside target range: 45 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 45 words; need 54-90 for 30 seconds"
     },
     "ed066e381804a04f": {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -25413,12 +25537,12 @@
       "discovered_at": "2026-12-23T01:25:06.115545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b6dd681ea10e8144",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:25:36.272398+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:06:23.183039+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "87d2cdd0cf4ad01a": {
       "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
@@ -28069,60 +28193,321 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T07:55:46.531648+00:00",
       "attempts": 0
+    },
+    "b8ee92d960bf825f": {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T15:31:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T15:45:10.371439+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b8ee92d960bf825f",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.239976+00:00",
+      "attempts": 0
+    },
+    "7f2c63c7fde24dec": {
+      "title": "US President Trump signs Farm Bill to strengthen agricultural economy - Fibre2Fashion",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbS1aU1VyQW4ydkxMbUF2d0lFX2FUZUVJeUNDa3hCbzU2czBmbjhXT3Z2S25DaXlsc0RQemtCSlEyN1hJUS05RE5iNjc2aGpzX04xMWRWT0k4R1ZuNzQ0S3VMUHBZVzZYSGFJMmp1RTJBclBkd2RnSDUwbk40bmFOTVRaV1V5TVhqNTRJeVIwY1BOOUFiODlwbG9qNGE1cFJRUE1MQjlFX25Hajh4MENyWHlFWlByMVlLMHB3am5qdzN4bldPSllhNE8tenpnY1pMS1pMajM0OA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T13:28:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T15:45:31.522281+00:00",
+      "id": "7f2c63c7fde24dec",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.375336+00:00",
+      "attempts": 0
+    },
+    "46cb98a356217e8d": {
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T15:00:34+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T15:45:13.496665+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "46cb98a356217e8d",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.485667+00:00",
+      "attempts": 0
+    },
+    "4500fee524779563": {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T14:53:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T15:45:10.141824+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4500fee524779563",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.620480+00:00",
+      "attempts": 0
+    },
+    "ba6a738ecde27cbb": {
+      "title": "Trump signs $1.4 trillion farm bill into law for US farmers - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjlkVzhmbTEwVUlGNkNOYUhjQWtQamRXZzRNcy1CWFhVckNGUGZKSHpZZzdRZnU4cFlqX1RGSW1EQm9QUFpzRjhrNGFzeGg1bGE1RVdpcU9tTGtGbTQ5OHlkOGozalhTUUhsZEFPQzM0MEloX3pIbDFBVnp5ZWhMdW5VUUNERFpkQUVmV3ZOclZyRHNGcVFxM1lNeDI?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T08:05:06+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T15:45:31.381091+00:00",
+      "id": "ba6a738ecde27cbb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.755980+00:00",
+      "attempts": 0
+    },
+    "f46b6c4d4aa1e69d": {
+      "title": "Trump warns Iran to 'behave' or face further US action - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUxoeWJoLW9mWGNVUW9OWk1adHZLWnhodTBRTlU3emRneG1tRmwtRVNXdk50ZGFydzlzTldVZDdlQ2cteFZ2ZzNHRm96MkdZaGFjUm5sdmZKOTViVkZfTlR1MDM5NTdYcC13OWpFQU5VVlp1QUxhTE9sR3VoX3hIWk52NU40bS1CVV9oMzhRWV9NRkptQWc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T08:03:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T15:45:33.130665+00:00",
+      "id": "f46b6c4d4aa1e69d",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:35.889324+00:00",
+      "attempts": 0
+    },
+    "cef5f316b873f030": {
+      "title": "Avengers: Doomsday Post-Credits Scene Explained - Trying to Make Sense of What We Just Saw - IGN Southeast Asia",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkRPMFhBN0xwQUw0dFFLMFpfM1d0RHRQZHFJUnotYlZpNGViOWgwdWk4TDl3cGc5OGNlUGdOZW1XOFFtakhGWFVPa09zUXc2NVRoeDl5czBLZ0pzcE1URWFOTG5SdE1IRmMtQm40LWQ4dEdfUmgwdGlCTUhkUF9Dcjl3TUhRRnJjeHdzYTBQSFNkYXl3UWhrQ2NLMFZwcTZEVVZPcnpIODl0UGs2emM2MkZVUUgzQnBWMk1mMDByNXN3N3ZXaThoMlJCYXh0RFVZTTRrVDJFSQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:18.028180+00:00",
+      "id": "cef5f316b873f030",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.064277+00:00",
+      "attempts": 0
+    },
+    "959ac1adfd73f4cc": {
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:23.637032+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "959ac1adfd73f4cc",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.184733+00:00",
+      "attempts": 0
+    },
+    "649997b964f7f382": {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:23.754043+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "649997b964f7f382",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.290926+00:00",
+      "attempts": 0
+    },
+    "066eacfdf558f6b8": {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:26.983505+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "066eacfdf558f6b8",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.462380+00:00",
+      "attempts": 0
+    },
+    "78ad108caa4a10ec": {
+      "title": "Barry to remain with England as Ipswich move off",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:27.680855+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "78ad108caa4a10ec",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.548908+00:00",
+      "attempts": 0
+    },
+    "25f36120cb3c838e": {
+      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:27.801947+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "25f36120cb3c838e",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.662513+00:00",
+      "attempts": 0
+    },
+    "b2737eb181201587": {
+      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T15:45:27.910612+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b2737eb181201587",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.764334+00:00",
+      "attempts": 0
+    },
+    "c1dcccc682fbffea": {
+      "title": "7 trends that defined dating in 2026 | Mashable - Howl.link",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Sa1NzOTdnc1h6aHBFREFFOWs4QnU3RXI5TDI4aGlNbjBwVnRnRlFXdkY2T0RsSFg1STg4?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T15:45:19.966665+00:00",
+      "id": "c1dcccc682fbffea",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:36.862313+00:00",
+      "attempts": 0
+    },
+    "ea1c7768efff47c0": {
+      "title": "2026 in Review: How Kenyan Theatre Is Expanding Its Creative Boundaries - Sinema Focus",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOMFdUYXVuRkNIRzItUGlJUzNxd0VRNDZPZWQ1UlhmRjhURGdIbkl5bFAxNzFoT2xBQzNPSUJrbTBfY0tydmV4LTg2OGg1anp3N3NSbW9BREdETDBSX2V3cmlsRTdRQVhVWkE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T15:45:28.902351+00:00",
+      "id": "ea1c7768efff47c0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T15:45:37.001648+00:00",
+      "attempts": 0
+    },
+    "137bc53b884a2b51": {
+      "id": "137bc53b884a2b51",
+      "title": "Opening To Hop 2011 Blu-Ray Disc (Australia)",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T15:50:27.488054+00:00",
+      "created_at": "2026-12-24T15:50:27.488064+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/22-f-57982-3-ff-4-4-a-9-d-8-cf-5-082-d-8477443-f/22F57982-3FF4-4A9D-8CF5-082D8477443F.mp4",
+        "title": "Opening To Hop 2011 Blu-Ray Disc (Australia)",
+        "description": "This it Was My Opening To Hop 2011 Blu-Ray Disc On Australian Of NSW Sydney’s<div><br /></div><div>Here in List The Opening Blu-Ray Disc</div><div>1. Universal Logo</div><div>2. Universal language Selection screen</div><div>3. Copyright notice</div><div>4. Warning Screen</div><div>5. Interview and commentaries screen</div><div>6. Thank you! Ad</div><div>7. The Wizarding World Of Harry Potter Ad</div><div>8. Unmissable Movies On DVD And Blu-Ray Screen</div><div>9. Barbie Princess Charm School DVD Trailer</div><div>10. Blu-Ray Disc Logo</div><div>11. Blu-Ray Disc Main menu </div><div>12. Universal Logo (Hop Variant)</div><div>13. Illumination Entertainment Logo (Hop Variant)</div><div><br /></div><div>It Catalogue number for 8284590 This Disc is 54623/G51/RO<br /><div><br /></div><div>Release in Universal Home Entertainment By 2011 Blu-Ray Disc Of Australia</div></div><div><br /></div><div>Only Have At NSW Salvo Store The </div><div>Salvation Army is $4 Prize An Sale Price $2.00</div><div><br /></div><div>Starring Cast By</div><div>James Marsden</div><div>Russell brand</div><div>Kaley Cuoco</div><div>Hank Azaria </div><div>Gary Cole</div><div>Elizabeth Perkins</div><div>David Hasselhoff</div><div>Chelsea Handler </div><div>And Hugh Laurie</div><div><br /></div><div>From The Director Of </div><div>Alvin And the Chipmunks</div><div><br /></div><div>And the creators Of</div><div>Despicable Me</div><div><br /></div><div>Fun For Every Member</div><div>Of  The Family!</div><div><br /></div><div>Candy Chicks &amp; Rock n Roll</div><div><br /></div><div>Film (C) 2010 Universal Studios </div><div>All Right Reserved.</div><div><br /></div><div>A Division Of NBCUniversal</div><div><br /></div><div>Packaging Design (C) 2011 Universal Studio </div><div>All Right Reserved.</div><div><br /></div><div>A</div><div>Universal Pictures inc.</div><div>In Association With Relativity Media inc.</div><div>An Illustration Entertainment Production inc.</div>",
+        "attribution_url": "https://archive.org/details/22-f-57982-3-ff-4-4-a-9-d-8-cf-5-082-d-8477443-f",
+        "creator": "Universal Pictures",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 244.81,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Clipper needs a timestamped transcript with at least ten words"
     }
   },
   "budget": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 50,
-    "pixabay": 32
+    "pixabay": 7,
+    "ai": 15
   },
   "content_cycle_index": 4,
   "content_batch": {
     "category": "culture",
-    "completed": 0,
-    "story_keys": [],
+    "completed": 1,
+    "story_keys": [
+      "meta resolves outage after instagram facebook and whatsapp go down"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T07:55:46.563705+00:00",
+    "started_at": "2026-12-24T15:45:37.129510+00:00",
     "attempted_ids": [
-      "aaa1ae06fb6f3f87",
-      "c625f097c629756d",
-      "c11a96d4287cbc5b",
-      "696742e3734630cc",
-      "b6dd681ea10e8144"
+      "137bc53b884a2b51",
+      "1409b7fe382c302a",
+      "416eaa0d60214ef6",
+      "147179f25bc8a7d9",
+      "ff96f1076e85061e"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "1409b7fe382c302a"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "aaa1ae06fb6f3f87": 5,
-      "c625f097c629756d": 3,
-      "c11a96d4287cbc5b": 7,
-      "696742e3734630cc": 3,
-      "b6dd681ea10e8144": 3
+      "1409b7fe382c302a": 1,
+      "416eaa0d60214ef6": 3,
+      "147179f25bc8a7d9": 8,
+      "ff96f1076e85061e": 3
     },
     "attempted": 5,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "completed": 1,
+    "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 24,
-      "discovered": 17,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 14,
-      "metadata_rejected": 3
+      "queries": 20,
+      "discovered": 11,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 9,
+      "metadata_rejected": 1
     },
+    "finished_at": "2026-12-24T15:57:10.988084+00:00",
     "deferred_draft_ids": [
-      "aaa1ae06fb6f3f87"
+      "147179f25bc8a7d9"
     ],
-    "categories_deferred": [
-      "movies"
-    ],
-    "finished_at": "2026-12-24T08:06:32.808095+00:00",
-    "gemini_request_attempts": 21
+    "gemini_request_attempts": 15
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -28345,6 +28730,15 @@
       "completed_at": "2026-12-24T01:40:13.013937+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "6ea438c34bbb15ee62cda0a903a37692aab218126df7fe4854ca18e0ea28cff3": {
+      "status": "DELIVERED",
+      "video_sha256": "ae374aa53e64bd48a8773eff0760d450df1809dcb5f5ac0114d8ab2fda4b13f9",
+      "started_at": "2026-12-24T15:57:12.746142+00:00",
+      "message_id": 147,
+      "completed_at": "2026-12-24T15:57:16.561982+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {
@@ -28362,5 +28756,5 @@
       ]
     }
   },
-  "local_query_cursor": 16
+  "local_query_cursor": 17
 }
