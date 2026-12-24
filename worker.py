@@ -2474,7 +2474,8 @@ def local_fallback_eligible(media, query=''):
     import public_media
     provider = media.get('provider')
     seconds = public_media.media_seconds(media.get('duration_seconds'))
-    if media.get('has_audio') is False or (seconds is not None and not 20 <= seconds <= 1200):
+    if (public_media.language_state(media.get('language')) == 'other' or media.get('has_audio') is False
+            or (seconds is not None and not 20 <= seconds <= 1200)):
         return False
     license_value = media.get('license_url') or media.get('license')
     url = str(media.get('source_url') or '')
@@ -2528,10 +2529,15 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     # or already delivered excerpts, including alternate encodes of the same item.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
                   if j.get('category') == 'local_fallback' and j.get('status') == 'REVIEW_REQUIRED'}
-    # Alternate encodes of a known overlong source do not solve its runtime.
+    # Different encodes of failed original content cannot fix language, embedded
+    # overlays or missing speech. Remember item-level failures across every route.
+    content_rejections = ('20-minute CPU/transcription limit', 'not confidently English',
+                          'embedded non-English subtitles', 'timestamped transcript with at least ten words',
+                          'source preflight requires original audio/video', 'needs video and its original audio',
+                          'requires visible human presence', 'generic gameplay')
     used_items.update(j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
-                      if j.get('category') == 'local_fallback'
-                      and '20-minute CPU/transcription limit' in str(j.get('blocker', '')))
+                      if j.get('content_type') == 'clipper' and j.get('status') == 'HOLD'
+                      and any(reason.lower() in str(j.get('blocker', '')).lower() for reason in content_rejections))
     used_items.discard(None)
     used_items.discard('')
     seen = set()
@@ -2586,6 +2592,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             job.update(status='WAITING', blocker=str(exc))
         except Hold as exc:
             job.update(status='HOLD', blocker=str(exc))
+            if media.get('attribution_url') and any(reason.lower() in str(exc).lower() for reason in content_rejections):
+                used_items.add(media['attribution_url'])
         except Exception as exc:
             job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
         finally:
@@ -2600,7 +2608,19 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             if try_media(job.get('media', {})):
                 return
 
-    queries = ('science interview', 'film interview', 'technology interview',
+    # Keep an inventory of untried, reuse-screened source alternatives across runs.
+    # This is metadata only: every clip still passes the actual media/transcript/render gates.
+    bank = state.setdefault('local_source_bank', [])
+    if not isinstance(bank, list):
+        bank = state['local_source_bank'] = []
+    bank[:] = [item for item in bank if isinstance(item, dict) and isinstance(item.get('media'), dict)]
+    bank.sort(key=lambda item: public_media.source_priority(item['media']))
+    while bank and remaining > 0 and time.monotonic() < deadline:
+        item = bank.pop(0)
+        if try_media(item['media'], item.get('query', '')):
+            return
+    queries = ('science interview', 'funny interview', 'comedian interview', 'actor interview', 'inventor demonstration',
+               'unexpected discovery interview', 'creative podcast interview', 'film interview', 'technology interview',
                'astronaut interview', 'science lecture', 'documentary interview', 'engineering demonstration',
                'filmmaker', 'astronaut', 'scientist', 'cultural interview',
                'short science talk', 'researcher explains', 'science demonstration',
@@ -2628,10 +2648,23 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         stats['queries'] += 1
         state['local_query_cursor'] = (offset + stats['queries']) % len(queries)
         try:
-            for media in public_media.discover(query, api, providers=providers, deadline=deadline):
-                if remaining <= 0 or time.monotonic() >= deadline:
-                    break
-                if try_media(media, query):
+            # Rotate the provider order, collect the bounded result set, then rank by
+            # speech/language metadata rather than burning attempts in API return order.
+            n = (offset + stats['queries'] - 1) % len(providers)
+            rotated = providers[n:] + providers[:n]
+            leads = list(public_media.discover(query, api, providers=rotated, deadline=deadline))
+            existing = {item['media'].get('source_url') for item in bank}
+            for media in sorted(leads, key=public_media.source_priority):
+                if (media.get('source_url') not in existing and media.get('attribution_url') not in used_items
+                        and local_fallback_eligible(media, query)):
+                    bank.append({'query': query, 'media': media})
+                    existing.add(media.get('source_url'))
+            bank.sort(key=lambda item: public_media.source_priority(item['media']))
+            del bank[48:]
+            atomic_json(STATE / 'queue.json', state)
+            while bank and remaining > 0 and time.monotonic() < deadline:
+                item = bank.pop(0)
+                if try_media(item['media'], item.get('query', '')):
                     return
         except (Hold, Wait, ValueError, TypeError):
             continue
