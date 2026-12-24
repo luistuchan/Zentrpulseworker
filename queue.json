@@ -22163,12 +22163,12 @@
       "discovered_at": "2026-12-21T08:56:40.453901+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "416eaa0d60214ef6",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:56:59.349691+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T15:55:49.679633+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "147179f25bc8a7d9": {
       "title": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -22182,11 +22182,11 @@
       "discovered_at": "2026-12-21T08:56:40.622562+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "147179f25bc8a7d9",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:59.506109+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T15:56:02.784124+00:00",
+      "last_attempt_at": "2026-12-24T16:01:41.329994+00:00",
       "stock_reviews": {
         "513fc85f7ccaf37e760378de0c0310de3126a184484c3592307630c2f094d6e6": {
           "matches": true,
@@ -22259,9 +22259,25 @@
         "72d3766ab9aeb4282fa92f7a8ea5ea3f00d30d1f94d69a9f63931c94c8fecbf3": {
           "matches": true,
           "reason": "The candidate depicts a researcher in a lab setting, which connects well with biological discoveries and scientific research."
+        },
+        "03c609b0d74e025329c408e6735ffbe109cc455dd09c99093becab03a492dfa3": {
+          "matches": true,
+          "reason": "Shows laboratory experiments relevant to biological discoveries and scientific research."
+        },
+        "ba2fa29fefe657333076ef9b3f767acdf2165641dd1fb52cdb88c9d146e2478f": {
+          "matches": true,
+          "reason": "Depicts a lab setting with glassware and liquids, fitting the context of biological and scientific testing."
+        },
+        "41fdb0c970a8c50109dddb6e9c6514f5a23d355321143bc868ec02ae6af99f77": {
+          "matches": true,
+          "reason": "Features a researcher performing lab work, illustrating the scientific investigation of AI discoveries."
+        },
+        "c856cc02e71a0c7fdf473c8f2df682cbcd15ac6e570d876bb33193a0bafc2a70": {
+          "matches": true,
+          "reason": "Shows scientific equipment in a laboratory environment, supporting the theme of biological and scientific research."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "ff96f1076e85061e": {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -22624,9 +22640,12 @@
       "discovered_at": "2026-12-21T17:56:42.395303+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "27baa03baade27bf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:57.734866+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T16:02:10.931377+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "425f0b8e72653ca0": {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -22640,9 +22659,12 @@
       "discovered_at": "2026-12-21T17:56:43.107043+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "425f0b8e72653ca0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:57.831473+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T16:02:19.913840+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "cba572bd16ae795d": {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -28452,62 +28474,273 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Clipper needs a timestamped transcript with at least ten words"
+    },
+    "ac93945cc3ca5be7": {
+      "title": "Why talk of US military action against Cuba is growing",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T15:55:15+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T16:01:00.826281+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ac93945cc3ca5be7",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:38.687734+00:00",
+      "attempts": 0
+    },
+    "36194059fca60960": {
+      "title": "A U.S.-brokered Christmas truce begins between Russia and Ukraine - The Tribune-Democrat",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEU5T2RxSnk4NC1YOWlVbW11TWxOTUFONFJsWGNsemd6TVA3eUdBQWwxdEhZM3lxS2tIV0J6ellxc2ZWZjNlYWdEYVp1Z0tPNjQtSUhDclZ0bzA4dVBYcmtsT3Z2MkpsSXFYRkhaaVZ6VlBFWVNvOEVvem45MWJTOFRyMjRJeHhDYWJ5Qkd5SXRJYWlmTjBoOTI1cHFWREtVYzhPVjNDOGsweUw5Y3VQMnZlbDRaUWw1TU5aSXFwWTUwVWE1SXVvSHlFNU15SzYtSWp5T0VGR21PRXJCaFdPVkgtWnNyZVJQa01fQg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T12:45:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T16:01:38.320543+00:00",
+      "id": "36194059fca60960",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:38.896866+00:00",
+      "attempts": 0
+    },
+    "1d4b989bccce06e2": {
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T14:39:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T16:01:02.645389+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1d4b989bccce06e2",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:39.071214+00:00",
+      "attempts": 0
+    },
+    "65f70ea5aba23289": {
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T14:36:36+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T16:01:02.814798+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "65f70ea5aba23289",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:39.243728+00:00",
+      "attempts": 0
+    },
+    "bdd70547443affbf": {
+      "title": "‘Let Them Fight:’ A History of Presidents and Sports Labor Disputes - NOTUS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMWMyQUFEd0tFR0V6bk5LYmJoZlpOQjZBSmNLTjhISXBHbExUNVpiZEdXNUQzVFZ4b3VnWHU0YjJkVXdvU2Y0WktmdWc3Um5RQ1JWcmJvQ0pidTlFY0lnYmQ0dTg0RXF4ZEhmZ3p1UjNjSWc0cklOcWtfTWdnSGZzbW15OUJsc0tPZFZDSg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T10:15:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T16:01:34.558178+00:00",
+      "id": "bdd70547443affbf",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:39.426080+00:00",
+      "attempts": 0
+    },
+    "f703cb76e37766a8": {
+      "title": "US Supreme Court allows Trump's refugee ban to proceed - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWE0WnM3U19uX3NBUHptV2t6VkZyNHBoNFRzN2IzdVI5LWJrTVVkTF9nY29XckhUcjV3N1ZudVZWdFJ1SGRIaldXNkI0QmZ5bFVDUmdUNERmb3ItMHhIQjU3Y1N0V1R4TUY3UzlsZjU1T2RpcUc0SkJrVGpLMGpxM2gzdk9NMjY1Z0RfNkFHTVI2Z2s1QUZz?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T09:07:29+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T16:01:37.395895+00:00",
+      "id": "f703cb76e37766a8",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:39.611359+00:00",
+      "attempts": 0
+    },
+    "89746ec64f3a14f4": {
+      "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:11.156638+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "89746ec64f3a14f4",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:39.865180+00:00",
+      "attempts": 0
+    },
+    "352ac8a6940fee0c": {
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261216074042.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:25.652567+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "352ac8a6940fee0c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.074225+00:00",
+      "attempts": 0
+    },
+    "ea401ad9c03027b2": {
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:25.849802+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ea401ad9c03027b2",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.267334+00:00",
+      "attempts": 0
+    },
+    "c3d28f7962d5bbdc": {
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:26.026391+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c3d28f7962d5bbdc",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.439710+00:00",
+      "attempts": 0
+    },
+    "93f99b8f079abe05": {
+      "title": "Norwich name Tomasson head coach in Clement's absence",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:27.447427+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "93f99b8f079abe05",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.583750+00:00",
+      "attempts": 0
+    },
+    "565080d02c816727": {
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:27.620905+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "565080d02c816727",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.753107+00:00",
+      "attempts": 0
+    },
+    "d34ad97706446565": {
+      "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T16:01:27.754879+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d34ad97706446565",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:40.884260+00:00",
+      "attempts": 0
+    },
+    "b7df7733e6be466e": {
+      "title": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook - The Des Moines Register",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNenJCVXhLWnk1T1JoUF82RjFENG1CSTNkVm1ibVpnd0dQX2Y0dXNINEtUVWZTX0xOZ2ZIa1g5dVlPbVE5Q1I1TlFlQzEzUUU4b0p6LXJERGo2R0M1WUUyTS0taEt5cHNQbTRGc09yQ1NOT2xfYmlZY1pWXzZtQ3VSWld5WUlCOHE0X25DSTJTdkpNYkZYcHV2MExlTHItOVBLVkMzZmFkZ3piRkZFZGNuVzhQWXl0QTlTWTVEVU1tMXR4NEtNc1FqUXEwN010Wm5vdTY4UnFpemVIaXl5UDNid2RRdkxBbFV3VEx3UVZLeVVaYXo0S0N6VmdtMFZUanBuMllWZldibnpybTQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T16:01:14.628071+00:00",
+      "id": "b7df7733e6be466e",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T16:01:41.213914+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-24",
     "reset_timezone": "America/Los_Angeles",
     "pixabay": 7,
-    "ai": 15
+    "ai": 23
   },
-  "content_cycle_index": 4,
+  "content_cycle_index": 5,
   "content_batch": {
-    "category": "culture",
-    "completed": 1,
-    "story_keys": [
-      "meta resolves outage after instagram facebook and whatsapp go down"
-    ],
+    "category": "sports",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T15:45:37.129510+00:00",
+    "started_at": "2026-12-24T16:01:41.267982+00:00",
     "attempted_ids": [
-      "137bc53b884a2b51",
-      "1409b7fe382c302a",
-      "416eaa0d60214ef6",
       "147179f25bc8a7d9",
-      "ff96f1076e85061e"
+      "27baa03baade27bf",
+      "425f0b8e72653ca0"
     ],
-    "completed_ids": [
-      "1409b7fe382c302a"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "1409b7fe382c302a": 1,
-      "416eaa0d60214ef6": 3,
-      "147179f25bc8a7d9": 8,
-      "ff96f1076e85061e": 3
+      "147179f25bc8a7d9": 2,
+      "27baa03baade27bf": 3,
+      "425f0b8e72653ca0": 3
     },
-    "attempted": 5,
-    "completed": 1,
-    "local_fallback": "deadline_exhausted",
-    "local_fallback_diagnostics": {
-      "queries": 20,
-      "discovered": 11,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 9,
-      "metadata_rejected": 1
-    },
-    "finished_at": "2026-12-24T15:57:10.988084+00:00",
-    "deferred_draft_ids": [
-      "147179f25bc8a7d9"
+    "attempted": 3,
+    "completed": 0,
+    "categories_deferred": [
+      "culture"
     ],
-    "gemini_request_attempts": 15
+    "finished_at": "2026-12-24T16:02:28.176009+00:00",
+    "local_fallback": "no_review_ready_source",
+    "local_fallback_diagnostics": {
+      "queries": 24,
+      "discovered": 17,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 12,
+      "metadata_rejected": 5
+    },
+    "gemini_request_attempts": 8
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -28754,7 +28987,18 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
     }
   },
-  "local_query_cursor": 17
+  "local_query_cursor": 18
 }
