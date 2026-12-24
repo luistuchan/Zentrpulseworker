@@ -24808,9 +24808,10 @@
       "discovered_at": "2026-12-22T20:53:52.764006+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6a9c83c4b351bd6c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:26.897929+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "646bb38206769a45": {
       "title": "Fishwife hires new vice president of supply chain and strategic sourcing; Multi X taps new market development director - SeafoodSource",
@@ -25145,9 +25146,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:59.005935+00:00",
       "id": "07da4820acf9cbd2",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-22T22:15:05.356754+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:41:43.656050+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. Network request failed after bounded retries"
     },
     "7e4ded6d10752af0": {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -25192,9 +25196,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:15:01.613076+00:00",
       "id": "99b84e7c43a06028",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:15:05.965143+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3ce0a2d3e660bd93": {
       "title": "New Israel PM in US to befriend Trump, talk Iran - AFP.com",
@@ -25788,9 +25793,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:28.616549+00:00",
       "id": "e72d340220a134c9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:35.132911+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:42:54.725035+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
     },
     "9ce86d0dcdd0e7ce": {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -25835,9 +25843,94 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:28.881754+00:00",
       "id": "53dcbf8261fa094b",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-23T01:25:35.789868+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:43:18.939597+00:00",
+      "stock_reviews": {
+        "b48b32250d344c646d294b8459f2c9f223198b46a3ed0332c6c5e92e0dadd950": {
+          "matches": false,
+          "reason": "Generic modern apartment buildings that are unrelated to US-Israeli discussions or regional security regarding Iran and Gaza."
+        },
+        "450bff7ead474e9433cd6ac2351f89d7fd50c52f6d848f9e525caa546bad4836": {
+          "matches": false,
+          "reason": "An abandoned, dilapidated European-style mansion that has no relevance to political talks or Middle Eastern affairs."
+        },
+        "447dbada80b3a111609c39b95879133bb1cad453c7d5ca76e14cd1e6604dfdd3": {
+          "matches": true,
+          "reason": "Footage of a building under construction, which can serve as relevant B-roll illustrating postwar planning and reconstruction efforts in Gaza mentioned in the report."
+        },
+        "c373f3bc6c625cd62bc46d91c82b6f9189b0c9f348116eb01cf66b98c1460767": {
+          "matches": false,
+          "reason": "Modern corporate skyscrapers with visible company logos, which are generic and unrelated to the news topic."
+        },
+        "6db08e170c1f942c6ea0b2f4ff4b7761de22f6d21995d670b7aa8f06262ef74b": {
+          "matches": false,
+          "reason": "The image of a rural field and palm trees is completely unrelated to a political meeting between Trump and Eisenkot about Iran and Gaza."
+        },
+        "f53998bb45fd0ac8e4d9806c44f4a186ed3762f935650b0d8564b00c07bb708d": {
+          "matches": false,
+          "reason": "An aerial view of a coastline is generic nature footage that does not connect to the news story about military plans and regional security."
+        },
+        "13fff7fbd33601bd3a0280fffc1def055716e05c445fcdd2476b361ef7effed7": {
+          "matches": false,
+          "reason": "A close-up of a palm frond against the sun is generic aesthetic footage unrelated to political talks concerning Iran and Gaza."
+        },
+        "6240e22c7286c42a54c1b3a837b60dbfeeaf36cf936c39ec649b98b39c7e9393": {
+          "matches": false,
+          "reason": "An enclosure with giraffes and palm trees is unrelated wildlife and travel footage that has no relevance to the video's news topic."
+        },
+        "871b9c792f7e32451780a098f14ea0ac236b9ccb14dbf909dba1e927be9a291a": {
+          "matches": false,
+          "reason": "The image shows a generic tropical beach scene, which has no meaningful connection to political news about Donald Trump, Gadi Eisenkot, and Iran."
+        },
+        "1e2ee7b55d723883ad9c6eeff09322dea5dbccd2b2e8e30db674ea5432f95c0e": {
+          "matches": false,
+          "reason": "The image displays a woman walking on a beach in a bikini, which is irrelevant and misleading for a news segment about military action and regional security."
+        },
+        "cfa25a9b08ba63f092a592f7c3b27eb24e1002058e140b61dd363340170b26de": {
+          "matches": false,
+          "reason": "The image shows a coastal city with parasailing, which does not relate to the specific political and military discussion between Trump and Eisenkot."
+        },
+        "458c7cfcfabd057e743deb1cfcadfc2a76a010cbc890213d66804dd8ffd095f0": {
+          "matches": false,
+          "reason": "The aerial view of a resort coastline is generic B-roll and lacks any substantive contextual connection to the news story regarding Iran and Gaza postwar plans."
+        },
+        "022e08aa682db1026ce90f8b77e898f335b5cf28e9b10d2e29b00ca77bf347e7": {
+          "matches": false,
+          "reason": "Generic beach footage unrelated to the political meeting and discussion about military action against Iran."
+        },
+        "277290cfc93e66600e2a1c83833a22fffa7c665e95c70002e3347708b2efc959": {
+          "matches": false,
+          "reason": "Generic sunset over water scenery that does not meaningfully relate to the news story context."
+        },
+        "e779d686106d4a51d0412ec3fd5a771157931fac33f8c46beeb839bdbdfbc586": {
+          "matches": false,
+          "reason": "Stormy beach scene that is generic and not relevant to the specific political meeting and Iran policy discussion."
+        },
+        "ae7b560d1621323ba0145c5f56b14b343a0e8ee533c9f3e0790ef1cb56adda31": {
+          "matches": false,
+          "reason": "Aerial view of a coastal city beach that does not connect meaningfully to the video topic."
+        },
+        "06f90c5e3698f3f9edbcd91df052cb43577c17fb5144523abeaedbb6759077e1": {
+          "matches": false,
+          "reason": "Generic landscape shot of a field and palm trees, unrelated to the news story about Trump, Eisenkot, and Iran."
+        },
+        "1edc762b3155194814995b6b5f27cdf63959da41e68b0146a07e449e833101ed": {
+          "matches": false,
+          "reason": "Aerial shot of a rocky coastline and clear water, unrelated to the political discussions between Trump and Eisenkot."
+        },
+        "821f2d8a04a83a76475ae7358c27bae7751a7c41f05b8ca9944a50a4890cb9d1": {
+          "matches": false,
+          "reason": "Close-up of a palm tree with the sun shining through, unrelated to the geopolitical news topic."
+        },
+        "5ace653e0f180cc3215f009dd6745177d01f5e1177c997d91821d40c856f1a7a": {
+          "matches": false,
+          "reason": "AI-generated or heavily stylized surreal beach scene with purple and blue stones, completely unrelated to the news story."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "d19c3857c4eb7c59": {
       "title": "New Israeli PM and Trump discuss Iran, Syria and other regional issues in first meeting - NBC News",
@@ -25850,9 +25943,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:25.866859+00:00",
       "id": "d19c3857c4eb7c59",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:36.058486+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:45:31.511095+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "b6dd681ea10e8144": {
       "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since Covid",
@@ -26118,9 +26214,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:31:40.751644+00:00",
       "id": "c8cfa1807ae26af1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.507457+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:46:11.978066+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "dc37c535d0424551": {
       "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
@@ -29220,17 +29319,173 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T20:25:34.917717+00:00",
       "attempts": 0
+    },
+    "0e12219eec5c62de": {
+      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:17:56+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:40:02.503278+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0e12219eec5c62de",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:47.961360+00:00",
+      "attempts": 0
+    },
+    "28f1e680f6f6c2cb": {
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:51:30+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:40:40.238677+00:00",
+      "id": "28f1e680f6f6c2cb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:48.277511+00:00",
+      "attempts": 0
+    },
+    "705c65b597433a83": {
+      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T18:51:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:40:02.745822+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "705c65b597433a83",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:48.517404+00:00",
+      "attempts": 0
+    },
+    "2bd0372c73da2a01": {
+      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T18:38:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:40:02.988930+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2bd0372c73da2a01",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:48.758957+00:00",
+      "attempts": 0
+    },
+    "dd794e0709d7b106": {
+      "title": "Squawk Box: Watch Interviews & Clips, Schedule, Latest News - CNBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIWUp1WU9vYzdFVlc3WERhdHNHV052d1QwR0JwdEIzQUhOekVKX0l3Ni1VYXd2QmZZUWR4M180M0VkTjB3bEFzRW9YYw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T13:38:46+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:40:45.740366+00:00",
+      "id": "dd794e0709d7b106",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:48.957581+00:00",
+      "attempts": 0
+    },
+    "21713e3ba4856f67": {
+      "title": "Trump discloses 21,000 securities trades during first year in office - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXRKN3Z0andHTXp5WjRNQ2xkUjcxS2tCeHpfdG9EeFRpaGM1Q2IxZFM4akNkQm5IZkt6NnEwRFNsNUQ2VUpYaXdaQW5LZEFsNC1OcHhKNWczS0QxSDZ6RE9qbGFieUdvaHpsNldGczhQa1hTQjF2aGZiSl9wcUhlaENId0I5VWx1cGJFZ1NCM0IyY2M2LWtKRkVDX3I4WDYz0gGmAUFVX3lxTE9Dc2ZEcnpkNmxPUVphbjRJcnBpaGNsM0EyVXlsQTFwdmg3TWZXekcxSUR0cGp3RWttdU5NMkRFVkZlV280MHV1V0RQOWtrTzlLQTlRQkE5eGpXaF9Yajh2NC1ITkdqSmhYcFY2ZFlLeE9nTjFKWUdKaG12WDlVTzl3VWIxeTdJRldpOFpsbEdXM29abG1KejFLLWdnWVBBVEtXSHdtU2c?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:54:25+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:40:45.538136+00:00",
+      "id": "21713e3ba4856f67",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:49.319148+00:00",
+      "attempts": 0
+    },
+    "b140ae0bb7aaf0d5": {
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:40:30.999725+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b140ae0bb7aaf0d5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:49.584351+00:00",
+      "attempts": 0
+    },
+    "c5e00857c1fc0414": {
+      "title": "Mars may still be capable of supporting life today, scientists say",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261215225728.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:40:33.965107+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c5e00857c1fc0414",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:49.801751+00:00",
+      "attempts": 0
+    },
+    "53af85ded6caf68c": {
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:40:34.169155+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "53af85ded6caf68c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:50.001088+00:00",
+      "attempts": 0
+    },
+    "d4486e6b031500d1": {
+      "title": "Kelly Ripa Reveals Awkward Rules for Soap Opera Love Scenes - Peradaban.id",
+      "category": "sports",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nSjZDd1pDdnpNQVByOC11ODhRa0UxcUlVREFTUE1yd0M3OXVYdnl0NEg0Q19XbmUxTE5OY3ZwcGJ3aGk5Tk1mRUQyX1N6STF1bVlIdF93Sm5rQjlrV0tDeTdoLW5VQV8y?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:40:34.785382+00:00",
+      "id": "d4486e6b031500d1",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:40:50.243082+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-24",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 28,
-    "ai": 55
+    "pixabay": 32,
+    "ai": 67
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 7,
   "content_batch": {
-    "category": "president",
+    "category": "music",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -29238,22 +29493,22 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T20:25:34.956599+00:00",
+    "started_at": "2026-12-24T20:40:50.286029+00:00",
     "attempted_ids": [
-      "61f3dd176f4b5c53",
-      "656ed9b50ce48ff3",
-      "1cdab71977209f86",
-      "523d80e7711e9ac4",
-      "34a99a3853af9573"
+      "07da4820acf9cbd2",
+      "e72d340220a134c9",
+      "53dcbf8261fa094b",
+      "d19c3857c4eb7c59",
+      "c8cfa1807ae26af1"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "61f3dd176f4b5c53": 7,
-      "656ed9b50ce48ff3": 1,
-      "1cdab71977209f86": 8,
-      "523d80e7711e9ac4": 9,
-      "34a99a3853af9573": 7
+      "07da4820acf9cbd2": 0,
+      "e72d340220a134c9": 0,
+      "53dcbf8261fa094b": 9,
+      "d19c3857c4eb7c59": 0,
+      "c8cfa1807ae26af1": 3
     },
     "attempted": 5,
     "completed": 0,
@@ -29267,16 +29522,13 @@
       "metadata_rejected": 5
     },
     "deferred_draft_ids": [
-      "61f3dd176f4b5c53",
-      "1cdab71977209f86",
-      "523d80e7711e9ac4",
-      "34a99a3853af9573"
+      "53dcbf8261fa094b"
     ],
     "categories_deferred": [
-      "sports"
+      "president"
     ],
-    "finished_at": "2026-12-24T20:36:17.913420+00:00",
-    "gemini_request_attempts": 32
+    "finished_at": "2026-12-24T20:46:50.864516+00:00",
+    "gemini_request_attempts": 12
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -29536,5 +29788,5 @@
       ]
     }
   },
-  "local_query_cursor": 19
+  "local_query_cursor": 20
 }
