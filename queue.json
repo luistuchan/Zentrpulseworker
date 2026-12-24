@@ -21827,9 +21827,9 @@
       "id": "61f3dd176f4b5c53",
       "status": "WAITING",
       "created_at": "2026-12-21T08:51:03.408612+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T22:20:15.788340+00:00",
+      "last_attempt_at": "2026-12-24T20:32:04.024872+00:00",
       "stock_reviews": {
         "271cb8053a7894f5951e66a3985ad2871759e164f8596cd3fb63201b39434bd0": {
           "matches": false,
@@ -21910,6 +21910,86 @@
         "55c0431266729070bf9d4883dc2ac319e282b25449b75680fdec4072b4389f6a": {
           "matches": false,
           "reason": "The footage features generic blurred pedestrians walking on a city street, which is completely unrelated to the specific celebrity bonding story."
+        },
+        "5cf1dee39cd22234818258e53b00bac0b73e7e529b2954925ac45673dcf7cd4f": {
+          "matches": true,
+          "reason": "The sunny beach setting relates well to the theme of tanning sessions and outdoor vibes."
+        },
+        "95ce0fce04ca12d91926f0010b663a02a3fb1f266ef12d952cbb0b14bb6e7dc6": {
+          "matches": false,
+          "reason": "A waterfall with a rainbow is completely unrelated to the topic of spray tans or celebrity bonding routines."
+        },
+        "89bc5e23acd0cf3391093f65aefe251521d90f99456fd2f3de06ee259c03dd61": {
+          "matches": true,
+          "reason": "Close-up of ocean waves and shore fits the sunny, outdoor tanning aesthetic referenced in the video."
+        },
+        "a70f283ea971af94983d20d4cd6522be87d8720b95013c6fe2abc6ebb3910d16": {
+          "matches": false,
+          "reason": "The coastal railing and overcast water view do not connect meaningfully to the video topic."
+        },
+        "d30623a70de81d93cd5490d72c5bd390bb48d7d5a41cb0ece2835508cb0b91a3": {
+          "matches": false,
+          "reason": "The candidate shows an unrelated fashion portrait in a dark lounge setting, which does not relate to tanning routines or celebrity bonding."
+        },
+        "e634c1f3b435963b07cafde7ca006212f57dd062fe37f574abb429cdf85d3e60": {
+          "matches": false,
+          "reason": "The candidate frame is completely black and contains no usable visual information."
+        },
+        "29e4c6f4a5c27b85c7349e233609b1683d97422d2564bbbdf739d2e35c61b76f": {
+          "matches": false,
+          "reason": "The candidate shows a close-up portrait with stylized blue and pink lighting, lacking any clear connection to the topic of spray tanning routines or celebrity bonding."
+        },
+        "812d7848b412349a4d6255c2c7550e3ae29fb0283ed40dc5a1b8af70f19dc407": {
+          "matches": false,
+          "reason": "The candidate displays a portrait of a person looking down against a dark background, which does not relate to the video topic or tanning routines."
+        },
+        "816edcf3ab7fa0b09051ce3bf940bcfff9c066bb63dda5980aa8ec23db66f26a": {
+          "matches": false,
+          "reason": "The frame shows a bowl of salad, which has no meaningful connection to Andrew Garfield, Jude Law, or tanning routines."
+        },
+        "8eb77f2620749c02ceebb6a736e930af7ee3f353368be63c4728142ac32bdb48": {
+          "matches": false,
+          "reason": "The frame depicts a woman sitting at a table with food in a dark setting, completely unrelated to the video topic."
+        },
+        "a88fe3765ee2bef20d42d176f8bb72a98a2703c66193c05c8f3190398a25deb1": {
+          "matches": false,
+          "reason": "The frame shows a tailor working in a workshop, which is unrelated to the subject matter of actors bonding over spray tans."
+        },
+        "4e165771e40c64484d96a57641f0dded017dd67580841c3c35e1cdbaad6c0e1b": {
+          "matches": false,
+          "reason": "The frame shows a cup of coffee on a book wrapped in fabric, offering no connection to the topic."
+        },
+        "bf22201cc3b727bfecacc1d6b351d2f3a54c67916bc5525486bac97ce45efad3": {
+          "matches": false,
+          "reason": "The frame shows a woman applying lipstick, which is not meaningfully related to full-body tanning or the story about Andrew Garfield and Jude Law."
+        },
+        "d53b46f87c094ed6164e26802c311e814d3e95968ab6ae4b9f45d1d550991158": {
+          "matches": false,
+          "reason": "The close-up of a woman applying makeup does not relate to tanning sessions or the video context."
+        },
+        "4fa2c574f30db185c73382676462b64b023f27aabfa921840b0b70f32c1316e6": {
+          "matches": false,
+          "reason": "The woman applying a facial mask relates to general skincare rather than tanning sessions or the specific bonding routine mentioned in the video."
+        },
+        "39adc2a84a0b36ec54099b5e7317302307526c4edcde66a9e061c521ab20923f": {
+          "matches": false,
+          "reason": "The shot of a woman applying makeup with a brush is unrelated to the topic of tanning and bonding between actors."
+        },
+        "cfbe584108668c022942d71ba5641858ae350c71e29696467bb9865fef1bb508": {
+          "matches": false,
+          "reason": "The frame shows a seated woman in an evening dress, which is generic fashion footage and does not relate to the topic of spray tans or celebrity bonding."
+        },
+        "3892baffc586435372f85e07d0c23e948ee9d085fdef9ae4b7a398098d0f4377": {
+          "matches": false,
+          "reason": "This frame displays a portrait of a model with makeup, lacking any meaningful connection to spray tanning routines or the specific celebrities mentioned."
+        },
+        "aaea3079dcd4e0dad518852745a33ae90a17c0bde376474b1029e3d79c028abd": {
+          "matches": false,
+          "reason": "The frame features a stylized portrait under blue and red lighting, which is unrelated to the video topic about spray tans and bonding."
+        },
+        "3e35f854bbe357a5a1e4a043a128d0eccd190ee22887cef327255f7b99983a1e": {
+          "matches": false,
+          "reason": "This is a close-up portrait of a woman looking down, offering no contextual connection to spray tanning or the bond between Andrew Garfield and Jude Law."
         }
       },
       "blocker": "Stock footage review allowance reached for this draft; saved progress"
@@ -22182,7 +22262,7 @@
       "discovered_at": "2026-12-21T08:56:40.622562+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "147179f25bc8a7d9",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:56:59.506109+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -22277,7 +22357,7 @@
           "reason": "Shows scientific equipment in a laboratory environment, supporting the theme of biological and scientific research."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "ff96f1076e85061e": {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -22310,9 +22390,12 @@
       "discovered_at": "2026-12-21T08:56:45.036283+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "656ed9b50ce48ff3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:59.762609+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:33:06.045656+00:00",
+      "blocker": "Editor rejected candidate: The story requires exact sports footage of a specific cricket test match play and players to be accurately understood and verified, which cannot be substituted with generic stock f"
     },
     "1cdab71977209f86": {
       "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
@@ -22326,9 +22409,78 @@
       "discovered_at": "2026-12-21T08:56:45.212708+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1cdab71977209f86",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:56:59.924577+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:33:35.535360+00:00",
+      "stock_reviews": {
+        "dcf4fdb5e0570e966563a66a2cecbb9e9ba1c672e2598d079d94f3c32253b3b3": {
+          "matches": true,
+          "reason": "The aerial view of a football stadium directly relates to the football video topic and discussions about league standings."
+        },
+        "bdba86ec1c46325b0d2b57926f2196f2f0a0f46867f29905cabf9f0fd02d2647": {
+          "matches": true,
+          "reason": "An overhead shot of a football pitch and goal is directly relevant contextually to a football club performance video."
+        },
+        "9c5277c58ff2f0ac5ffb38451be5634e8bd31d96f09e03f1aff6659dd3c2f33b": {
+          "matches": true,
+          "reason": "An aerial shot of a city skyline with a stadium fits well as B-roll for a football team discussion."
+        },
+        "312edf75ae258d4cf65a6695b4d2d9dc07ce0b451141ea3f8b50118f0eadf075": {
+          "matches": true,
+          "reason": "A top-down aerial view of a stadium works well as illustrative B-roll for football content."
+        },
+        "5e604e1d895f002ed93c60cfac4800ac6b3957b0d7820451ecd912ba532d9f91": {
+          "matches": false,
+          "reason": "This candidate shows an arcade basketball game, which is unrelated to Manchester United or football."
+        },
+        "3df693b7ebbe69867b57eaef61db0c6d08a04867083e7bf4e442f7a2bf63af64": {
+          "matches": false,
+          "reason": "This candidate depicts an indoor equestrian show jumping arena, which has no connection to football or Manchester United."
+        },
+        "973259cd55ae1379002fae5ab6586cbe96ba2e15eb1900b78dcedd7b446e7d64": {
+          "matches": false,
+          "reason": "This candidate shows an empty indoor sports hall with a volleyball net, unrelated to football or the video topic."
+        },
+        "995e11ffe04a048b7b2c2ac83c76119f68af0145dbaee5bbba2b4d05d031a2bf": {
+          "matches": false,
+          "reason": "This candidate shows an interior view of a multi-purpose sports facility, which lacks any meaningful connection to football or Manchester United."
+        },
+        "02be6a7c9975c1961fa0c4ab6139ff54eeaf9b0dbc4f2ae134092dab885f81bf": {
+          "matches": false,
+          "reason": "Generic aerial shot of a city skyline, unrelated to Manchester United or football."
+        },
+        "0b4bff857c17b2a538e946dc0597384a856a8dedd1ae4cfd4687ea44f3c2c1a6": {
+          "matches": false,
+          "reason": "Generic close-up of a person using a smartphone, unrelated to football."
+        },
+        "af3d7c1eee455a4333b92d0c8f6147b3af9ab545416757f85f727ed0e8340a79": {
+          "matches": false,
+          "reason": "Generic close-up of hands typing on a mobile phone, unrelated to the video topic."
+        },
+        "203e86e3c3389ae8d56444cc230d2e354ff8dbb377554a819377cfd286a07446": {
+          "matches": false,
+          "reason": "Generic shot of a person holding a smartphone, unrelated to the subject matter."
+        },
+        "f6889b61e03e9d0bbde42b43fc71fa54a2f05d422b22ff52ff54a3f4cd3c01d1": {
+          "matches": false,
+          "reason": "Abstract graphic does not relate to Manchester United or football history."
+        },
+        "62e9e443c9f571da8fdb81688d62a48c94e9b2de539184a1f7989a36c4c88b05": {
+          "matches": false,
+          "reason": "Data code display is unrelated to football or the video topic."
+        },
+        "875d82e4732651db724b474cedccba4ee095194c44bfeea0fe3c323d6fc9b0e1": {
+          "matches": false,
+          "reason": "An alarm clock display is not relevant to football league standings or history."
+        },
+        "4bdfc41ba74c649fce58688c4667f6a2d06bed4130b5f8c7b7028e7a02fffaae": {
+          "matches": false,
+          "reason": "Blank black frame provides no visual context."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "523d80e7711e9ac4": {
       "title": "Professional & disciplined England is just what was needed - Agnew",
@@ -22342,9 +22494,78 @@
       "discovered_at": "2026-12-21T08:56:45.376102+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "523d80e7711e9ac4",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:57:00.075164+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:34:31.958048+00:00",
+      "stock_reviews": {
+        "33ce1378fcff006945ca5b33b2337a3516b1f7de8dabe0c07091f3d31eac8dba": {
+          "matches": true,
+          "reason": "An aerial view of a cricket stadium effectively establishes the setting for a discussion about a Test match."
+        },
+        "783cf9582afccba507405e49cf6ea689125430d09c2783d97694288cb39b55c9": {
+          "matches": true,
+          "reason": "An aerial view of a cricket stadium serves as appropriate B-roll for a video about Test cricket."
+        },
+        "e50d90aa6e6d44d060a3d48374a2fe23fb6ed60c320f5b15a5985cfbd96c80c0": {
+          "matches": false,
+          "reason": "This frame shows a crowd and an Indian flag, which is irrelevant to a discussion specifically about the England cricket team's performance and discipline."
+        },
+        "c6f6e02666fb5ebfbb1c251e4c41de740e5868c225a765b2a5cb6203ae2a71ab": {
+          "matches": true,
+          "reason": "An aerial shot of a cricket stadium provides suitable establishing B-roll for cricket-related commentary."
+        },
+        "fb0da2f5fa44c82e625dae4daa9c96d3da403a9b0e45d076e4b1c36e8b9d3584": {
+          "matches": false,
+          "reason": "The city street scene is generic urban b-roll and does not meaningfully relate to cricket, sports reporting, or discipline in Test matches."
+        },
+        "3c49e48d64b4c9af81f6fd32b454a71e69a85ca440940c0a51f5a4643b3a5f2a": {
+          "matches": false,
+          "reason": "The underground tunnel shot is generic and unrelated to the topic of England cricket and match discipline."
+        },
+        "a7b1c1aca76da4582fe48cd585b80146eacb045bc6540ef951f0750c288d44d4": {
+          "matches": false,
+          "reason": "The footage of a boat on open water is completely unrelated to cricket or sports commentary."
+        },
+        "29cc428cd6b5653c1da26bd6247dae8c887b1e86c269b73925ef29d0870c0552": {
+          "matches": false,
+          "reason": "Hands typing on a computer keyboard are generic office b-roll and do not relate to the video topic of professional cricket."
+        },
+        "1081e6c67c923fd8b312001747f7f608a0e8307ee9ad1a67fc079fa2a13be239": {
+          "matches": false,
+          "reason": "The video is about a Test match in cricket, whereas this candidate shows an insect known as a cricket, representing a literal pun that is irrelevant to the sports context."
+        },
+        "fa0c8a95cbf083a142dd5b9c54a7c2957e9f0c7034614bae1ce55a5454ffb206": {
+          "matches": false,
+          "reason": "This candidate also shows an insect cricket, relying on a pun rather than meaningful footage related to the sport of cricket."
+        },
+        "d2f10b16dd602ff2da1dac29f7e3ada2b5f8a72538df04a83fc9f100f0b539d5": {
+          "matches": false,
+          "reason": "This candidate shows a grasshopper or similar insect on a flower, which is unrelated to the sport of cricket or the England Test match topic."
+        },
+        "424c110a0087337e46ca06733cbe04cdd921fe8225aa90213c33662426ed6687": {
+          "matches": true,
+          "reason": "The frame shows a cricket match being played outdoors, which is meaningfully related to the video topic about Test match cricket."
+        },
+        "5050405f5ad2619b540d2d7f87b296d0884f64e76fb6625230c34dbba514fd38": {
+          "matches": true,
+          "reason": "The frame shows cricket practice in an open field, which directly relates to the sport and theme of the video."
+        },
+        "105b6d408e27b859309719bc9f9d46ea8db7133e3a479f5c6ebce37c2ca0dcc3": {
+          "matches": false,
+          "reason": "The frame only shows a ball against the sky and lacks enough contextual connection to cricket or the video topic."
+        },
+        "b5251c3fe1425e8b2e27240d4853a637109c631cfccf2c017ae59dc94342861a": {
+          "matches": false,
+          "reason": "The frame shows a rope and a ball on the ground, which is too generic and lacks a clear connection to the video topic."
+        },
+        "2b3ea4ff99e86a1379ef5010fcc7ac13f84637f3ec2dafe56f1ba343ffe78ef2": {
+          "matches": true,
+          "reason": "The image shows intricate clockwork gears operating with precision, which effectively serves as a visual metaphor for discipline, a new regime, and a well-oiled system matching the video context."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "452062ea85a67839": {
       "title": "Introducing Claude Conjectures - Anthropic",
@@ -22640,12 +22861,12 @@
       "discovered_at": "2026-12-21T17:56:42.395303+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "27baa03baade27bf",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T17:56:57.734866+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T16:02:10.931377+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "425f0b8e72653ca0": {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -22659,12 +22880,12 @@
       "discovered_at": "2026-12-21T17:56:43.107043+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "425f0b8e72653ca0",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T17:56:57.831473+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T16:02:19.913840+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "cba572bd16ae795d": {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -23054,9 +23275,86 @@
       "discovered_at": "2026-12-22T00:00:56.178403+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "34a99a3853af9573",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-22T00:01:10.277667+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T20:35:37.866220+00:00",
+      "stock_reviews": {
+        "192d78e91762a7cec73c9158ab0ab18399376fb2751102d5958d5fc20e7cfc37": {
+          "matches": true,
+          "reason": "Aerial view of a large football stadium serves as relevant B-roll for a football club news story."
+        },
+        "7039132bcfd32e356b68c08a457544959942972dac0f16558ed4d03d06d2205e": {
+          "matches": true,
+          "reason": "An overhead view of a football pitch is relevant B-roll for a football-related topic."
+        },
+        "1c7c7ac9a628925beed74270ab3f564e2e9d112a8745ad550d6f9695c384d272": {
+          "matches": true,
+          "reason": "An aerial city landscape featuring a large stadium is suitable B-roll for a football club news report."
+        },
+        "c8d7bcf7909eeff210e7a471c839efd7d225b856fbb2a3b6aa9d86391a405097": {
+          "matches": true,
+          "reason": "A top-down drone view of a modern stadium functions as acceptable B-roll for football news."
+        },
+        "d265406f87cbb21bbf11770bf09bed2baee7bd996d5604405b895cac7aca341e": {
+          "matches": true,
+          "reason": "The frame shows legal elements such as a gavel, scales of justice, and paperwork, which serves as suitable illustrative B-roll for a video about a legal appeal hearing."
+        },
+        "ffac446315de3eb2b8cd9bbb4833ced0f1a61455aa45f84f430d8a76309511c5": {
+          "matches": true,
+          "reason": "The frame depicts a legal setting with a judge or lawyer reviewing documents alongside a gavel and scales of justice, making it relevant B-roll for a legal hearing."
+        },
+        "1e3f59d123b1c98b835f2daca0ce566381f445e9ea93f6e45a17d59943b3bd99": {
+          "matches": true,
+          "reason": "The shot features a gavel on a desk with someone reviewing documents, fitting the theme of legal proceedings and hearings."
+        },
+        "e5cb7835ee2a277bd228aa7b1a4f7ac37ec43a5ebfd3d250773e8ae8a73f7481": {
+          "matches": true,
+          "reason": "The frame depicts people in a formal meeting or consultation reviewing documents, which works well as general illustrative footage for hearings or legal discussions."
+        },
+        "961e10a04c1e1037ae860d39b4da618f81f499f3bbaf2585560c7fc5babd5eba": {
+          "matches": true,
+          "reason": "The courthouse building serves as fitting B-roll to illustrate a legal appeal hearing."
+        },
+        "58fa5103e3914ee5764a6774c005bab63a0ec00b56050ece7612c80ca7e65fd6": {
+          "matches": false,
+          "reason": "Generic cloud footage is unrelated to the Man City appeal hearing."
+        },
+        "ca23c92a364626b3d642a0cd3e47597948e9aa68f4918d9e7966a33335f996be": {
+          "matches": false,
+          "reason": "Generic cloud footage is unrelated to the topic."
+        },
+        "c75259ca7f2ad4f15c9103257014e92c61f731039ef9bb3c75a77ed54388f3a5": {
+          "matches": false,
+          "reason": "A mosque is unrelated to the Manchester City appeal hearing context."
+        },
+        "c61ebad594536e4a60127b5a0ddccc7cf1064ad1effbfd578027e92b8638af6c": {
+          "matches": false,
+          "reason": "Generic office B-roll depicting someone working on a laptop, unrelated to Manchester City's legal hearing or financial penalties."
+        },
+        "987f266c385d2dead5c2e661fbea87c5a403ada5e49c02bba9f61c7077dc0b7b": {
+          "matches": false,
+          "reason": "Generic footage of people reviewing financial documents and using a laptop, not specifically related to the Manchester City case."
+        },
+        "4f61a968feb5f6d126e8630dec47abd68d0786fcb8ef0adb45a5435fa5bf43ce": {
+          "matches": false,
+          "reason": "Generic B-roll of someone counting cash and reviewing charts, unrelated to the sports law context."
+        },
+        "d994ea54e8e37ca695f06d3c21459b027d38f44e23c02fcc69b0c87add66f5f8": {
+          "matches": false,
+          "reason": "Generic shot of money, a calculator, and a cup of coffee, not meaningfully connected to the video topic."
+        },
+        "7f1f4e443f287896fdca9b225f88d9494f4912bd84d0cffb55b287d5a9750c77": {
+          "matches": true,
+          "reason": "The shot of financial documents, laptop, and calculator effectively symbolizes a legal and financial review or appeal process related to Manchester City's case."
+        },
+        "76a8ef9e4f32a804410f5cd5dd35da9fc65732340b980d8fa5402adf48745ff0": {
+          "matches": false,
+          "reason": "This candidate shows a laptop with technical software and laboratory equipment, which does not relate to financial audits, legal appeal hearings, or sports."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "69a770c411fa7271": {
       "title": "Self, 17, wins thriller but Aspinall out of Worlds",
@@ -24525,9 +24823,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:21.729374+00:00",
       "id": "646bb38206769a45",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:27.225464+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "80fb4ef1c3e02832": {
       "title": "What we know about Ukraine's new ballistic missile",
@@ -24541,9 +24840,10 @@
       "discovered_at": "2026-12-22T20:53:47.346287+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "80fb4ef1c3e02832",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:27.370181+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "927463283405d6fc": {
       "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
@@ -24557,9 +24857,10 @@
       "discovered_at": "2026-12-22T20:53:52.958021+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "927463283405d6fc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:27.561645+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "6e3c881cd4f3ff5e": {
       "title": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing - ABC News - Breaking News, Latest News and Videos",
@@ -24572,9 +24873,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:22.300728+00:00",
       "id": "6e3c881cd4f3ff5e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:27.891704+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ac38cfb78864cd79": {
       "title": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library - CBC",
@@ -24587,9 +24889,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:21.137487+00:00",
       "id": "ac38cfb78864cd79",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T20:54:28.132901+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d55776ea7f4ece6a": {
       "title": "‘Avengers: Doomsday’ Post-Credits Scene Explained: Why Every Theater Can Now Show It - Geek Vibes Nation",
@@ -24904,9 +25207,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:56.668340+00:00",
       "id": "3ce0a2d3e660bd93",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:15:06.111339+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "edb029a05931f9ea": {
       "title": "Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup",
@@ -25119,9 +25423,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:20:10.495664+00:00",
       "id": "bab263dd4bfc51c1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:13.096226+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "26a77ab68c48fd00": {
       "title": "Are Hezbollah protests an existential fight?",
@@ -25166,9 +25471,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:20:07.089175+00:00",
       "id": "16d20bb0752faf1b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:13.637006+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f898e4020ed3b609": {
       "title": "Trump says Red Cross building to become part of White House complex - AFP.com",
@@ -25181,9 +25487,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:20:06.802209+00:00",
       "id": "f898e4020ed3b609",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:20:13.853756+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c625f097c629756d": {
       "title": "Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
@@ -28694,17 +29001,236 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T16:01:41.213914+00:00",
       "attempts": 0
+    },
+    "133575246a6154c7": {
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:52:23+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:24:57.286370+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "133575246a6154c7",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:32.215811+00:00",
+      "attempts": 0
+    },
+    "e631a6cbec0460fa": {
+      "title": "Trump says will not veto US chip export control bill: NBC News - Yahoo News Singapore",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xeVRJMm5ad3R6ZDh5czZIYm84bkdBTzZzMUdnYklnQTVSd0tsUjcyRGZHcUJqZjZJRVFzLV9KNFE0MGdRTVlGVU9BV1pTTnA4X1VSYlRYS3A1MDNHbE9aUzBuSjlwWkNOV2c4NEdTMzE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:54:30+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:25:25.664354+00:00",
+      "id": "e631a6cbec0460fa",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:32.471494+00:00",
+      "attempts": 0
+    },
+    "0d2831c0a1038a81": {
+      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:36:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:24:57.498944+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0d2831c0a1038a81",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:32.681426+00:00",
+      "attempts": 0
+    },
+    "f617d840d36ddf66": {
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:28:18+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:24:57.677997+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f617d840d36ddf66",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:32.858798+00:00",
+      "attempts": 0
+    },
+    "fc38ce08f57b801c": {
+      "title": "Trump will sign sweeping export controls bill despite reservations - NBC News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T18:19:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:25:24.937013+00:00",
+      "id": "fc38ce08f57b801c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:33.096540+00:00",
+      "attempts": 0
+    },
+    "abd2a3d5c0bc8183": {
+      "title": "Eisenkot Meets Mossad Chief Goffman To Outline Israel’s New Security Strategy - i24NEWS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMnBPLXJUYUxLS1ExM2hsaVJtUm1RMFNTNHJlenlzaEhwS1ZMb1V4eGpqREttZHRERGtQMDZfbHRWWVRZdDcySjRVOWVOakNsUGdMZUlJSmV0Zm8yYVpvRTMwcWRlZFNtcTd4R0pfdWE4cUhQa3dZclFjUkNWbWZ5Vk9tdV96ZnVZbG8wRUY5LXdyT0RLQVNGcWF1MkMtXzNRTVJIbEFsa1BWMEppSGNWaTN3UFNXSW1Ka1hTa0VEZUpfMjkwUnJr?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T17:08:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:25:31.097513+00:00",
+      "id": "abd2a3d5c0bc8183",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:33.360697+00:00",
+      "attempts": 0
+    },
+    "cbb68d89fcae0647": {
+      "title": "Is Tom Holland’s Spider-Man in Avengers: Secret Wars? - EkSukoon",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rM0RseG5wdUY5Zlg1Ulhta3BaWWJNZ1VfVEZlQ0hYTENpa2xiOEo0V044VEo0d2hWa3EtRjRYUV9BaXcxQXliVjJRWGNNb1dUcjczeFdsLUhkTVdSY0ZrM3Q3NjJtTWJzRGZZYVZnWktqVmZUOUZVOGU1WUJ4cjQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:07.460173+00:00",
+      "id": "cbb68d89fcae0647",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:33.557176+00:00",
+      "attempts": 0
+    },
+    "0bcc7d98a569e370": {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:17.925890+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0bcc7d98a569e370",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:33.750742+00:00",
+      "attempts": 0
+    },
+    "e2fdc71247002ae8": {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:18.495835+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e2fdc71247002ae8",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:33.932687+00:00",
+      "attempts": 0
+    },
+    "d7c744e00f4dbea3": {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:18.684163+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d7c744e00f4dbea3",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:34.114378+00:00",
+      "attempts": 0
+    },
+    "ce71fc890d848d33": {
+      "title": "Take on BBC Sport's Christmas crossword",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:19.609755+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ce71fc890d848d33",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:34.244799+00:00",
+      "attempts": 0
+    },
+    "5b33b12a16b26e3c": {
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:19.817804+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5b33b12a16b26e3c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:34.445447+00:00",
+      "attempts": 0
+    },
+    "1723a3d8764d5737": {
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:25:20.334845+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1723a3d8764d5737",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:34.597757+00:00",
+      "attempts": 0
+    },
+    "edb765bbc1695739": {
+      "title": "Shen Yun in Baton Rouge: tickets for Chinese dance, live orchestral music and theatrical storytelling - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEpYaDY1b0Qza3owbVdwOS1pSnBhb0FjVG1EZWJYa0FzSnNiN3d4bnJsVFpVWk5mNFFmVUZsUkVRcXppSzBQU0dITjIyVENOUEh6bzFYaG0yNDg5TzRNSHhxN0F1aTdPNjhvU1hMQnJwck8xU2ZFd1RIazloMGwwYkU0Q1J5T1lfaDZhZXZwSDI?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:25:22.287160+00:00",
+      "id": "edb765bbc1695739",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:25:34.917717+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-24",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 7,
-    "ai": 23
+    "pixabay": 28,
+    "ai": 55
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 6,
   "content_batch": {
-    "category": "sports",
+    "category": "president",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -28712,25 +29238,25 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T16:01:41.267982+00:00",
+    "started_at": "2026-12-24T20:25:34.956599+00:00",
     "attempted_ids": [
-      "147179f25bc8a7d9",
-      "27baa03baade27bf",
-      "425f0b8e72653ca0"
+      "61f3dd176f4b5c53",
+      "656ed9b50ce48ff3",
+      "1cdab71977209f86",
+      "523d80e7711e9ac4",
+      "34a99a3853af9573"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "147179f25bc8a7d9": 2,
-      "27baa03baade27bf": 3,
-      "425f0b8e72653ca0": 3
+      "61f3dd176f4b5c53": 7,
+      "656ed9b50ce48ff3": 1,
+      "1cdab71977209f86": 8,
+      "523d80e7711e9ac4": 9,
+      "34a99a3853af9573": 7
     },
-    "attempted": 3,
+    "attempted": 5,
     "completed": 0,
-    "categories_deferred": [
-      "culture"
-    ],
-    "finished_at": "2026-12-24T16:02:28.176009+00:00",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
@@ -28740,7 +29266,17 @@
       "already_tried": 12,
       "metadata_rejected": 5
     },
-    "gemini_request_attempts": 8
+    "deferred_draft_ids": [
+      "61f3dd176f4b5c53",
+      "1cdab71977209f86",
+      "523d80e7711e9ac4",
+      "34a99a3853af9573"
+    ],
+    "categories_deferred": [
+      "sports"
+    ],
+    "finished_at": "2026-12-24T20:36:17.913420+00:00",
+    "gemini_request_attempts": 32
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -29000,5 +29536,5 @@
       ]
     }
   },
-  "local_query_cursor": 18
+  "local_query_cursor": 19
 }
