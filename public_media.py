@@ -15,6 +15,33 @@ def permitted_license(value):
                 or re.fullmatch(r'cc by [1-4]\.0|cc0(?: 1\.0)?|public domain', value))
 
 
+def language_state(value):
+    """Metadata triage only. Unknown is permitted; actual speech still needs ASR."""
+    if isinstance(value, dict):
+        value = value.get('id') or value.get('label')
+    if isinstance(value, (list, tuple)):
+        states = {language_state(item) for item in value}
+        return 'english' if 'english' in states else 'other' if states == {'other'} else 'unknown'
+    value = str(value or '').strip().lower().replace('_', '-')
+    if value in ('', 'und', 'unknown', 'undetermined', 'mul', 'multiple', 'zxx', 'none', 'not applicable'):
+        return 'unknown'
+    if value in ('en', 'eng', 'english') or value.startswith(('en-', 'english ')):
+        return 'english'
+    return 'other'
+
+
+def source_priority(media):
+    """Prefer known English speech-oriented sources and short, manageable files."""
+    language = language_state(media.get('language'))
+    text = str(media.get('title') or '') + ' ' + str(media.get('description') or '')
+    speech = bool(re.search(r'\b(interview|podcast|discussion|speaks|explains|question|lecture|talk|conversation|demonstration)\b', text, re.I))
+    seconds = media_seconds(media.get('duration_seconds'))
+    return (0 if language == 'english' else 1 if language == 'unknown' else 2,
+            0 if media.get('has_audio') is True else 1,
+            0 if speech else 1,
+            0 if seconds is not None and 30 <= seconds <= 420 else 1)
+
+
 def terms(query):
     return set(re.findall(r'[a-z0-9]{3,}', query.lower())) - {'the', 'and', 'for', 'with', 'video', 'footage'}
 
@@ -66,12 +93,14 @@ def archive(query, api):
     if not safe:
         return
     params = u.urlencode([('q','mediatype:movies AND ('+' AND '.join('(title:'+x+' OR description:'+x+')' for x in safe.split()[:3])+')'),
-        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('rows','16'),('output','json')])
+        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('fl[]','language'),('rows','24'),('output','json')])
     data = api.json_http('https://archive.org/advancedsearch.php?'+params,retries=0)
     for doc in sorted(data.get('response',{}).get('docs',[]),
-                      key=lambda d: not permitted_license(d.get('licenseurl')))[:10]:
+                      key=lambda d: (language_state(d.get('language')) != 'english', not permitted_license(d.get('licenseurl'))))[:12]:
         ident = doc.get('identifier','')
         if not re.fullmatch(r'[A-Za-z0-9_.-]+',ident) or not relevant(query,str(doc.get('title',''))+' '+str(doc.get('description',''))):
+            continue
+        if language_state(doc.get('language')) == 'other':
             continue
         if doc.get('licenseurl') and not permitted_license(doc['licenseurl']):
             continue
@@ -80,6 +109,9 @@ def archive(query, api):
         except (api.Hold, api.Wait, ValueError, TypeError):
             continue
         meta = item.get('metadata',{})
+        language = meta.get('language') or doc.get('language')
+        if language_state(language) == 'other':
+            continue
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
             continue
@@ -102,7 +134,8 @@ def archive(query, api):
                    'description':str(meta.get('description') or doc.get('description') or ''), 'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url,
                    'duration_seconds': media_seconds(f.get('length') or f.get('duration') or meta.get('runtime')),
-                   'has_audio': False if str(f.get('audio_codec', '')).lower() in ('none', 'no audio') else None}
+                   'language': language,
+                   'has_audio': False if str(f.get('audio_codec', '')).lower() in ('none', 'no audio') else True if f.get('audio_codec') else None}
             # Keep alternate encodes available when one lacks original audio.
 
 
@@ -200,20 +233,23 @@ def pixabay_video(query, api):
 
 def peertube(query, api):
     """Federated video search; only public, explicitly reusable downloadable files."""
-    params = u.urlencode({'search': query, 'count': 12, 'nsfw': 'false'})
+    params = u.urlencode({'search': query, 'count': 24, 'nsfw': 'false'})
     data = api.json_http('https://sepiasearch.org/api/v1/search/videos?' + params, retries=0)
-    for item in data.get('data', [])[:8]:
+    for item in sorted(data.get('data', []), key=lambda x: language_state(x.get('language')) != 'english')[:14]:
         url = item.get('url', '')
         p = u.urlsplit(url)
         uuid = item.get('uuid', '')
         if (p.scheme != 'https' or not p.hostname or p.username or p.password
                 or not re.fullmatch(r'[0-9a-fA-F-]{36}', str(uuid))
-                or item.get('isLive') or item.get('nsfw')
+                or item.get('isLive') or item.get('nsfw') or language_state(item.get('language')) == 'other'
                 or not 20 <= (item.get('duration') or 0) <= 1200):
             continue
         try:
             detail = api.json_http('https://' + p.netloc + '/api/v1/videos/' + uuid, retries=0)
         except (api.Hold, api.Wait, ValueError, TypeError):
+            continue
+        language = detail.get('language') or item.get('language')
+        if language_state(language) == 'other':
             continue
         licence = detail.get('licence') or {}
         licence_id = licence.get('id')
@@ -240,7 +276,7 @@ def peertube(query, api):
                'description': str(detail.get('description') or item.get('description') or ''),
                'attribution_url': url, 'creator': str((detail.get('account') or {}).get('displayName', '')),
                'license': license_url, 'license_url': license_url,
-               'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio')}
+               'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio'), 'language': language}
 
 
 def discover(query, api, *, providers=None, deadline=None):
@@ -248,7 +284,7 @@ def discover(query, api, *, providers=None, deadline=None):
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:
             break
-        cache = api.WORK / 'public-media-v6' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+        cache = api.WORK / 'public-media-v7' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         old = api.load(cache,{})
         if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
             yield from old.get('items',[])
