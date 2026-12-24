@@ -54,6 +54,50 @@ class WorkerTests(unittest.TestCase):
             self.assertEqual(state['last_run']['attempted_ids'], ['old', 'new'])
             self.assertEqual(state['last_run']['completed_ids'], ['new'])
 
+    def test_stalled_category_leaves_attempts_for_other_categories(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = {'jobs': {
+                **{f'bad{i}': {'id': f'bad{i}', 'title': f'Science {i}', 'category': 'science',
+                              'status': 'QUEUED', 'attempts': 0, 'created_at': str(i)}
+                   for i in range(5)},
+                'good': {'id': 'good', 'title': 'A movie effect', 'category': 'movies',
+                         'status': 'QUEUED', 'attempts': 0, 'created_at': '6'},
+            }, 'content_cycle_index': w.CONTENT_CYCLE.index('science')}
+            def process(job, budget, target):
+                if job['id'] != 'good':
+                    raise w.Hold('Unsuitable evidence')
+                folder = root / 'output' / job['id']
+                folder.mkdir(parents=True)
+                video = folder / 'video.mp4'
+                video.write_bytes(b'fixture only')
+                w.atomic_json(folder / 'review.json', {'video_sha256': w.digest(video)})
+                job['status'] = 'REVIEW_REQUIRED'
+            with patch.object(w, 'STATE', root / 'state'), patch.object(w, 'WORK', root / 'work'), \
+                 patch.object(w, 'OUTPUT', root / 'output'), patch.object(w, 'process', side_effect=process):
+                w.produce_batch(state, w.Budget(state), 30)
+            self.assertEqual(state['last_run']['attempted_ids'], ['bad0', 'bad1', 'good'])
+            self.assertEqual(state['last_run']['completed_ids'], ['good'])
+            self.assertEqual(state['jobs']['bad2']['status'], 'QUEUED')
+
+    def test_cache_cleanup_keeps_selected_assets_and_rendered_parts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'draft'
+            folder.mkdir()
+            selected = folder / 'pixabay_1.mp4'
+            unused = folder / 'pixabay_2.mp4'
+            rendered = folder / 's01.mp4'
+            for path in (selected, unused, rendered, unused.with_suffix('.jpg')):
+                path.write_bytes(b'fixture')
+            w.atomic_json(folder / 's01.selected.json', {'filename': selected.name})
+            with patch.object(w, 'WORK', root):
+                w.prune_resumable_media({'jobs': {'draft': {'id': 'draft'}}})
+            self.assertTrue(selected.is_file())
+            self.assertTrue(rendered.is_file())
+            self.assertFalse(unused.exists())
+            self.assertFalse(unused.with_suffix('.jpg').exists())
+
     def test_provider_quota_preserves_candidate_attempt(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

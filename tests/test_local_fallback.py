@@ -37,6 +37,19 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertFalse(w.local_fallback_eligible(media(has_audio=False)))
         self.assertTrue(w.local_fallback_eligible(media(duration_seconds='00:02:30')))
 
+    def test_empty_discovery_rotates_to_fresh_queries(self):
+        s = state()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])) as discover:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+            first = [c.args[0] for c in discover.call_args_list]
+            discover.reset_mock()
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+            second = [c.args[0] for c in discover.call_args_list]
+        self.assertEqual(len(first), 24)
+        self.assertEqual(len(second), 24)
+        self.assertTrue(set(second).isdisjoint(first))
+
     def test_candidate_cap_and_fallback_reservation(self):
         s = state()
         s['last_run']['attempted_ids'] = ['a', 'b', 'c', 'd']
