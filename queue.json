@@ -14217,11 +14217,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-10T12:06:25.096786+00:00",
       "id": "2eaf715f2f305a4a",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-10T12:06:32.780366+00:00",
-      "attempts": 2,
+      "attempts": 3,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T00:07:12.238058+00:00",
+      "last_attempt_at": "2026-12-24T01:39:31.516541+00:00",
       "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds",
       "stock_reviews": {
         "5c5575b2309f412455e853d773af5554ebdc43d8da487bc0e06dcd4252549404": {
@@ -14275,8 +14275,61 @@
         "7a1d8c9cb29cbd23149bfd1507ce42ccb75db0ce7f006c06ee48091552e5339a": {
           "matches": false,
           "reason": "The periodic table of elements is too generic and not specifically related to lipids, brain health, or LPC transporters."
+        },
+        "2cdb3ff1c1f5c9f86da007da592afd783e44609166b0cd5374a3b48a15e885f6": {
+          "matches": false,
+          "reason": "The footage shows a stagnant pond with algae, which is completely unrelated to brain health, lipid transport, or scientific research."
+        },
+        "47c2a70fe36ce6ae84ccbee5dfc76785ff3280f1bffec89aacdc9cb208c5783d": {
+          "matches": true,
+          "reason": "The footage depicts a researcher working in a laboratory with chemicals, directly relating to the scientific discovery and health solutions discussed in the video topic."
+        },
+        "3f11c5648df4921f1287c91119631cd1e22b5477c6cb366bd76ce7b8d5f1bb33": {
+          "matches": false,
+          "reason": "The footage shows a group of school students and a teacher in a classroom, which does not relate to brain health, lipids, or scientific research on LPC."
+        },
+        "fee44df38d97f60af82f44e851fac8a59f7137e9a304e83dcc82d52687def943": {
+          "matches": false,
+          "reason": "The footage shows abstract swirling smoke or vapor against a dark background, which is generic and lacks any meaningful connection to the video topic."
+        },
+        "9ec4086749597ee82f783e4813dfde70b01a0142d697611f7a8a32fe62e334c8": {
+          "matches": true,
+          "reason": "The scene shows elderly individuals exercising, which relates well to the video's theme of brain health and healthspan."
+        },
+        "20d0fc21b451e5688c42e478a8ab3d0f889de8b8c4a3b73e4c5116615331e9a8": {
+          "matches": true,
+          "reason": "The footage features the preparation of a healthy fruit salad, which aligns with the nutritional focus of the video."
+        },
+        "a0f3ebd66a08381a432689025a3e2f990461d2eebd58338d0b455db77c2ce5c4": {
+          "matches": false,
+          "reason": "The frame shows a close-up of strawberries covered in sugar, which is contrary to the health and wellness theme of the video."
+        },
+        "2c384891b9a95647bd06dc2b4bebbb8960869a065cb5b9a073bf055a17a31333": {
+          "matches": false,
+          "reason": "The footage is overly blurred and ambiguous, failing to provide meaningful illustrative B-roll related to the topic."
         }
-      }
+      },
+      "edit_analysis": {
+        "video_sha256": "282600d352016ee722207b74d3fd08f1490ada5f6cf0219a10ded20d1133d7dc",
+        "duration_seconds": 32.3,
+        "cut_times": [
+          4.557031,
+          13.899674,
+          22.085026
+        ]
+      },
+      "video_sha256": "282600d352016ee722207b74d3fd08f1490ada5f6cf0219a10ded20d1133d7dc",
+      "completed_at": "2026-12-24T01:40:03.194661+00:00",
+      "source_story_urls": [
+        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
+      ],
+      "rendered_pixabay_creators": [
+        "32141219",
+        "Animateon",
+        "Jari-Lobo",
+        "Roque_dg",
+        "allinonemovie"
+      ]
     },
     "90965ba205a1552c": {
       "title": "Scientists Discover a Hidden Force on the Sun That Could Solve a 50-Year-Old Mystery - The Daily Galaxy",
@@ -14322,11 +14375,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:24.516307+00:00",
       "id": "ae46e29a32a57ae5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-10T12:06:33.134416+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-21T08:52:54.995497+00:00",
+      "last_attempt_at": "2026-12-24T01:38:21.275092+00:00",
       "stock_reviews": {
         "7f3deca84fa368ea569de24351f8c363c71e96301af970b7666258defce64c1d": {
           "matches": true,
@@ -14451,9 +14504,26 @@
         "38ee2f6ba92fe5ba845f5b6ba886207918cc9d0ea744ffa9f71954659af9d8bd": {
           "matches": false,
           "reason": "A pill dropping into a drinking glass is generic footage that does not relate to biological research, gene sequencing, or laboratory processes."
+        },
+        "55d46e92b4aed9516c0866d745ee69be5b61391dfbde13128839304764b34129": {
+          "matches": true,
+          "reason": "The student holding a molecular model visually supports the discussion of biological designs and research."
+        },
+        "8580d773c980105b3cfcbb126a5333858db2c3df32b56c3b59a5648fb8fdb351": {
+          "matches": false,
+          "reason": "Assembling plastic airplane models is unrelated to biological research and building biological designs."
+        },
+        "47b0cac9e9eb857b86ea9d2a0f6584e91d84a915c1ca5c571318eda54ac6954a": {
+          "matches": false,
+          "reason": "An overhead view of unbuilt plastic model kits is irrelevant to the topic of biological research and testing."
+        },
+        "d0298775b635233ace9be6dc8e6e57d8c281edd749c68bc5a17f05c8e53729d1": {
+          "matches": false,
+          "reason": "A completed scale model aircraft does not relate to biological testing or the video's core theme."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "99a6f9750e7cda9d": {
       "title": "‘DOLLY: A True Original Musical’ kicks off preview performances on Broadway - WKRN News 2",
@@ -15146,11 +15216,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-11T00:39:11.668319+00:00",
       "id": "4be373e6c969b387",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-11T00:39:19.899605+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-22T00:07:11.020473+00:00",
+      "last_attempt_at": "2026-12-24T01:38:46.377392+00:00",
       "stock_reviews": {
         "e45d900325ffd2e8f7cbf4559cd0567b426b25906cee5a6fba48c41fa34963f3": {
           "matches": false,
@@ -15287,8 +15357,63 @@
         "781e8edd8dec48a1da07ee0eb393bd7c6c044dd406aa02a9697e58c378d99e95": {
           "matches": false,
           "reason": "The video shows a worker in a textile or manufacturing factory handling fabric, which has no connection to scientific research, protein discovery, or mitochondrial DNA inheritance."
+        },
+        "32dac32c0fadb9d904b51424d418fbed812f3d4ca90ea13be5ce20fb465ce151": {
+          "matches": false,
+          "reason": "The clip of a pill dropping into a glass is completely unrelated to the video topic about maternal DNA inheritance and the Hotaru protein."
+        },
+        "287977f80ebe40a871942500e5d97bf34c7676683788fee873430f7a57b1a6f4": {
+          "matches": false,
+          "reason": "An aerial view of a city skyline at dusk is generic B-roll that does not relate to genetics, mitochondrial DNA, or scientific research."
+        },
+        "e3aa4037ddc1bb329e1f0c6925fbeeb1dd0d1c603a96caf94f9fe3c36603c322": {
+          "matches": false,
+          "reason": "Cutting food with a knife and fork in a salad bowl is unrelated to molecular biology or DNA destruction."
+        },
+        "1d6c3fdd24678786c01961d7854dbb2aec65f09cd78c06356d6f8d9c1a31b369": {
+          "matches": false,
+          "reason": "The video frame shows a tablet dissolving in a glass of water, which is completely generic and unrelated to mitochondrial DNA inheritance or scientific protein discoveries."
+        },
+        "76b8eea66b96f801ac3d373e69fbfb9c692601ab74d545c78014e0d77cf148cb": {
+          "matches": true,
+          "reason": "The shot prominently displays scissors on the workbench, which meaningfully relates to the narrative line about molecular scissors."
+        },
+        "fa8714e5e6110b2ab246ea1099cc9207ab5b3b1a04562b09fdb342414dea9ed7": {
+          "matches": false,
+          "reason": "This outdoor landscape shot of a camping chair overlooking hills has no meaningful connection to the scientific discovery of maternal DNA inheritance or protein functions."
+        },
+        "ba3c25e3136bb93cfbb8098d9aab45c658abd169b1169cfda4b392a48e26154a": {
+          "matches": true,
+          "reason": "The image shows a scientist working in a laboratory with a flask, which is relevant to the scientific research discovery discussed in the video."
+        },
+        "576248d51905f47729c63e7fe44aa71fb0b366c2e862309ac7a1831d92c6e091": {
+          "matches": true,
+          "reason": "The image shows a microscopic slide and laboratory setting, closely matching the genetic research and microscopic observation discussed in the video."
         }
-      }
+      },
+      "edit_analysis": {
+        "video_sha256": "90fddc8e1e326f99614d3d26a2283cca1b91b973a1485a8b91f9fa168e23599d",
+        "duration_seconds": 32.31,
+        "cut_times": [
+          4.388997,
+          9.837044,
+          13.637044,
+          28.369727
+        ]
+      },
+      "video_sha256": "90fddc8e1e326f99614d3d26a2283cca1b91b973a1485a8b91f9fa168e23599d",
+      "completed_at": "2026-12-24T01:39:31.488017+00:00",
+      "source_story_urls": [
+        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx"
+      ],
+      "rendered_pixabay_creators": [
+        "AlexKopeykin",
+        "DistillVideos",
+        "Engin_Akyurt",
+        "JSteeve",
+        "Roque_dg",
+        "lumosajans"
+      ]
     },
     "79568fb378aa7c6f": {
       "title": "AI Drug Discovery Hype Masks Pharma R&D Investment Crisis - JournalArta",
@@ -27047,46 +27172,319 @@
       "video_sha256": "bac8f05273f37f8e1d757fd1793af4731d348555c10b83180e5d2fd31ac4bc2a",
       "source_media_sha256": "4c49a4b512eb6e2efff399d534ac246e82bc30bf227a9f480cc0440e1d11e292",
       "completed_at": "2026-12-24T01:32:45.315802+00:00"
+    },
+    "cc886929c775f4cf": {
+      "title": "US and China agree to extend trade truce by six months",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:39:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:37:44.996067+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cc886929c775f4cf",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:18.665539+00:00",
+      "attempts": 0
+    },
+    "07d9dc111fb40b15": {
+      "title": "President discusses deal to buy American Red Cross Headquarters: KNOE Streaming News 12/23/26 - KNOE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFJDYWtadFFWNUwwQWxORVYzNUpWY0tlb3FuVUhJZ0JrUTR0WVJWb0xXZTBzQmZzTXRUT2JGZVRSeGlwZzFOTUdJNmtBMEhURnRCbnRuVU1Ha1hlY3paUC1tT2d3MUYzNnhXRVBiX19YRG56Z2xqU2p3d2lEMEdNLXNOZEJfREtUbFpQWE05RHI4N1BOYnFhcEVQam9EcURyc2tYV1hlOWJvRTh2dGMwNC1TZlpRME4tU1lXYnZlRjN3YW4y?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T22:35:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:38:16.839537+00:00",
+      "id": "07d9dc111fb40b15",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:18.866598+00:00",
+      "attempts": 0
+    },
+    "846562c9fec0a5a6": {
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:30:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:37:49.466414+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "846562c9fec0a5a6",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.009679+00:00",
+      "attempts": 0
+    },
+    "b2585e3a8238fd15": {
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:01:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:37:49.631593+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b2585e3a8238fd15",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.170672+00:00",
+      "attempts": 0
+    },
+    "59cba97ca7acfe30": {
+      "title": "Trump signs farm bill: Here’s what it does - NewsNation",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWkE3LURJQUk3akJPRUl3MkwtT2plMGhYbGtBWDRycWdwNUpMVmY3TkRBWXBvY1VXaDU2NXFEVmtyRUU4bmM1eW9mT0pIQWxJVmViSXJreVFKN291ZFZZcXd5RWlSemxqc2xwUXFzOXVudHkwcU83Q3lwTlRoZU1kOXMwVmUtZ9IBiwFBVV95cUxNQWFzYWp1bXJWZzlONEVFdmdDU1hBUEptZjFIckZxS1VMb0pfMUdMTHhSS1YyVERfUVV6MG0yR2JuOTBLOERyemJCVlBUa1VDeTJrSVJMODZBcE11T1FyaGtZZVpnTDFpbTNKVVVVank3MW1Nb1k0YmpheEI2RlBobHV5UzNIa29tcHVF?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T22:21:35+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:38:14.500692+00:00",
+      "id": "59cba97ca7acfe30",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.295533+00:00",
+      "attempts": 0
+    },
+    "e32fbbb20deb970e": {
+      "title": "Pfluger says new farm bill will support West Texas farmers, rural communities - CBS7",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU215UGlZV18yMzJuMl9VakVWNC1PY3g1Zm5WREdpbkE5eGh3TGQyUllDaGg3WHpuN0VpNk1TUGppUjVsZDhvRnFMVFBQaWVBWmFJYXdIM2xwY3JLQmZBN3dZeFpWTlFrdUc3OUQwUXAyb0ttUUk5OWdBU2ZQMTRtdGlHV2xrQXZhblduZjFyMEhub1pEeVVURUp0OHpRMVdmaGFYZWI4SXdiMHE2S2FUTHNXZmhTUEXSAcsBQVVfeXFMUFVKcENjY25QNWZDNk9oWktNRkRBWG9fTk5TRHNjWkU3bnRZNEF1RU5hNjZ5X0E0RVhhak5CR1NtRWNmYlJfZVgxdFRoSWZXd3FlWnVOb2F3ZXU5WE9fajhPdWZBWTkxNkQxWlFtYmM5a3plYnRFTUx4M0x6M3lQUmNtRVRfaDFLMDB3TUJYU2ZEbk9yT1VYei1YQVpIaVFUUjdINVE1Qmpub2FwUFB4Q2s5NkZPRkVJbGR0X19TXzJWZWtydkxxMXlZeVk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T22:17:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:38:18.541429+00:00",
+      "id": "e32fbbb20deb970e",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.459258+00:00",
+      "attempts": 0
+    },
+    "a25630000da251fb": {
+      "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:37:57.713713+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a25630000da251fb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.693597+00:00",
+      "attempts": 0
+    },
+    "fce2554137d91908": {
+      "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:37:57.972533+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fce2554137d91908",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:19.937691+00:00",
+      "attempts": 0
+    },
+    "3970160fe1a87019": {
+      "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:37:58.136658+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3970160fe1a87019",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.091207+00:00",
+      "attempts": 0
+    },
+    "073a3ed75da1f069": {
+      "title": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:37:59.529989+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "073a3ed75da1f069",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.266872+00:00",
+      "attempts": 0
+    },
+    "aa2707f241bbc9b0": {
+      "title": "Christmas in Low Earth Orbit",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:05.094851+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "aa2707f241bbc9b0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.339608+00:00",
+      "attempts": 0
+    },
+    "3c48890c85af150e": {
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:06.213434+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3c48890c85af150e",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.468538+00:00",
+      "attempts": 0
+    },
+    "b95e8d4c72f0dedb": {
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:07.307809+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b95e8d4c72f0dedb",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.649393+00:00",
+      "attempts": 0
+    },
+    "ccec38d9871771ab": {
+      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:08.946799+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ccec38d9871771ab",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.799632+00:00",
+      "attempts": 0
+    },
+    "3e7fc2e8566f41fc": {
+      "title": "Why a teen with a viral running style is a sprint sensation",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:09.190110+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3e7fc2e8566f41fc",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:20.938836+00:00",
+      "attempts": 0
+    },
+    "590ec55f39624550": {
+      "title": "About the fan who visited 2,000 grounds across 54 years",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cqj920d1wndo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:38:09.317639+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "590ec55f39624550",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:21.061414+00:00",
+      "attempts": 0
+    },
+    "eff2ac641b2d540b": {
+      "title": "Best Concerts in New York City This Weekend: Dec 25–27 - Ones To Watch",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE0xMnNNNHJFM2R5ajZBeDJ1Tks4bVd5bkJhNGVkckgxYzJNTU16ZlVBOXMtQTRtQXVsV3lpV0g4ZnZOZ1dFV0lidGdRd1JtUGRNS09oSjBoWHVqUEcyTC10MGxza1hGbDhGOVlWVlg4Z2lyZw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:38:10.239458+00:00",
+      "id": "eff2ac641b2d540b",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:38:21.202636+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-23",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 14,
-    "pixabay": 8
+    "ai": 21,
+    "pixabay": 17
   },
   "content_cycle_index": 2,
   "content_batch": {
     "category": "science",
-    "completed": 0,
-    "story_keys": [],
+    "completed": 2,
+    "story_keys": [
+      "new protein discovery helps solve maternal dna inheritance mystery",
+      "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
+      "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T01:30:58.561060+00:00",
+    "started_at": "2026-12-24T01:38:21.232450+00:00",
     "attempted_ids": [
-      "930d9d95d4be8dcf"
+      "ae46e29a32a57ae5",
+      "4be373e6c969b387",
+      "2eaf715f2f305a4a"
     ],
     "completed_ids": [
-      "930d9d95d4be8dcf"
+      "4be373e6c969b387",
+      "2eaf715f2f305a4a"
     ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "review_ready",
-    "local_fallback_diagnostics": {
-      "queries": 3,
-      "discovered": 3,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 1,
-      "metadata_rejected": 1
+    "ai_requests_by_candidate": {
+      "ae46e29a32a57ae5": 1,
+      "4be373e6c969b387": 4,
+      "2eaf715f2f305a4a": 2
     },
-    "finished_at": "2026-12-24T01:32:45.319021+00:00",
-    "gemini_request_attempts": 0
+    "attempted": 3,
+    "completed": 2,
+    "finished_at": "2026-12-24T01:40:03.221805+00:00",
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 7
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -27289,6 +27687,24 @@
       "started_at": "2026-12-24T01:32:47.127707+00:00",
       "message_id": 144,
       "completed_at": "2026-12-24T01:32:50.034944+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
+    },
+    "bb05b3e7b91e18dfaca3e31ef6446c6e6d42dcd4785fd8f3ebab12dfd9245ec3": {
+      "status": "DELIVERED",
+      "video_sha256": "282600d352016ee722207b74d3fd08f1490ada5f6cf0219a10ded20d1133d7dc",
+      "started_at": "2026-12-24T01:40:05.109495+00:00",
+      "message_id": 145,
+      "completed_at": "2026-12-24T01:40:08.827252+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
+    },
+    "9155abd13a0fd1b08074dd2bc5a1731035e635935539988b169e370786331878": {
+      "status": "DELIVERED",
+      "video_sha256": "90fddc8e1e326f99614d3d26a2283cca1b91b973a1485a8b91f9fa168e23599d",
+      "started_at": "2026-12-24T01:40:10.109563+00:00",
+      "message_id": 146,
+      "completed_at": "2026-12-24T01:40:13.013937+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
     }
