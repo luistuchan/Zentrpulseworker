@@ -20580,7 +20580,7 @@
       "discovered_at": "2026-12-16T01:54:36.740049+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "58177af939090e48",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:49.730281+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -20667,7 +20667,7 @@
           "reason": "A timelapse of a flower blooming is completely unrelated to YouTube channel banners and video branding."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "981f4b5c35d91e2e": {
       "title": "2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights",
@@ -20681,12 +20681,12 @@
       "discovered_at": "2026-12-16T01:54:36.871675+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "981f4b5c35d91e2e",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:49.848121+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T21:04:33.514413+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "c5ca719d1fa4baa5": {
       "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
@@ -22447,9 +22447,10 @@
       "discovered_at": "2026-12-22T00:00:36.291120+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4a07bab7e9adda8c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:07.155184+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d41ccf9866e462bd": {
       "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up - CBS News",
@@ -22462,9 +22463,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:01:00.719990+00:00",
       "id": "d41ccf9866e462bd",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:07.406292+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ea0d0a99897b0c51": {
       "title": "Who is Saddam Haftar, the new military commander of east Libya?",
@@ -22478,9 +22480,10 @@
       "discovered_at": "2026-12-22T00:00:36.451767+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ea0d0a99897b0c51",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:07.559140+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "082468ea73843a9f": {
       "title": "Iraq condemns drone strike amid suspicion of assassination",
@@ -22494,9 +22497,10 @@
       "discovered_at": "2026-12-22T00:00:36.609739+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "082468ea73843a9f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:07.708555+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "029f0ca67cec8eb8": {
       "title": "USCCB president urges US, Cuba to 'actively engage in honest dialogue' for Cuban people's sake - Detroit Catholic",
@@ -22821,9 +22825,10 @@
       "discovered_at": "2026-12-22T00:06:37.268133+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "959979015e3d8f51",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:06.904139+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a66273173331a198": {
       "title": "US President Trump once again calls on the Fed to cut rates - Newsquawk",
@@ -22853,9 +22858,10 @@
       "discovered_at": "2026-12-22T00:06:36.321978+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2ff217722b9cc9b2",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:07.191795+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "af0924cdd1a0e492": {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -22869,9 +22875,10 @@
       "discovered_at": "2026-12-22T00:06:37.404214+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "af0924cdd1a0e492",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:07.337075+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3b40cec56926442c": {
       "title": "Iran issues horror WW3 threat to strike American bases across Middle East - Daily Express",
@@ -23163,9 +23170,10 @@
       "discovered_at": "2026-12-22T00:47:33.661684+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1d79c8c4161cf5d4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:53.979336+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5cbde98263775742": {
       "title": "EU expresses dismay over U.S. chip curb vote, vows to seek relief - Los Angeles Times",
@@ -23178,9 +23186,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:47:50.650030+00:00",
       "id": "5cbde98263775742",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:54.102641+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "50c9888d4dd54305": {
       "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
@@ -23194,9 +23203,10 @@
       "discovered_at": "2026-12-22T00:47:33.770247+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "50c9888d4dd54305",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:54.209537+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c1022839a0f86dab": {
       "title": "New Israeli prime minister to meet with President Trump amid major protests and Iran war - NBC News",
@@ -23209,9 +23219,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:47:50.522919+00:00",
       "id": "c1022839a0f86dab",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:54.346861+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bc482a18d396dfae": {
       "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
@@ -23225,9 +23236,10 @@
       "discovered_at": "2026-12-22T00:47:33.953176+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bc482a18d396dfae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:54.438022+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fd6757477778eb81": {
       "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
@@ -23240,9 +23252,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:47:52.431776+00:00",
       "id": "fd6757477778eb81",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:47:54.553277+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9760fb6d25a5a69f": {
       "title": "Avengers: Doomsday Ending Explained - Does Steve And Peggy’s Son James Die? - Mashable",
@@ -23474,9 +23487,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:05:29.093575+00:00",
       "id": "27a3353d7bd58017",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:05:30.691710+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e8635c0b774d9cb1": {
       "title": "Avengers: Doomsday Ending Explained: Who Is the Tony Stark Variant and What It Means for Secret Wars - International Business Times Australia",
@@ -23707,9 +23721,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:11:46.772229+00:00",
       "id": "e6c177de2d7906c7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:52.000881+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3ddca182300863c5": {
       "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
@@ -23754,9 +23769,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:11:49.691064+00:00",
       "id": "4d0474e4acfcc5e3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:52.471704+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d06012787d88a8a3": {
       "title": "China accuses US of 'abusing export controls' in response to new chip restrictions - Yahoo Finance",
@@ -23769,9 +23785,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:11:50.179836+00:00",
       "id": "d06012787d88a8a3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T07:11:52.686991+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3bc3c7366002db1e": {
       "title": "Stark Solutions Explained: Which Tony Stark Is Back? - EkSukoon",
@@ -26706,6 +26723,330 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "163c253bc8fd336f": {
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T01:12:41+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:30:29.031175+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "163c253bc8fd336f",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:55.674738+00:00",
+      "attempts": 0
+    },
+    "db66a0cff90433c0": {
+      "title": "US and China extend trade truce by six months, freezing tariffs until July - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFHNWpCM1pkRjE1M0daWmVULVpHSFFTbGo3UmRwUTZTdVU1TFI3aVFFNDYxbmxxOGxHaHVidERnRWtpOXQ0dTNKVUNEZDI0cmJpUEpJUU5FVEFSNC1SVkdFX2dQb2lBRDBvbjdJaXU0OEMzOGlOczYxdjBWTnJuWlVvQjlFR0JPOEVjYldueVloelBQSVdoWTJPM1VFdDBfbTBLZWtNOThMQTV1WHlnenlUaTNhUHdILXcw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:54:09+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:54.120356+00:00",
+      "id": "db66a0cff90433c0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:55.862266+00:00",
+      "attempts": 0
+    },
+    "581b30763ad4e8a1": {
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:40:39+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:30:29.195600+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "581b30763ad4e8a1",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.019925+00:00",
+      "attempts": 0
+    },
+    "912261fbe29291c6": {
+      "title": "US-China trade truce extended by six months",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T00:39:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T01:30:24.550809+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "912261fbe29291c6",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.130189+00:00",
+      "attempts": 0
+    },
+    "417a268530cf5e96": {
+      "title": "Watch: The complicated politics of Clint Eastwood - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqdTBUcXl5VmVScUlPZHJiRE9JN0puZ290VnFoR0hwTWFRYVI3LWlhMmVpbDVWN2ZYSHhSQ1BWTDhXOHNrVzlZN0twMUd6eGJIWmxOamNjSVo?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T22:56:45+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:50.879825+00:00",
+      "id": "417a268530cf5e96",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.251270+00:00",
+      "attempts": 0
+    },
+    "7d707d375aa2dcfe": {
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-23T22:24:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:51.811573+00:00",
+      "id": "7d707d375aa2dcfe",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.484053+00:00",
+      "attempts": 0
+    },
+    "d59376b4dca160e1": {
+      "title": "Thor's Avengers: Doomsday Fate Explained & How He Can Return In Secret Wars - ScreenRant",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVR0Y0ZoNl9SeWJOQlhzYzRhNjBZMGVqTkZaN0xkNWVrNjBqYUxZY2d4S01KVE9oV3h2N2hMb1NFWnNxbVhUQXcxejJNUVBJRk9aQm9MVmUwWm1LUXpvQ1A0MWpNTXRaMnptcTY4U19pemVtZ3Bmb3JPS3l6N21CYXhQdHREWXpZamFwXzdkMGQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-24T01:30:35.956838+00:00",
+      "id": "d59376b4dca160e1",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.679008+00:00",
+      "attempts": 0
+    },
+    "791b2faed750aab2": {
+      "title": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:39.159726+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "791b2faed750aab2",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:56.871565+00:00",
+      "attempts": 0
+    },
+    "a554b55c5f065949": {
+      "title": "Have you heard? LaurenZside’s gender gap, Jesser’s award, and Asmongold’s deep clean.",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/23/have-you-heard-laurenzside-jesser-asmongold/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:39.361902+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a554b55c5f065949",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.065049+00:00",
+      "attempts": 0
+    },
+    "100063a6123d735b": {
+      "title": "Walmart is putting creators to work for major retail brands",
+      "category": "creators",
+      "source_urls": [
+        "https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:39.512614+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "100063a6123d735b",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.209846+00:00",
+      "attempts": 0
+    },
+    "9735871def6b9033": {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:44.029557+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9735871def6b9033",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.364702+00:00",
+      "attempts": 0
+    },
+    "61e4a279ebef9079": {
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:44.159164+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "61e4a279ebef9079",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.487088+00:00",
+      "attempts": 0
+    },
+    "b6beeeeec8e5610f": {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "category": "science",
+      "source_urls": [
+        "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:44.332413+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b6beeeeec8e5610f",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.652435+00:00",
+      "attempts": 0
+    },
+    "bf62945cf7e591d9": {
+      "title": "Van Gerwen through but seeds tumble at Ally Pally",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:45.267441+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bf62945cf7e591d9",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.774258+00:00",
+      "attempts": 0
+    },
+    "ba39bd7e1c0e2e03": {
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:45.387260+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ba39bd7e1c0e2e03",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:57.889708+00:00",
+      "attempts": 0
+    },
+    "9a2c7ba011904b9c": {
+      "title": "Woods to use career money exemption to play on 2027 Tour",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T01:30:45.530952+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9a2c7ba011904b9c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:58.027564+00:00",
+      "attempts": 0
+    },
+    "8fe33295b2b4fab1": {
+      "title": "Swan Lake - tickets for Imperial Heritage Ballet in Marseille at Le Cepac Silo - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUtkcm80Vzl3MXBoMkxnWmxyZEgyVk92ZHc2bnh1akdfM2dsVEp2UFhOQ0FJaUxYdUdIa0djbTY3eVBVX0dXaThmdjB0RThickUwYS00bFk4d2hnV2NtVnh3UTdTcWJLR2J1RVQtbVpMNjhQR3ZkUFVBZXJ6c3JrNFRZdXI0VzlHQkNTU0hNU1V5bVE4VVZKSA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:47.914750+00:00",
+      "id": "8fe33295b2b4fab1",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:58.237714+00:00",
+      "attempts": 0
+    },
+    "c9c8e3a9219bed74": {
+      "title": "Vlieg Met Me Mee tickets at Zaantheater in Zaandam - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTNVeGtjdlo2cmVSVV9PbmtKQTRCUEN5bVRNZks1VDc0d0o2SkhnV25xN3AyeVZjdGlONE9oNHc3d05GSXhheVozM00xUWw5SnJ4WGFsSXQ2dnZBMk94eXdDbHJDUmZXRHRjOHBhaW5ldkFSRTRKRjlKTXRZR3BVNGxaRzk2dzVmTkZycXE3SkVEbk9yT3c?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:48.243956+00:00",
+      "id": "c9c8e3a9219bed74",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:58.392269+00:00",
+      "attempts": 0
+    },
+    "56267f0f96e0cb69": {
+      "title": "Vlieg Met Me Mee: Musical Tickets in Venlo - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxQck9tOTQ0ZnhaRExXZnZzbTQtYTkwMHZ1dVo5ZUx0NDdyUDNZdXBlbXZOU04xcGcwVmkzMzhETXVXYTJPTWhsYldGOFduSlFQRXVsZ05lS2dKZjduZXFCZXEtSU1rLUx0V0d2WnJTU2RqaTNSclRWOHlNM3laN25ja2ppMnJZSFVJQXc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T01:30:48.387437+00:00",
+      "id": "56267f0f96e0cb69",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T01:30:58.527918+00:00",
+      "attempts": 0
+    },
+    "930d9d95d4be8dcf": {
+      "id": "930d9d95d4be8dcf",
+      "title": "Paul Auster Interview: How I Became a Writer",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T01:31:27.900162+00:00",
+      "created_at": "2026-12-24T01:31:27.900175+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://tube-langues-vivantes.apps.education.fr/static/web-videos/26f04ea3-8a6f-49db-be10-eb037ce83ba1-480.mp4",
+        "title": "Paul Auster Interview: How I Became a Writer",
+        "description": "A rare visit at Paul Auster's brownstone home in Brooklyn. Auster shares the story of how he became a writer and how he works: “A good day's work is if I have one typed page at the end of the day, two is amazing, three is a miracle.”\r\n\r\nNew York novelist, Paul Auster, tells the story about how striking out on an autograph from the legendary baseball player Willie Mays led him to become a writer.\r\n\r\n“After that incident at the age of 7, I always remember to keep a pen in my pocket, because you never know when you might need one.”\r\n\r\nAuster is widely known for his use of blurring out the lines between realism and fiction in his writing, drawing on his own experiences: “The job of a writer is to keep his eyes open. In this video he reflects on what it means to be a writer and why a good day's work sometimes consist of crumbling up the written papers and throwing them into the trash.\"\r\n\r\nWhen Auster was young he wanted to write something beautiful, but as he got older he discovered that this wasn't what it was all about: “The essence of being an artist is to confront the things you are trying to do, to tackle it head on, and if it is good, it will have its own beauty - an unpredictable beauty.”\r\n\r\nPaul Auster (born 1947) is a highly acclaimed American novelist. He has published numerous novels such as the famous ‘The New York Trilogy’ (1987), ‘Moon Palace’ (1989), ‘Sunset Park’ (2010) and the autobiographical books ‘Winter Journal’ (2012) and ‘Report From the Interior’ (2013). He lives in Brooklyn, New York with his wife, novelist Siri Hustvedt.\r\n\r\nPaul Auster was interviewed by Kasper Bech Dyg in Brooklyn, New York, December 2014.\r\n\r\nCamera: Anders Urmacher\r\nProduced and edited by: Kasper Bech Dyg\r\nCopyright: Louisiana Channel, Louisiana Museum of Modern Art, 2014\r\n\r\nSupported by Nordea-fonden\r\n\r\n\r\nFOLLOW US HERE!\r\nWebsite: http://channel.louisiana.dk\r\nFacebook: https://www.facebook.com/LouisianaChannel\r\nInstagram: http://www.instagram.com/louisianachannel\r\nTwitter: http://www.twitter.com/LouisianaChann",
+        "attribution_url": "https://tube-langues-vivantes.apps.education.fr/videos/watch/0ed3310e-b6a9-433a-9a93-deda7851f8f9",
+        "creator": "simon_lanciaux",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 1050,
+        "has_audio": true,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "bac8f05273f37f8e1d757fd1793af4731d348555c10b83180e5d2fd31ac4bc2a",
+      "source_media_sha256": "4c49a4b512eb6e2efff399d534ac246e82bc30bf227a9f480cc0440e1d11e292",
+      "completed_at": "2026-12-24T01:32:45.315802+00:00"
     }
   },
   "budget": {
@@ -26724,36 +27065,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-23T20:57:53.873195+00:00",
+    "started_at": "2026-12-24T01:30:58.561060+00:00",
     "attempted_ids": [
-      "b1dbe4730503dc24",
-      "17b2228884f1717c",
-      "1cf2e84189d2a2ed",
-      "58177af939090e48",
-      "981f4b5c35d91e2e"
+      "930d9d95d4be8dcf"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "930d9d95d4be8dcf"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "58177af939090e48": 8,
-      "981f4b5c35d91e2e": 3
-    },
-    "attempted": 5,
-    "completed": 0,
-    "local_fallback": "attempt_budget_exhausted",
+    "ai_requests_by_candidate": {},
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 12,
-      "discovered": 15,
-      "eligible": 3,
-      "attempted": 3,
-      "already_tried": 11,
+      "queries": 3,
+      "discovered": 3,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 1,
       "metadata_rejected": 1
     },
-    "finished_at": "2026-12-23T21:04:45.377567+00:00",
-    "categories_deferred": [
-      "creators"
-    ],
-    "gemini_request_attempts": 11
+    "finished_at": "2026-12-24T01:32:45.319021+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -26949,8 +27282,17 @@
       "completed_at": "2026-12-23T07:59:07.400509+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920
+    },
+    "03c8fc12e060f47c708d0454a13fbc0757826f188240e25c15c07cbfb95940d1": {
+      "status": "DELIVERED",
+      "video_sha256": "bac8f05273f37f8e1d757fd1793af4731d348555c10b83180e5d2fd31ac4bc2a",
+      "started_at": "2026-12-24T01:32:47.127707+00:00",
+      "message_id": 144,
+      "completed_at": "2026-12-24T01:32:50.034944+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920
     }
   },
   "deferred_content_batches": {},
-  "local_query_cursor": 13
+  "local_query_cursor": 14
 }
