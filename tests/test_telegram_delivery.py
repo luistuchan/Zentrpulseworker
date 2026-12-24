@@ -69,3 +69,59 @@ class TelegramDeliveryTests(unittest.TestCase):
                 self.assertEqual(send.call_count, 2)
                 self.assertEqual({entry['status'] for entry in state['telegram_deliveries'].values()},
                                  {'DELIVERED', 'UNCONFIRMED'})
+
+    def test_ready_caption_has_description_and_relevant_hashtags(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'caption.txt'
+            path.write_text('Brain health discovery\n\nHow a protein transports lipids.\n\nSources:\nhttps://example.com/source')
+            review = {'plan': {'title': 'Brain health discovery', 'description': 'How a protein transports lipids.'}}
+            caption, replies = tg.post_caption(review, path)
+            self.assertIn('How a protein transports lipids.', caption)
+            self.assertIn('#BrainHealth', caption)
+            self.assertIn('#Science', caption)
+            self.assertIn('#ZENTRPulse', caption)
+            self.assertIn('https://example.com/source', caption)
+            self.assertEqual(replies, [])
+            self.assertNotIn('Draft for your review', caption)
+
+    def test_long_caption_keeps_full_credits_in_reply_and_no_duplicate_video(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            video = root / 'output' / 'draft' / 'video.mp4'
+            video.parent.mkdir(parents=True)
+            video.write_bytes(b'fixture')
+            credits = 'Source creator | https://example.com/asset\n' * 32
+            (video.parent / 'caption.txt').write_text('Meta outage\n\nWhat happened to Instagram.\n\nFootage credits:\n' + credits)
+            tg.w.atomic_json(video.parent / 'review.json', {'status': 'REVIEW_REQUIRED',
+                'video_sha256': tg.w.digest(video), 'plan': {'title': 'Meta outage', 'description': 'What happened to Instagram.'}})
+            state = {'jobs': {}}
+            video_receipt = {'ok': True, 'result': {'message_id': 7, 'video': {'width': 1080, 'height': 1920}}}
+            with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
+                 patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
+                 patch.object(tg.w, 'framing_quality'), patch.object(tg, 'upload', return_value=video_receipt) as send, \
+                 patch.object(tg, 'send_caption_reply', side_effect=[{'ok': False, 'error_code': 429},
+                     {'ok': True, 'result': {'message_id': 8}}]) as reply:
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver(state)
+                self.assertLessEqual(tg.text_units(send.call_args.args[3]), 1024)
+                self.assertIn('What happened to Instagram.', send.call_args.args[3])
+                self.assertEqual(tg.deliver(state), 0)
+                self.assertEqual(send.call_count, 1)
+                self.assertEqual(reply.call_count, 2)
+                self.assertEqual(reply.call_args.args[2], 7)
+                self.assertIn(credits.strip(), reply.call_args.args[3])
+                self.assertIn('#TechNews', reply.call_args.args[3])
+                self.assertEqual(tg.deliver(state), 0)
+                self.assertEqual(reply.call_count, 2)
+
+    def test_clipper_caption_uses_transcript_and_original_credit(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'caption.txt'
+            path.write_text('Paul Auster Interview\n\nCredit: Original creator\nOriginal video: https://example.com/clip')
+            review = {'content_type': 'clipper', 'transcript_words': [{'word': w} for w in
+                'This is how I learned to write sentences.'.split()]}
+            caption, replies = tg.post_caption(review, path)
+            self.assertIn('This is how I learned to write sentences.', caption)
+            self.assertIn('Credit: Original creator', caption)
+            self.assertIn('#Interview', caption)
+            self.assertEqual(replies, [])
