@@ -19893,7 +19893,7 @@
       "created_at": "2026-12-16T01:47:50.530175+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T08:03:07.914147+00:00",
+      "last_attempt_at": "2026-12-24T22:42:48.021250+00:00",
       "stock_reviews": {
         "071e439b10dd90ebf2adff356b6f52fd0439554ddd8955637c8f95b8aa2a357c": {
           "matches": true,
@@ -19952,7 +19952,7 @@
           "reason": "Generic cooking footage showing a red onion being chopped, irrelevant to the video's horror/thriller plot summary."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "79e4525ea0d622a6": {
       "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
@@ -22584,7 +22584,7 @@
       "created_at": "2026-12-21T08:56:59.924577+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T20:33:35.535360+00:00",
+      "last_attempt_at": "2026-12-24T22:42:48.129829+00:00",
       "stock_reviews": {
         "dcf4fdb5e0570e966563a66a2cecbb9e9ba1c672e2598d079d94f3c32253b3b3": {
           "matches": true,
@@ -22651,7 +22651,7 @@
           "reason": "Blank black frame provides no visual context."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "523d80e7711e9ac4": {
       "title": "Professional & disciplined England is just what was needed - Agnew",
@@ -22669,7 +22669,7 @@
       "created_at": "2026-12-21T08:57:00.075164+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T20:34:31.958048+00:00",
+      "last_attempt_at": "2026-12-24T22:42:48.196479+00:00",
       "stock_reviews": {
         "33ce1378fcff006945ca5b33b2337a3516b1f7de8dabe0c07091f3d31eac8dba": {
           "matches": true,
@@ -22736,7 +22736,7 @@
           "reason": "The image shows intricate clockwork gears operating with precision, which effectively serves as a visual metaphor for discipline, a new regime, and a well-oiled system matching the video context."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "452062ea85a67839": {
       "title": "Introducing Claude Conjectures - Anthropic",
@@ -26695,9 +26695,10 @@
       "discovered_at": "2026-12-23T01:40:55.207168+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0494a171c3043f93",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:41:39.572110+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cd793eee1150dd93": {
       "title": "Trump has first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu - ABC News - Breaking News, Latest News and Videos",
@@ -30541,6 +30542,217 @@
       "video_sha256": "470a66b1d254f07dc8a0d110e842766953fcbad22e5aceb0196e48221f3724f0",
       "source_media_sha256": "24577d195f2d8f69ca05c93d298f496dc49237388a6f86eb0768160a06ac3d34",
       "completed_at": "2026-12-24T22:39:43.084126+00:00"
+    },
+    "9108b34ebe3e242d": {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:54:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:42:06.688812+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9108b34ebe3e242d",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:46.140974+00:00",
+      "attempts": 0
+    },
+    "09ee7b1ac1145862": {
+      "title": "Trump says he 'will not sign' bipartisan housing bill, but doesn't threaten veto either - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0tLaEhwanhIY0M1RnVjRi1kRS01T25YUU1iZjBQQnpjdXB3ZFJRa21fc3VMelZHU3BLUjByQzF1LTYySS1rUnc4cFlsSWFvai16ZC1wQXh4N2RONXQ3US1zWk9pN0UzMmYzeTlzRElpZXNNX3lfTml1bE1lWmQ2VWpMWDlfR0M1aGNXcEE0V2VoenRZQnRpX2dUNjjSAaIBQVVfeXFMUC1HdU9CeWNKeVUya0J5YnphcWltYVJNYWdrNDhqMkMtTnNSeDh6bHlRQmo5c1ZadnJmWUhweWJwdjhTTW5iNmlxeUFBZk5KZ3JNWUJoamw1TV8tM2VzLW96V00zMGhQeVJ3UHpDQWZPM1lWUU03ZmZVNjZfOVNGQkM2N2ZBOEI1R2FmenlrM3RQZlpKd0dCSzEycHF3UndMWlBR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T10:50:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:42:44.080817+00:00",
+      "id": "09ee7b1ac1145862",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:46.441274+00:00",
+      "attempts": 0
+    },
+    "e2878ace79509245": {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:53:56+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:42:08.293279+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e2878ace79509245",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:46.630966+00:00",
+      "attempts": 0
+    },
+    "d94accf4ffce4598": {
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T19:16:27+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T22:42:06.296437+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d94accf4ffce4598",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:46.817535+00:00",
+      "attempts": 0
+    },
+    "b9a4ae9cc1595aa1": {
+      "title": "DOJ arrests soldier who made $400,000 betting on Maduro's removal - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPTk1fM2t3N3M2NmpDZmtRejI3RDBmcThDenVjOVRDUGkwa0pRUkVTclB2SnZlYnZoME0xTzl0R1RHZTdKRWNWNHBRdWx0UzFSU0RSeEFuUnlfUnRDQzdQQ0I3ZGFfLUhkTmpTU1NjdXIwbkV5Q01wWHF5WEptTGcxMm1WZVNsUDZaSExuZGt0aWV0b0U0RkZDcVdPUlV2QdIBowFBVV95cUxNLTRlOV9KZDBhY0xsLXJCdm1tMFRfY3VFamhWSUdRbjlNTGpaTUJWZFI4WS03NUh4VE1TY2F2dkUtV2FiS2RTXzdkczM1amcxSGFHSk9JQnF3V3doR05IRkEtX2ZyN20wbC1oQi1uYmYtRFFfcUNxVGxmdWJyR3FiR3VKaG8wQllIYVRlbUNGTURfQlZQZEdSdl9QYjkxa1pGM2Vj?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T09:36:36+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:42:42.943815+00:00",
+      "id": "b9a4ae9cc1595aa1",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.065215+00:00",
+      "attempts": 0
+    },
+    "bb5fc6f828385f6e": {
+      "title": "Pentagon plans to keep National Guard in DC into 2029, 2 US officials say - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2p5bDBock8zT3V3THdCSml4dW9fUEJJamIzcEwwTF9ZYW9veTkyb1Z3TTYwN01lZkhSbUhPb0VyemNTOVQzdVZzbTRSVGdLWks5M21SVlBlRGlKSGxpa2dkMGdib01XVTlDS2lTb1FkWGJFaGtuaUpRV3FkVGFEa1hzR2xBLVI1aUZMb2UxaFIwdG440gGaAUFVX3lxTE5ES1BjTVZfLXhyd1QtQVozSnh1SjJERVc4T2tINkJiRzVVaFc1UGNhdmtjRmpNVW84RklCTUJqN0tUYjBieWxPci05MHhQX3BvNVBPbXoxYldmbnRkLUQtX3ZOQmRxNENZODEzRUtRNlFpZVVZQ2RLQUx5WFEtb2RSV1JwV0R5OUFya0t3TGZSZXUxeHNsVDV0bmc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T08:47:01+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T22:42:45.938682+00:00",
+      "id": "bb5fc6f828385f6e",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.325331+00:00",
+      "attempts": 0
+    },
+    "ef42e035691af87f": {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:42:23.659314+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ef42e035691af87f",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.518418+00:00",
+      "attempts": 0
+    },
+    "a4d57188f98685d5": {
+      "title": "Can you name every Sports Personality of the Year winner?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cgjn65n2977o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:42:36.474094+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a4d57188f98685d5",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.661111+00:00",
+      "attempts": 0
+    },
+    "6320d9ae013ccafa": {
+      "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cmgre828ggk4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:42:36.623130+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6320d9ae013ccafa",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.806930+00:00",
+      "attempts": 0
+    },
+    "d194477d1d614245": {
+      "title": "Can you name Prem rugby's all-time top try-scorers?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T22:42:36.757337+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d194477d1d614245",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T22:42:47.938782+00:00",
+      "attempts": 0
+    },
+    "10baf6f79c2edaaa": {
+      "id": "10baf6f79c2edaaa",
+      "title": "Nereus - NOAA Ocean Exploration",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T22:43:47.310861+00:00",
+      "created_at": "2026-12-24T22:43:47.310878+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-nereusv4-video/nereus-v4-1920x1080-1.mp4",
+        "title": "Nereus - NOAA Ocean Exploration",
+        "description": "Nereus - deep-ocean video from the NOAA Ocean Exploration media gallery.\n\nDESCRIPTION\nMay 26, 2021. Woods Hole Oceanographic Institution engineer Casey Machado talks about the importance of building on experience and what it takes to push the boundaries of innovation. Learn more\n\nCREDIT\nNOAA Ocean Exploration, 2021 Technology Demonstration\n\nSOURCE\nItem page: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2102-features-photolog-media-nereusv4-video/\nGallery: https://oceanexplorer.noaa.gov/multimedia/\nExpedition: 2021 Technology Demonstration\nExpedition year: 2021\n2 resolution variants published; this is the highest-resolution copy.\n\nRIGHTS\nPublic domain. Per the NOAA Ocean Exploration media kit, all imagery and video\nproduced by NOAA Ocean Exploration is \"in the public domain and should be\ncredited to NOAA Ocean Exploration.\" As a work of the United States Government\n(17 U.S.C. sec. 105) it is not subject to copyright; no restrictions on reuse,\nmodification, redistribution, or commercial use.\n\nThis mirror is an unmodified preservation copy of the highest-resolution file published (nereus-v4-1920x1080-1.mp4). Mirrored to archive.org by the Hessel Digital Library for preservation access.",
+        "attribution_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-nereusv4-video",
+        "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 106.9,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "626d52750e7ee287": {
+      "id": "626d52750e7ee287",
+      "title": "Youthprise Summit - Organizations Serving Youth",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T22:45:36.361275+00:00",
+      "created_at": "2026-12-24T22:45:36.361295+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Youthprise_Summit_-_Organizations_Serving_Youth/Youthprise_Summit_-_Organizations_Serving_Youth.mp4",
+        "title": "Youthprise Summit - Organizations Serving Youth",
+        "description": "The Youthprise Summit: Accelerating Leadership and Innovation Beyond the Classroom was held on October 9, 2013 at the Science Museum of MN. SPNN Youth Producers were there to interview attendees about their impressions of the conference.",
+        "attribution_url": "https://archive.org/details/Youthprise_Summit_-_Organizations_Serving_Youth",
+        "creator": "Saint Paul Neighborhood Network",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 139.02,
+        "language": "English",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "video_sha256": "61d9df3f3d3be86311cba0f377d951fe49efb341f5c665712500235c3f5af724",
+      "source_media_sha256": "ef39a0b2e414ae45ea31707cf647139af06115ecb5d0bac850b7e46d6365a158",
+      "completed_at": "2026-12-24T22:46:03.652795+00:00"
     }
   },
   "budget": {
@@ -30549,9 +30761,9 @@
     "pixabay": 45,
     "ai": 96
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 6,
   "content_batch": {
-    "category": "movies",
+    "category": "president",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -30559,29 +30771,41 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T22:34:14.399530+00:00",
+    "started_at": "2026-12-24T22:42:47.978540+00:00",
     "attempted_ids": [
-      "d3be46b6a56bf096",
-      "7453cff927b1d00d",
-      "02a4db220374cc29"
+      "aaa1ae06fb6f3f87",
+      "1cdab71977209f86",
+      "523d80e7711e9ac4",
+      "10baf6f79c2edaaa",
+      "626d52750e7ee287"
     ],
     "completed_ids": [
-      "02a4db220374cc29"
+      "626d52750e7ee287"
     ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 3,
+    "ai_requests_by_candidate": {
+      "aaa1ae06fb6f3f87": 0,
+      "1cdab71977209f86": 0,
+      "523d80e7711e9ac4": 0
+    },
+    "attempted": 5,
     "completed": 1,
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "categories_deferred": [
+      "movies",
+      "culture",
+      "sports"
+    ],
+    "finished_at": "2026-12-24T22:46:03.658563+00:00",
     "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 5,
-      "discovered": 7,
-      "eligible": 3,
-      "attempted": 3,
-      "already_tried": 2,
-      "metadata_rejected": 2
+      "queries": 6,
+      "discovered": 3,
+      "eligible": 2,
+      "attempted": 2,
+      "already_tried": 1,
+      "metadata_rejected": 0
     },
-    "finished_at": "2026-12-24T22:39:43.089243+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -30825,20 +31049,20 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "b2f765983ad77ba27e4aa5e45e10f064d67565d6a639f45e6a74f63a80ce1215": {
+      "status": "DELIVERED",
+      "video_sha256": "61d9df3f3d3be86311cba0f377d951fe49efb341f5c665712500235c3f5af724",
+      "started_at": "2026-12-24T22:46:05.623786+00:00",
+      "message_id": 159,
+      "completed_at": "2026-12-24T22:46:09.522328+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -30851,7 +31075,19 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
     }
   },
-  "local_query_cursor": 42
+  "local_query_cursor": 48,
+  "local_source_bank": []
 }
