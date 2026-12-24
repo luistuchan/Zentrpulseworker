@@ -12576,11 +12576,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-23T01:42:18.001651+00:00",
+      "last_attempt_at": "2026-12-24T21:00:32.317168+00:00",
       "stock_reviews": {
         "aef25125f0b619c00e6d93c633a0cf808e02deab609567be3839b5e862061a5d": {
           "matches": true,
@@ -12617,9 +12617,90 @@
         "21e3e109ef8c83f7164acd6f5346937b448aa18349052fd196567f74a3f1d4df": {
           "matches": true,
           "reason": "Shows a person working at a production mixing console with monitors, effectively illustrating the creative production aspect."
+        },
+        "5eb0df5d40c0d70b64c1de6e679d59794aea497aee9c3340a9b281decf7f1fd8": {
+          "matches": true,
+          "reason": "The clip shows modern dance performance, which relates directly to the K-pop dance startup topic."
+        },
+        "380f3a2cd4cf8fe01d58605eaa82cd569b10aba08c6ed92ac1589049b66f7812": {
+          "matches": true,
+          "reason": "The clip shows expressive dancing under stage lighting, fitting the theme of a K-pop dance startup and upcoming group."
+        },
+        "20b599243a9ebee1ac425dc4d95dcbcf677d8191341604834ed0956b31682507": {
+          "matches": true,
+          "reason": "The clip shows a dancer performing on a stage with vertical lighting, aligning well with the overall topic of dance startup and group preparation."
+        },
+        "25a3ce56556872006ad3d568d3ea8d47d10da09dff296d6854b95fce6532f02d": {
+          "matches": false,
+          "reason": "The clip shows classical ballet pointe work and mirror reflection, which does not fit the modern K-pop dance startup context."
+        },
+        "7daeb7260253d35435663c54c538f46e2bd83958648b4fcdb78f8103c55e7a5f": {
+          "matches": false,
+          "reason": "The frame shows a photo shoot in a studio with a single dancer and photographers, which does not relate to the K-pop dance startup or boy band topic."
+        },
+        "b2fec799171b2c269ce55cb2776544939f08fb8fd5ba67955fa840c20bc728cb": {
+          "matches": false,
+          "reason": "The image features a solo ballerina practicing ballet in a studio, which is unrelated to K-pop dance startup news or a boy group."
+        },
+        "2f476d17e850f8e03ff7ade450dfb27d2d0eef03a37c934394ce0df758333f9a": {
+          "matches": false,
+          "reason": "This candidate shows a close-up of someone playing an acoustic guitar, which is unrelated to the context of a K-pop dance startup."
+        },
+        "26eaa7e94210e565bde7968219d5d9d97de8cd67b0fad511b2aafb1f438aaa63": {
+          "matches": true,
+          "reason": "The frame depicts a group of dancers performing choreography outdoors, which relates to the overall topic of dance and a new group prep."
+        },
+        "838bbc94b66df2a2fcd53aa984756099eddc95933c623f651485f943c007a48b": {
+          "matches": false,
+          "reason": "The video is about a K-Pop dance startup raising funding, whereas this candidate shows generic financial analysis or stock trading footage."
+        },
+        "a1e2d36b4a31ef3e1de10ff8af0e14b03ad691a3567089bddc0e52da2f287e1f": {
+          "matches": false,
+          "reason": "The candidate shows a smartphone with stock market data, which is unrelated to a K-Pop startup raising funds and preparing a boy band."
+        },
+        "7f208420adedb94035c9e5d1beb59b171cc551d695c7c68ef0e42b8365c410b7": {
+          "matches": false,
+          "reason": "This frame shows financial charts and trading data, having no meaningful connection to the K-Pop industry or startup funding news."
+        },
+        "53804c3046d2d65ecc78b263cb9836ef59452a6f344255c386d2615ac530b416": {
+          "matches": false,
+          "reason": "The scene depicts financial analysis and note-taking, which is irrelevant to the topic of a K-Pop dance startup."
+        },
+        "26dbe4649d09d1508fb3e9156a618f7209524ca4ac20e1ec2de006a7c9bf6bd4": {
+          "matches": true,
+          "reason": "The shot of a laptop displaying charts and financial data is relevant to the startup securing funding and investments."
+        },
+        "f9940e6ee4561e9e49898ac3e1eb1c7d7bef8c014a9e0403d46e1f09943ad368": {
+          "matches": true,
+          "reason": "The business presentation with charts on screens effectively illustrates corporate funding and business growth."
+        },
+        "0e6022064e9a53d23cda9d5f76df8fe96acc353e7e14a122e3040b9e1d195f79": {
+          "matches": true,
+          "reason": "A person working at a desk with financial charts on the screen aligns well with startup business operations and funding discussions."
+        },
+        "d86dcc23a0f44c4e1ee0ca98d1577ceb310c05e563689a884aa29eee04cfd90e": {
+          "matches": true,
+          "reason": "The detailed shot of a person looking at financial charts on a laptop supports the context of corporate funding and startup management."
+        },
+        "47a1a01f3600db2d027f4898454e8d3fdfc34584512bb7108d7edbe0ce46c196": {
+          "matches": false,
+          "reason": "The footage shows an aerial view of a European city square with a cathedral, which is unrelated to the K-pop startup or funding topic."
+        },
+        "60b6f0661058eb7b4d0904c2ecfde9eedb8e517bf3bb2c06f3b97dd9674ec0f5": {
+          "matches": false,
+          "reason": "The footage shows a riverside highway and cityscape in Europe, lacking any meaningful connection to K-pop dance or business funding."
+        },
+        "05dc9a4eb80a465abd054a46c0f6699000e2d2c2ab66ce9d58e7d52216110f8b": {
+          "matches": false,
+          "reason": "The footage shows the Eiffel Tower in Paris, which is unrelated to the news about a K-pop startup and investments."
+        },
+        "869eb198ab4fb9ccb53d037632f8f931f611df15cf56e65014944641d85a67f3": {
+          "matches": false,
+          "reason": "The footage shows a generic blue glass skyscraper and cloudy sky, which is too unrelated and generic for the specific video topic."
         }
       },
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -13143,11 +13224,11 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.587521+00:00",
       "id": "51cacd6044bf299f",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
-      "attempts": 3,
+      "attempts": 4,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-23T01:41:42.119413+00:00",
+      "last_attempt_at": "2026-12-24T21:00:17.388254+00:00",
       "stock_reviews": {
         "b9af6dd18c3e07b263e38c9dd8663522c924e5a1da156248815acefa59d6541a": {
           "matches": true,
@@ -13327,7 +13408,7 @@
         }
       },
       "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Evidence quote not found in fetched source"
     },
     "38240a4c5a47e58b": {
       "title": "The Nigerian girls filming their way back to school",
@@ -15116,9 +15197,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:50.871087+00:00",
       "id": "f8a8c7e5bdd39bec",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:18:55.992026+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T21:01:08.726914+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "13624010b1453f64": {
       "title": "Korea's PHANTOM OF THE OPERA Producer Says the Country Needs Three or Four More 1,500-Seat Musical Theaters - NewsBreak: Local News & Alerts",
@@ -15131,9 +15215,90 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:51.155098+00:00",
       "id": "13624010b1453f64",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-10T12:18:56.152461+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T21:01:23.396027+00:00",
+      "stock_reviews": {
+        "f8c4204a1f69a1649cc73e47a3d08f25e3bb792f1689ec132de09200e1698cb0": {
+          "matches": false,
+          "reason": "Shows someone playing an acoustic guitar, which is irrelevant to the topic of musical theater venues and capacity."
+        },
+        "1401c1fe037cf07e6ac441efe6cf375fd15568d752b7a90c49840ba191ce99eb": {
+          "matches": true,
+          "reason": "Features a person wearing a theatrical mask, which directly relates to musical theater productions like The Phantom of the Opera."
+        },
+        "273d98b83da3759db176497e84cf66a7b7fe0321cf23d5dfa9257f991405b455": {
+          "matches": true,
+          "reason": "Shows red stage curtains opening, which is relevant to musical theater performances and theater venues."
+        },
+        "1464bb99970ea6a42e51cca10b0f46161aefd8a489eaac2a0443f58a071b3b3b": {
+          "matches": true,
+          "reason": "Shows the interior of a modern auditorium or theater venue, which directly relates to the topic of needing large musical theaters."
+        },
+        "d5856dcc76a01989ae94f0a9921c0e9ec2357ecf2e166e7336c1ca92a86626ad": {
+          "matches": false,
+          "reason": "Shows an individual playing drums in a small room, which does not relate to large musical theater venues or stage productions."
+        },
+        "b8045377ed6522d96556a417b3118b1fc8c131d96ff3113b5a95b57a755770a0": {
+          "matches": true,
+          "reason": "Shows a live stage performance with a band and an audience, relevant to the topic of musical theater and theatrical venues."
+        },
+        "3f2b0eacbce4369708166ec2fd85bea8b433362ad01253db423251ca12f1b3d8": {
+          "matches": true,
+          "reason": "Shows a stage lit up with theatrical lighting during a live event, fitting the theme of large theater venues and stage productions."
+        },
+        "e5f4915793ab195f52c092e1929c93efe22bc69ba20876dfb86267b819e69a14": {
+          "matches": false,
+          "reason": "The wheelchair is completely unrelated to musical theaters and the South Korean musical industry."
+        },
+        "18321535be7c0a04552fb9c59e4531449e30006ed8d0671a6d1f8d29b9cc0371": {
+          "matches": false,
+          "reason": "An outdoor swing set in the forest has no connection to musical theaters or theatrical productions."
+        },
+        "a42a117087bd61d8d7ed7a40a0126b6b9a4d471c2b55325b6b81911c50e4041e": {
+          "matches": false,
+          "reason": "A playground swing set is unrelated to the topic of South Korean musical theaters and stage venue capacity."
+        },
+        "5853bf91f1760f7498fd5d0c3784da7b74f7222203e7bc9e54969c5106299d59": {
+          "matches": false,
+          "reason": "An empty outdoor swing overlooking a landscape is unrelated to large musical theater venues."
+        },
+        "de92ce520bf18fad96b31a8fd187d3034db4071d4990fb75562ddf0f742e6f15": {
+          "matches": false,
+          "reason": "Generic scenic beach footage, unrelated to musical theater venues or industry growth in South Korea."
+        },
+        "6ad8d3579e5bc05412ff6b70758005331dfc448436da34e591d6da44817368a9": {
+          "matches": false,
+          "reason": "Exterior view of an ordinary building streetscape, unrelated to large 1,500-seat musical theaters."
+        },
+        "2a512ea0d79742af990c9c23b1529a18c7c3318bb717d99732ba0d1cf13b1c25": {
+          "matches": false,
+          "reason": "Street view with soap bubbles floating in front of a classical building facade, not meaningfully related to musical theater production."
+        },
+        "c71a1bdfbf22ee71f0d6db1b20987b5ef3d67e9edecd275fae626a850b1ce25f": {
+          "matches": false,
+          "reason": "Silhouette of a couple at sunset, generic and unrelated to the topic of theater infrastructure or ticket sales."
+        },
+        "902f4b9f8b91b4b9e7da310ebdaf5c6bb757802c67110a7c7cb620fa59543ad5": {
+          "matches": true,
+          "reason": "The grand interior hall with classical architecture and people gathering is suitable B-roll for large performance venues or theaters discussed in the video topic."
+        },
+        "f56f56506d9bbeedc56f14331fdcea8134879a9aa493407e4b498f126cb8a492": {
+          "matches": true,
+          "reason": "The grand interior of an ornate building with chandeliers relates to the theme of large theater venues and performance halls."
+        },
+        "fa089467d6a3fe3f8e75372f0061cc9cef5637b611e8975576174c5eaa27c9e0": {
+          "matches": false,
+          "reason": "An aerial view of an autumn forest is generic landscape footage unrelated to musical theater production or venue size."
+        },
+        "f60d720232919cb9ca93ba9722e325b546c6c136e787b8fd600d67f8dbd448ec": {
+          "matches": false,
+          "reason": "An exterior view of a large white mosque is culturally and contextually unrelated to musical theater venues in South Korea."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "eb129eddc128e9d5": {
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
@@ -15485,9 +15650,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:39:14.158921+00:00",
       "id": "593be881b4040e0f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-11T00:39:20.191757+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-24T21:02:01.420369+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "5b6b55f7a19b2fd2": {
       "title": "Raging floods deluge parts of northeast Afghanistan",
@@ -25146,12 +25314,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:59.005935+00:00",
       "id": "07da4820acf9cbd2",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-22T22:15:05.356754+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:41:43.656050+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. Network request failed after bounded retries"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7e4ded6d10752af0": {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -25793,12 +25961,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:28.616549+00:00",
       "id": "e72d340220a134c9",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:25:35.132911+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:42:54.725035+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
     },
     "9ce86d0dcdd0e7ce": {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -25943,12 +26111,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:25.866859+00:00",
       "id": "d19c3857c4eb7c59",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:25:36.058486+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:45:31.511095+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "b6dd681ea10e8144": {
       "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since Covid",
@@ -26214,12 +26382,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:31:40.751644+00:00",
       "id": "c8cfa1807ae26af1",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:31:41.507457+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:46:11.978066+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "dc37c535d0424551": {
       "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
@@ -29475,17 +29643,206 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T20:40:50.243082+00:00",
       "attempts": 0
+    },
+    "278637c706149a50": {
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:30:39+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:55:57.963752+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "278637c706149a50",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:32.437737+00:00",
+      "attempts": 0
+    },
+    "992472cf170a73c0": {
+      "title": "Trump says he'd 'stand by' Hegseth even if he's impeached - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWdjalZiaER0Z1o4Z0tSRnF4dXAwVkxoTG42eXl4aDlNNkNRQmhRZ2ZkZ25KODYyaC04S2o4ZlZ2ZlRLNV9MVk9qc3hOSTR3Nkk0SmQ5QkdWMTBDZmRacmVOVGZIVDY2aWhmUjFBcUNLczdQYU5WNWowcjh6VWltV1pDSURYYWh1ZWs1cUZlbVhCVWJVNlNSSmtia2tBOFNVVEHSAacBQVVfeXFMTzduNEwybzhOTzNoNE1ySGRuMm1EUlJkWDJ6RHF2c1NhOWVmQzZWaW03eG82WWdEb2RwbUttUUNmNWRKcWdlRXhhSTBtXy00NGREQ3Y1N2hYc0FXZTBnb2JQMGQxb1Z6ZnA4Rmc5R0VxbVhWSUNOVFpBeGZyYlg1d1VNdjJIdlJYdDRWWENucWdkbVdJR1I0MnVlRkRBOTdRSmtlTzFpMHc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:22:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:56:29.544654+00:00",
+      "id": "992472cf170a73c0",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:32.668477+00:00",
+      "attempts": 0
+    },
+    "fdd5e0b851ec2b36": {
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:24:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:55:58.130767+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fdd5e0b851ec2b36",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:32.836691+00:00",
+      "attempts": 0
+    },
+    "7238a305ec886fa8": {
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:19:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-24T20:55:58.275847+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7238a305ec886fa8",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:32.982141+00:00",
+      "attempts": 0
+    },
+    "46ecdd3465de4f59": {
+      "title": "Judge dismisses lawsuit to block Trump’s presidential library in Florida - NBC News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJqenV6ZVV6UENja2otVXBtYUFIVXV0cmN5Ym96V3VSYjRtcV9CYlRIcGNlNzJLU1BZT2hGbHRuaWhCR2VUQjBvb19hWTJVMi0xVXpDcWx5TTR5WU5qVkstVTdwTk1ITHJ6cXlUaHEzSzVDYkQxZDRCczhLZHY3bVlZNHZka1FLNlpEMzUtdnZ4aTJDQmJhc2pqVi00U215MzJfUFNHbHl1WlRWOTZHNktydy1IeHNmMXY4M2g0Yw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:20:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:56:28.067639+00:00",
+      "id": "46ecdd3465de4f59",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:33.167725+00:00",
+      "attempts": 0
+    },
+    "1b68f32e24eda5de": {
+      "title": "US nearing deal with Russia to free multiple jailed Americans: Sources - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcjc5ZG5MMnVQdGRXcVpoQmRNdWlwcmgwVGlKRTAxbTd4d2Jjd0ZmMVplTk5jYlVPMlZoTkQyYUhxT2tGRnV6TFRRSlplVUJYa0FnVG14VjZFUnMxZ09jM3R5a0JzQW1ORVNBM0FVX1UtSTBEQk5hRzl6U1VTT1VDTkhEOWUxZWdLNWduN2pDNDM4bFZabk0wZlFQd01XTGZNMzdB0gGoAUFVX3lxTE5ZbURadTgzdXRkT1p5dHhwYXMwQ2wtOGI4cDg2aWxrbDd4YWstSUprczcxYVp5ODFzZFFxOGJ3U1hxam80NXpVdmFNSFhFUllYYlZ5QmR6RE5TUWdhMVBObmxvN2pKcDNnaTJveHRQVGx1UmNjbXJnNVExQVdRRzNpWmEzZHNqWVlETXBtQm1GcmJpeDFwQk5mN3NrVEtrMEVwSjhqR0NRVg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T05:10:44+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-24T20:56:27.880701+00:00",
+      "id": "1b68f32e24eda5de",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:33.416146+00:00",
+      "attempts": 0
+    },
+    "108cdd206414071c": {
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261215075924.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:21.073794+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "108cdd206414071c",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:33.612141+00:00",
+      "attempts": 0
+    },
+    "418001a768e34548": {
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261215075921.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:21.241117+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "418001a768e34548",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:33.777280+00:00",
+      "attempts": 0
+    },
+    "3451a59583a7a1f7": {
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:21.421141+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3451a59583a7a1f7",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:33.953993+00:00",
+      "attempts": 0
+    },
+    "e5cfdf2823d87402": {
+      "title": "Draper won't make injury comeback in Australia",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:22.857268+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e5cfdf2823d87402",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:34.069608+00:00",
+      "attempts": 0
+    },
+    "3960783c89afb30a": {
+      "title": "Darts legend auctions toe 27 years after amputation",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/c5n4eddv7n4eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:23.109525+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3960783c89afb30a",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:34.196846+00:00",
+      "attempts": 0
+    },
+    "f0f990a801de0a35": {
+      "title": "Why penis injections became a Winter Olympics talking point",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/czeje06yk4eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-24T20:56:23.254620+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f0f990a801de0a35",
+      "status": "QUEUED",
+      "created_at": "2026-12-24T20:56:34.337101+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-24",
     "reset_timezone": "America/Los_Angeles",
-    "pixabay": 32,
-    "ai": 67
+    "pixabay": 44,
+    "ai": 89
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 0,
   "content_batch": {
-    "category": "music",
+    "category": "world_news",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -29493,42 +29850,43 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T20:40:50.286029+00:00",
+    "started_at": "2026-12-24T20:56:34.369162+00:00",
     "attempted_ids": [
-      "07da4820acf9cbd2",
-      "e72d340220a134c9",
-      "53dcbf8261fa094b",
-      "d19c3857c4eb7c59",
-      "c8cfa1807ae26af1"
+      "51cacd6044bf299f",
+      "32839eaf71358833",
+      "f8a8c7e5bdd39bec",
+      "13624010b1453f64",
+      "593be881b4040e0f"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "07da4820acf9cbd2": 0,
-      "e72d340220a134c9": 0,
-      "53dcbf8261fa094b": 9,
-      "d19c3857c4eb7c59": 0,
-      "c8cfa1807ae26af1": 3
+      "51cacd6044bf299f": 3,
+      "32839eaf71358833": 8,
+      "f8a8c7e5bdd39bec": 3,
+      "13624010b1453f64": 8,
+      "593be881b4040e0f": 0
     },
     "attempted": 5,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 17,
+      "discovered": 15,
       "eligible": 0,
       "attempted": 0,
-      "already_tried": 12,
+      "already_tried": 10,
       "metadata_rejected": 5
     },
     "deferred_draft_ids": [
-      "53dcbf8261fa094b"
+      "32839eaf71358833",
+      "13624010b1453f64"
     ],
     "categories_deferred": [
-      "president"
+      "music"
     ],
-    "finished_at": "2026-12-24T20:46:50.864516+00:00",
-    "gemini_request_attempts": 12
+    "finished_at": "2026-12-24T21:02:32.855000+00:00",
+    "gemini_request_attempts": 22
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -29788,5 +30146,5 @@
       ]
     }
   },
-  "local_query_cursor": 20
+  "local_query_cursor": 21
 }
