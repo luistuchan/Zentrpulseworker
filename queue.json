@@ -13031,11 +13031,11 @@
       "headline_score": 1,
       "discovered_at": "2026-12-08T04:22:45.911910+00:00",
       "id": "8de4a86ed5a99ce3",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-08T04:22:51.885233+00:00",
-      "attempts": 4,
+      "attempts": 5,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T21:32:22.031638+00:00",
+      "last_attempt_at": "2026-12-25T21:08:48.040270+00:00",
       "stock_reviews": {
         "f7afebe507be918bc76bf5d46df02875756a3b98f5c70fe0fb88b95b4850cf08": {
           "matches": true,
@@ -13172,8 +13172,61 @@
         "c853842d875f0a45fd8d95986228705304cc32acdbf6c7648e11ed78027b2884": {
           "matches": false,
           "reason": "Abstract colorful swirling patterns do not meaningfully relate to the topic of blood sugar or skeletal muscle."
+        },
+        "1a723a659461d884bd4dcbaa5d812ef20ac9f73f3d663205d8f80ce8812281c3": {
+          "matches": true,
+          "reason": "The frame shows a person doing pushups, which effectively illustrates skeletal muscle activity related to the topic."
+        },
+        "113252df63962d3cc63dae7c751985cb51f915465ff6395f1039cb8fbdc560ce": {
+          "matches": true,
+          "reason": "The frame depicts a person exercising on gym equipment, fitting the theme of skeletal muscle and physical exertion."
+        },
+        "3a5e998bb3158710b63e4ed2a9274409fb60ebd1da542b01dccfe24f1d65ad98": {
+          "matches": false,
+          "reason": "The frame shows a static person in swimwear against a plain background, which is unrelated to the context of skeletal muscles or blood sugar regulation."
+        },
+        "775f5b1a6a43e66ace9c4fa04603205b861bcd7d6b8868e490c719c463106d5c": {
+          "matches": true,
+          "reason": "The frame clearly depicts human muscle and skeletal structure, directly relating to skeletal muscle and diabetes research discussed in the video."
+        },
+        "c839042fade22662d1dd7a0a9955fb20b482c0932da541365f550d95663ae557": {
+          "matches": true,
+          "reason": "The microscopic or cellular animation aligns well with biological processes like blood sugar clearance and cellular pathways mentioned in the video."
+        },
+        "b7046ac54f4975ede9ff2b9dc489a14ea56d013863c2764c5c1f97755cf783f5": {
+          "matches": true,
+          "reason": "The medical setting showing a blood draw or treatment preparation is relevant to diabetes testing and medical research mentioned in the video."
+        },
+        "738cf5fceaf1694913de311382c4c5aef9761f362b53a3d6739dcffc17ece668": {
+          "matches": true,
+          "reason": "The medical setting and patient preparation relate appropriately to diabetes treatment and medical procedures discussed in the video."
+        },
+        "0e7bbd8f9a207f9235d1dc0d1468635b2c2753781c8a9641d15729dab421c533": {
+          "matches": true,
+          "reason": "The frame clearly shows a muscular physique in a gym setting, which directly illustrates skeletal muscle, a key component of the video topic."
+        },
+        "2b5a000a428b405550b950b1a949abf6ed10dba4ce9ce7f32813b733c05afd31": {
+          "matches": true,
+          "reason": "The frame depicts a muscular shoulder and back of a person, supporting the discussion of skeletal muscle and physical conditioning related to the video."
+        },
+        "5a5cbb576977776f32fb4a259f1c0b00a5ddb6d4d4aeaa97718e847d984d2a2a": {
+          "matches": true,
+          "reason": "The animation of a biological cell is relevant to the topic of cellular mechanisms and pathways related to blood sugar regulation."
+        },
+        "b29cb75b381c15a4e7a074285ed2923a929bb987bf3cf127a3c5b71cebc45ea7": {
+          "matches": false,
+          "reason": "An empty glass with a falling pill is generic and unrelated to the specific topic of muscle cells and blood sugar pathways."
+        },
+        "4fa9d5604340372dd26ce385c1d28b3b4af9f86c11854f9784c8c882a1feaafc": {
+          "matches": false,
+          "reason": "A cracked egg in a pan is unrelated to the topic of diabetes research or muscle metabolism."
+        },
+        "f3c9a0b20ddcfd224c8ec3b6ddab211189ef11ca3391b17890ec41520fcc21d5": {
+          "matches": true,
+          "reason": "The microscopic or molecular style abstract animation works well as illustrative B-roll for scientific discoveries involving biological pathways."
         }
-      }
+      },
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "87220e532308cea4": {
       "title": "The Science Behind Project Hail Mary | Book, Movie, Cast, Andy Weir, Sci-Fi, Aliens, Relativity, & Ryan Gosling - Britannica",
@@ -15922,12 +15975,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T02:25:56.715099+00:00",
       "id": "3a1183a0d7846f0d",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-11T02:26:03.117731+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T15:50:39.303761+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "c5eb096928803663": {
       "title": "Who is Time Person of The Year Dario Amodei?",
@@ -16039,12 +16092,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T05:03:42.152966+00:00",
       "id": "421db2485944a785",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-11T05:03:49.039749+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T15:50:57.607569+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "22ff19087c67453a": {
       "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
@@ -21242,9 +21295,30 @@
       "discovered_at": "2026-12-16T01:54:39.990433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0e4335196445080e",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:50.348670+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-25T21:08:34.125868+00:00",
+      "stock_reviews": {
+        "8d194833d08d9a38e91e85dff9bf1b8502f87fa7cab53e084d63c0a64251b98a": {
+          "matches": true,
+          "reason": "The frame depicts researchers in a laboratory setting working together, which fits well as illustrative B-roll for NASA interns and mentors collaborating on aerospace projects."
+        },
+        "d6ec24f2cca5368b6873a3f27a0207c57442ce923f5926c323b1bda923086d0a": {
+          "matches": true,
+          "reason": "The footage shows a lab technician handling scientific equipment, supporting the video topic about technical work and mission design at Johnson Space Center."
+        },
+        "4e4409111d904d898bc779d7ffc4cc303df9d1f346d609e81ec327a286a0e476": {
+          "matches": true,
+          "reason": "The shot of a specialized testing and analysis device operated by lab personnel fits the context of hardware testing and software integration for space missions."
+        },
+        "ca2499290c37b4e64279c8642cb39b23a41bedfc70b984c7f23d7fccbb4a18ee": {
+          "matches": true,
+          "reason": "The image features a researcher conducting tests with lab tubes, appropriately serving as B-roll representing technical analysis and development work."
+        }
+      },
+      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
     },
     "93eeb8bc2a58d271": {
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -22366,9 +22440,12 @@
       "discovered_at": "2026-12-21T08:56:38.704464+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6eec44e877c4a81f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T08:56:58.776421+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-25T21:07:47.289984+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "6b2d31e62361a97a": {
       "title": "Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO",
@@ -22382,9 +22459,82 @@
       "discovered_at": "2026-12-21T08:56:38.947564+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6b2d31e62361a97a",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T08:56:59.003047+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-25T21:08:01.909184+00:00",
+      "stock_reviews": {
+        "be0d90fdba0f97b8108e6cad6ef62e1a0f683460bba99a0c19c684ec5d943cd5": {
+          "matches": false,
+          "reason": "The image shows a generic outdoor ground level shot with a dark silhouette and blurred trees, which is unrelated to iShowSpeed, sneakers, bullet trains, or Grand Theft Auto."
+        },
+        "95b7baf496cca911c3142cd957e24f89dc98a7f05838cf1ba9eb21d34c0de0eb": {
+          "matches": false,
+          "reason": "The footage shows a group marathon running outdoors, which is not relevant to iShowSpeed launching a new sneaker."
+        },
+        "5a4c89b32e15c779a567b357dd2984683f2ce215c1fa4fdcd1fbea766973f931": {
+          "matches": false,
+          "reason": "The shot depicts a runner on a beach in black and white, lacking relevance to the sneaker launch topic."
+        },
+        "8e4b35afbe7077673658e9c3f66bea2e11f8751b4b9eae839ffd7e118ee018fe": {
+          "matches": true,
+          "reason": "This close-up shot focusing on sneakers and walking legs directly illustrates the sneaker launch topic."
+        },
+        "d0858d467f88a75d659254092dd797f7a05f45335f9041034e6424b93b2ad216": {
+          "matches": false,
+          "reason": "The low-angle shot of runners' feet is too blurry and generic to serve as effective B-roll for the sneaker topic."
+        },
+        "af290c79afc63fecbf5fc85a2196b6cc39cb7d75de808fac36747f4bd7f5f37a": {
+          "matches": false,
+          "reason": "The frame shows a generic clothing rack unrelated to the topic of iShowSpeed's sneakers or other video segments."
+        },
+        "a4b13f2b989570a21f573eaa4ab2b90a2fb611ed0713eeab8caf198f85842bc4": {
+          "matches": false,
+          "reason": "The top-down view of people walking in a large hall is generic and lacks meaningful connection to the specific news items in the video."
+        },
+        "1337f95a17485f20e692e906410f21bbc17c4da4505ab63b67d3503d2c072454": {
+          "matches": true,
+          "reason": "The close-up shot of white sneakers directly illustrates the segment about iShowSpeed launching his new sneaker design."
+        },
+        "6e8f9293831ff2aabf27dc5fd78660c6ff424f5cee41b557ed2487536162d22e": {
+          "matches": false,
+          "reason": "The busy city street scene is generic and does not meaningfully relate to the specific stories discussed in the video."
+        },
+        "e1883b414ddcc10b67986fca46b19ad22dfdf16dc10cab9ce686bf561e83dcee": {
+          "matches": false,
+          "reason": "An alarm clock is unrelated to the video topics of iShowSpeed sneakers, GTA VI, or BeReal."
+        },
+        "58c9216d9c520c0c85c681e84e3d54bc963c9378de9eb38b4379cda5ed4fa31e": {
+          "matches": false,
+          "reason": "An alarm clock is unrelated to the discussed news stories."
+        },
+        "589772c1d0d7c9aa3a30b892a6a8417523ee31784ab39798299c1fc2a8bacf3f": {
+          "matches": false,
+          "reason": "A technical clock or instrument gauge is unrelated to the video topics."
+        },
+        "ba657217363e995255e1afec3ef10c35541f36d65b203d304a6aade25659725a": {
+          "matches": false,
+          "reason": "A chess game is unrelated to the news stories mentioned in the video context."
+        },
+        "23f44b8773aba24c04addabf1d46dae53ca3fee4d99f0b908f55480de246da7e": {
+          "matches": true,
+          "reason": "The fast-moving aerial view of a city street visually relates to the theme of speed, bullet trains, and moving quickly mentioned in the video context."
+        },
+        "0b43385fea68ac55018acf908022cec61cffda14fe34fdec0a7c86db724c0ab4": {
+          "matches": false,
+          "reason": "Abstract blue and white fluid motion is generic and does not meaningfully relate to the topics of sneakers, bullet trains, or Grand Theft Auto."
+        },
+        "487e637df069cd5349bc748ffbe037b6a51f97537d7a92725b853f1b593f1080": {
+          "matches": true,
+          "reason": "The perspective from inside a moving vehicle at night with motion blur captures the sense of high speed and movement relevant to the bullet train and moving quickly theme."
+        },
+        "fd7a638f156ac15527f15343c9128d58a7052af5ed036639060af5b9d987112b": {
+          "matches": false,
+          "reason": "A scenic coastal city timelapse at twilight is generic background footage and does not connect to the specific stories about iShowSpeed, sneakers, or GTA VI."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "a48b1c4a5ea2aa4c": {
       "title": "The “Creator Universe” shows the biggest YouTube channels of 2026 in every country",
@@ -27482,9 +27632,10 @@
       "discovered_at": "2026-12-23T20:57:34.205666+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "355f47cf0448fcf1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T20:57:52.313206+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "800a8b43ffd9444a": {
       "title": "‘Criminal Consequences’—President Trump Lands Gianni Infantino in Political Hot Water - Sports Illustrated",
@@ -27497,12 +27648,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T20:57:48.846540+00:00",
       "id": "800a8b43ffd9444a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T20:57:52.463372+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T08:15:48.274364+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5c2c3bd2dcd5857d": {
       "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios",
@@ -27515,9 +27667,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T20:57:50.342226+00:00",
       "id": "5c2c3bd2dcd5857d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T20:57:52.588242+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d176cf50ebc111ed": {
       "title": "‘Avengers: Doomsday’ Directors Just Dropped a Major ‘Secret Wars’ Clue Hiding in Plain Sight - Collider",
@@ -31798,16 +31951,187 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "fc2c59d12ef2e758": {
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T20:18:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T20:54:57.008605+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fc2c59d12ef2e758",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:57:59.320767+00:00",
+      "attempts": 0
+    },
+    "2f338c50b462c923": {
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T20:12:52+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T20:54:57.182960+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2f338c50b462c923",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:57:59.492889+00:00",
+      "attempts": 0
+    },
+    "914d1d1e44848cf2": {
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T19:45:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T20:54:57.308104+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "914d1d1e44848cf2",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:57:59.616525+00:00",
+      "attempts": 0
+    },
+    "c84e099325458f6d": {
+      "title": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:55:22.958007+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c84e099325458f6d",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:57:59.774233+00:00",
+      "attempts": 0
+    },
+    "515431a8ff9f3679": {
+      "title": "‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:55:23.216289+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "515431a8ff9f3679",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:58:00.031918+00:00",
+      "attempts": 0
+    },
+    "9ee2430a8a94f3b8": {
+      "title": "‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:55:23.516817+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9ee2430a8a94f3b8",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:58:00.329749+00:00",
+      "attempts": 0
+    },
+    "d6442a731cf2a662": {
+      "title": "When England's players held a Christmas panto",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:57:14.320362+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d6442a731cf2a662",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:58:00.452841+00:00",
+      "attempts": 0
+    },
+    "6e0024f984603674": {
+      "title": "What is it like to play sport on Christmas Day?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:57:14.586930+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6e0024f984603674",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:58:00.583228+00:00",
+      "attempts": 0
+    },
+    "99bc1bd1b5891052": {
+      "title": "BBC Sport's big cricket quiz of the year",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T20:57:15.330986+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "99bc1bd1b5891052",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T20:58:00.694400+00:00",
+      "attempts": 0
+    },
+    "b1d89c94ce02dcab": {
+      "id": "b1d89c94ce02dcab",
+      "title": "Fangruida natural science research: 1 million years of earth human society and 100 billion years of natural universe, earth-moon-mars Samsung era    2020v1.3 (compiled by Karuri)",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T21:05:19.769543+00:00",
+      "created_at": "2026-12-25T21:05:19.769558+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/dsc-01028/M4H01047.MP4",
+        "title": "Fangruida natural science research: 1 million years of earth human society and 100 billion years of natural universe, earth-moon-mars Samsung era    2020v1.3 (compiled by Karuri)",
+        "description": "<p class=\"正文\">Fangruida natural science research: 1 million years of earth human society and 100 billion years of natural universe, earth-moon-mars Samsung era</p>\n\n<p class=\"正文\">                2020v1.3 (compiled by Karuri)</p>\n\n<p class=\"正文\">***************************************************** ***********************************************</p>\n\n<p class=\"正文\">Elementary particles, finiteness and infinity of matter, Gene structure, universe evolution structure, mode and final state of the universe, generation and evolution of life species, survival threshold limit\nof the earth and the solar system, coupling of the earth and highly intelligent life species.</p>\n\n<p class=\"正文\">  For thousands of years since the birth of human beings, for the natural universe, the origin of matter, the origin and evolution of life itself, the earth, the moon and solar system celestial bodies,\nthe Milky Way, the visible and invisible cosmic structure, the evolution of human life cells, the planetary world and the deep level of the universe Many natural scientists and natural philosophers have always</p>\n\n<p class=\"正文\">It is a major topic of diligent exploration and research. it involves</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Cosmology, physics, astrochemistry, astrobiology, astrogeology, solar system astronomy, galactic physics, galactic chemistry, black hole physics, black hole chemistry, biophysics, biochemistry, lunar biology,\nlunar geology, lunar physics, etc., are very complex and vast. Although modern scientists have made many major discoveries, there is still a long way to go to fully understand the deep and vast mysteries of the entire natural\nuniverse. Even if humans live and develop on the moon and Mars, there are still many problems to be deciphered by scientists. Various studies have found that various theories and theories emerge in endlessly, flourishing like\nbrocade.</p>\n\n<p class=\"正文\">   The 1 million-year human society on earth and the 100 billion-year natural universe, scientists, philosophers, thinkers, religionists, theologians, sociologists, and futurists have their own discoveries\nand explorations. Why focus on researching this proposition, whether it is too far away and unreachable, whether it is unfounded worrying, is obviously not correct. Because it is related to the survival and reproduction of\nthe entire human being and the existence of human society, it is by no means a trivial matter. They are major issues of modern science, modern civilization, modern society and modern human beings, and they are also very important\nareas of scientific research.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">According to the research of modern cosmology, the universe originated from the big bang 13.8 billion years ago. The initial universe did not have any celestial bodies, only basic elements such as hydrogen\nand helium. Later, the first batch of stars were born, through nuclear fusion reactions, supernova explosions, etc. There are more abundant heavy elements.</p>\n\n<p class=\"正文\">The formation of gaseous planets does not require the participation of a large amount of various elements, only a large amount of hydrogen is enough, but the formation of rocky planets cannot be formed without\nthe participation of heavy elements. Therefore, the formation time of rocky planets needs to be stabilized in the universe and after the stars release more heavy elements</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Under the long crustal movement, a brand-new continent ushered in. After 1 billion years, the brightness of the sun will increase by 10%, the surface temperature of the earth will be about 50°C, animals and\nplants will face death one after another, and the ocean will be destroyed. Slowly evaporating, the earth's atmosphere also gathered a large amount of water vapor, and only rare liquid water existed in the polar regions, which\nwas also the last oasis on the earth. Afterwards, a severe greenhouse effect was produced. It is no longer suitable for human habitation. After a trillion years, countless stars and planets will be born in the Milky Way. Even\nso, the universe cannot escape the fate of extinction. Spreading outward, Mars at this time will replace the earth which is suitable for the survival and development of living things. After billions of years, the earth's magnetic\nfield will disappear. The evolution of human society in the 1 million years of human beings on the earth, and the 100 billion years of the natural universe, roughly have such changes, perhaps more serious, but this is not\nalarmist talk.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">x</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">After 100 billion years, the expansion phenomenon of the universe will change significantly, and the Lanikea galaxy cluster will gradually repel each other away. The galaxy has a diameter of 200 million light-years\nand is composed of hundreds of small star clusters and the local group of galaxies. Under the influence of dark energy, it appears to be very slow. After 450 billion years, a small number of galaxies are likely to merge into\na super galaxy cluster. After 1 trillion years, all galaxies in the Milky Way will die, and the universe The white dwarfs in the universe will become the last twilight. When they die, the gas clouds in the universe will no\nlonger exist, and new stars will not be born. After 2 trillion years, the expansion speed of the universe will intensify. In the infinite universe, Ushering in the continuous death of stars, the advanced civilizations that\nrely on this energy will also disappear. After trillions of years, the stars with the longest life in the Milky Way will no longer exist. In the universe, there are only two kinds of matter, black dwarfs and black holes.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">x</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">After 100 trillion years, after the black hole devours the last star, the dark universe is no longer radiant, and the first stellar age of the universe is coming to an end. The famous physicist Hawking once\npointed out that the black hole will not always exist, it will The released Hawking radiation consumes the mass of the black hole itself, causing the black hole to disappear step by step. The black hole in the universe will\ncompletely evaporate, leaving only a temperatureless shell in the universe. Humans always believe that the disappearance of the universe is very far away from us. Far away, in fact, some predictions are not necessarily very\nscientific and accurate, and may be misjudged and misleading, so we must be rigorous and realistic.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">The universe was born in the big bang 13.8 billion years ago, and ushered in the huge space and illusory time of the universe one after another. Surprisingly, human beings once believed that the concept of\ntime did not exist. Famous physicists Einstein and Newton He also said that the concept of time does not exist. Later, human beings gradually realized that time really exists.</p>\n\n<p class=\"正文\">From this point of view, the concept of time, which was born 13.8 billion years ago, will end with the demise of the universe, accompanied by the loss of human beings. If one day the vast universe stops, time\nwill also pass away with the universe. Scientists They said that in the universe after 100 trillion years, all matter, whether it is planets, stars, or the sun, will return to zero. When there are only dim black holes left\nin the universe, the universe will fall into darkness. A black hole is gradually disappearing, which means that the universe will disappear like a dream, and it seems that we should cherish everything in front of us and our\nlife now, and continue to explore and continue human civilization in a limited time. Write a brand new chapter. It is often said that it makes sense to cherish the present and live in the present. However, this does not mean\nthat it is very short-sighted and superficial as long as today does not worry about tomorrow. In fact, there is no end to scientific research and scientific exploration. Many deep-seated problems in the evolution and changes\nof the natural universe are not clear at a glance. Even the laws of natural science cannot be completely absolute. Will they be changed after thousands or hundreds of thousands of years? Woolen cloth? After tens of thousands\nof years, will the lunar society be realized? Is Martian society a fantasy? Will the earth explode? These questions are not false, but it is not false that apes evolved into humans. No matter how high the IQ of a monkey is,\nit is impossible to fly out of the earth, and it is difficult for an eagle to fly thousands of miles away from the earth, but humans can fly to the moon. What does this mean? Therefore, the historical evolution of the natural\nuniverse and the natural evolution of human history do sometimes appear abnormal. This is also a rare flower in the natural universe, and it is indeed commendable. Strictly speaking, even if the moon, Mars and the sun are\nall destroyed in one million years, human beings have no other choice. Flying out of the solar system may still have a way out, and if you are afraid to go forward, you are just waiting to die. Will highly intelligent human\nbeings choose the latter? All living species have the instinct to survive and avoid danger, even more so for human beings. Science is not the savior. Science can make human beings more rational, intelligent and civilized.\nIn a certain sense, science can save the world.</p>\n\n<p class=\"正文\">Humans, though very limited. Of course, everything depends on the evolution and changes of the natural universe, especially the spin movement of ultrafine particles, material species dust, living animals, planets\nand celestial bodies, black holes and nebulae, etc. The macroscopic and microcosmic are inseparable from the particle movement. Therefore, particle physics, cosmic physics Science, astrophysics, is very important, and of course\nastrochemistry is also included. This is crucial to human survival or not. As for the human beings to reach the moon and Mars, it is not very difficult. It can be asserted that highly intelligent human beings are determined\nto enter the moon and Mars. It is not an exaggeration to say that the moon and Mars will be replaced by super-intelligent human beings in hundreds of thousands of years. Occupation, the beginning of human immigration, the\narrival of the Earth-Moon-Mars triple era is not groundless or whimsical. The historical evolution of the natural universe after the planetary society will continue, but whether life-intelligent human beings can completely\nbreak out of the trap requires the care of God. Science is not fantasy conjecture, it needs human practice, let's wait and see.</p>\n\n<p class=\"正文\">  (The following is quoted from wiki Encyclopedia)</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Time Elapsed time (100 million years) Event</p>\n\n<p class=\"正文\">01-01 138 Big Bang, measured by cosmic background radiation</p>\n\n<p class=\"正文\">01-14 131 The oldest known gamma-ray burst</p>\n\n<p class=\"正文\">01-22 128.5 The first galaxy is born[4]</p>\n\n<p class=\"正文\">03-16 110 Birth of the Milky Way</p>\n\n<p class=\"正文\">05-12 88 Formation of a thin disk of the Milky Way</p>\n\n<p class=\"正文\">09-02 45.7 Formation of the Solar System</p>\n\n<p class=\"正文\">09-06 44 The oldest rock formations</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Time Elapsed time (100 million years) Event</p>\n\n<p class=\"正文\">09-14 41 The earliest carbon-based life formation (discovered in Western Australia)[5][6]</p>\n\n<p class=\"正文\">09-21 38 The emergence of life (prokaryotes)[7][8][9]</p>\n\n<p class=\"正文\">09-30 34 Photosynthesis begins</p>\n\n<p class=\"正文\">10-29 24 The Great Oxidation Event</p>\n\n<p class=\"正文\">11-09 20 The emergence of eukaryotes</p>\n\n<p class=\"正文\">12-05 8 The emergence of multicellular organisms[10]</p>\n\n<p class=\"正文\">12-07 6.7 Simple animals appear</p>\n\n<p class=\"正文\">12-14 5.5 Appearance of arthropods</p>\n\n<p class=\"正文\">12-17 5 Prehistoric fish and primitive amphibians appeared</p>\n\n<p class=\"正文\">12-20 4.5 Appearance of terrestrial plants, Ordovician-Silurian extinction event</p>\n\n<p class=\"正文\">12-21 4 Insects flourish, seeds emerge</p>\n\n<p class=\"正文\">12-22 3.6 The emergence of amphibians and the late Devonian extinction event</p>\n\n<p class=\"正文\">12-23 3 Reptiles appear</p>\n\n<p class=\"正文\">12-24 2.5 Permian-Triassic extinction event, extinction of 57% of families and 83% of genera</p>\n\n<p class=\"正文\">12-25 2.3 The emergence of dinosaurs</p>\n\n<p class=\"正文\">12-26 2 Appearance of mammals, Triassic-Jurassic extinction event</p>\n\n<p class=\"正文\">12-27 1.5 Birds appear</p>\n\n<p class=\"正文\">12-28 1.3 Flowers appear</p>\n\n<p class=\"正文\">12-30 06:24 0.65 Cretaceous-Paleogene extinction event, dinosaur extinction</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Date and time Elapsed time (10,000 years) Event</p>\n\n<p class=\"正文\">12-30 6500 Primates appeared</p>\n\n<p class=\"正文\">12-31 06:05 1500 Ape Appears</p>\n\n<p class=\"正文\">12-31 14:24 1230 Hominidae appeared</p>\n\n<p class=\"正文\">12-31 22:24 250 Homo and stone tools appeared</p>\n\n<p class=\"正文\">12-31 23:44 40 The use of fire by early humans</p>\n\n<p class=\"正文\">12-31 23:52 20 Homo sapiens appeared</p>\n\n<p class=\"正文\">12-31 23:55 11 The Last Ice Age</p>\n\n<p class=\"正文\">12-31 23:58 3.5 Primitive Art</p>\n\n<p class=\"正文\">12-31 23:59:32 1.2 Neolithic Revolution</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Date and time Elapsed time (years) Event</p>\n\n<p class=\"正文\">12-31 23:59:33 12000 The end of the last ice age</p>\n\n<p class=\"正文\">12-31 23:59:41 8300 Dogrand submerged</p>\n\n<p class=\"正文\">12-31 23:59:46 6000 The Chalcolithic Age</p>\n\n<p class=\"正文\">12-31 23:59:47 5500 Bronze Age, writing</p>\n\n<p class=\"正文\">12-31 23:59:48 5000 The first dynasty of Egypt, the emergence of the Sumerian civilization, and the emergence of the Indus Valley civilization</p>\n\n<p class=\"正文\">12-31 23:59:49 4500 The whole phonemic script, the Akkadian Empire, the invention of the wheel</p>\n\n<p class=\"正文\">12-31 23:59:51 4000 Code of Hammurabi, Middle Kingdom period of Egypt</p>\n\n<p class=\"正文\">12-31 23:59:52 3500 Bronze Age to Iron Age, Minoan eruption</p>\n\n<p class=\"正文\">12-31 23:59:53 3000 Iron Age, the beginning of the Classic Age</p>\n\n<p class=\"正文\">12-31 23:59:54 2500 Sakyamuni, Radmana, Zoroaster, Confucius, Achaemenid Dynasty, Qin Dynasty, Periclean era, Ashoka, Vedic formation, Euclid Reedian geometry, Archimedes, Roman Republic</p>\n\n<p class=\"正文\">12-31 23:59:55 2000 Ptolemaic Astronomy, Roman Empire, Jesus, Invention of 0, Gupta Dynasty</p>\n\n<p class=\"正文\">12-31 23:59:56 1500 Muhammad, Mayan Civilization, Song Dynasty, Eastern Roman Empire</p>\n\n<p class=\"正文\">12-31 23:59:58 1000 Mongol Empire, Maratha Empire, Crusades, Columbus discovering the New World, European Renaissance, Bach appeared</p>\n\n<p class=\"正文\">12-31 23:59:59 500 The last 437.5 years of world history.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">The Future of Earth and the Solar System</p>\n\n<p class=\"正文\">Date and time Elapsed time (years) Event</p>\n\n<p class=\"正文\">01-01 00:00:01 500 Anthropocene</p>\n\n<p class=\"正文\">01-01 00:00:23 10,000 Antares exploded into a supernova</p>\n\n<p class=\"正文\">01-01 00:00:50 20,000 Chernobyl became a safe area</p>\n\n<p class=\"正文\">01-01 00:00:57 20,000 Arecibo information reached M13</p>\n\n<p class=\"正文\">01-01 00:01:54 50,000 Nicaragua Falls disappeared</p>\n\n<p class=\"正文\">01-01 00:03:48 100,000 galaxy roaming, unrecognizable</p>\n\n<p class=\"正文\">01-01 00:11:24 300,000 WR 104 burst</p>\n\n<p class=\"正文\">01-01 00:19:02 500,000 Earth may be hit by an asteroid with a diameter of 1km</p>\n\n<p class=\"正文\">01-01 00:38:05 1 million Pyramids of Giza disappeared.</p>\n\n<p class=\"正文\">01-01 04:34:17 7.2 million Mount Rushmore disappears</p>\n\n<p class=\"正文\">01-01 16:30 20 million East Africa Division</p>\n\n<p class=\"正文\">01-02 50 million The Mediterranean Sea closes, Europe and Africa begin to collide</p>\n\n<p class=\"正文\">01-03 100 million rings of Saturn disappear</p>\n\n<p class=\"正文\">01-05 180 million Earth's rotation period will be extended by one hour</p>\n\n<p class=\"正文\">01-07 240 million solar systems circle the Milky Way</p>\n\n<p class=\"正文\">01-08 450 million new supercontinent formed</p>\n\n<p class=\"正文\">01-16 600 million total solar eclipse no longer occurs</p>\n\n<p class=\"正文\">01-17 700 million The concentration of carbon dioxide in the atmosphere is too low for plants to perform photosynthesis, and all complex life dies</p>\n\n<p class=\"正文\">02-08 1 billion Earth's oceans evaporate</p>\n\n<p class=\"正文\">03-01 2 billion life on earth dead</p>\n\n<p class=\"正文\">03-18 3 billion Milky Way and Andromeda galaxy collide</p>\n\n<p class=\"正文\">04-09 4 billion suns become red giants</p>\n\n<p class=\"正文\">04-16 4 billion global temperature reached 1330 degrees Celsius</p>\n\n<p class=\"正文\">07-28 7.9 billion sun devours the earth</p>\n\n<p class=\"正文\">08-12 8 billion Suns become white dwarfs</p>\n\n<p class=\"正文\">12-31 12 billion solar system no longer exists</p>\n\n<p class=\"正文\">the future of the universe</p>\n\n<p class=\"正文\">Date and time Elapsed time (years) Event</p>\n\n<p class=\"正文\">No. 8100 billion galaxies are too far away to be seen</p>\n\n<p class=\"正文\">80th year 100 trillion stars stop forming</p>\n\n<p class=\"正文\">800th year 1000 trillion Sun cools down to -268 degrees Celsius</p>\n\n<p class=\"正文\">Year 1033 3×1043 Black Hole Period</p>\n\n<p class=\"正文\">In the 1088th year 1.7×1098 the last black hole evaporated</p>\n\n<p class=\"正文\">In the 10100th year, the beginning of the dark era, heat death</p>\n\n<p class=\"正文\">Year 101,500 Iron stars form (assuming protons do not decay)</p>\n\n<p class=\"正文\">In the 101050th year, the Boltzmann brain appeared</p>\n\n<p class=\"正文\">One hundred million years later, an asteroid from the depths of the universe crashed into the earth, and the destroyed geological structure caused a super volcano to erupt. Under the continuous movement of\nthe earth's crust, a new continent was formed. One billion years later, the brightness of the sun will increase by 10%, and the surface temperature will reach 50 degrees Celsius. Many life forms including plants will die one\nafter another. Earth will no longer be a habitable planet.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">After 12 billion years, the solar system has undergone tremendous changes. The former eight planets have long since disappeared, and the sun has become a white dwarf star with the last glow. As time goes by,\nhe will also gradually disappear in the icy universe. One hundred billion years later, affected by the expansion of the universe, the Laniakea supercluster of galaxies began to gradually separate. This galaxy cluster has a\ndiameter of 200 million light-years and is composed of hundreds of small star clusters and galaxy groups. However, due to dark energy Influenced, it all happened extremely slowly.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Twenty trillion years from now, even the longest-lived stars in the Milky Way will inevitably die. The entire universe will be empty except for black dwarfs and black holes. One hundred trillion years later,\nthe black hole swallowed up the remains of the last star, and the universe will become pitch black without a trace of light. At this point, the first era of the universe, the stellar age, is over.</p>\n\n<p class=\"正文\">In the 10101056th year, a new big bang occurred</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">The 1 million years of the human world and the 1000 trillion years of evolution and change of the natural universe, human exploration and research predict that there will be various answers and results. (A)\nPessimistic (B) Optimistic (C) Mixed joys and sorrows (D) Not sure (E) Let nature take its course</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Natural science is not horary. The basic attributes of human beings still maintain the spirituality and characteristics of primitive animal species, so it is conceivable that his advanced god system, perception\nsystem, and cognitive system cannot completely break through the fetters of nature. Of course, although there is an important relationship between human beings and the evolution of the natural universe, they are insignificant.\nIn other words, the survival of human beings has very little to do with the evolution and changes of the natural universe. Human beings are extinct, but the natural universe remains the same, planets and dust still exist.\nThe destruction of the earth and the destruction of the solar system does not absolutely mean the complete collapse of the entire natural universe. As long as various ultrafine particles exist and move, the universe still\nexists. Therefore, the ultrafine motion of the particles and the spin motion is the key. Without this, the universe cannot exist. The connection between living species and natural material evolution is very important.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">(Reproduced from Wikipedia)</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Main reference materials, website bibliography, etc.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">———————</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Wikipedia</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">A Brief History of Time \"A Brief History of the Universe\" by British physicist Stephen Hawking</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">\"Brief History of Time\"</p>\n\n<p class=\"正文\">\"The Universe in a Nutshell\"</p>\n\n<p class=\"正文\">Stephen Hawking, the original author of \"The Universe in a Nutshell\".</p>\n\n<p class=\"正文\">Popular Astronomy</p>\n\n<p class=\"正文\">Written by French astronomer and world-renowned popular science writer C. Flamarion,</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">\"Encyclopedia of the Great Universe\"</p>\n\n<p class=\"正文\">The Encyclopedia of the Large Universe was written by John Gribbin.</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Frontiers in Physical Astronomy</p>\n\n<p class=\"正文\">Author: F. Hoyle</p>\n\n<p class=\"正文\">The Mysterious Universe: From Big Bang to Destruction</p>\n\n<p class=\"正文\">Author: Translator (German) Fritzsc</p>\n\n<p class=\"正文\">The nature of time and space</p>\n\n<p class=\"正文\">Author: Stephen Hawking</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Birth of stars and planets</p>\n\n<p class=\"正文\">By: John Barley</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">A Hundred Billion Suns: The Birth, Evolution, and Death of Stars</p>\n\n<p class=\"正文\">Author: Rudolf Kippenhahn</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">great transcendence</p>\n\n<p class=\"正文\">Author: Paul Halpern</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">On the Edge of Infinity: Supermassive Black Holes in the Universe</p>\n\n<p class=\"正文\">Author: Fulvio Melia</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Unseen Worlds: Colliding Universes, Branes, Strings, and Beyond</p>\n\n<p class=\"正文\">By: Stephen Weber</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Black Holes and Time Bending</p>\n\n<p class=\"正文\">By: Kip S. Thorne</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">cosmophysics</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">author</p>\n\n<p class=\"正文\">J.A. Peacock</p>\n\n<p class=\"正文\">Astronomy Today by Eric Chaisson / Steve McMillan</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">Superstring theory explores the origin of time, space and the universe</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">[Japanese] Hiroshi Oguri</p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\"> </p>\n\n<p class=\"正文\">——————————————————————————————————————————————————-Recherche en sciences naturelles de Fangruida : 1 million\nd'années de société humaine terrestre et 100 milliards d'années d'univers naturel, ère Samsung terre-lune-mars</p>\n\n<p class=\"正文\">                2020v1.3 (compilé par Karuri)</p>\n\n<p class=\"正文\">**********************************************</p>",
+        "attribution_url": "https://archive.org/details/dsc-01028",
+        "creator": "Karuri",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 42.04,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
     "day": "2026-12-25",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 7
+    "ai": 30,
+    "pixabay": 16
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 3,
   "content_batch": {
-    "category": "creators",
+    "category": "movies",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -31815,39 +32139,43 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-25T15:44:53.552442+00:00",
+    "started_at": "2026-12-25T20:58:00.736063+00:00",
     "attempted_ids": [
-      "4cb56bb16e8dc6f2",
-      "3a1183a0d7846f0d",
-      "421db2485944a785",
-      "c3f6145d4880e33d",
-      "a1cac9b6ed81265c"
+      "b1d89c94ce02dcab",
+      "6eec44e877c4a81f",
+      "6b2d31e62361a97a",
+      "0e4335196445080e",
+      "8de4a86ed5a99ce3"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "3a1183a0d7846f0d": 3,
-      "421db2485944a785": 0,
-      "c3f6145d4880e33d": 0,
-      "a1cac9b6ed81265c": 1
+      "6eec44e877c4a81f": 3,
+      "6b2d31e62361a97a": 8,
+      "0e4335196445080e": 5,
+      "8de4a86ed5a99ce3": 7
     },
     "attempted": 5,
     "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 24,
-      "discovered": 10,
+      "queries": 19,
+      "discovered": 4,
       "eligible": 1,
       "attempted": 1,
-      "already_tried": 9,
+      "already_tried": 3,
       "metadata_rejected": 0
     },
-    "finished_at": "2026-12-25T15:52:33.716925+00:00",
-    "categories_deferred": [
-      "music",
-      "world_news"
+    "finished_at": "2026-12-25T21:09:33.538888+00:00",
+    "deferred_draft_ids": [
+      "6b2d31e62361a97a"
     ],
-    "gemini_request_attempts": 4
+    "categories_deferred": [
+      "creators",
+      "science"
+    ],
+    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
+    "gemini_request_attempts": 23
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -32104,6 +32432,17 @@
     }
   },
   "deferred_content_batches": {
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -32116,19 +32455,8 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
-    },
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ]
     }
   },
-  "local_query_cursor": 5,
+  "local_query_cursor": 24,
   "local_source_bank": []
 }
