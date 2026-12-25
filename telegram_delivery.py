@@ -214,6 +214,18 @@ def deliver(state):
         if prior.get('status') == 'UNCONFIRMED':
             problems.append('Prior Telegram delivery unconfirmed; inspect chat before retrying')
             continue
+        # An old or manually restored artifact cannot bypass the current editorial contract.
+        if review.get('editorial_gate_version') != w.EDITORIAL_GATE_VERSION:
+            problems.append('Draft requires current editorial gate; regenerate before delivery')
+            continue
+        if review.get('content_type') == 'clipper':
+            intro = review.get('intro', {})
+            if intro.get('status') != 'passed' or not intro.get('narration') or not intro.get('evidence'):
+                problems.append('Creator clip missing verified narrated intro; regenerate before delivery')
+                continue
+        elif review.get('automated_editorial_check', {}).get('pass') is not True or review.get('automated_editorial_check', {}).get('issues'):
+            problems.append('Draft missing successful independent editorial review')
+            continue
         # Recheck real pixels and playback geometry immediately before upload,
         # including previously generated drafts submitted via manual delivery.
         w.framing_quality(video)
