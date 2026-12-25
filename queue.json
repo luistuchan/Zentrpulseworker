@@ -25960,9 +25960,10 @@
       "discovered_at": "2026-12-23T01:24:54.628235+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5469cc6dbadb3ed1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:34.952544+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e72d340220a134c9": {
       "title": "Trump says no Iran plans after meeting new Israel PM - AFP.com",
@@ -25975,12 +25976,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:28.616549+00:00",
       "id": "e72d340220a134c9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:35.132911+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:42:54.725035+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 1. Service HTTP 403; no paid fallback attempted",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "9ce86d0dcdd0e7ce": {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -25994,9 +25996,10 @@
       "discovered_at": "2026-12-23T01:24:48.557951+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9ce86d0dcdd0e7ce",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:35.376824+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7c1ea6197afe4dd4": {
       "title": "SpaceX completes historic double-catch of orbital rocket",
@@ -26010,9 +26013,10 @@
       "discovered_at": "2026-12-23T01:24:54.790828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7c1ea6197afe4dd4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:35.536690+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "53dcbf8261fa094b": {
       "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting - Sky News",
@@ -26025,7 +26029,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:28.881754+00:00",
       "id": "53dcbf8261fa094b",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:35.789868+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -26112,7 +26116,7 @@
           "reason": "AI-generated or heavily stylized surreal beach scene with purple and blue stones, completely unrelated to the news story."
         }
       },
-      "blocker": "AI request cap reached; job saved for the next Pacific day"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d19c3857c4eb7c59": {
       "title": "New Israeli PM and Trump discuss Iran, Syria and other regional issues in first meeting - NBC News",
@@ -26382,9 +26386,10 @@
       "discovered_at": "2026-12-23T01:31:10.892221+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "403543143b04d40f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.361004+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c8cfa1807ae26af1": {
       "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Yahoo",
@@ -26417,9 +26422,10 @@
       "discovered_at": "2026-12-23T01:31:11.189030+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dc37c535d0424551",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.607824+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a380318a470c26f4": {
       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
@@ -26433,9 +26439,10 @@
       "discovered_at": "2026-12-23T01:31:11.299210+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a380318a470c26f4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.718260+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "87fb4dca3a916917": {
       "title": "Trump confirms deal to sell Red Cross headquarters to Trump library foundation - BBC",
@@ -31125,6 +31132,184 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "04ed05fcc9e14a3e": {
+      "title": "A Christmas message from the International Space Station",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T00:36:09+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T01:20:18.542855+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "04ed05fcc9e14a3e",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:52.890898+00:00",
+      "attempts": 0
+    },
+    "c4ef0aa7b896009d": {
+      "title": "White House press secretary Katie Zacharia says she did not pass bar exam - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDlNVVJfRzdLUlU1SERkRkVXNGd0Y1MyU0JOWGctY1JSRWlZZV9BakRlQmtqVlM4eGhRcDZUdjlvRkc3cTFnWkIwOGY4R0puOXR0YkdCVV9TZDVxZGNxWU91OEdTOEFlSFRpR0NjZl9pUW1KSzdld182a013RkFLNHoxRTR4T3F6SEJqZXUtZEtKWHlkN1BLc1l0T0RYV3Fl0gGmAUFVX3lxTE9zVlFHbmZjVzJMTW96MFRxYmpGYl9YM2RlNE8yTDNnbFdlaXMzc3Zfeml5LTZrMGEzanY0aDNoWkZscUNmejJiYXBkVDUzVUxsTVh6TC1fMjRROFFmSHZ4dXpwbXJvZ1hDOGNKNW1FQ1lqNHdodi1qUXI5bDVKUzJYTFlPOXliZTdpeWhrWlU5SklieGRDejZwZnFGbS1SUjlvejR0MXc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T12:05:40+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T01:20:50.905222+00:00",
+      "id": "c4ef0aa7b896009d",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:53.194196+00:00",
+      "attempts": 0
+    },
+    "fece85118a59e0ef": {
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T00:21:25+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T01:20:18.731278+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fece85118a59e0ef",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:53.382038+00:00",
+      "attempts": 0
+    },
+    "407811a63d08a257": {
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T01:20:18.922930+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "407811a63d08a257",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:53.574378+00:00",
+      "attempts": 0
+    },
+    "65a3983ff50f5b40": {
+      "title": "House tables Hegseth impeachment, effectively killing it in current Congress - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMmt3eGdDMWZDTmxsWDBCLXhBMnZDNUJfLWhRdl9UQ0R1RzdJbW16UlVGRWRyNzBFVnJuMHcwdHdiNEl6RDZRVFRaTE5sdktPalg5a1dEbURoTGlqMm45N3oyUkM3bnZUb2ZsY3FoeXV6Z0xzS1RZTlNwRS1GWlRFSFhySWJnOVZycDVMeGtkbkpZVUVJbXV4d19PS0ZyRDDSAaQBQVVfeXFMUHUzX3ZXYzhYYWpuNFlEMi1MUTVzOXhvaFVqUkVaUmZCaElUcFN6RC1kekU4d3gwdm9nSDdsUGp6Z0gyaHpadjdBUjU5Y2p1WUhjRHNrc0tVNkszZFlGTmwzWVM1Q1JMWTNXamJITk9nY0pFd3p1SzN0cm9FYWNUNU41U3BYcFl3SnFUTXZGVHRUOHBtWG10Xy1TMlBDbUtKQ183YnU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T12:03:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T01:20:49.624998+00:00",
+      "id": "65a3983ff50f5b40",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:53.876270+00:00",
+      "attempts": 0
+    },
+    "c013a229dcfa9109": {
+      "title": "US Taiwan policy will be watched closely during Trump's China visit - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdDhSS1hDWERtcmJTeHZKNXY2MGpZUUdjeWZ6Y05wb0hISXFjM2J2dzR3Ykt4b2tTVVFwczN2MzF6dk5pLTlnVkZZVjB0NFdvM1BBM3E1U0c1eUFCZmg2YU9VczR2TE1FbDNQZlJaX0U4ckx4QzMybjZRU2lQTGRNdTFMRmVlbThRVmtucExfLUJMZEkyVm5XbzA1MHNCSFAz0gGmAUFVX3lxTE9RdXNzT01UczhmQV9Ua0NJUTVqaXQ2V2RHUDN4bmQ3S1B1cDduV2J1NkV0ZFlJSzhTRWlHM1RMaUEyWTdRUnh2clBIekY2bFFnRjB4YUhKek10MS1BaGtPd0dleW1qZzBTTkJwRHNnTncyR2wxNHJyWVJxM3dwVnNQMEFQWEhka0xXVGVUbnFyd0VxdFJYRF9MdDc1MlViYjZqaHM5eXc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T11:54:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T01:20:50.333464+00:00",
+      "id": "c013a229dcfa9109",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:54.157270+00:00",
+      "attempts": 0
+    },
+    "756ee0b0a760cbb3": {
+      "title": "Study may explain how the adult brain can learn new information quickly - MIT News",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnBQQWxVcUJNVVRWaTFaQlNDMGMtNjRGVzdObW9fbmU0RkpJX3JkOG0yZHRJSExYSUtiam9naGNhWUFRRnZ6dmRXam50QzdfakIxalVMZU12N3E5NzMtVVp2akpaSjl2RUtrcGxqek5mVGZYVkpjR2VxTWRHRHhQOG1zMks0cDItZ3VjRlJFa2tYbk40aUVGdTdDZC1Icm8?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T01:20:36.797147+00:00",
+      "id": "756ee0b0a760cbb3",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:54.370309+00:00",
+      "attempts": 0
+    },
+    "86d52bcb3c9fa00e": {
+      "title": "Molecular switch helps explain how lung arteries narrow in a form of pulmonary hypertension - Medical Xpress",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWE5xM1F5WGs0SnZZcjNhRGFaUFlmZ0dTRzJEc3Foajl5cjEwTXFNQmxvbUpRaHJQbmg4ZWc1UV9Ha0pyYWFfT3pLd3hjc2NsZk5lRWRZZlRqcXRydExPSWY0eWZXeTFfVGRLN0pfNktQOW1CbC1qcGpzNmxDV1NDbURDUmRCdEhkVkoxXw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T01:20:37.256430+00:00",
+      "id": "86d52bcb3c9fa00e",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T01:20:54.641342+00:00",
+      "attempts": 0
+    },
+    "522dba5af426ccf2": {
+      "id": "522dba5af426ccf2",
+      "title": "From The Vault: Capt. Jerry M. Linenger Shadowbox",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T01:27:18.492685+00:00",
+      "created_at": "2026-12-25T01:27:18.492700+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/ftv-episode-6/FTV%20-%20Episode%206.ia.mp4",
+        "title": "From The Vault: Capt. Jerry M. Linenger Shadowbox",
+        "description": "From The Vault: Capt. Jerry M. Linenger Shadowbox<br />09.18.2026<br />Video by Kevin Ray Salvador <br />U.S. Navy Bureau of Medicine and Surgery  <br /> <br />Michael Rhode, the archivist for Navy Medicine, highlights a shadowbox honoring former Navy flight surgeon and astronaut Capt. Jerry M. Linenger during an episode of the \"\"From the Vault\"\" video series, Sept. 18, 2026. The series, produced in commemoration of America's 250th anniversary, explores 250 years of U.S. Navy and military medical history by unlocking the Navy Medicine archives to highlight the enduring courage, innovation, and legacy of care provided by military medical professionals.<br /><br />Date Taken:    09.18.2026<br />Date Posted:    09.23.2026 09:29<br />Category:    Video Productions<br />Video ID:    1023892<br />VIRIN:    260918-N-AJ782-1001<br />Filename:    DOD_111998513<br />Length:    00:01:50<br />Location:    FALLS CHURCH, VIRGINIA, US<br />https://www.dvidshub.net/video/1023892/vault-capt-jerry-m-linenger-shadowbox",
+        "attribution_url": "https://archive.org/details/ftv-episode-6",
+        "creator": "['U.S. Navy Bureau of Medicine and Surgery', 'Mike Rhode']",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 110.29,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "19cc6eb6360ee7f1": {
+      "id": "19cc6eb6360ee7f1",
+      "title": "STEM - What is it and why is it important?",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T01:28:18.829777+00:00",
+      "created_at": "2026-12-25T01:28:18.829795+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/bb74e7a0-b0eb-4fd9-9c3a-da1256f0fd13-1080.mp4",
+        "title": "STEM - What is it and why is it important?",
+        "description": "This short animation explores Science Technology Engineering and Mathematics (STEM), the essential skills behind it all and why it is so important to Australia (+ you and I).\r\nEarthScience WesternAustralia explores how science, technology, engineering, and mathematics form a crucial skill set for solving global challenges. Learn about the growing demand for these skills in the workforce and how collaborative approaches drive innovation across diverse industries.\r\n",
+        "attribution_url": "https://diler.tube/videos/watch/023cc1a4-e0c8-4382-9f2d-c7a7c81483aa",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 186,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
@@ -31134,42 +31319,32 @@
     "ai": 96
   },
   "content_cycle_index": 6,
-  "content_batch": {
-    "category": "president",
-    "completed": 0,
-    "story_keys": [],
-    "media_hashes": [],
-    "source_urls": []
-  },
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-25T00:08:21.756696+00:00",
+    "started_at": "2026-12-25T01:20:54.691838+00:00",
     "attempted_ids": [
-      "a5a8c3e47ee80487",
-      "08713ea5789294b3",
-      "c026da8eb34404df",
-      "34a99a3853af9573",
-      "61f3dd176f4b5c53"
+      "522dba5af426ccf2",
+      "19cc6eb6360ee7f1"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "34a99a3853af9573": 0,
-      "61f3dd176f4b5c53": 0
-    },
-    "attempted": 5,
+    "ai_requests_by_candidate": {},
+    "attempted": 2,
     "completed": 0,
-    "local_fallback": "attempt_budget_exhausted",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 3,
-      "discovered": 3,
-      "eligible": 3,
-      "attempted": 3,
+      "queries": 24,
+      "discovered": 2,
+      "eligible": 2,
+      "attempted": 2,
       "already_tried": 0,
       "metadata_rejected": 0
     },
-    "finished_at": "2026-12-25T00:11:16.817283+00:00",
+    "finished_at": "2026-12-25T01:30:06.915393+00:00",
     "categories_deferred": [
+      "president",
+      "music",
       "world_news",
       "creators",
       "science",
@@ -31177,7 +31352,6 @@
       "culture",
       "sports"
     ],
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -31460,6 +31634,6 @@
       ]
     }
   },
-  "local_query_cursor": 0,
+  "local_query_cursor": 24,
   "local_source_bank": []
 }
