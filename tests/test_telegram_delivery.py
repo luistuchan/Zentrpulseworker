@@ -19,7 +19,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             video.parent.mkdir(parents=True)
             video.write_bytes(b'fixture')
             tg.w.atomic_json(video.parent / 'review.json',
-                             {'status': 'REVIEW_REQUIRED', 'video_sha256': tg.w.digest(video)})
+                             {'status': 'REVIEW_REQUIRED', 'editorial_gate_version': tg.w.EDITORIAL_GATE_VERSION, 'automated_editorial_check': {'pass': True, 'issues': []}, 'video_sha256': tg.w.digest(video)})
             state = {'jobs': {}}
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
@@ -29,6 +29,20 @@ class TelegramDeliveryTests(unittest.TestCase):
                 self.assertEqual(tg.deliver(state), 0)
                 self.assertEqual(send.call_count, 1)
 
+    def test_old_review_cannot_bypass_editorial_gate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            video = root / 'output' / 'old' / 'video.mp4'
+            video.parent.mkdir(parents=True)
+            video.write_bytes(b'fixture')
+            tg.w.atomic_json(video.parent / 'review.json',
+                             {'status': 'REVIEW_REQUIRED', 'video_sha256': tg.w.digest(video), 'content_type': 'clipper'})
+            with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
+                 patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg, 'upload') as send:
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver({'jobs': {}})
+                send.assert_not_called()
+
     def test_framing_rejection_prevents_upload(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -36,7 +50,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             video.parent.mkdir(parents=True)
             video.write_bytes(b'fixture')
             tg.w.atomic_json(video.parent / 'review.json',
-                             {'status': 'REVIEW_REQUIRED', 'video_sha256': tg.w.digest(video)})
+                             {'status': 'REVIEW_REQUIRED', 'editorial_gate_version': tg.w.EDITORIAL_GATE_VERSION, 'automated_editorial_check': {'pass': True, 'issues': []}, 'video_sha256': tg.w.digest(video)})
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), \
                  patch.object(tg.w, 'framing_quality', side_effect=tg.w.FramingHold('matte')), \
@@ -54,7 +68,7 @@ class TelegramDeliveryTests(unittest.TestCase):
                 video.parent.mkdir(parents=True)
                 video.write_bytes(name.encode())
                 tg.w.atomic_json(video.parent / 'review.json',
-                                 {'status': 'REVIEW_REQUIRED', 'video_sha256': tg.w.digest(video)})
+                                 {'status': 'REVIEW_REQUIRED', 'editorial_gate_version': tg.w.EDITORIAL_GATE_VERSION, 'automated_editorial_check': {'pass': True, 'issues': []}, 'video_sha256': tg.w.digest(video)})
             state = {'jobs': {}}
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
@@ -92,7 +106,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             video.write_bytes(b'fixture')
             credits = 'Source creator | https://example.com/asset\n' * 32
             (video.parent / 'caption.txt').write_text('Meta outage\n\nWhat happened to Instagram.\n\nFootage credits:\n' + credits)
-            tg.w.atomic_json(video.parent / 'review.json', {'status': 'REVIEW_REQUIRED',
+            tg.w.atomic_json(video.parent / 'review.json', {'status': 'REVIEW_REQUIRED', 'editorial_gate_version': tg.w.EDITORIAL_GATE_VERSION, 'automated_editorial_check': {'pass': True, 'issues': []},
                 'video_sha256': tg.w.digest(video), 'plan': {'title': 'Meta outage', 'description': 'What happened to Instagram.'}})
             state = {'jobs': {}}
             video_receipt = {'ok': True, 'result': {'message_id': 7, 'video': {'width': 1080, 'height': 1920}}}
