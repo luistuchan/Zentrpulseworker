@@ -22000,7 +22000,7 @@
       "created_at": "2026-12-21T08:51:03.408612+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T20:32:04.024872+00:00",
+      "last_attempt_at": "2026-12-25T00:11:16.755811+00:00",
       "stock_reviews": {
         "271cb8053a7894f5951e66a3985ad2871759e164f8596cd3fb63201b39434bd0": {
           "matches": false,
@@ -22163,7 +22163,7 @@
           "reason": "This is a close-up portrait of a woman looking down, offering no contextual connection to spray tanning or the bond between Andrew Garfield and Jude Law."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "e31bab802913aaf0": {
       "title": "Music - Theories of musical meaning since the 19th century - Britannica",
@@ -23450,7 +23450,7 @@
       "created_at": "2026-12-22T00:01:10.277667+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-24T20:35:37.866220+00:00",
+      "last_attempt_at": "2026-12-25T00:11:16.693914+00:00",
       "stock_reviews": {
         "192d78e91762a7cec73c9158ab0ab18399376fb2751102d5958d5fc20e7cfc37": {
           "matches": true,
@@ -23525,7 +23525,7 @@
           "reason": "This candidate shows a laptop with technical software and laboratory equipment, which does not relate to financial audits, legal appeal hearings, or sports."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "69a770c411fa7271": {
       "title": "Self, 17, wins thriller but Aspinall out of Worlds",
@@ -26125,12 +26125,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:25.866859+00:00",
       "id": "d19c3857c4eb7c59",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:36.058486+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:45:31.511095+00:00",
-      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b6dd681ea10e8144": {
       "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since Covid",
@@ -26396,12 +26397,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:31:40.751644+00:00",
       "id": "c8cfa1807ae26af1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.507457+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T20:46:11.978066+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "News candidate expired; discover a recent story"
     },
     "dc37c535d0424551": {
       "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
@@ -26446,9 +26448,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:31:38.110413+00:00",
       "id": "87fb4dca3a916917",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.847765+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8269e84597b67781": {
       "title": "Trump is caught between China and Congress on chip control bill - CBC",
@@ -26461,9 +26464,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:31:41.131007+00:00",
       "id": "8269e84597b67781",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:41.959693+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1a911a2fcf91d422": {
       "title": "‘Mr. Irrelevant’ Review: David Corenswet Proves His Movie Star Potential in a Very Likable Football Weepie",
@@ -26648,9 +26652,10 @@
       "discovered_at": "2026-12-23T01:40:54.816196+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "716c9319d445c353",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:41:38.899352+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f7c4aa21e6c08f97": {
       "title": "Trump expects Israel to return Syrian territory following talks with Gadi Eisenkot - UkrMedia News",
@@ -26679,9 +26684,10 @@
       "discovered_at": "2026-12-23T01:40:54.997146+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2b64b4eec2021888",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:41:39.362902+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0494a171c3043f93": {
       "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
@@ -30894,6 +30900,231 @@
       "status": "QUEUED",
       "created_at": "2026-12-24T22:49:04.138216+00:00",
       "attempts": 0
+    },
+    "1775969240739352": {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T23:45:25+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T00:07:35.836551+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1775969240739352",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:20.062807+00:00",
+      "attempts": 0
+    },
+    "e6f77bc8cb5be82e": {
+      "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline - Snopes.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE55WnNYQnoybjdnMWota1NCQ29wTk1JbnREVV93NnYxVVRHQmFydEhqZEpVNlE2ckdBSGpvUktYX1RlTm9iTFRURmZaYldJX0hzTVdvYmdCZ3JrNmstMTJ2dzU4T1RGZTY5ZDQzckFONHU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T20:12:36+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T00:08:18.450850+00:00",
+      "id": "e6f77bc8cb5be82e",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:20.277632+00:00",
+      "attempts": 0
+    },
+    "0869e6a1b9bac638": {
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T23:37:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T00:07:38.988115+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0869e6a1b9bac638",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:20.459059+00:00",
+      "attempts": 0
+    },
+    "6b2c383eeac83e8e": {
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T23:28:18+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-25T00:07:39.190059+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6b2c383eeac83e8e",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:20.653939+00:00",
+      "attempts": 0
+    },
+    "04d194c084048881": {
+      "title": "Trump administration begins mailing out $500 ACA refund checks. Here's what to know - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0IwMm5kT1pySXR5LWRKSGRHRGhxenNyX0NKR0ROeURQQ20zQmhYckxQN2ZjcjVfVURGdGRnZWJtMFIwdmVmTE5FUlJFLThsQnFfTUFoZkw0N2g0OUFKZUFCYmt2RFlPNkxrT3V3aC0yMXZSV1M4aUhmbUFhSDlGS1VUdVNGNzJNTElQSTE1SDIxV0RwSm4wcjdMRnpQR29hbkVzUWN30gGrAUFVX3lxTFBSX2xEUXptOTBuZ3dKNTJicHpuS2FVNVVCMWdkZ3E2ckVGVlFwbi1rcWxQWktKdmN3c3EwTU9MdXZsSHRrMmlDdXZKcmJHRmV0RXQ4NjRFT0N1cFFEWTZIbk0wZVltZU1ZV3ZGZ1NCbkYzaU9GMjlVSmxZQXRFbjdBMG9lamw0R0hBbEpBUlVSMG5pZDQwSkUyR0dpcGMzZU5RR1RScHdVWVRnbw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T11:31:11+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T00:08:16.909729+00:00",
+      "id": "04d194c084048881",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:20.962622+00:00",
+      "attempts": 0
+    },
+    "cce32768413eb3e4": {
+      "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVkyRGxhZWh0WnI1NGx0TkpwaE42anM3VEhVRFVsR0lheF9iNjJma3ZCZjNSeXF4T3NmbERwNkN2QWlEX0V3cmxNWGI5dFNUU3hoMGNRdUdsQXFaX1hQQUJZQlY2SjJ0ZzlYMHNiZS1WZVR0ckRxb2k2RGpuMUNmZ2pJM1NPR0xjRlZrWC00Zjlrd1J5VUZZa2dSV2fSAaIBQVVfeXFMTTFoUjM0WGU5ZktzWXNJek5LLWtBWjdFRmJOd3RBa29YZnd6RFJHSGFNM2xBYWdobm9Qb1VMczNVdWhrWTFtWlJiYkFyNDQ4enliYWs2ajVYOXRQZ3A4d1czcENnUDU5aFZsMkRxd0h4R0dTdld6MVZ3Mmtob28tb0xrdXozTk1OTG9qeWh6c3BkbHQzblRjcTNIZWU3TEY5WjB3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-24T10:38:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-25T00:08:19.888039+00:00",
+      "id": "cce32768413eb3e4",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:21.240304+00:00",
+      "attempts": 0
+    },
+    "a7245fc913d68e52": {
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T00:08:06.250971+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a7245fc913d68e52",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:21.426634+00:00",
+      "attempts": 0
+    },
+    "95d29c1cf0faf102": {
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T00:08:06.560695+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "95d29c1cf0faf102",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:21.567759+00:00",
+      "attempts": 0
+    },
+    "9cdca5401494e890": {
+      "title": "Liverpool favour Fajardo as new technical director",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-25T00:08:10.403532+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9cdca5401494e890",
+      "status": "QUEUED",
+      "created_at": "2026-12-25T00:08:21.706456+00:00",
+      "attempts": 0
+    },
+    "a5a8c3e47ee80487": {
+      "id": "a5a8c3e47ee80487",
+      "title": "El Nino and La Nina",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T00:08:42.907237+00:00",
+      "created_at": "2026-12-25T00:08:42.907251+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/180f51d8-159b-49e9-a187-95b61fbddf65-480.mp4",
+        "title": "El Nino and La Nina",
+        "description": "Another fast paced animation to help you with important earth science concepts. This animation takes a look at El Nino and La Nina events and how they impact Australia, and the world.\r\nEarthScience WesternAustralia explores the El Nino Southern Oscillation (ENSO), a major climate driver influencing weather patterns globally. The video details how atmospheric and oceanic circulation cycles produce extreme events like bushfires, droughts, and floods.",
+        "attribution_url": "https://diler.tube/videos/watch/69e6bbd6-711f-41d4-9dbc-2841392adb0c",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 313,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "08713ea5789294b3": {
+      "id": "08713ea5789294b3",
+      "title": "Our Human Mortal Creatures Dreamers for John Milton's Paradise Lost Into SURREALMAGEDDON Technocratic Artificial Intelligence Expose by World Famous mRNA inventor Dr Robert W. Malone's Technocratic Apocalypse Enlightenment💥",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T00:09:03.215487+00:00",
+      "created_at": "2026-12-25T00:09:03.215499+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/369740464-272629052150552-4068061754455687210-n/369740464_272629052150552_4068061754455687210_n.mp4",
+        "title": "Our Human Mortal Creatures Dreamers for John Milton's Paradise Lost Into SURREALMAGEDDON Technocratic Artificial Intelligence Expose by World Famous mRNA inventor Dr Robert W. Malone's Technocratic Apocalypse Enlightenment💥",
+        "description": "<div>JOHN MILTON'S SURREALMAGEDDON MACHINES-VISUAL POETRY into the VARIED of material here for developing sophisticated plotting. Layered themes and plots, self-referential dynamics, multi-valent symbolism, Doubling, Human Mortal Creatures Desires, information theory, media, social media, \"corporate-state partnerships\", scientism, spiritism, occultism, dystopia, biblical prophecies, and so on.            .                    👁️.                                                                 POSSIBILITY this post belongs in the \"What was SCIENCE FICTION is NOW JOURNALISM\" THREADING ALGORITHM👁️</div><div><br /></div><div>NARRATIVES...  SPECULATION .... THEORY...  \"REAL\" SCIENCE --\"REAL and FACTS\" POLITICAL SCIENCE, Crisis for Political Paronoia, --POSSIBILITY SURPASSING the SCIENCE FICTION we used to read to look for these things to scientocracy.                                                 (((And they're all dreaming of Scientific Rulers as Technocratic, Paranormal, </div><div>Crystallization, and Mysticism are inspired by the Tree of Knowledge.))) </div><div><br /></div><div>https://rumble.com/v2a88bk-psywars-fifth-generation-warfare-and-sovereignty.html?fbclid=IwAR0pRECj8XaqvFFsQxsOttu1yHlgUGeVFwGS6Bhdy8S9xfphT3XC2wW0jIg                                                           👁️💉👁️☠️👁️💉👁️💉☠️👁️👽☠️👁️👽👁️💉☠️.                                                      TECHNOCRATIC REVELATION from Dr. Robert Malone making some good points, 👁️YES, \"controlled op,\" and underworld sinister inspired from the TREE OF KNOWLEDGE turning SURREAL BLASPHEMOUS DESIRES with JOHN MILTON'S WICKEDPEDIA-SURREALMAGEDDON🌈VISUAL👁️POETRY🗽</div><div>Going further with his take in this clip, it's seems like bible prophetically and the big responsibility for the great tribulation and mostly in strong faith in biblical prophecies person who has been a powerful figures such as: Soros, Dr Anthony Fauci, Rothschilds, Zionists, Rockefellers, Satanists, Luciferian's, AI ChatGPT, Christendom, Freemasons, Big Pharma, WEF, World Health Organization, Bill Gates, BlackRock, Illuminati, President Biden, UN, Technocratic Agenda 21, or anyone people like to point the finger at or you can \"Names from Wickedpedia for Wikipedia lists.\" There is positive “unified conspiratorial activity” in 3D physical reality. All of them are pawns and puppets of a higher order in the context of the hyper-dimensional matrix, as everyone is a transducer of higher forces [the independence of the Satanic ego-personality is the biggest facts in spiritual darkness from the TREE OF KNOWLEDGE] </div><div>And ironically and paradoxically, they [the hidden adverse forces by Satan spirits working with everyone] play their part in the evolution of consciousness as the polarizing force and have their teaching function, for there is \"absolute\" evil as All is One in Satan seeds. It does look mean sitting back either and using the non-duality concept as a spiritual bypass. The mind will have an extremely hard time reconciling this evilness person who has been possess the worldly things.  </div><div> Ephesians 6 :12. / First John 5 :19. / Genesis 3:15. / Ecclesiastes 8 :9. /.     Genesis 3:15. Matthew 4:9. </div><div><br /></div><div>👁️📚🌈👁️ YOU want to KNOW why Surreal Blasphemous Desires from The Matrix is called The Matrix is part of the Universal Surreal Blasphemous Desires? Well, it's because the spirit of Satan centers around a computer simulated virtual world known as the Matrix in which humans are mentally trapped or possess and placated so that they can be kept alive and PRODUCE \"SATAN SPIRITUAL ENERGY\"-Revelation 12:12.                            📖.                                                          CATEGORY of: Dystopian Fiction, AI Mythology, Science Fiction, Perpetual Curse from the Tree of Knowledge, Satanic Utopian, Biblical Verses, Prophecy, Surreal Blasphemous, Great Reset for Great Tribulation, Transhumanists, Agenda 21, Artificial Intelligence Suckers, Technocratic Paradise Lost Kingdoms, Pandaemonium Technocratic, Metaphor, Metanarrative, Human Ideological Experimental, Human Mortal Creatures, AI Genocide, Scientocracy, Epistemological Human Mortal Dreamers, Modern Human Sacrifice, and Surrealmageddon Visual Poetry!                                           </div><div>                             More here:</div><div>- The Surreal Blasphemous Desires from the Matrix of Control Beyond its 3D Manifestation [video &amp; article]</div><div>https://veilofreality.com/2018/12/06/the-matrix-of-control-beyond-its-3d-manifestation/</div><div>- The Positive/Negative Realms of Higher Densities awesome blasphemous desires and it's seems like a surrealmageddon visual poetry in the intellectual prophetic words. </div><div>https://veilofreality.com/the-positivenegative-realms-of-higher-densities-by-michael-topper/                    ___________________________________________________And Second Matrix Dimensions: YOU want to KNOW why Surreal Blasphemous Desires from The Matrix is called The Matrix is part of the Universal Surreal Blasphemous Desires? Well, it's because the spirit of Satan centers around a computer simulated virtual world known as the Matrix in which humans are mentally trapped or possess and placated so that they can be kept alive and produce Satan Spiritual Energy.                                    👁️JOHN MILTON'S WICKEDPEDIA-SURREALMAGEDDON🌈VISUAL👁️POETRY🗽🇺🇸</div><div>🌈SURREAL BLASPHEMOUS DESIRES from the THREE UNCLEAN INSPIRED EXPRESSIONS👾</div><div>Aug 21st, 2023</div><div>Surrealmageddon Visual Poetry in Agenda 21 Technocratic Great Reset for Prison Planet Earth</div><div><br /></div><div>SURREAL BLASPHEMOUS DESIRES from the TREE of KNOWLEDGE 👁️☠️❤️‍🔥💥🌎☠️💉💥🏴‍☠️💉🌏🏴‍☠️💫🌍🏴‍☠️💫💥💉🏴‍☠️💥🤖💥👽💫✨👹☠️. “💥And the” THREE UNCLEAN INSPIRED EXPRESSIONS” 👁️👁️👁️Number One — Satan the Devil and his Demons represents the DRAGON, and 👁️👁️👁️Number Two – – WILD BEASTS represent of the United Nations with World Economic Forum, and 👁️👁️👁️Number Three – – FROGS represents the False Prophets are: Christendom, Artificial Intelligence ChatGPT or AI New Deities Technology, Big Pharma, Globalist’s Deities, Wickedpedia as Wikipedia, Google, Bing, Facebook, Yahoo, BlackRock Deities Commandos, Artificial Intelligence False Religions, WEF Transhumanists Yuval Noah Harari, and Scientocracy as a Technocratic Agenda 21 In New World Order, and everything under the sun and these are the Human Mortal Creatures Desires for FUTURE of DEMOCRACY inspired from the TREE OF KNOWLEDGE! 👁️💥💉😎👹. 👁️. 13 And I saw three unclean inspired expressions that looked like frogs come out of the mouth of the dragon and out of the mouth of the wild beast and out of the mouth of the “False Prophet”-((Big Pharma, Christendom, Wild Beasts💉Scientists👁️ and AI ChatGPT,Google, Wikipedia, Bing, Yahoo.)). 14 They are, in fact, expressions inspired by demons and they Perform Signs-((Plandemic, AI ChatGPT, Intentional Climate Change, Scientocracy. )), and they go out to the kings of the entire inhabited earth, to gather them together to the war of the great day of God the Almighty.”-REVELATION 16:13-14.”🌎💥🌍💥👁️💉💥🌎💥💉☠️🏴‍☠️💥🌍🔥                      ___________________________________________________And another thing from                                 🌈INTERVIEW JAMES TUNNEY on PHILIP K DICK, &amp; THE TRANSHUMANIST👽DECEPTION😈👁️ </div><div><br /></div><div>The Philip K Dick Film Festival                                                             Join me on August 24 at 1 pm EST for a riveting interview with  James Tunney o  Philip K Dick and Transhumanist Deception. Here James will discuss the creation of an AI -\"ARTIFICIAL INTELLIGENCE\" RELIGION, the LOSS of SPIRITUAL VALUES-(Bible students, Jewish, True Christian, Buddhist, Shinto,  Christendom, and other religions.) AND PHILIP K DICK'S WARNING to HUMANITY. James will share how we have an \"inner light\" that will guide us to a more beneficial future.</div><div>To visit Jame's site https://www.jamestunney.com/</div><div><br /></div><div>About JAMES TUNNEY </div><div><br /></div><div>James left a successful academic career in law to focus on spiritual and artistic development. Having published plenty of academic articles and reports, consulted internationally, as well as presenting talks on various aspects of globalization in many countries around the world - I am now writing about Mysticism and Scientism. I have also been painting from my studio in Sweden and exhibited in several countries for more than a decade.</div><div><br /></div><div>Jame's latest books include Mystic Murmuration and  The Plantation of the Automatons.2022</div><div><br /></div><div>Other books include:</div><div><br /></div><div>Human Entrance to Transhumanism: Machine Merger and the End of Humanity (2021)​TechBondAge: Slavery of the Human Spirit (2021)</div><div>Empire of Scientism: The Dispiriting Conspiracy and Inevitable Tyranny of Scientocracy (2021)</div><div>The Mystery of the Trapped Light: Mystical Thoughts in the Dark Age of Scientism (2020). The Mystical Accord: Sutras to Suit Our Times, Lines for Spiritual Evolution (2019)</div><div><br /></div><div>​Fiction</div><div><br /></div><div>​Blue Lies September (2019)</div><div>Ireland I Don't Recognise Who She Is (2019)</div>",
+        "attribution_url": "https://archive.org/details/369740464-272629052150552-4068061754455687210-n",
+        "creator": "Milton Cohenzbones",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 113.61,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "c026da8eb34404df": {
+      "id": "c026da8eb34404df",
+      "title": "Brian Cox School Experiments： ocean acidification - research video",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-25T00:10:50.981250+00:00",
+      "created_at": "2026-12-25T00:10:50.981266+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://diler.tube/static/web-videos/89837cfe-71e0-4766-9a4d-72aa94fb8ca3-480.mp4",
+        "title": "Brian Cox School Experiments： ocean acidification - research video",
+        "description": "The Royal Society has produced a new set of videos and resources, presented by Professor Brian Cox, based around new and emerging STEM technologies. In this video, we visit Dr Helen Findlay at Plymouth Marine Laboratory, researching the impacts of changing ocean conditions upon marine life. This video links to two others in the series including an ocean acidification classroom activity. \r\n",
+        "attribution_url": "https://diler.tube/videos/watch/1c341121-a17b-4ecb-a81f-3953997ab22d",
+        "creator": "jpan",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 472,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
@@ -30902,9 +31133,9 @@
     "pixabay": 45,
     "ai": 96
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 6,
   "content_batch": {
-    "category": "world_news",
+    "category": "president",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -30912,36 +31143,41 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-24T22:49:04.188336+00:00",
+    "started_at": "2026-12-25T00:08:21.756696+00:00",
     "attempted_ids": [
-      "53dcbf8261fa094b",
-      "32839eaf71358833",
-      "13624010b1453f64"
+      "a5a8c3e47ee80487",
+      "08713ea5789294b3",
+      "c026da8eb34404df",
+      "34a99a3853af9573",
+      "61f3dd176f4b5c53"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "53dcbf8261fa094b": 0,
-      "32839eaf71358833": 0,
-      "13624010b1453f64": 0
+      "34a99a3853af9573": 0,
+      "61f3dd176f4b5c53": 0
     },
-    "attempted": 3,
+    "attempted": 5,
     "completed": 0,
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "categories_deferred": [
-      "president",
-      "music"
-    ],
-    "finished_at": "2026-12-24T22:49:39.598134+00:00",
-    "local_fallback": "deadline_exhausted",
+    "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 8,
-      "discovered": 0,
-      "eligible": 0,
-      "attempted": 0,
+      "queries": 3,
+      "discovered": 3,
+      "eligible": 3,
+      "attempted": 3,
       "already_tried": 0,
       "metadata_rejected": 0
     },
+    "finished_at": "2026-12-25T00:11:16.817283+00:00",
+    "categories_deferred": [
+      "world_news",
+      "creators",
+      "science",
+      "movies",
+      "culture",
+      "sports"
+    ],
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -31224,6 +31460,6 @@
       ]
     }
   },
-  "local_query_cursor": 56,
+  "local_query_cursor": 0,
   "local_source_bank": []
 }
