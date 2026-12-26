@@ -22440,12 +22440,12 @@
       "discovered_at": "2026-12-21T08:56:38.704464+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6eec44e877c4a81f",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T08:56:58.776421+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T21:07:47.289984+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "6b2d31e62361a97a": {
       "title": "Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO",
@@ -26315,9 +26315,78 @@
       "discovered_at": "2026-12-23T01:25:06.374431+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "87d2cdd0cf4ad01a",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-23T01:25:36.521824+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:21:19.496059+00:00",
+      "stock_reviews": {
+        "ebfc37cbe87cd1415fa7017d98481ef41e08696fab72f7ac55ad1d728f4f317f": {
+          "matches": true,
+          "reason": "The dark, stormy sky directly illustrates the technological storm metaphor discussed in the video context."
+        },
+        "27c739d5cf04e20f9d8ee1a0684e1251625d1744ef786d3ab87bdcad8c346a1b": {
+          "matches": true,
+          "reason": "A severe tornado and stormy landscape visually represent the severe technological storm metaphor."
+        },
+        "1adf0ab6eb2501702317da96e8480d2a0916f6a669a6e9db0b1e50b087e750b2": {
+          "matches": false,
+          "reason": "The shot depicts gentle grass in light rain, which does not effectively match the intense 'technological storm' metaphor."
+        },
+        "086d9561344b3e016f3c45804a236321bd556db4a1c04b45298445d1c5218ba9": {
+          "matches": false,
+          "reason": "The frame is completely black and contains no usable visual content."
+        },
+        "95f724b9a09f62a6230e5c8d9b62128ed31daa5b316483a8cd7d2ceec281880e": {
+          "matches": false,
+          "reason": "Generic B-roll of people walking down a narrow street, unrelated to the topic of AI or the technological storm."
+        },
+        "af59d8d77a2abe4b5fb7dc7d9333ee387c05c12eb9c77c01d0b472c78b456d89": {
+          "matches": false,
+          "reason": "Footage showing exterior walls and windows of buildings lacks context and does not relate meaningfully to the AI discussion."
+        },
+        "c41373a9b208443a1262e95283c1111f4637cb483caf25f6ee6a6cfd1e91893f": {
+          "matches": false,
+          "reason": "Generic exterior view of apartment buildings with banners, unrelated to the video topic."
+        },
+        "0064cb8b695f18c9c8b72c8db75184a93b1400094714c7625110e28c50734552": {
+          "matches": false,
+          "reason": "Generic pedestrian street scene with colorful buildings, irrelevant to artificial intelligence or the film Artificial."
+        },
+        "6f63d9c1a9417e2e25fd2a48288ad06ea4e9addd4a3cdef23f9d931a96ce50b6": {
+          "matches": false,
+          "reason": "Shows steam rising from a pot, which is generic and lacks meaningful connection to the topic of AI and technology."
+        },
+        "17ce59d83411ca23e6f2ab03626cf66ba7e8e673fe26a601f1ccd86d53f63f4f": {
+          "matches": false,
+          "reason": "Shows someone cutting food on a cutting board, which is generic cooking footage unrelated to AI or technology."
+        },
+        "4cf25eabf138a90f1d6e52a722a81ab0d5aafd957158d61332a367eb8c7eb77f": {
+          "matches": false,
+          "reason": "Shows a person unrolling plastic wrap in a kitchen, which is irrelevant to the video context about AI."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "a7ec77e6485a8f9ca6701de8d60742f269d8881742d53781d900023eae163e7a",
+        "duration_seconds": 28.13,
+        "cut_times": [
+          18.694336,
+          23.194336
+        ]
+      },
+      "video_sha256": "a7ec77e6485a8f9ca6701de8d60742f269d8881742d53781d900023eae163e7a",
+      "completed_at": "2026-12-26T01:22:33.896493+00:00",
+      "source_story_urls": [
+        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
+      ],
+      "rendered_pixabay_creators": [
+        "AzamKamolov",
+        "InspiredImages",
+        "Macb3t",
+        "Relaxing_Guru",
+        "cipnt",
+        "eyesonjason"
+      ]
     },
     "3e3d8813c6cf26dd": {
       "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
@@ -26331,9 +26400,12 @@
       "discovered_at": "2026-12-23T01:25:07.360234+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3e3d8813c6cf26dd",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:25:36.719239+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:22:33.934307+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "101d2530176e490d": {
       "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
@@ -26635,9 +26707,12 @@
       "discovered_at": "2026-12-23T01:31:20.125545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1a911a2fcf91d422",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:42.120581+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:22:47.341884+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "61bf5f09337e8389": {
       "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
@@ -26651,9 +26726,94 @@
       "discovered_at": "2026-12-23T01:31:20.265485+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "61bf5f09337e8389",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-23T01:31:42.254082+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:22:59.036936+00:00",
+      "stock_reviews": {
+        "47801c5d63831357909514716cf780c487dca1d41fbde0d2aed69136dc3820ff": {
+          "matches": true,
+          "reason": "An aerial night view of a snow-covered town, fitting the theme of Hallmark Christmas movie settings."
+        },
+        "01d06e8652dca7129a93a7ace2a37f57946d63736b449a324bc6fb8408053f03": {
+          "matches": true,
+          "reason": "A snowy village scene with a church spire, representing a typical picturesque Hallmark Christmas movie location."
+        },
+        "ce0f88768f2bce2963abb37d3f71e787a8aad4c7dc6999e1eaed7b44ad1fce02": {
+          "matches": false,
+          "reason": "Unrelated close-up footage of sneakers walking on pavement."
+        },
+        "a745d3705d168a3710aba3951febcf3e1066b92facc435a915712b69223c8e22": {
+          "matches": true,
+          "reason": "An aerial view of a town under winter conditions, suitable for illustrating the video's discussion of movie towns."
+        },
+        "b5b7ee40edf1a90217d104c8eb4be0ac347802f4c23002477a0e3fe508d19e5d": {
+          "matches": true,
+          "reason": "Shows a busy city street intersection that can represent a major American city like Chicago or New York, fitting the narrative about cities doubling for other locations."
+        },
+        "63f32f4f9875558752fb827a86654e2e2fb9581b7b109b4a3c6edd99d9b80cff": {
+          "matches": true,
+          "reason": "An evening city skyline view that fits generally into the topic of urban settings used for filming locations."
+        },
+        "6d346652d83a295052fdb6af69d381864f043ed8cf369f6fb5fd60a2f0dda421": {
+          "matches": false,
+          "reason": "Features prominent foreign signage and a Lotte store, making it clearly an Asian metropolis rather than a standard North American city used for Hallmark doubles."
+        },
+        "1ea47d27b134adae18fc1dfe486a6e4253bd5feb8be728ceab931fef1a6f123a": {
+          "matches": false,
+          "reason": "Showcases the Burj Khalifa in Dubai, which is visually distinct and does not fit the North American backdrop context of Hallmark Christmas movies."
+        },
+        "ae68e26c4e9c9b8669082582e85a10e9ef780426ab7c46ca95c13c6eafe79b24": {
+          "matches": false,
+          "reason": "Shows an open book on a beach, which is completely unrelated to the video topic about Hallmark Christmas movies filmed in Canada."
+        },
+        "3ff3fe63077f1773aea238dd39840903d9f037036109ea5edadc1849039eb16a": {
+          "matches": true,
+          "reason": "Shows a warehouse with stacked goods and workers, fitting the narration about local warehouses and the shadow Christmas economy behind the films."
+        },
+        "941f3413765a6eac8c9a893901a998dea181ead3268470b13e73b16b20ada7e4": {
+          "matches": false,
+          "reason": "Shows an aerial view of a crowded beach, which has no connection to Hallmark Christmas movies or Canadian filming locations."
+        },
+        "d23b9a575c08df3c29d646cc79e6110fc698bd304cf1de09d6245f88ac69dcef": {
+          "matches": false,
+          "reason": "Shows a sunny tropical coastline and city skyline, which contradicts the winter Christmas movie theme and Winnipeg setting discussed in the video."
+        },
+        "a2cc2e982d76fac59be4e5dbf955578a488b618838fbb599f0c3e69ae5846ea1": {
+          "matches": true,
+          "reason": "The Christmas ornament on a tree directly relates to the Hallmark Christmas movie theme of the video."
+        },
+        "1cf8df512ebcefc6a7b957b7dfdac9ae9bd6c0637c33a7aae33ffa005869a729": {
+          "matches": false,
+          "reason": "Red draped fabric lacks specific relevance to Christmas movies or the video topic."
+        },
+        "8ab633825c8bf8844b06360b1762e9e834c97e31df0947a212e286f5a32be071": {
+          "matches": true,
+          "reason": "Christmas candles with a lit tree in the background fit the festive Hallmark movie aesthetic discussed in the video."
+        },
+        "ab1ad8bd095c848635d84a082e0c4c0d69680084e65ac8008dc150b061013018": {
+          "matches": true,
+          "reason": "A decorated Christmas ornament hanging on a tree aligns well with the video's focus on Hallmark Christmas movies."
+        },
+        "98308f7c6ce093cbd5f9fd93e5700cc2cc19fc0609ac87ba886dc22d73f3ecf5": {
+          "matches": false,
+          "reason": "The Great Wall of China is unrelated to the topic of Hallmark Christmas movie filming locations."
+        },
+        "f1dfbc2141c376a69ab6c0be2121204b1cbefca7fe7e9226dbc5a9e263732c7c": {
+          "matches": true,
+          "reason": "Old architectural buildings and stone facades can illustrate the turn-of-the-century architecture used to double cities in film production."
+        },
+        "b15b45276fea3c304236aa10419e48ce8a25d09999cc048c3e05ceb0481d3ae0": {
+          "matches": true,
+          "reason": "Classic colonnade architecture fits the theme of urban backdrops and architectural settings used for movie locations."
+        },
+        "08e08472868a59d588fdcb98b48ba8f916d6b9c7b457b3d563e3d4f54bac2aa5": {
+          "matches": false,
+          "reason": "An East Asian traditional castle is unrelated to North American cities like Chicago, New York, or Winnipeg used in Hallmark movies."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "90e38ce315baf514": {
       "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
@@ -26667,9 +26827,12 @@
       "discovered_at": "2026-12-23T01:31:20.442774+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "90e38ce315baf514",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:42.428717+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:23:48.826177+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "f6722c0ee861c835": {
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -27974,9 +28137,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:54.120356+00:00",
       "id": "db66a0cff90433c0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:55.862266+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "581b30763ad4e8a1": {
       "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
@@ -27990,9 +28154,10 @@
       "discovered_at": "2026-12-24T01:30:29.195600+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "581b30763ad4e8a1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:56.019925+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "912261fbe29291c6": {
       "title": "US-China trade truce extended by six months",
@@ -28006,9 +28171,10 @@
       "discovered_at": "2026-12-24T01:30:24.550809+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "912261fbe29291c6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:56.130189+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "417a268530cf5e96": {
       "title": "Watch: The complicated politics of Clint Eastwood - BBC",
@@ -28021,9 +28187,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:50.879825+00:00",
       "id": "417a268530cf5e96",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:56.251270+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7d707d375aa2dcfe": {
       "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
@@ -28036,9 +28203,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:51.811573+00:00",
       "id": "7d707d375aa2dcfe",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:56.484053+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d59376b4dca160e1": {
       "title": "Thor's Avengers: Doomsday Fate Explained & How He Can Return In Secret Wars - ScreenRant",
@@ -28283,9 +28451,10 @@
       "discovered_at": "2026-12-24T01:37:44.996067+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cc886929c775f4cf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:18.665539+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "07d9dc111fb40b15": {
       "title": "President discusses deal to buy American Red Cross Headquarters: KNOE Streaming News 12/23/26 - KNOE",
@@ -28298,9 +28467,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:38:16.839537+00:00",
       "id": "07d9dc111fb40b15",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:18.866598+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "846562c9fec0a5a6": {
       "title": "US and China extend trade truce by 6 months, Trump administration says",
@@ -28314,9 +28484,10 @@
       "discovered_at": "2026-12-24T01:37:49.466414+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "846562c9fec0a5a6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:19.009679+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b2585e3a8238fd15": {
       "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
@@ -28330,9 +28501,10 @@
       "discovered_at": "2026-12-24T01:37:49.631593+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b2585e3a8238fd15",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:19.170672+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "59cba97ca7acfe30": {
       "title": "Trump signs farm bill: Here’s what it does - NewsNation",
@@ -28345,9 +28517,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:38:14.500692+00:00",
       "id": "59cba97ca7acfe30",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:19.295533+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e32fbbb20deb970e": {
       "title": "Pfluger says new farm bill will support West Texas farmers, rural communities - CBS7",
@@ -28360,9 +28533,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:38:18.541429+00:00",
       "id": "e32fbbb20deb970e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:38:19.459258+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a25630000da251fb": {
       "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
@@ -28551,9 +28725,10 @@
       "discovered_at": "2026-12-24T01:44:46.884552+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b4a34f27c2988767",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:20.798347+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "3b224f0782b6fb9c": {
       "title": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
@@ -28566,9 +28741,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:45:17.734866+00:00",
       "id": "3b224f0782b6fb9c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:21.050342+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d8f67a51def8c94e": {
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -28582,9 +28758,10 @@
       "discovered_at": "2026-12-24T01:44:41.876408+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d8f67a51def8c94e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:21.216698+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "66406fa7d0411420": {
       "title": "Myanmar to pause offensives over Christmas as air strikes continue",
@@ -28598,9 +28775,10 @@
       "discovered_at": "2026-12-24T01:44:47.048928+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "66406fa7d0411420",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:21.379962+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "151b9d6502afdabe": {
       "title": "Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times",
@@ -28613,9 +28791,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:45:18.879231+00:00",
       "id": "151b9d6502afdabe",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:21.601633+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "54bf12b13b4904db": {
       "title": "International Rescue Committee president warns about ‘new era of forever wars’ - NBC News",
@@ -28628,9 +28807,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:45:19.084116+00:00",
       "id": "54bf12b13b4904db",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:45:21.800219+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "081ef5f3a263a65f": {
       "title": "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See",
@@ -28865,9 +29045,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T07:55:39.222132+00:00",
       "id": "ed2af02b844830fc",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:45.205534+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "34eada3759f390fb": {
       "title": "‘Anything but Ghosts’ Trailer: Curry Barker’s ‘Obsession’ Horror-Comedy Follow-Up Is Finally Revealed",
@@ -32121,61 +32302,235 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "fca0cb105b8ebf9c": {
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T00:19:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:11:38.642769+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fca0cb105b8ebf9c",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:11.155412+00:00",
+      "attempts": 0
+    },
+    "8066c5b0d0f949e8": {
+      "title": "“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message - Yahoo Sports",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcml4d3ZSWGdpYk54M2RKTlNaNEY3aktJMUpuVVhVR0lpTVdJUGJBaE1ma0RPU1RSZm9WRm5yMFZCTzhrSVRNUk0waFlyaC11NmNuajduTTNYdUowVW9ONjNvU0VpaGlaNTJzRm5YaS1EV2Y0bV8zR0pqb29lS3VDS200VTBaOTM5OTdwSmRxLTRxVXlTd1hlYTd5b0NjOTJBZjJueGRn?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T23:52:18+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:12:07.025784+00:00",
+      "id": "8066c5b0d0f949e8",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:11.391830+00:00",
+      "attempts": 0
+    },
+    "b17532f7d167f9ff": {
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:11:38.838890+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b17532f7d167f9ff",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:11.585762+00:00",
+      "attempts": 0
+    },
+    "cb9649ed72544282": {
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T23:50:58+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:11:39.003539+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cb9649ed72544282",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:11.748231+00:00",
+      "attempts": 0
+    },
+    "69326f088a645273": {
+      "title": "Ukraine war, latest news. The drone shot down in Finland was Russian. The ceasefire between Moscow and Kyiv ends at 10 pm - Il Sole 24 ORE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcFBNU2JyNTRmUGNNSHIxdHdMcE5JMW9CV2pwSEkwSzhXNnlNZ1dYT0FXTk56RDdQemc3WVRmeGwxSDdkNTAtV2ZqZVAtSGtLSDRNUDJzMnh0TXp2WXZ5VnF5eW1vZ2xBTm8xT0FQbHZXMXNlZ3FkYmwteFBEYzJjV0FtVjNXNlV0bWx2NnZLZ3BTNnd4NTYzemZoajRTaExlMDNDLVZQT1ZvQTlhY3FtRWhxMFh3VmpBVHJTX3BMdlJzXzZLd01MM1lSSGVHYW9OdFg1bDhPRWdvYW5Eb214UXFfX29YQnU4dzdKbEJyX2xXaHh6Yl9JbHVuZUg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T20:52:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:12:10.465393+00:00",
+      "id": "69326f088a645273",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.054424+00:00",
+      "attempts": 0
+    },
+    "0504a88d180719dc": {
+      "title": "President Trump focuses on crime, midterm losses in Christmas message - USA Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEgxTzhKclkxSHAzd2dacXRkbV8zRUQzOG9oaE9zYU1OdVE0Y2J0X0NrYmQzV1JCdGZZS2NGYkVLemkwSlM4ZzZiemRwOHVCaEJQUXJ5aWFpTkRtOTBJZ0RTbEczZUxrQ040UENfU2FSMFZHaHlEZXdoUDkySjQ5V3dpSUgzUTJkRUUwcGl4cWFLSkY5RmJWYnVvMWEydWpN?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T19:16:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:12:05.570711+00:00",
+      "id": "0504a88d180719dc",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.252899+00:00",
+      "attempts": 0
+    },
+    "e36d44233d2c5942": {
+      "title": "Ant-Man Berry Sponge Cake Recipe In Avengers: Doomsday - Was That A Hidden Clue To Secret Wars? - Mashable India",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlVvYzJZSEp5bVlYOUhvN2RXeHRRUmo5b19Va2VGa1lMNnc5OGFQUUlyMGJ4X211QXhsREg0Um0wTVhENEVmVFhfRHNlQ2FwczVNb2hlbF81eF9NbzRlZHRIMDJ3QlFkWmhVYVQyeWQzRUk0T2sybFhwMzYzNGt0b3FkNFJoLUR5REdidGd5TVBlX1ZYRGgzSFE4ZXY3VkRrNFhfVWZDOFJQN2lfTC1BQ1hvUnZfQ1pfcll6eDRxME5sRTlKRWxyTXUzVEJGZVZjVmc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-26T01:11:43.791708+00:00",
+      "id": "e36d44233d2c5942",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.514220+00:00",
+      "attempts": 0
+    },
+    "5b49c198c0074756": {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "category": "culture",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:11:49.133135+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5b49c198c0074756",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.687028+00:00",
+      "attempts": 0
+    },
+    "57b5fa664975bcf9": {
+      "title": "Quiz: Name every nation to have played at a World Cup",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c3326d1g7p4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:12:01.712408+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "57b5fa664975bcf9",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.829852+00:00",
+      "attempts": 0
+    },
+    "b2a535edddced6ef": {
+      "title": "Quiz: Name every European winner of the Masters",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/golf/articles/cn53qlz0y6vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:12:01.844566+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b2a535edddced6ef",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:12.958262+00:00",
+      "attempts": 0
+    },
+    "73c588589d58cda3": {
+      "title": "Why women might be better than men at endurance running",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cwyzx1gxwqlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:12:03.094248+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "73c588589d58cda3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:12:13.106381+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-25",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 30,
-    "pixabay": 16
+    "ai": 52,
+    "pixabay": 29
   },
   "content_cycle_index": 3,
   "content_batch": {
     "category": "movies",
-    "completed": 0,
-    "story_keys": [],
+    "completed": 1,
+    "story_keys": [
+      "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-25T20:58:00.736063+00:00",
+    "started_at": "2026-12-26T01:12:13.150371+00:00",
     "attempted_ids": [
-      "b1d89c94ce02dcab",
-      "6eec44e877c4a81f",
-      "6b2d31e62361a97a",
-      "0e4335196445080e",
-      "8de4a86ed5a99ce3"
+      "87d2cdd0cf4ad01a",
+      "3e3d8813c6cf26dd",
+      "1a911a2fcf91d422",
+      "61bf5f09337e8389",
+      "90e38ce315baf514"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "87d2cdd0cf4ad01a"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "6eec44e877c4a81f": 3,
-      "6b2d31e62361a97a": 8,
-      "0e4335196445080e": 5,
-      "8de4a86ed5a99ce3": 7
+      "87d2cdd0cf4ad01a": 6,
+      "3e3d8813c6cf26dd": 3,
+      "1a911a2fcf91d422": 3,
+      "61bf5f09337e8389": 7,
+      "90e38ce315baf514": 3
     },
     "attempted": 5,
-    "completed": 0,
-    "local_fallback": "deadline_exhausted",
+    "completed": 1,
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 19,
-      "discovered": 4,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 3,
+      "queries": 24,
+      "discovered": 1,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 1,
       "metadata_rejected": 0
     },
-    "finished_at": "2026-12-25T21:09:33.538888+00:00",
     "deferred_draft_ids": [
-      "6b2d31e62361a97a"
+      "61bf5f09337e8389"
     ],
-    "categories_deferred": [
-      "creators",
-      "science"
-    ],
-    "ai_pause_reason": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted",
-    "gemini_request_attempts": 23
+    "finished_at": "2026-12-26T01:23:58.046612+00:00",
+    "gemini_request_attempts": 22
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -32429,6 +32784,23 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "d16a7088d91c484146ddf8112fe48b0e00f88674518b77e8357f76c001842745": {
+      "status": "DELIVERED",
+      "video_sha256": "a7ec77e6485a8f9ca6701de8d60742f269d8881742d53781d900023eae163e7a",
+      "started_at": "2026-12-26T01:24:00.115123+00:00",
+      "message_id": 167,
+      "completed_at": "2026-12-26T01:24:03.704928+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": [
+        {
+          "text": "Artificial Intelligence and the Oppenheimer of Tech\n\nAn explainer on screenwriter Simon Rich's new movie 'Artificial' and why he compares the rise of artificial intelligence to an unstoppable storm.\n\nSources:\nhttps://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/\n\nFootage credits:\nAzamKamolov | Pixabay | https://pixabay.com/videos/id-4050/ | https://pixabay.com/service/license-summary/ | Edited for this video\ncipnt | Pixabay | https://pixabay.com/videos/id-14900/ | https://pixabay.com/service/license-summary/ | Edited for this video\nInspiredImages | Pixabay | https://pixabay.com/videos/id-3013/ | https://pixabay.com/service/license-summary/ | Edited for this video\nMacb3t | Pixabay | https://pixabay.com/videos/id-16160/ | https://pixabay.com/service/license-summary/ | Edited for this video\nRelaxing_Guru | Pixabay | https://pixabay.com/videos/id-31342/ | https://pixabay.com/service/license-summary/ | Edited for this video\neyesonjason | Pixabay | https://pixabay.com/videos/id-22070/ | https://pixabay.com/service/license-summary/ | Edited for this video\n\n#Film #Artificial #Intelligence #and #the #ZENTRPulse",
+          "status": "DELIVERED",
+          "message_id": 168
+        }
+      ]
     }
   },
   "deferred_content_batches": {
@@ -32457,6 +32829,6 @@
       ]
     }
   },
-  "local_query_cursor": 24,
+  "local_query_cursor": 48,
   "local_source_bank": []
 }
