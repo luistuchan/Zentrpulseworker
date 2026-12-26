@@ -3,6 +3,7 @@ Provider metadata is not proof of ownership; all output is review-only.
 """
 import hashlib
 import html
+from itertools import islice
 from html.parser import HTMLParser
 import re
 import time
@@ -95,6 +96,10 @@ def archive(query, api):
     params = u.urlencode([('q','mediatype:movies AND ('+' AND '.join('(title:'+x+' OR description:'+x+')' for x in safe.split()[:3])+')'),
         ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('fl[]','language'),('rows','24'),('output','json')])
     data = api.json_http('https://archive.org/advancedsearch.php?'+params,retries=0)
+    # Yield distinct source items first, not an entire reel's alternate encodes.
+    # The discovery cache is bounded to eight records; a single archive item
+    # otherwise hides every other result.
+    alternates = []
     for doc in sorted(data.get('response',{}).get('docs',[]),
                       key=lambda d: (language_state(d.get('language')) != 'english', not permitted_license(d.get('licenseurl'))))[:12]:
         ident = doc.get('identifier','')
@@ -115,8 +120,12 @@ def archive(query, api):
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
             continue
+        def audio_state(f):
+            codec = str(f.get('audio_codec') or '').strip().lower()
+            return False if codec in ('none', 'no audio', 'silent') else True if codec else None
+        item_files = []
         for f in sorted(item.get('files', []), key=lambda f: (
-                not bool(f.get('audio_codec') or f.get('audio')),
+                0 if audio_state(f) is True else 1 if audio_state(f) is None else 2,
                 'sample' in str(f.get('name', '')).lower(),
                 'thumbnail' in str(f.get('name', '')).lower(),
                 f.get('source') != 'original')):
@@ -129,14 +138,20 @@ def archive(query, api):
                 continue
             if not 0 < size <= 60_000_000:
                 continue
-            yield {'provider':'Internet Archive','source_url':'https://archive.org/download/'+u.quote(ident,safe='')+'/'+u.quote(name,safe=''),
+            item_files.append({'provider':'Internet Archive','source_url':'https://archive.org/download/'+u.quote(ident,safe='')+'/'+u.quote(name,safe=''),
                    'title':str(meta.get('title',ident)),
                    'description':str(meta.get('description') or doc.get('description') or ''), 'attribution_url':'https://archive.org/details/'+u.quote(ident,safe=''),
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url,
                    'duration_seconds': media_seconds(f.get('length') or f.get('duration') or meta.get('runtime')),
                    'language': language,
-                   'has_audio': False if str(f.get('audio_codec', '')).lower() in ('none', 'no audio') else True if f.get('audio_codec') else None}
-            # Keep alternate encodes available when one lacks original audio.
+                   'has_audio': audio_state(f)})
+        if item_files:
+            yield item_files[0]
+            # Keep one audio-confirmed alternative after distinct items.
+            alternate = next((f for f in item_files[1:] if f['has_audio'] is True), None)
+            if alternate:
+                alternates.append(alternate)
+    yield from alternates
 
 
 def nasa(query, api):
@@ -284,13 +299,15 @@ def discover(query, api, *, providers=None, deadline=None):
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:
             break
-        cache = api.WORK / 'public-media-v7' / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+        # Invalidate only the archive results affected by the diversity fix.
+        cache_version = 'public-media-v8' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         old = api.load(cache,{})
         if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
             yield from old.get('items',[])
             continue
         try:
-            items = list(provider(query,api))[:8]
+            items = list(islice(provider(query, api), 8))
         except (api.Hold,api.Wait,ValueError,TypeError):
             continue
         api.atomic_json(cache,{'time':time.time(),'items':items})

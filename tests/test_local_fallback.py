@@ -178,3 +178,13 @@ class LocalFallbackTests(unittest.TestCase):
 
     def test_silent_stock_reel_is_not_speech_candidate(self):
         self.assertFalse(w.local_fallback_eligible(media(title='Stock Footage II')))
+
+    def test_category_cleanup_preserves_audio_failure_evidence(self):
+        s = state()
+        job = {'category': 'local_fallback', 'content_type': 'clipper', 'status': 'HOLD',
+               'media': media(title='Stock footage II'),
+               'blocker': 'Downloaded source has no original audio or video'}
+        s['jobs']['silent'] = job
+        w.enforce_pulse_format(s)
+        self.assertEqual(job['status'], 'HOLD')
+        self.assertEqual(job['blocker'], 'Downloaded source has no original audio or video')

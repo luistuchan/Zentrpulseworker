@@ -2773,6 +2773,11 @@ def enforce_pulse_format(state):
         if (job.get('category') == 'local_fallback' and local_fallback_eligible(job.get('media', {}))):
             continue
         if (job_category(job) in excluded or job.get('content_type') == 'clipper') and job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING', 'HOLD', 'FAILED'):
+            # A previously rejected clip stays held, but recovery needs its
+            # original failure reason to avoid trying another bad encode.
+            if job.get('status') in ('HOLD', 'FAILED') and job.get('blocker'):
+                job['status'] = 'HOLD'
+                continue
             job.update(status='HOLD', blocker='Excluded by Pulse editorial category policy')
     batch = state.get('content_batch')
     if batch and batch.get('category') in excluded:

@@ -72,3 +72,19 @@ class PublicMediaTests(unittest.TestCase):
         for denied in ({**detail,'downloadEnabled':False},{**detail,'licence':{'id':3}}):
             with patch.object(api,'json_http',side_effect=[{'data':[item]},denied],create=True):
                 self.assertEqual(list(p.peertube('gaming',api)),[])
+
+    def test_archive_does_not_let_one_reel_hide_other_items(self):
+        api = API()
+        search = {'response': {'docs': [{'identifier': f'item-{i}', 'title': 'Science interview'} for i in range(9)]}}
+        def detail(i):
+            return {'metadata': {'title': f'Science interview {i}', 'licenseurl': 'https://creativecommons.org/licenses/by/4.0/'},
+                    'files': [{'name': f'encode-{n}.mp4', 'size': '123', 'audio_codec': 'none'} for n in range(12)] +
+                             [{'name': 'speech.mp4', 'size': '456', 'audio_codec': 'aac'}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            api.WORK = Path(tmp)
+            with patch.object(api, 'json_http', create=True, side_effect=[search] + [detail(i) for i in range(9)]) as query:
+                records = list(p.discover('science interview', api, providers=[p.archive]))
+        self.assertEqual(len(records), 8)
+        self.assertEqual(len({record['attribution_url'] for record in records}), 8)
+        self.assertTrue(all(record['has_audio'] is True for record in records))
+        self.assertEqual(query.call_count, 9) # search plus eight distinct item lookups
