@@ -873,10 +873,15 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
         overlay_graph = (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                   '[v][brand]overlay=72:130:repeatlast=1[marked];'
                   f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out]')
-        def encode(input_path, offset, info, crop, focal_point, conservative=False):
+        centers = shot['centers']
+        stable_speaker = (len(centers) >= 2
+                          and (max(c[1] for c in centers) - min(c[1] for c in centers)) <= cw * .15
+                          and (max(c[2] for c in centers) - min(c[2] for c in centers)) <= ch * .15
+                          and max(c[3] for c in centers) <= cw * .32)
+        def encode(input_path, offset, info, crop, focal_point, conservative=False, subject_focus=False):
             for safe_fit in (conservative, True):
                 visual_graph, record = api.adaptive_framing(info, focal_point, crop,
-                                                            conservative=safe_fit, label='v')
+                                                            conservative=safe_fit, label='v', subject_focus=subject_focus)
                 api.run(['ffmpeg','-v','error','-y','-ss',f'{offset:.3f}','-i',str(input_path),'-i',str(watermark),'-t',f'{hi-lo:.3f}',
                          '-filter_complex_threads','2','-filter_complex',visual_graph+overlay_graph,'-map','[out]','-an','-c:v','libx264','-preset','veryfast',
                          '-crf','21','-movflags','+faststart',str(part)], timeout=300)
@@ -895,9 +900,9 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
                                 api.detect_letterbox(cutaway['path'], hi-lo), (.5,.5))
                 applied_cutaways.append({'start': shot['start'], 'end': shot['end'], 'query': cutaway['query'], **cutaway['media']})
             except (api.Hold, api.Wait):
-                record = encode(source, lo, video, crop, focus, not shot['centers'])
+                record = encode(source, lo, video, crop, focus, not shot['centers'], stable_speaker)
         else:
-            record = encode(source, lo, video, crop, focus, not shot['centers'])
+            record = encode(source, lo, video, crop, focus, not shot['centers'], stable_speaker)
         framing_records.append(record)
         parts.append(part)
     concat = folder / 'clip-concat.txt'
@@ -929,7 +934,7 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
 
 # Versioned editorial contract: a concrete, source-grounded teaser plus a
 # substantive original excerpt. The free route is intentionally conservative.
-EDITORIAL_GATE_VERSION = 1
+EDITORIAL_GATE_VERSION = 2
 _ADMIN = re.compile(r'\b(best practices|core part of our mission|our mission|advocate for federal policy|organizations serving youth|strategic priorities|welcome back|subscribe|sponsor)\b', re.I)
 _EVENT = re.compile(r'\b(discovered|found|realized|revealed|unexpected|surprised|failed|collapsed|exploded|escaped|survived|invented|changed|dropped|rose|doubled|tripled|lost|won|caught|refused|proved|tested|saved|mistake|danger|risk|broke|crashed|impossible|never|first time|because|instead|turns out)\b|\b\d+(?:\.\d+)?\s*(?:percent|seconds?|minutes?|hours?|days?|years?|dollars?|miles?|degrees?)\b', re.I)
 
