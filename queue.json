@@ -23218,9 +23218,90 @@
       "discovered_at": "2026-12-21T17:56:43.283993+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cba572bd16ae795d",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-21T17:56:57.995424+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:28:44.083822+00:00",
+      "stock_reviews": {
+        "66e8b3dfa525dd07cbff969b5a85be7d2833fff44596099898a8ce770bab8248": {
+          "matches": false,
+          "reason": "Generic skyline shot unrelated to the specific Commerce Secretary hearing or chip smuggling topic."
+        },
+        "e58dc25c4bd821478eda704a9bd2c5959288c744c35d191e49dc24836278a228": {
+          "matches": true,
+          "reason": "Shows a capitol building at night, which appropriately illustrates the congressional hearings and Capitol Hill setting mentioned in the story."
+        },
+        "852ead70a32d93c95c8e1fddcb2461485b3745c9fea0d6cf58e231167420c3c7": {
+          "matches": false,
+          "reason": "Counting money is irrelevant to the topic of AI chip smuggling and government accountability hearings."
+        },
+        "df4260b9b1ae3ff5020dfb9c616d11ce0d9727c64d1a3234025bcf315a92f577": {
+          "matches": false,
+          "reason": "A pile of cash does not relate to semiconductor smuggling or Department of Commerce hearings."
+        },
+        "bbb8c68fb170b854e6f166375754b7a24da3143ea458ee61ad3f78bbe8d2c1a5": {
+          "matches": true,
+          "reason": "The frame clearly shows a computer motherboard with CPU and RAM, which is relevant to the discussion about advanced AI chips."
+        },
+        "9a3de49984247dbd88ec5a57ff8ae38bcae7ae441f3b64bcf445f4f2522492b4": {
+          "matches": true,
+          "reason": "The abstract technological background featuring glowing circuits relates well to the theme of advanced electronics and AI chips."
+        },
+        "4fd4d8649104438c26ed231764796b509965c772c7035a0c2703a45115d8af6d": {
+          "matches": true,
+          "reason": "This close-up shot of a circuit board and microchips is a meaningful visual connection to the topic of AI chip smuggling."
+        },
+        "586a44f57c9480e614ef75d2539b7eb15f7a23e5cbbb9e58128099efa2af037d": {
+          "matches": true,
+          "reason": "The detailed shot of microchips and circuit components aligns well with the video's subject matter involving semiconductor technology."
+        },
+        "20b5641ee06909826171dded3ac8e428c2840818594dd31c6f996470b517b04e": {
+          "matches": false,
+          "reason": "The frame shows a close-up of a cat, which is completely unrelated to a political hearing involving a cabinet secretary."
+        },
+        "8986f88f12968549180b53dccf3f0001acace8f3c7c6e4502548da6ab1367da4": {
+          "matches": false,
+          "reason": "The frame shows a medical examination of a child's ear, which is unrelated to the context of a government official testifying before Congress."
+        },
+        "251fabead8691c5678bd728199878f6c75131f5500728cb84478a4e8434df48b": {
+          "matches": true,
+          "reason": "The frame shows a person in a legal or parliamentary setting wearing formal attire, suitable as illustrative B-roll for a Capitol Hill hearing."
+        },
+        "cae99918a6c72ae366f934790953b7ecfcc2226e834c4fdc9daa399368f33726": {
+          "matches": false,
+          "reason": "The frame shows a stylized or conceptual image of an angry person with steam coming from their ears, which is too cliché and not suitable as realistic news B-roll."
+        },
+        "e110081fbb71cebf25c7bcd34e0bd40299f06ed8142257937e87e46a5a5173c4": {
+          "matches": true,
+          "reason": "Shows a handshake, which can symbolize political agreements or trade negotiations relevant to the context."
+        },
+        "7149811a03af5046d64e44b91b9f8e556b8df2679cb877fa5d7bf3eff2fee357": {
+          "matches": true,
+          "reason": "Shows a group of business professionals walking together, fitting the corporate and government theme of the story."
+        },
+        "18de25ac2e6e0abaa0546187900c93e3711d188db83adff170cf97c7e38e0266": {
+          "matches": true,
+          "reason": "Shows an aerial view of a tall skyscraper in New York City, suitable as establishing B-roll for US government or Capitol Hill contexts."
+        },
+        "03d6dbe6a095d35ad79c6cb47ca1ae2ad25df353e0443cb192cf45b4edeefdd7": {
+          "matches": false,
+          "reason": "Shows a cruise ship on a river, which is unrelated to the political hearings, Commerce Department, or Nvidia chip smuggling."
+        },
+        "0519d8e279ffd57ebc63b42ee659d34af4e6d559821eadd91d69553f2780654c": {
+          "matches": false,
+          "reason": "The footage shows a woman exercising indoors, which is completely unrelated to the political hearing and Nvidia chip smuggling topic."
+        },
+        "c635068e174ac310ef2c15502c6ed606bfe34356c07f5ae751efe9ea11f20688": {
+          "matches": true,
+          "reason": "The shot of a modern office or hearing room chair can serve as neutral setting B-roll representing official government proceedings."
+        },
+        "0a9900fde98f11eb4a2cccb77c7866326a087d68a16d353a64fb58cf5461aa9b": {
+          "matches": false,
+          "reason": "The footage shows a ruined, destroyed interior, which is overly dramatic and does not fit the corporate or political setting of a congressional hearing."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "3bf8ef87c5dc20f4": {
       "title": "What is Radiation? - International Atomic Energy Agency",
@@ -26400,12 +26481,12 @@
       "discovered_at": "2026-12-23T01:25:07.360234+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3e3d8813c6cf26dd",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:25:36.719239+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:22:33.934307+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "101d2530176e490d": {
       "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
@@ -26707,12 +26788,12 @@
       "discovered_at": "2026-12-23T01:31:20.125545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1a911a2fcf91d422",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:31:42.120581+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:22:47.341884+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "61bf5f09337e8389": {
       "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
@@ -26726,11 +26807,11 @@
       "discovered_at": "2026-12-23T01:31:20.265485+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "61bf5f09337e8389",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-23T01:31:42.254082+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T01:22:59.036936+00:00",
+      "last_attempt_at": "2026-12-26T01:27:33.136498+00:00",
       "stock_reviews": {
         "47801c5d63831357909514716cf780c487dca1d41fbde0d2aed69136dc3820ff": {
           "matches": true,
@@ -26811,9 +26892,13 @@
         "08e08472868a59d588fdcb98b48ba8f916d6b9c7b457b3d563e3d4f54bac2aa5": {
           "matches": false,
           "reason": "An East Asian traditional castle is unrelated to North American cities like Chicago, New York, or Winnipeg used in Hallmark movies."
+        },
+        "c9b104444f25f3cb5a33210c3128d66eb1d26198591ef347bd189754f751b3c5": {
+          "matches": false,
+          "reason": "The image shows a crowded street scene in a South Asian country, which is completely unrelated to the video topic about Hallmark Christmas movies being filmed in Winnipeg, Canada."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "90e38ce315baf514": {
       "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
@@ -26827,12 +26912,12 @@
       "discovered_at": "2026-12-23T01:31:20.442774+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "90e38ce315baf514",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:31:42.428717+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:23:48.826177+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "f6722c0ee861c835": {
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -27068,9 +27153,90 @@
       "discovered_at": "2026-12-23T01:41:08.068670+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cd7ec39f767e0b8e",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-23T01:41:40.354192+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T01:28:02.848502+00:00",
+      "stock_reviews": {
+        "2050a5e2ec79b7947b96c613fc9663212a243979f751f971ecf283697ee00c5a": {
+          "matches": true,
+          "reason": "Shows an old cassette recorder/player, fitting the music and recording context of the video."
+        },
+        "ee9d42d6179de33f08a79e749b7c077244529f46defdf761e6e30661bc201979": {
+          "matches": true,
+          "reason": "Shows vintage audio recording/playback equipment with headphones, matching the score and studio theme."
+        },
+        "f22e01cfff2bed45121701f9337c49b65206a5f7e052d92913d82977da345db5": {
+          "matches": false,
+          "reason": "Displays legal documents and certificates, which have no meaningful relation to music scoring or instruments."
+        },
+        "c67a6ef2b1b712f912d8c732bf9ef7ea7e04170439859df1a20c2dba5a69b481": {
+          "matches": true,
+          "reason": "Shows a reel-to-reel tape recorder, fitting the audio production and recording studio theme."
+        },
+        "9146aa8680b103380e683c1183d860fe7b42db4058c6bb3135ef0e57c9e13be3": {
+          "matches": false,
+          "reason": "The vector illustration of a movie projector is generic and does not relate to the film score or recorders."
+        },
+        "ef6f69d7ec580ba4e95f8f5c269478045ea2d302381aa070801c9e8b857cbd79": {
+          "matches": false,
+          "reason": "A close-up of film strip mechanism is generic film B-roll and does not meaningfully connect to the topic of the film's recorder score."
+        },
+        "0b2104d7835b9b96bfa904eee9dc8faedbb331ddd69e2ee87770272ba453879d": {
+          "matches": false,
+          "reason": "A vintage movie projector in blue and red lighting is generic B-roll unrelated to the specific topic of the Wicker music score."
+        },
+        "902526e62bb3ac7f100a86d5cda0e4b44043682b281642cd2043cadd068b2738": {
+          "matches": false,
+          "reason": "A vintage film projector running is generic filmmaking footage and lacks a direct connection to composer Anna Meredith's recorder score."
+        },
+        "c6286709e319a439c09cf9569a842a233b34fdfa9ec7337f7a4055efc5966df4": {
+          "matches": false,
+          "reason": "People eating popcorn in a cinema setting do not relate to the score or production of the film Wicker."
+        },
+        "a5f0f4c954b73878927b126605d109651573317380dfc9c1ad42746105e1c9de": {
+          "matches": false,
+          "reason": "Opening red curtains are generic theater visuals and do not relate specifically to the score or recorders in Wicker."
+        },
+        "298891acca7c2ecc4b77bc1b0d3f7e4bd81da57054eeb7ffccf3672904082d61": {
+          "matches": false,
+          "reason": "A close-up of popcorn popping is unrelated to the topic of film scoring and recorders."
+        },
+        "52c49701accdd143835e5366d9af9a89ae7e9b8c65bb631f733a6a13795d6dae": {
+          "matches": false,
+          "reason": "Generic close-up of a person using a smartphone, unrelated to the film score or recorders."
+        },
+        "199661d092f2c27ba39fc41c120a0ecc4cd2c39afbd5d0d3a9fb4738f9ca00c8": {
+          "matches": false,
+          "reason": "Generic footage of someone typing on a laptop, not related to the musical score or instruments in the video."
+        },
+        "36aea6300f6e0b7d956a19725a83cc8d96ae4bccc5bbc5882f845f612514c50a": {
+          "matches": true,
+          "reason": "The dramatic, off-kilter, and mysterious imagery fits the dark, rough, and unique vibe of the Wicker film score."
+        },
+        "55e3832aaa53f1fbffeed6aebcfb43f929f9a464ccb9017af5c77eef60f7d045": {
+          "matches": true,
+          "reason": "Vintage film projection imagery connects well to the discussion of scoring a film and cinematic production."
+        },
+        "92a7e4115d6493342b32e6440848974ce83e5171e2155c6724ea0ac08bcd5a14": {
+          "matches": true,
+          "reason": "Shows audio editing software, which fits the context of music composition and scoring for a film."
+        },
+        "d5607459452f3134b6690a87cbcf9dfb0c5c890d19b4b8816c4ac21522954a96": {
+          "matches": true,
+          "reason": "Depicts a music producer or composer working at a studio setup with digital audio workstations."
+        },
+        "aa27d2ecc90cda7a92346554754090619f662537593a2c6533bb986e4d510a54": {
+          "matches": true,
+          "reason": "Displays a close-up of an audio waveform, relating directly to the audio recording and scoring topic."
+        },
+        "e9cec5426a74235cfbfdeb10b5e511e0b4b42525d860717488786ad02ec5184f": {
+          "matches": true,
+          "reason": "Shows a composer working in a studio with multiple monitors, a keyboard, and mixing equipment, fitting the film scoring topic."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "e13bf0c1f50e87fb": {
       "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
@@ -28122,9 +28288,10 @@
       "discovered_at": "2026-12-24T01:30:29.031175+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "163c253bc8fd336f",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T01:30:55.674738+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "db66a0cff90433c0": {
       "title": "US and China extend trade truce by six months, freezing tariffs until July - France 24",
@@ -32474,63 +32641,231 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T01:12:13.106381+00:00",
       "attempts": 0
+    },
+    "2c610cd18005e014": {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T01:15:47+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:26:31.386064+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2c610cd18005e014",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:29.427998+00:00",
+      "attempts": 0
+    },
+    "58810635581470af": {
+      "title": "‘We're going to be in good shape': Trump shrugs off China's threat of retaliations and 'enormous shocks and chaos' new AI chip bill would trigger - Investor Junkie",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUtvcEg0dFNrbmVnUUtHcGZIY2U1c0R4Xy1nb2dORVFzZkhiamYzTllpSndxRWlMZjRJVDR3dGtVbDN3Xzd0cFBkN19TbGJhWEN2UHU0SVEzdDV1Q2ljRmhnMGlrZURSdVhreC1lZGNqYXNXcHJLYmVoakpXUy1SeUNtQm9xYWVYOHl5ckRncngxa052RHpRTUNTbw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T18:01:55+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:27:21.738988+00:00",
+      "id": "58810635581470af",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:29.983884+00:00",
+      "attempts": 0
+    },
+    "a13ad84771002c69": {
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T01:01:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:26:37.447655+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a13ad84771002c69",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:30.207353+00:00",
+      "attempts": 0
+    },
+    "23cd2203eb2431ae": {
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T00:28:49+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T01:26:37.706469+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "23cd2203eb2431ae",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:30.466562+00:00",
+      "attempts": 0
+    },
+    "6a70632faac8c23d": {
+      "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T17:12:47+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:27:23.057150+00:00",
+      "id": "6a70632faac8c23d",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:30.802561+00:00",
+      "attempts": 0
+    },
+    "5363de3da9eabad1": {
+      "title": "Trump is cracking down on use of 'cheap foreign labor' after Kroger cuts 3,000 US jobs to shift office work to India - Investor Junkie",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlV1ZWd3ZmxHTlFHSC04Z2JvbURBdlM5NFhTOWcxNXE0by11LWxQNURDbUV2NUxHLWRtcDFpUHJvX2JkVVY2c0JqWUx0RHJUY2szYkRfOE5DOVVEcTBvdkl5aXdXRmFjSlEwRjc3VXYxR3VjdEZxa3Zlc1laQ3VNcDJ3anFHRFdfZGRGdWVSQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T15:08:27+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T01:27:28.280283+00:00",
+      "id": "5363de3da9eabad1",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:31.291085+00:00",
+      "attempts": 0
+    },
+    "b87b70bd8393d414": {
+      "title": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple With J.K. Rowling’s Anti-Trans Views",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:26:49.542912+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b87b70bd8393d414",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:31.810831+00:00",
+      "attempts": 0
+    },
+    "1865d6b154a8ed6c": {
+      "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:26:49.830971+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1865d6b154a8ed6c",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:32.089358+00:00",
+      "attempts": 0
+    },
+    "2979df2f044630b2": {
+      "title": "Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:26:51.285964+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2979df2f044630b2",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:32.464046+00:00",
+      "attempts": 0
+    },
+    "dd3540debc830266": {
+      "title": "How 'the Beyonce of Somalia' was targeted by a terror group",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:27:17.050241+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dd3540debc830266",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:32.703158+00:00",
+      "attempts": 0
+    },
+    "a20e3facfccd44af": {
+      "title": "About the sheer hell of a race that thwarts even the greats",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cycling/articles/cx2vld6yl3no?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T01:27:17.308366+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a20e3facfccd44af",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T01:27:32.957092+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-25",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 52,
-    "pixabay": 29
+    "ai": 68,
+    "pixabay": 43
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 5,
   "content_batch": {
-    "category": "movies",
-    "completed": 1,
-    "story_keys": [
-      "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here"
-    ],
+    "category": "sports",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T01:12:13.150371+00:00",
+    "started_at": "2026-12-26T01:27:33.032147+00:00",
     "attempted_ids": [
-      "87d2cdd0cf4ad01a",
-      "3e3d8813c6cf26dd",
-      "1a911a2fcf91d422",
       "61bf5f09337e8389",
-      "90e38ce315baf514"
+      "cd7ec39f767e0b8e",
+      "cba572bd16ae795d"
     ],
-    "completed_ids": [
-      "87d2cdd0cf4ad01a"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "87d2cdd0cf4ad01a": 6,
-      "3e3d8813c6cf26dd": 3,
-      "1a911a2fcf91d422": 3,
-      "61bf5f09337e8389": 7,
-      "90e38ce315baf514": 3
+      "61bf5f09337e8389": 1,
+      "cd7ec39f767e0b8e": 8,
+      "cba572bd16ae795d": 7
     },
-    "attempted": 5,
-    "completed": 1,
+    "attempted": 3,
+    "completed": 0,
+    "deferred_draft_ids": [
+      "cd7ec39f767e0b8e",
+      "cba572bd16ae795d"
+    ],
+    "categories_deferred": [
+      "movies",
+      "culture"
+    ],
+    "finished_at": "2026-12-26T01:29:15.995600+00:00",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 1,
+      "discovered": 0,
       "eligible": 0,
       "attempted": 0,
-      "already_tried": 1,
+      "already_tried": 0,
       "metadata_rejected": 0
     },
-    "deferred_draft_ids": [
-      "61bf5f09337e8389"
-    ],
-    "finished_at": "2026-12-26T01:23:58.046612+00:00",
-    "gemini_request_attempts": 22
+    "gemini_request_attempts": 16
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -32804,17 +33139,6 @@
     }
   },
   "deferred_content_batches": {
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -32827,8 +33151,30 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "movies": {
+      "category": "movies",
+      "completed": 1,
+      "story_keys": [
+        "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
+      ]
+    },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
     }
   },
-  "local_query_cursor": 48,
+  "local_query_cursor": 13,
   "local_source_bank": []
 }
