@@ -32447,9 +32447,10 @@
       "discovered_at": "2026-12-24T22:48:12.865761+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8f41ed9bc0f6cd9d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:49:01.979426+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "86de46223c934680": {
       "title": "President Trump says he will review Cuba military action within weeks, NBC News reports - WLRN",
@@ -33023,12 +33024,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T08:08:29.289089+00:00",
       "id": "2a4ef485ee82635d",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-25T08:08:32.770899+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T22:10:07.796747+00:00",
-      "blocker": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 2 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "579b690654f451e5": {
       "title": "Trump Says Greenland Deal Gives US ‘Total Control’ | America News - Yeni Safak English",
@@ -36459,6 +36460,248 @@
         "probability": 0.9949
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "47915e1a8d360897": {
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T21:44:53+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:35:24.515581+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "47915e1a8d360897",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:36:16.918752+00:00",
+      "attempts": 0
+    },
+    "f6f828c663a1b196": {
+      "title": "French military hero Marquis de Lafayette reportedly gifted a live alligator to US President John Quincy - The Times of India",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgNBVV95cUxQUjRUakxzOXdBZEgzcWlvY2xBU2ZfcHYyMWozUVRZZGpkbzFTLTRvakdPbGRGM2U0aGhSdXdEYW11R1ctdWZIYTVfc2dTYVZDS3dhc001dTQ3dEwxS0dpakh3YXNGcGdfNGpoeUFYVGZmQXpnR0k5c1YwQTNtQWZVNkZfRVlXYk5tTUNqbS15bjFhaS1qTXNvZk9NN0FiQnR1c3VtSFBKbGJsN2taRXFaenV4Y05IRGJ3VEJFRzRFUy1OcW5Bd3VUdlhtT3ZBQWQ1dmcyS3dHTHFRZDNFaEtycHlibFVQU3lxTVZLdnlaYkVBdUhWLXh4WVBvQ2FVWGF4aTJRWWNxZnB6dURYdnh5TGNyZnJFR3otd2RUOHNCSmsxajQ4Y1I0eUhGN1VRY0ZLbERMeXNPTVF2RTg0TFdGOTZkU3lwNHVPR3RjY1BmZ19TaGNndExsRHZiYVZqTmtza0J0V3ZIUjVGRUQ4a01pWmo0ZktvdUdwMmU2Q0x1UUNSTFZGUl83aWV2amViTUlZalp2Z2RMUnIzVkZnVnF0eDBmV1oyWmQyOWxvNWxEN1ZaZ9IBtwNBVV95cUxNWDBqY0U5MXIxVTZsODNkVTNlanU2SS1lRE1SRElEdjFoWFZxUnpwa0phSlZhU2RDVDRlV0dPYW5fcDBjU1Nnb1ZtTjNSSU15QTBMLTFpeW1zMllFSWlnUEQ5WThwSVdVdkNjSlNFOEUwMU8xUVMzMHJmRmpqLWtQRE9LR3NWOWF1ZHlyMVRZYUduWmtGZHdHN2tHU0w3T010SjEtbzQ4Wnd5MlVVR2s2dExzNGEtZzB6VGN1ZTJZb3N4UHJSXzh6dGhmTUQwaWxxZFlqdHR1NXctTnpoWmROUHJtYlNNUFlCVTNVZWRkU3U5RUdCUjJMS0w1c25mMDliSmNVNnlYUTFYVFQtaVl5eTlTRTlETXM4a3c1MHJGbFUyX3VaTVplQThoYVFtMWdlXzNJYTE4Q3gteGs1RmhUQWFRdmVlTGxEa3pMd3daeWZpZ011LU94VnI1eWtqWkJJNlhkU2NHZENtelJycjFyTlJrU1cwekxJXzhYTXFreEFYa3NOa29HR2tCd3RJTm81TmZwWi0wcEJERGZGQ2ZvSnladk4xRHpVMzlSYU9RWUdlM3NvenhF?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T22:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T22:36:12.795174+00:00",
+      "id": "f6f828c663a1b196",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:36:17.365874+00:00",
+      "attempts": 0
+    },
+    "03b796f40fa39f9c": {
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T21:37:24+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:35:24.776465+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "03b796f40fa39f9c",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:36:17.624414+00:00",
+      "attempts": 0
+    },
+    "5feec37fd886c8e4": {
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T12:10:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:35:18.901737+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5feec37fd886c8e4",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:36:17.897521+00:00",
+      "attempts": 0
+    },
+    "b12cd3b91d0c6418": {
+      "title": "US threatens Iran with ‘economic isolation’ - New Age BD",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzlyT1Z6MFRaYWxkWFpKS2ZoLUpzbmFfN01VbzBUV0Vtem1GbGVNRDBpQjR1NTFOTVYwWWwzTWVJaG5XZjk2ZmRyUDEzYUlreFBiY3gxSy1fcE05ZU1XWF9GeG5aclhJU0R4ZGE5UXFyZEhXLXhXdHBUVHFMN3oxREJTQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T22:50:26+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T22:36:14.690521+00:00",
+      "id": "b12cd3b91d0c6418",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:36:18.123480+00:00",
+      "attempts": 0
+    },
+    "90fe61e3e7d8b828": {
+      "id": "90fe61e3e7d8b828",
+      "title": "IIIF The Universal Key",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "science question answer",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:36:18.192677+00:00",
+      "created_at": "2026-12-26T22:36:18.192683+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/iiif-the-universal-key/IIIF__The_Universal_Key.mp4",
+        "title": "IIIF The Universal Key",
+        "description": "<div><span class=\"ng-star-inserted\">Have\n you ever thought about all the digital treasures out there? We're \ntalking ancient maps, priceless paintings, incredible manuscripts, all \ntucked away in the world's greatest collections. </span></div><div><span class=\"ng-star-inserted\">Well, today we're \ndiving into the revolutionary key that's finally unlocking all of them \nfor everyone everywhere. But let me start with a question. Have you ever\n tried to do something that seems super simple, like compare an old map \nfrom the British Libraries website with one from the Library of Congress\n side by side on your screen? It sounds easy, right? </span></div><div><span class=\"ng-star-inserted\">But it's usually \nalmost possible. So why is that? Well, the answer comes down to a huge \nproblem that's been around for years in the digital world. You see, our \nmost amazing cultural artifacts, they're trapped. They're locked away in\n these isolated digital systems we call silos. Think about it like this.\n Every big museum, every library, every archive, they all built their \nown custommade websites and image viewers. </span></div><div><span class=\"ng-star-inserted\">They're kind of like these \nbeautiful highwalled gardens. You can look inside and see what's there, \nsure, but you can't just grab a flower and compare it with one from the \ngarden next door. The images, the data, it's all stuck inside its own \nlittle world. And this silo problem is, you know, just really \nfrustrating. Your access is totally tied to whatever viewer that one \nspecific website uses. Trying to compare things means you're just \nflipping back and forth between a million browser tabs, and trying to \nzoom in on those amazing high-res details. It can be so slow and clunky. </span></div><div><span class=\"ng-star-inserted\">It's a huge headache for researchers and developers who have to spend \nall their time building custom workound. just to get things to play \nnicely together. But what if we could just tear down those walls? </span></div><div><span class=\"ng-star-inserted\">What \nif there was some kind of universal language that all these digital \nobjects could speak no matter where they came from? </span></div><div><span class=\"ng-star-inserted\">Well, you guessed \nit, there is. It's called the International Image Interoperability \nFramework. That's a mouthful, so everyone just calls it II if you say it\n triple I F. At its heart, it's just a set of open shared rules that lets \nany image from any institution work in any compatible viewer. It is \nquite literally the universal key that unlocks all those different \nsilos. And here's the really cool part. </span></div><div><span class=\"ng-star-inserted\">IIIF isn't just some random piece\n of tech. It's a huge global community. We're talking the world's \nleading cultural institutions, national libraries, archives, museums. \nThey are all in on this, all working together to make it happen. So, how\n does all this magic actually work? Well, I really comes down to two \nmain ingredients, two core APIs. The first one is the image API. And the\n best way to think about it is as a perfect precise recipe for any image\n you could ever want. The image API gives you this incredible control \nall through a simple web link, a URL. By just tweaking different parts \nof that link, you can tell any server that speaks IIIF to give you the \nexact piece of an image you need. You can specify the size, the \nrotation, the quality, the format, all of it right on the fly. And this \nrecipe is built right into the URL in a really logical way. You start \nStart with the images unique ID. Then you tell it what part of the image\n to crop. Then the size you want. Then the rotation. And finally the \nquality and format. It's a whole set of instructions packed into one \nlittle line of text. Okay, let's actually see it happen. Here on the \nscreen, we've got a base image with a simple standard IIFF URL. This \ngives us the whole picture, the full view. But watch this now. By just \nplugging in a few numbers for the region coordinates, right? into that \nURL. Bam. We instantly get a perfectly cropped view of that image. No \nPhotoshop, no special software needed. We just changed the link and we \ncan just keep adding to it. Let's add the number 90 to the rotation part\n of our recipe. And just like that, our cropped image is now rotated. \nThis kind of direct control just through a URL is what makes IIIF an \nabsolute gamecher. Okay, so the image API is our recipe for a single \nimage. But what about something more complex? </span></div><div><span class=\"ng-star-inserted\">like a whole book with \nhundreds of pages or an old manuscript. For that, we need the second \ncore part of IIIF, the presentation API. And if the image API is the \nrecipe, this one, this is the blueprint. And the difference is just \nnight and day. The old way, you might get a folder full of JPEGs, right?\n Just a bunch of files with no context. But the IIF way gives us a \nstructured manifest, a complete blueprint that describes the entire \nobject. It knows the order of the pages. It has all the rich details. \nIt's whole story, not just a pile of pixels. This manifest file is the \nkey to everything. It's like the curator's guide to the exhibition. It \ntells any viewer exactly how to put a complex object together. It knows \nthat page two comes after page one. It knows where the chapters are, and\n it holds all that juicy descriptive info you'd see on a plaque in a \nmuseum. And inside that blueprint, each individual page or view is \ncalled a canvas. You can think of a canvas as a virtual blank page. It's\n the surface where the actual content, the highresolution image, maybe a\n transcription, maybe even an audio clip gets painted on, all perfectly \narranged and in the right order. So, you've got the recipe from the \nimage API and the blueprint from the presentation API. What can we \nactually do with all this? Let's take a look at how some worldclass \ninstitutions are using this to totally change the game. First up, let's \nhead over to the legendary Rick's Museum in Amsterdam. They're using IIIF\n to bring their absolute masterpieces to life. online. They're building \nthese stunning online exhibits where you can zoom in and see the tiniest\n crack in the paint on a Rembrandt. You can read notes from curators \nthat are placed right on the artwork itself. It lets you explore their \ncollection in a way that feels so much more interactive and well, real. \nOkay, so from art, let's jump over to the world of science and medicine.\n The Welcome Collection in London is using IAF to open up its incredible\n historical archives. They're making these enormous archives of old \nmedical books and scientific drawings available to researchers \neverywhere. And because of the image API, a scientist can just pull an \nimage directly into their own research tools or download the exact size \nand quality they need. It just makes their work so much easier. And for \none last example of just how deep this technology can go, check out the \nSAT DAO database project. This one focuses on incredibly detailed \nBuddhist texts and art. This project is just a mind-blowing example of \nwhat IIF makes possible for serious scholarship. They present these \nincredibly intricate mandalas. And get this, each one has over 400 \ndifferent annotations pointing out specific figures and symbols. This \nallows for a level of deep analysis that you could never ever do with \njust a flat static image. So from art to science, from history to \nphilosophy, II is completely changing how we see and interact with our \nown cultural heritage. It's tearing down those silo walls and creating \nfor the first time a single connected global library for all of us.</span></div>",
+        "attribution_url": "https://archive.org/details/iiif-the-universal-key",
+        "creator": "Mehran DHN",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 428.13,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9997
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "6e3bd29129b6383f": {
+      "id": "6e3bd29129b6383f",
+      "title": "Technology Demo Video - NOAA Ocean Exploration",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "technology demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:37:36.962895+00:00",
+      "created_at": "2026-12-26T22:37:36.962909+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-techdemo-video/tech-demo-video-640x360-1.mp4",
+        "title": "Technology Demo Video - NOAA Ocean Exploration",
+        "description": "Technology Demo Video - deep-ocean video from the NOAA Ocean Exploration media gallery.\n\nDESCRIPTION\nTechnology demonstrations provide an opportunity to test new technologies or applications that will allow the ocean exploration community to explore deeper, farther, and more comprehensively than previously possible. Such expeditions are vital for the advancement of the ocean exploration field in our collective endeavor to explore, map, and understand the vast ocean realm. Learn more\n\nCREDIT\nVideo courtesy of NOAA Ocean Exploration, 2021 Technology Demonstration.\n\nSOURCE\nItem page: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2102-features-photolog-media-techdemo-video/\nGallery: https://oceanexplorer.noaa.gov/multimedia/\nExpedition: 2021 Technology Demonstration.\nExpedition year: 2021\n\nRIGHTS\nPublic domain. Per the NOAA Ocean Exploration media kit, all imagery and video\nproduced by NOAA Ocean Exploration is \"in the public domain and should be\ncredited to NOAA Ocean Exploration.\" As a work of the United States Government\n(17 U.S.C. sec. 105) it is not subject to copyright; no restrictions on reuse,\nmodification, redistribution, or commercial use.\n\nThis mirror is an unmodified preservation copy of the highest-resolution file published (tech-demo-video-640x360-1.mp4). Mirrored to archive.org by the Hessel Digital Library for preservation access.",
+        "attribution_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-techdemo-video",
+        "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 232.53,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:8def4e446fff3b929ed7e6f8",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.999
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "cd21408feb091893": {
+      "id": "cd21408feb091893",
+      "title": "Altair 8800 Video #30 Music System On The Altair Clone",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "technology demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:37:56.841684+00:00",
+      "created_at": "2026-12-26T22:37:56.841698+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/altair-8800-video-30-music-system-on-the-altair-clone/Altair%208800%20-%20Video%20%2330%20-%20Music%20System%20on%20the%20Altair%20Clone.mp4",
+        "title": "Altair 8800 Video #30 Music System On The Altair Clone",
+        "description": "Demonstration of the \"Music System\" from Processor Technology running on an Altair 8800 Clone Computer",
+        "attribution_url": "https://archive.org/details/altair-8800-video-30-music-system-on-the-altair-clone",
+        "creator": "Mike Douglas",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 540.91,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:2f98fc37ecf137fb8595ce25",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9971
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "b863cace6048f764": {
+      "id": "b863cace6048f764",
+      "title": "The Death of Alexei Navalny",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "short documentary",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:39:28.792760+00:00",
+      "created_at": "2026-12-26T22:39:28.792775+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/the-death-of-alexei-navalny/z-Sky%20News%20-%20Alexei%20Navalny%27s%20Death%2002-16-2024.mp4",
+        "title": "The Death of Alexei Navalny",
+        "description": "<div>\"What does Navalny's death </div><div>mean for Russia &amp; the World?\"</div><div><div> </div><div>🇷🇺  Documentary on the death of</div><div><a href=\"https://archive.org/details/the-death-of-alexei-navalny-02-20-2024\" rel=\"ugc nofollow\">Alex Navalny</a> in a Russia prison.</div><div><br /></div><div>Narrated by <a href=\"https://www.youtube.com/@warographics643\" rel=\"ugc nofollow\"><font color=\"#000080\">Simon Whistler</font></a><br /></div><div>on February 18th, 2024.<div><br /></div><div><b>Other Short </b><b>Documentaries:</b></div><div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/genocide-in-myanmar\" rel=\"ugc nofollow\">Genocide in Myanmar</a></div><div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/history-of-trench-warfare\" rel=\"ugc nofollow\">History of Trench Warfare</a><br /></div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/beslan-school-massacre\" rel=\"ugc nofollow\">Beslan School Massacre</a></div><div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/el-salvadors-war-on-gangs-2023\" rel=\"ugc nofollow\">El Salvador's War on Gangs</a></div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/the-wannsee-conference\" rel=\"ugc nofollow\">The Wannsee Conference</a><div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/the-dark-side-of-chocolate\" rel=\"ugc nofollow\">The Dark Side of Chocolate</a></div><div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪  </span><a href=\"https://archive.org/details/stalins-forgotten-genocide\" rel=\"ugc nofollow\">Stalin's Forgotten Genocide</a> <br /></div><span style=\"color:rgb(5,5,5);font-family:'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;font-size:15px;\">▪ </span> <a href=\"https://archive.org/details/the-rwandan-genocide\" rel=\"ugc nofollow\">The Rwandan Genocide</a></div>",
+        "attribution_url": "https://archive.org/details/the-death-of-alexei-navalny",
+        "creator": "Simon Whistler",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 240.95,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:66e7a31f8b93499352816383",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9843
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "fdfc1198e7757c7e": {
+      "id": "fdfc1198e7757c7e",
+      "title": "We're Screwed- The World Being Left to Our Generation",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "short documentary",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:39:48.678146+00:00",
+      "created_at": "2026-12-26T22:39:48.678161+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/We_re_Screwed-_The_World_Being_Left_to_Our_Generation/We_re_Screwed-_The_World_Being_Left_to_Our_Generation.mp4",
+        "title": "We're Screwed- The World Being Left to Our Generation",
+        "description": "Watch more videos at http://www.SPNN.org/youth<br /><br />This documentary short was created during the 2008 SPNN Youth Intern Program.<br /><br />Like SPNN on Facebook: http://www.facebook.com/spnnyouth<br />Follow us on Twitter: http://www.twitter.com/spnn",
+        "attribution_url": "https://archive.org/details/We_re_Screwed-_The_World_Being_Left_to_Our_Generation",
+        "creator": "Saint Paul Neighborhood Network",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 412.99,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:4d9a3d2b382df0619fe8e4e1",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9908
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
@@ -36477,71 +36720,64 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T22:08:09.142765+00:00",
+    "started_at": "2026-12-26T22:36:18.188854+00:00",
     "attempted_ids": [
-      "e481f3f0f35b4060",
-      "11968ecf6f970d5d",
-      "af3263d883099088",
-      "2a4ef485ee82635d",
-      "579b690654f451e5"
+      "90fe61e3e7d8b828",
+      "6e3bd29129b6383f",
+      "cd21408feb091893",
+      "b863cace6048f764",
+      "fdfc1198e7757c7e"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "2a4ef485ee82635d": 0,
-      "579b690654f451e5": 1
-    },
+    "ai_requests_by_candidate": {},
     "attempted": 5,
     "completed": 0,
+    "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 3,
-      "discovered": 3,
-      "eligible": 3,
-      "attempted": 3,
-      "already_tried": 0,
+      "queries": 2,
+      "discovered": 7,
+      "eligible": 5,
+      "attempted": 5,
+      "already_tried": 2,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 7,
+      "search_records": 12,
+      "search_filtered": 5,
       "providers": {
-        "gov_library": {
-          "calls": 3,
+        "nasa": {
+          "calls": 2,
           "cached": 0,
-          "errors": 3,
+          "errors": 0,
+          "empty": 2,
+          "records": 0
+        },
+        "gov_library": {
+          "calls": 2,
+          "cached": 0,
+          "errors": 2,
           "empty": 0,
           "records": 0,
           "last_error_type": "Wait"
         },
         "peertube": {
-          "calls": 3,
-          "cached": 0,
-          "errors": 0,
-          "empty": 2,
-          "records": 5
-        },
-        "archive": {
-          "calls": 3,
+          "calls": 2,
           "cached": 0,
           "errors": 0,
           "empty": 1,
-          "records": 6
+          "records": 1
         },
-        "nasa": {
-          "calls": 3,
+        "archive": {
+          "calls": 2,
           "cached": 0,
           "errors": 0,
-          "empty": 3,
-          "records": 0
+          "empty": 0,
+          "records": 11
         }
       }
     },
-    "finished_at": "2026-12-26T22:11:16.680970+00:00",
-    "missing_primary_footage": 3,
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
-    "categories_deferred": [
-      "president"
-    ],
-    "gemini_request_attempts": 1
+    "finished_at": "2026-12-26T22:40:18.881281+00:00",
+    "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -36904,22 +37140,23 @@
       ]
     }
   },
-  "local_query_cursor": 26,
+  "local_query_cursor": 28,
   "local_source_bank": [
     {
-      "query": "science question answer",
+      "query": "short documentary",
       "media": {
         "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/iiif-the-universal-key/IIIF__The_Universal_Key.mp4",
-        "title": "IIIF The Universal Key",
-        "description": "<div><span class=\"ng-star-inserted\">Have\n you ever thought about all the digital treasures out there? We're \ntalking ancient maps, priceless paintings, incredible manuscripts, all \ntucked away in the world's greatest collections. </span></div><div><span class=\"ng-star-inserted\">Well, today we're \ndiving into the revolutionary key that's finally unlocking all of them \nfor everyone everywhere. But let me start with a question. Have you ever\n tried to do something that seems super simple, like compare an old map \nfrom the British Libraries website with one from the Library of Congress\n side by side on your screen? It sounds easy, right? </span></div><div><span class=\"ng-star-inserted\">But it's usually \nalmost possible. So why is that? Well, the answer comes down to a huge \nproblem that's been around for years in the digital world. You see, our \nmost amazing cultural artifacts, they're trapped. They're locked away in\n these isolated digital systems we call silos. Think about it like this.\n Every big museum, every library, every archive, they all built their \nown custommade websites and image viewers. </span></div><div><span class=\"ng-star-inserted\">They're kind of like these \nbeautiful highwalled gardens. You can look inside and see what's there, \nsure, but you can't just grab a flower and compare it with one from the \ngarden next door. The images, the data, it's all stuck inside its own \nlittle world. And this silo problem is, you know, just really \nfrustrating. Your access is totally tied to whatever viewer that one \nspecific website uses. Trying to compare things means you're just \nflipping back and forth between a million browser tabs, and trying to \nzoom in on those amazing high-res details. It can be so slow and clunky. </span></div><div><span class=\"ng-star-inserted\">It's a huge headache for researchers and developers who have to spend \nall their time building custom workound. just to get things to play \nnicely together. But what if we could just tear down those walls? </span></div><div><span class=\"ng-star-inserted\">What \nif there was some kind of universal language that all these digital \nobjects could speak no matter where they came from? </span></div><div><span class=\"ng-star-inserted\">Well, you guessed \nit, there is. It's called the International Image Interoperability \nFramework. That's a mouthful, so everyone just calls it II if you say it\n triple I F. At its heart, it's just a set of open shared rules that lets \nany image from any institution work in any compatible viewer. It is \nquite literally the universal key that unlocks all those different \nsilos. And here's the really cool part. </span></div><div><span class=\"ng-star-inserted\">IIIF isn't just some random piece\n of tech. It's a huge global community. We're talking the world's \nleading cultural institutions, national libraries, archives, museums. \nThey are all in on this, all working together to make it happen. So, how\n does all this magic actually work? Well, I really comes down to two \nmain ingredients, two core APIs. The first one is the image API. And the\n best way to think about it is as a perfect precise recipe for any image\n you could ever want. The image API gives you this incredible control \nall through a simple web link, a URL. By just tweaking different parts \nof that link, you can tell any server that speaks IIIF to give you the \nexact piece of an image you need. You can specify the size, the \nrotation, the quality, the format, all of it right on the fly. And this \nrecipe is built right into the URL in a really logical way. You start \nStart with the images unique ID. Then you tell it what part of the image\n to crop. Then the size you want. Then the rotation. And finally the \nquality and format. It's a whole set of instructions packed into one \nlittle line of text. Okay, let's actually see it happen. Here on the \nscreen, we've got a base image with a simple standard IIFF URL. This \ngives us the whole picture, the full view. But watch this now. By just \nplugging in a few numbers for the region coordinates, right? into that \nURL. Bam. We instantly get a perfectly cropped view of that image. No \nPhotoshop, no special software needed. We just changed the link and we \ncan just keep adding to it. Let's add the number 90 to the rotation part\n of our recipe. And just like that, our cropped image is now rotated. \nThis kind of direct control just through a URL is what makes IIIF an \nabsolute gamecher. Okay, so the image API is our recipe for a single \nimage. But what about something more complex? </span></div><div><span class=\"ng-star-inserted\">like a whole book with \nhundreds of pages or an old manuscript. For that, we need the second \ncore part of IIIF, the presentation API. And if the image API is the \nrecipe, this one, this is the blueprint. And the difference is just \nnight and day. The old way, you might get a folder full of JPEGs, right?\n Just a bunch of files with no context. But the IIF way gives us a \nstructured manifest, a complete blueprint that describes the entire \nobject. It knows the order of the pages. It has all the rich details. \nIt's whole story, not just a pile of pixels. This manifest file is the \nkey to everything. It's like the curator's guide to the exhibition. It \ntells any viewer exactly how to put a complex object together. It knows \nthat page two comes after page one. It knows where the chapters are, and\n it holds all that juicy descriptive info you'd see on a plaque in a \nmuseum. And inside that blueprint, each individual page or view is \ncalled a canvas. You can think of a canvas as a virtual blank page. It's\n the surface where the actual content, the highresolution image, maybe a\n transcription, maybe even an audio clip gets painted on, all perfectly \narranged and in the right order. So, you've got the recipe from the \nimage API and the blueprint from the presentation API. What can we \nactually do with all this? Let's take a look at how some worldclass \ninstitutions are using this to totally change the game. First up, let's \nhead over to the legendary Rick's Museum in Amsterdam. They're using IIIF\n to bring their absolute masterpieces to life. online. They're building \nthese stunning online exhibits where you can zoom in and see the tiniest\n crack in the paint on a Rembrandt. You can read notes from curators \nthat are placed right on the artwork itself. It lets you explore their \ncollection in a way that feels so much more interactive and well, real. \nOkay, so from art, let's jump over to the world of science and medicine.\n The Welcome Collection in London is using IAF to open up its incredible\n historical archives. They're making these enormous archives of old \nmedical books and scientific drawings available to researchers \neverywhere. And because of the image API, a scientist can just pull an \nimage directly into their own research tools or download the exact size \nand quality they need. It just makes their work so much easier. And for \none last example of just how deep this technology can go, check out the \nSAT DAO database project. This one focuses on incredibly detailed \nBuddhist texts and art. This project is just a mind-blowing example of \nwhat IIF makes possible for serious scholarship. They present these \nincredibly intricate mandalas. And get this, each one has over 400 \ndifferent annotations pointing out specific figures and symbols. This \nallows for a level of deep analysis that you could never ever do with \njust a flat static image. So from art to science, from history to \nphilosophy, II is completely changing how we see and interact with our \nown cultural heritage. It's tearing down those silo walls and creating \nfor the first time a single connected global library for all of us.</span></div>",
-        "attribution_url": "https://archive.org/details/iiif-the-universal-key",
-        "creator": "Mehran DHN",
-        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "duration_seconds": 428.13,
+        "source_url": "https://archive.org/download/spitfire-944-a-short-documentary/Spitfire%20944%20-%20a%20short%20documentary.webm",
+        "title": "Spitfire 944 A Short Documentary",
+        "description": "A short documentary about a flight surgeon who filmed a plane crash landing in Britian.  The grandson of the surgeon finds the pilot who survived the crash and shows him the film<br />",
+        "attribution_url": "https://archive.org/details/spitfire-944-a-short-documentary",
+        "creator": "Davenport 3-2614",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 878.59,
         "language": "eng",
-        "has_audio": null
+        "has_audio": null,
+        "source_group": "archive:bac2faf836829402ccabca99"
       }
     }
   ]
