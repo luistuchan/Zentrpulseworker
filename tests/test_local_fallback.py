@@ -190,3 +190,9 @@ class LocalFallbackTests(unittest.TestCase):
         w.enforce_pulse_format(s)
         self.assertEqual(job['status'], 'HOLD')
         self.assertEqual(job['blocker'], 'Downloaded source has no original audio or video')
+
+    def test_public_domain_mark_does_not_establish_broadcast_rights(self):
+        marked = 'https://creativecommons.org/publicdomain/mark/1.0/'
+        for title in ('Superhuman On China TV News', 'Swiss Radio And Television News', 'Sat. 1 Clever'):
+            self.assertFalse(w.local_fallback_eligible(media(title=title, license_url=marked)))
+        self.assertTrue(w.local_fallback_eligible(media(title='USGS Volcano Science Demonstration', license_url=marked)))

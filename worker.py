@@ -2537,6 +2537,11 @@ def local_fallback_eligible(media, query=''):
         return False
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
+    # A Public Domain Mark asserted by an unrelated uploader does not
+    # establish rights to a recognizable third-party television broadcast.
+    if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
+            and re.search(r'\b(?:tv news|radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b', title, re.I)):
+        return False
     # A stock reel without evidence of audio is not a speech-led highlight.
     if media.get('has_audio') is not True and re.search(r'\b(?:stock footage|silent film|silent footage|b-roll)\b', title, re.I):
         return False

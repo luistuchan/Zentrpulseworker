@@ -472,8 +472,15 @@ def transcript(entry, source, folder, seconds, source_hash, api):
         from faster_whisper import WhisperModel
         model = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=2,
                              download_root=str(api.WORK / 'asr-models'))
+        # A single ambiguous 30-second acoustic window can misclassify
+        # genuine English (e.g. a lecture with a noisy opening). Search up
+        # to three speech windows for confident detection, without accepting
+        # non-English or lowering the English acceptance threshold.
         segments, info = model.transcribe(str(source), word_timestamps=True, vad_filter=True,
-                                       beam_size=5, condition_on_previous_text=False)
+                                       beam_size=5, condition_on_previous_text=False,
+                                       language_detection_segments=3, language_detection_threshold=.70)
+        entry['asr_language_check'] = {'version': 2, 'language': info.language,
+                                       'probability': round(float(info.language_probability), 4)}
         if info.language != 'en' or info.language_probability < .70:
             raise api.Hold('Source spoken language is not confidently English; select another clip')
         words = [{'start': w.start, 'end': w.end, 'word': w.word} for s in segments for w in (s.words or [])]
