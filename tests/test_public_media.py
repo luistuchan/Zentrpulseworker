@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from urllib.parse import urlsplit, parse_qs
 from pathlib import Path
 from unittest.mock import patch
 import public_media as p
@@ -54,8 +55,13 @@ class PublicMediaTests(unittest.TestCase):
             {'metadata':{'title':'Moon landing','licenseurl':'https://creativecommons.org/licenses/by/4.0/'},
              'files':[{'name':'film.mp4','size':'2000'}]}
         ]
-        with patch.object(api,'json_http',side_effect=responses,create=True):
+        with patch.object(api,'json_http',side_effect=responses,create=True) as request:
             result = list(p.archive('moon landing',api))
+        query = parse_qs(urlsplit(request.call_args_list[0].args[0]).query)['q'][0]
+        self.assertIn('AND licenseurl:(', query)
+        self.assertIn('"https://creativecommons.org/licenses/by/4.0/"', query)
+        self.assertIn('"http://creativecommons.org/publicdomain/zero/1.0/"', query)
+        self.assertNotIn('by-nc', query)
         self.assertEqual(len(result),1)
         self.assertEqual(result[0]['source_url'],'https://archive.org/download/moon-film/film.mp4')
 
@@ -88,3 +94,33 @@ class PublicMediaTests(unittest.TestCase):
         self.assertEqual(len({record['attribution_url'] for record in records}), 8)
         self.assertTrue(all(record['has_audio'] is True for record in records))
         self.assertEqual(query.call_count, 9) # search plus eight distinct item lookups
+
+    def test_discovery_diagnostics_distinguish_provider_errors_from_empty_results(self):
+        api = API()
+        with tempfile.TemporaryDirectory() as tmp:
+            api.WORK = Path(tmp)
+            def unavailable(query, api):
+                raise api.Wait('private response detail')
+            def empty(query, api):
+                return iter([])
+            def successful(query, api):
+                return iter([{'source_url': 'https://example.org/video.mp4'}])
+            report = {}
+            result = list(p.discover('science interview', api,
+                providers=[unavailable, empty, successful], diagnostics=report))
+        self.assertEqual(len(result), 1)
+        self.assertEqual(report['unavailable']['errors'], 1)
+        self.assertEqual(report['unavailable']['empty'], 0)
+        self.assertEqual(report['unavailable']['last_error_type'], 'Wait')
+        self.assertEqual(report['empty']['empty'], 1)
+        self.assertEqual(report['successful']['records'], 1)
+        self.assertNotIn('private response detail', str(report))
+
+    def test_archive_search_license_never_overrides_item_license(self):
+        api = API()
+        search = {'response': {'docs': [{'identifier': 'mismatch', 'title': 'Science interview',
+                   'licenseurl': 'https://creativecommons.org/licenses/by/4.0/'}]}}
+        detail = {'metadata': {'title': 'Science interview', 'licenseurl': 'https://creativecommons.org/licenses/by-nc/4.0/'},
+                   'files': [{'name': 'video.mp4', 'size': 2000}]}
+        with patch.object(api, 'json_http', create=True, side_effect=[search, detail]):
+            self.assertEqual(list(p.archive('science interview', api)), [])

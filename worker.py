@@ -2565,7 +2565,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         return
     info['local_fallback'] = 'started'
     stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0,
-                                                'already_tried': 0, 'metadata_rejected': 0}
+                                                'already_tried': 0, 'metadata_rejected': 0,
+                                                'search_records': 0, 'search_filtered': 0, 'providers': {}}
     # Resume a temporary failure before requesting new media. Never recycle held
     # or already delivered excerpts, including alternate encodes of the same item.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
@@ -2710,13 +2711,17 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             # speech/language metadata rather than burning attempts in API return order.
             n = (offset + stats['queries'] - 1) % len(providers)
             rotated = providers[n:] + providers[:n]
-            leads = list(public_media.discover(query, api, providers=rotated, deadline=deadline))
+            leads = list(public_media.discover(query, api, providers=rotated, deadline=deadline,
+                                               diagnostics=stats['providers']))
+            stats['search_records'] += len(leads)
             existing = {item['media'].get('source_url') for item in bank}
             for media in sorted(leads, key=public_media.source_priority):
                 if (media.get('source_url') not in existing and not rejected_item(media)
                         and local_fallback_eligible(media, query)):
                     bank.append({'query': query, 'media': media})
                     existing.add(media.get('source_url'))
+                else:
+                    stats['search_filtered'] += 1
             bank.sort(key=lambda item: public_media.source_priority(item['media']))
             del bank[48:]
             atomic_json(STATE / 'queue.json', state)

@@ -142,6 +142,8 @@ class LocalFallbackTests(unittest.TestCase):
             w.produce_local_fallback(s, 30, time.monotonic()+60, api=w, max_attempts=1)
         self.assertEqual(process.call_args.args[0]['media']['source_url'], english['source_url'])
         self.assertEqual([item['media']['source_url'] for item in s['local_source_bank']], [unknown['source_url']])
+        self.assertEqual(s['last_run']['local_fallback_diagnostics']['search_records'], 3)
+        self.assertEqual(s['last_run']['local_fallback_diagnostics']['search_filtered'], 1)
 
 
     def test_missing_audio_item_does_not_consume_alternate_unknown_encodes(self):

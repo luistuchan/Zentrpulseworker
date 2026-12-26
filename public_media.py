@@ -93,7 +93,15 @@ def archive(query, api):
     safe = ' '.join(re.findall(r'[a-zA-Z0-9]+',query))[:100]
     if not safe:
         return
-    params = u.urlencode([('q','mediatype:movies AND ('+' AND '.join('(title:'+x+' OR description:'+x+')' for x in safe.split()[:3])+')'),
+    # Search the licensed subset before the result cap. Unfiltered Archive
+    # search routinely returned TV recordings with no reuse metadata, hiding
+    # eligible sources beyond page one. Still verify the actual item license.
+    paths = [f'licenses/by/{version}.0/' for version in range(1, 5)] + ['publicdomain/zero/1.0/', 'publicdomain/mark/1.0/']
+    license_terms = ' OR '.join(f'"{scheme}://creativecommons.org/{path}"'
+                               for scheme in ('http', 'https') for path in paths)
+    search = ('mediatype:movies AND (' + ' AND '.join('(title:'+x+' OR description:'+x+')'
+              for x in safe.split()[:3]) + ') AND licenseurl:(' + license_terms + ')')
+    params = u.urlencode([('q',search),
         ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('fl[]','language'),('rows','24'),('output','json')])
     data = api.json_http('https://archive.org/advancedsearch.php?'+params,retries=0)
     # Yield distinct source items first, not an entire reel's alternate encodes.
@@ -294,22 +302,37 @@ def peertube(query, api):
                'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio'), 'language': language}
 
 
-def discover(query, api, *, providers=None, deadline=None):
+def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
     # Cache successful searches and empty results to avoid repeated free requests.
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v8' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = 'public-media-v9' if provider.__name__ == 'archive' else 'public-media-v7'
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
+        report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
+                  if diagnostics is not None else None)
         old = api.load(cache,{})
         if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
+            if report is not None:
+                report['cached'] += 1
+                report['empty'] += int(not old.get('items'))
+                report['records'] += len(old.get('items', []))
             yield from old.get('items',[])
             continue
+        if report is not None:
+            report['calls'] += 1
         try:
             items = list(islice(provider(query, api), 8))
-        except (api.Hold,api.Wait,ValueError,TypeError):
+        except (api.Hold,api.Wait,ValueError,TypeError) as exc:
+            if report is not None:
+                report['errors'] += 1
+                # Do not persist remote error URLs, credentials or response bodies.
+                report['last_error_type'] = type(exc).__name__
             continue
+        if report is not None:
+            report['empty'] += int(not items)
+            report['records'] += len(items)
         api.atomic_json(cache,{'time':time.time(),'items':items})
         yield from items
 
