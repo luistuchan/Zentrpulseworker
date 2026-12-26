@@ -2537,6 +2537,9 @@ def local_fallback_eligible(media, query=''):
         return False
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
+    # A stock reel without evidence of audio is not a speech-led highlight.
+    if media.get('has_audio') is not True and re.search(r'\b(?:stock footage|silent film|silent footage|b-roll)\b', title, re.I):
+        return False
     return bool(title and (not query or public_media.relevant(query, title + ' ' + description))
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
 
@@ -2579,6 +2582,19 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                       and any(reason.lower() in str(j.get('blocker', '')).lower() for reason in content_rejections))
     used_items.discard(None)
     used_items.discard('')
+    # Unknown-audio encodes from the same item repeatedly consumed all attempts.
+    # Allow one genuinely audio-confirmed alternative, never a chain of unknowns.
+    no_av = ('downloaded source has no original audio or video', 'source has no original audio')
+    audio_failures = {}
+    for old in state['jobs'].values():
+        item = old.get('media', {}).get('attribution_url')
+        if (item and old.get('status') == 'HOLD' and old.get('content_type') == 'clipper'
+                and any(reason in str(old.get('blocker', '')).lower() for reason in no_av)):
+            audio_failures[item] = audio_failures.get(item, 0) + 1
+    def rejected_item(media):
+        item = media.get('attribution_url')
+        failures = audio_failures.get(item, 0)
+        return item in used_items or failures >= 2 or (failures == 1 and media.get('has_audio') is not True)
     seen = set()
     def try_media(media, query=''):
         nonlocal remaining
@@ -2589,7 +2605,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             stats['metadata_rejected'] += 1
             return False
         url = media['source_url']
-        if url in seen or media.get('attribution_url') in used_items:
+        if url in seen or rejected_item(media):
             stats['already_tried'] += 1
             return False
         seen.add(url)
@@ -2633,6 +2649,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             job.update(status='HOLD', blocker=str(exc))
             if media.get('attribution_url') and any(reason.lower() in str(exc).lower() for reason in content_rejections):
                 used_items.add(media['attribution_url'])
+            if media.get('attribution_url') and any(reason in str(exc).lower() for reason in no_av):
+                item = media['attribution_url']
+                audio_failures[item] = audio_failures.get(item, 0) + 1
         except Exception as exc:
             job.update(status='FAILED', blocker='Local fallback error: ' + type(exc).__name__)
         finally:
@@ -2694,7 +2713,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             leads = list(public_media.discover(query, api, providers=rotated, deadline=deadline))
             existing = {item['media'].get('source_url') for item in bank}
             for media in sorted(leads, key=public_media.source_priority):
-                if (media.get('source_url') not in existing and media.get('attribution_url') not in used_items
+                if (media.get('source_url') not in existing and not rejected_item(media)
                         and local_fallback_eligible(media, query)):
                     bank.append({'query': query, 'media': media})
                     existing.add(media.get('source_url'))

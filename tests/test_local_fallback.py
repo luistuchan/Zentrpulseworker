@@ -143,3 +143,38 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertEqual(process.call_args.args[0]['media']['source_url'], english['source_url'])
         self.assertEqual([item['media']['source_url'] for item in s['local_source_bank']], [unknown['source_url']])
 
+
+    def test_missing_audio_item_does_not_consume_alternate_unknown_encodes(self):
+        s = state()
+        first = media('first')
+        unknown = media('alternate', attribution_url=first['attribution_url'])
+        confirmed = media('confirmed', attribution_url=first['attribution_url'], has_audio=True)
+        other = media('different')
+        s['local_source_bank'] = [{'media': item, 'query': ''} for item in [first, unknown, confirmed, other]]
+        # Keep the bank in input order here to reproduce an unknown then a confirmed alternative.
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'source_priority', return_value=0), \
+             patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Downloaded source has no original audio or video')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+        self.assertEqual([call.args[0]['media']['source_url'] for call in process.call_args_list],
+                         [first['source_url'], confirmed['source_url'], other['source_url']])
+        self.assertEqual(s['last_run']['attempted'], 3)
+
+    def test_previous_missing_audio_holds_skip_same_item_across_runs(self):
+        s = state()
+        first = media('first')
+        for i in range(2):
+            s['jobs'][f'old{i}'] = {'content_type': 'clipper', 'status': 'HOLD', 'media': first,
+                                   'blocker': 'Downloaded source has no original audio or video'}
+        alternate = media('alternate', attribution_url=first['attribution_url'], has_audio=True)
+        other = media('different')
+        s['local_source_bank'] = [{'media': item, 'query': ''} for item in [alternate, other]]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Not usable')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+        self.assertEqual([call.args[0]['media']['source_url'] for call in process.call_args_list], [other['source_url']])
+
+    def test_silent_stock_reel_is_not_speech_candidate(self):
+        self.assertFalse(w.local_fallback_eligible(media(title='Stock Footage II')))
