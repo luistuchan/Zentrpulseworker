@@ -80,6 +80,13 @@ class FramingHold(Hold):
     """A failed framing gate: retry once with the uncropped foreground."""
 
 
+class TimingHold(Hold):
+    """Measured scene durations cannot fit the requested runtime without editing."""
+    def __init__(self, spans, target):
+        self.spans = spans
+        super().__init__(f'Planned duration {sum(spans.values()):.2f}s outside {target}s target tolerance before footage review')
+
+
 class Wait(Hold):
     """Temporary service or daily budget blocker; safe to retry next run."""
 
@@ -611,7 +618,7 @@ For news use two independent source domains; for non-news use at least one attri
 and quotes must actually appear in supplied sources. Do not call stock footage the real event.
 Set requires_exact_footage=true whenever the actual person, film/game scene, demonstration,
 or sports play is needed. Do not substitute stock for that. 30 seconds is the default;
-if target_seconds differs, adjust the scene count and pacing to fit. Keep each spoken beat naturally within 5.35 seconds (normally at most 12 words); split longer ideas across distinct relevant scenes; use the empty narration string whenever visuals are stronger without narration.
+if target_seconds differs, adjust the scene count and pacing to fit. Budget the combined actual scene runtime near target_seconds, including at most two seconds for each silent beat. Reject stories too thin to achieve the target without filler; add only supported, meaningful facts and relevant visual progression. Keep each spoken beat naturally within 5.35 seconds (normally at most 12 words); split longer ideas across distinct relevant scenes; use the empty narration string whenever visuals are stronger without narration.
 For automatic news/explainers without supplied assets, prefer an explanation that
 can honestly use illustrative footage of places, infrastructure, objects or mechanisms.
 For creator, film, game, music or sports coverage, real subject-specific footage must anchor the story; generic products, games, actors or metaphorical B-roll alone are never sufficient. Never depict stock actors as the actual people involved. If the explanation needs
@@ -706,9 +713,14 @@ def validate_plan(plan, sources, target, min_sources=2, *, sparse=False):
 
 
 def primary_footage_required(entry):
+    # A personality's statement is the actual moment, not a stock explainer.
+    # Keep institutional developments and mechanism explanations eligible.
+    quote_led = re.search(r'\b(?:boss|ceo|chief executive|president|prime minister|governor|minister)'
+                          r'\s+(?:calls out|says|warns|slams|blasts|admits|reveals|responds|reacts)\b',
+                          str(entry.get('title') or ''), re.I)
     return (entry.get('content_type') != 'clipper'
             and (entry.get('category') in {'creators', 'movies', 'sports', 'music'}
-                 or entry.get('content_type') == 'clip_commentary'))
+                 or entry.get('content_type') == 'clip_commentary' or bool(quote_led)))
 
 
 PRIMARY_FOOTAGE_PENDING = 'Editorial gate: actual subject footage required; awaiting scene-matched source media'
@@ -1036,12 +1048,15 @@ def stock_match_prompt(scene):
             'Narration: ' + scene['narration'] + '\nRequested visual: ' + scene['visual_description']
         )
     return (
-        'Review this frame as illustrative B-roll for the overall video topic. Accept footage of an '
-        'object, setting, action, or process meaningfully related to the video as a whole, even if '
-        'it illustrates a different part of the story from the current line. The scene search is '
-        'only a suggestion. Reject generic, unrelated, or misleading footage, prominent logos, '
-        'and graphic material. Return JSON {"matches": boolean, "reason": string}. Video context: '
-        + (scene.get('_video_context') or scene.get('narration') or '')
+        'Review this frame as illustrative B-roll for THIS specific scene. Accept only a concrete '
+        'object, setting, action, or process directly relevant to the requested visual AND current '
+        'narration or visual payoff. The overall story is context, not permission to use generic '
+        'filler. Reject purely metaphorical footage (such as literal fire to represent AI costs), '
+        'unrelated stock actors, misleading imagery, prominent logos, and graphic material. '
+        'If uncertain, reject. Return JSON {"matches": boolean, "reason": string}. '
+        + 'Requested visual: ' + str(scene.get('visual_description') or scene.get('visual_query') or '')
+        + '\nNarration: ' + str(scene.get('narration') or '') + '\nVideo context: '
+        + (scene.get('_video_context') or '')
     )
 
 
@@ -1735,6 +1750,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
     prepared = {}
     pending = []
     audio_preflight = {}
+    scene_spans = {}
     for scene in plan['scenes']:
         out = folder / (scene['id'] + '.mp4')
         prior = load(folder / (scene['id'] + '.json'), {})
@@ -1743,7 +1759,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE),
-                                              'layout_version': FRAMING_VERSION}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': FRAMING_VERSION, 'scene_match_version': 2}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
                 and description_credit_allowed(prior_asset) and out.exists()
@@ -1752,22 +1768,24 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             if asset_id is not None:
                 entry['_used_stock'].append('pixabay:' + str(asset_id) if prior_asset.get('provider') == 'Pixabay' else asset_id)
             entry['_used_stock'].extend(x['id'] for x in prior_asset.get('additional_photos', []))
+            scene_spans[scene['id']] = duration(out)
             continue
         audio_preflight[scene['id']] = narration(scene, folder, entry)
+        scene_spans[scene['id']] = audio_preflight[scene['id']][1]
         pending.append((scene, scene_key))
+    # Allow only the small codec rounding uncertainty here; the final output
+    # still has to pass the exact existing duration threshold.
+    planned_seconds = sum(scene_spans.values())
+    rounding_margin = .08 * len(scene_spans)
+    if planned_seconds + rounding_margin < target * .75 or planned_seconds - rounding_margin > target * 1.25:
+        raise TimingHold(scene_spans, target)
     for scene, scene_key in pending:
         _, seconds = audio_preflight[scene['id']]
         asset_cache = folder / (scene['id'] + '.selected.json')
         saved = load(asset_cache, {})
         cached_path = folder / saved.get('filename', '')
         cached_meta = saved.get('asset', {})
-        legacy_scene_key = hashlib.sha256(json.dumps({'scene': scene, 'assets': entry.get('assets', {}),
-                                              'audio': entry.get('audio', {}),
-                                              'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
-                                              if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE),
-                                              'layout_version': 11}, sort_keys=True).encode()).hexdigest()
-        if (saved.get('scene_key') in (scene_key, legacy_scene_key) and cached_path.is_file()
+        if (saved.get('scene_key') == scene_key and cached_path.is_file()
                 and cached_path.resolve().is_relative_to(folder.resolve())
                 and saved.get('sha256') == digest(cached_path)
                 and description_credit_allowed(cached_meta)):
@@ -1790,7 +1808,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
                                               'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE),
-                                              'layout_version': FRAMING_VERSION}, sort_keys=True).encode()).hexdigest()
+                                              'layout_version': FRAMING_VERSION, 'scene_match_version': 2}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
         reviewed_photo = prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed')
@@ -2061,7 +2079,7 @@ def process(entry, budget, target):
         plan = generate_plan(entry, sources, target, budget, folder)
         plan['_narration_style_version'] = NARRATION_STYLE_VERSION
         atomic_json(plan_path, plan)
-        for stale in ('critique.json', 'illustrative-replan-v2.json', 'editorial-repair-v1.json'):
+        for stale in ('critique.json', 'illustrative-replan-v2.json', 'editorial-repair-v1.json', 'timing-repair-v1.json'):
             (folder / stale).unlink(missing_ok=True)
     min_sources = 2 if content_type == 'news_update' else 1
     validate_plan(plan, sources, target, min_sources=min_sources, sparse=True)
@@ -2154,7 +2172,44 @@ def process(entry, budget, target):
         atomic_json(plan_path, plan)
         atomic_json(critique_path, critique)
     require_primary_footage(plan, entry)
-    result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
+    try:
+        result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
+    except TimingHold as exc:
+        timing_path = folder / 'timing-repair-v1.json'
+        timing = load(timing_path, {})
+        if timing.get('applied'):
+            raise
+        if not timing:
+            candidate = ai(SCRIPT_PROMPT + '\nTIMING REPAIR: The measured scene timeline misses the target. '
+                           'Revise the edit once using the measured durations. Add or remove only meaningful, '
+                           'supported information and distinct relevant visuals. Never pad a shot, insert '
+                           'filler, or speed up speech unnaturally. Keep silent scenes brief. Reject if the '
+                           'evidence cannot support the requested length.\n' + json.dumps({
+                               'target_seconds': target, 'measured_scene_seconds': exc.spans,
+                               'original_plan': plan, 'sources': sources}), budget, response_schema=SCRIPT_SCHEMA)
+            validate_plan(candidate, sources, target, min_sources=min_sources, sparse=True)
+            if any(scene['requires_exact_footage'] and scene['id'] not in entry.get('assets', {}) for scene in candidate['scenes']):
+                raise Hold('Timing revision requires unavailable exact footage')
+            require_primary_footage(candidate, entry)
+            timing = {'plan': candidate}
+            atomic_json(timing_path, timing)
+        candidate = timing['plan']
+        validate_plan(candidate, sources, target, min_sources=min_sources, sparse=True)
+        require_primary_footage(candidate, entry)
+        second = timing.get('critique')
+        if not second:
+            second = independent_critique(candidate)
+            timing['critique'] = second
+            atomic_json(timing_path, timing)
+        if rejected(second):
+            raise Hold('Timing revision failed independent editorial review; replace candidate')
+        plan, critique = candidate, second
+        plan['_narration_style_version'] = NARRATION_STYLE_VERSION
+        atomic_json(plan_path, plan)
+        atomic_json(critique_path, critique)
+        timing['applied'] = True
+        atomic_json(timing_path, timing)
+        result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
     review = {'schema_version': SCHEMA_VERSION, 'job_id': entry['id'], 'status': 'REVIEW_REQUIRED',
               'video_sha256': digest(result), 'generated_at': now(), 'plan': plan,
               'sources': [{k: v for k, v in x.items() if k != 'text'} for x in sources],
