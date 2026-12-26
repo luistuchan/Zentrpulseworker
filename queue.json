@@ -36702,6 +36702,282 @@
         "probability": 0.9908
       },
       "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+    },
+    "f539aa4c6c400cfa": {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T05:10:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:48:07.866109+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f539aa4c6c400cfa",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:00.264423+00:00",
+      "attempts": 0
+    },
+    "ce31ff76cfa3841e": {
+      "title": "Trump on Serbia factory blasts: 'Why would it be Russia?' - 1News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOVRvblE3UjBJdlNwM21MMVM3alpiV2J6MF9mTmtIb2xFNTZiTGpkelJDM2dleVpnQzdJVDh2WkJvRlRvdWhpZDh1cjlkVlpxVkNUaW5OYkVDX3NCa05JbFhSdmFTOXh3UkozRTRBWUhJdVoyZXZiWFd4a2owa2VwZVNsUjJQRG02OGJEd2x4UlJCMzQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T21:07:28+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T22:48:59.581114+00:00",
+      "id": "ce31ff76cfa3841e",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:00.515288+00:00",
+      "attempts": 0
+    },
+    "40f7fb2e6a45e990": {
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T03:50:18+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:48:11.023941+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "40f7fb2e6a45e990",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:00.761679+00:00",
+      "attempts": 0
+    },
+    "934e0b46f573f379": {
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T02:46:24+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T22:48:11.763254+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "934e0b46f573f379",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:00.996217+00:00",
+      "attempts": 0
+    },
+    "4c615c2059ac3ff3": {
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T22:48:47.309128+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4c615c2059ac3ff3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:01.247195+00:00",
+      "attempts": 0
+    },
+    "90bfbbe41645f165": {
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T22:48:47.524964+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "90bfbbe41645f165",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:01.462712+00:00",
+      "attempts": 0
+    },
+    "61a749c5a0b838cf": {
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T22:48:47.749860+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "61a749c5a0b838cf",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T22:49:01.681597+00:00",
+      "attempts": 0
+    },
+    "022a7449508190f8": {
+      "id": "022a7449508190f8",
+      "title": "Spitfire 944 A Short Documentary",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "short documentary",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:49:01.753159+00:00",
+      "created_at": "2026-12-26T22:49:01.753165+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/spitfire-944-a-short-documentary/Spitfire%20944%20-%20a%20short%20documentary.webm",
+        "title": "Spitfire 944 A Short Documentary",
+        "description": "A short documentary about a flight surgeon who filmed a plane crash landing in Britian.  The grandson of the surgeon finds the pilot who survived the crash and shows him the film<br />",
+        "attribution_url": "https://archive.org/details/spitfire-944-a-short-documentary",
+        "creator": "Davenport 3-2614",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 878.59,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:bac2faf836829402ccabca99",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9997
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "00c9a606ac0a3cba": {
+      "id": "00c9a606ac0a3cba",
+      "title": "Fangruida prize-Fangruida Science and Technology Invention Major Invention Innovation Gold Medal Pabbers 2022v.1.1",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "innovation demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:55:42.116681+00:00",
+      "created_at": "2026-12-26T22:55:42.116697+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/dsc-01201/M4H01197.MP4",
+        "title": "Fangruida prize-Fangruida Science and Technology Invention Major Invention Innovation Gold Medal Pabbers 2022v.1.1",
+        "description": "<div><span style=\"font-size:9.95pt;font-family:'Times New Roman';color:rgb(0,0,0);\">Fangruida prize-Fangruida Science and Technology Invention Major Invention Innovation Gold Medal\n</span></div><div><span style=\"font-size:9.95pt;font-family:'Times New Roman';color:rgb(0,0,0);\">Pabbers 2022v.1.1\n</span></div><div><span style=\"font-size:9.95pt;font-family:'Times New Roman';color:rgb(0,0,0);\"><br /></span></div><div><p class=\"正文\">Fang Ruida Technology Gold Medal: (Perter.R2019v1.1 global revision)</p>\n\n<p class=\"正文\">The Moon Transformation and Migration Award, the Mars Transformation and Migration Award, the Earth Polar Transformation and Peaceful Utilization Award, the Desert Barren Beach, Gobi Transformation and Utilization\nAward, the Marine Resources and Peaceful Utilization Award, and the Global Major Natural Disaster and Plague Early Warning and Forecasting Award. International Peace Prize for Human Science and Technology--Freida Moon Mars\nInternational Peace Prize/The Mo Human Science and Technology International Peace Prize-Freida Moon-Mars International Peace Prize/The Moon-Mars-Prize Cosmic Exploration-Space Cutting-Edge Technology Invention and Innovation\nAward High Intelligent Human Life Cell Gene Yanhua Repeating Occurrence Award (Perter.R2019v1.1 Global Revised Edition)</p>\n\n<p class=\"正文\">-------------------------------------------------- ------------------------------</p>\n\n<p class=\"正文\">, Cosmic Exploration-Aerospace Innovation Award, Highly Intelligent Human Life Cell Gene Extended Recurrence Award, Biological Highly Intelligent Robot, Space Tunnel, etc. The Gold Medal is an honorary award,\nwhich aims to encourage the world's high-end scientific and technological elites to show their talents, forge ahead, invent and innovate major breakthroughs, contribute their ingenuity to the development of a new human society,\nand open up and face various developments and challenges in the world. This award belongs to the category of world peace awards. Anyone who violates this purpose and purpose is not within the scope of this type of application\naward. Hereby explain.</p>\n\n<p class=\"正文\">The award is open to the world, and anyone (organization, etc.) can apply or nominate, but there must be a recommendation letter from 2-3 professors and experts, and practical inventions and creations, video\nimage demonstration principle diagrams of mature cutting-edge technologies, etc., or international authoritative institutions Attachments such as the original copy of the scientific verification test identification certificate\nissued. Otherwise, it will not be accepted at all. Mainly for peaceful use, the practical achievements of particularly important major scientific and technological inventions and creations, scientific, advanced, new, opposite,\npractical, and global. Inventions for which there is no empirical evidence are excluded. For peaceful use, items not for this purpose are not accepted. It is a cutting-edge technological invention that needs to be kept secret,\nand is generally not supported, to prevent leaks and protect intellectual property rights, hereby explain. The right of interpretation and the right of review shall be entirely in the responsibility of the Incentive Fund Preparatory\nCommittee.</p>\n\n<p class=\"正文\">1. Moon Award 2. Mars Award 3. Polar Award 4. Desert Award 5. Ocean Award 6. Disaster Prevention Award 7 Human Science and Technology International Peace Prize----Fang Ruida Moon Mars International Peace Prize/The\nMoon- Mars-Prize Space Exploration- Aerospace cutting-edge technology invention and innovation award 8. High-intelligence human life cell Gene extension and reappearance award. Particularly important inventions and creations\nare safe, reliable, practical and mature cutting-edge technologies, and general projects will not be supported.</p>\n\n<p class=\"正文\">The winners are generally 1-2 people, and the group can award a team medal (or the main representative team leader). Awards cover multiple disciplines and fields. They are not annual awards but are chosen from\ntime to time. Because these technologies are difficult, require large investment, and have a long cycle. Deferral and deferred selection are possible if there are no nominations or applicants. The specific requirements and\nselection rules will be researched and released separately.</p>\n\n<p class=\"正文\"> </p><span style=\"font-size:9.95pt;font-family:'Times New Roman';color:rgb(0,0,0);\"></span></div>",
+        "attribution_url": "https://archive.org/details/dsc-01201",
+        "creator": "Pabbers",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 21.02,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:d29cb955c2d5fbcdb843f4e7",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.5854
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "0924bb53a304e5df": {
+      "id": "0924bb53a304e5df",
+      "title": "eDNA Definition Video - NOAA Ocean Exploration",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "public science demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:57:44.266644+00:00",
+      "created_at": "2026-12-26T22:57:44.266669+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-meredith1/Meredith-eDNA-1-640x360-1.mp4",
+        "title": "eDNA Definition Video - NOAA Ocean Exploration",
+        "description": "eDNA Definition Video - deep-ocean video from the NOAA Ocean Exploration media gallery.\n\nDESCRIPTION\nMay 24, 2021. Before she set sail on the 2021 Technology Demonstration, NOAA Northwest Fisheries Science Center biologist Meredith Everett sat down to explain just what environmental DNA (or “eDNA”) is, as well as the work she’s been doing at sea for the last ten days. Learn more\n\nCREDIT\nNOAA Ocean Exploration, 2021 Technology Demonstration\n\nSOURCE\nItem page: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2102-features-photolog-media-meredith1/\nGallery: https://oceanexplorer.noaa.gov/multimedia/\nExpedition: 2021 Technology Demonstration\nExpedition year: 2021\n\nRIGHTS\nPublic domain. Per the NOAA Ocean Exploration media kit, all imagery and video\nproduced by NOAA Ocean Exploration is \"in the public domain and should be\ncredited to NOAA Ocean Exploration.\" As a work of the United States Government\n(17 U.S.C. sec. 105) it is not subject to copyright; no restrictions on reuse,\nmodification, redistribution, or commercial use.\n\nThis mirror is an unmodified preservation copy of the highest-resolution file published (Meredith-eDNA-1-640x360-1.mp4). Mirrored to archive.org by the Hessel Digital Library for preservation access.",
+        "attribution_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-meredith1",
+        "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 85.96,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:8def4e446fff3b929ed7e6f8",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9997
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "9a70a55fe751cc5a": {
+      "id": "9a70a55fe751cc5a",
+      "title": "Youthprise Summit: Who, What, and  Why",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "science museum interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:58:18.270620+00:00",
+      "created_at": "2026-12-26T22:58:18.270634+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Youthprise_Summit_-_Who_What_and_Why/Youthprise_Summit_-_Who_What_and_Why.mp4",
+        "title": "Youthprise Summit: Who, What, and  Why",
+        "description": "The Youthprise Summit: Accelerating Leadership and Innovation Beyond the Classroom was held on October 9, 2013 at the Science Museum of MN. SPNN Youth Producers were there to interview attendees about their impressions of the conference.",
+        "attribution_url": "https://archive.org/details/Youthprise_Summit_-_Who_What_and_Why",
+        "creator": "Saint Paul Neighborhood Network",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 181.72,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:4d9a3d2b382df0619fe8e4e1",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9972
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "26e576b325ca3dc8": {
+      "id": "26e576b325ca3dc8",
+      "title": "The Immoveable Earth (More Golden Crocoduck Nominees)",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "science museum interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T22:58:36.481359+00:00",
+      "created_at": "2026-12-26T22:58:36.481376+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/theimmoveableearthmoregoldencrocoducknominees/The_Immoveable_Earth_more_Golden_Crocoduck_nominees_.mp4",
+        "title": "The Immoveable Earth (More Golden Crocoduck Nominees)",
+        "description": "Is the Earth fixed? as the Bible claims. Most of us would say.... You have to be as ignorant as a 16th century Cardinal to still believe in such nonsense. So let's meet three nominees for this year's coveted Golden Crocoduck. <br /><br />The videos by Fernieboy and Megasage can be found in the Golden Crocoduck nominees' playlist. The brilliant interview with Ian \"sitting on the fence\" Juby can be found in: <br /><br />\"Ain't They Cute exclusive: an interview with Ian Juby, aka Wazooloo\" <br />https://www.youtube.com/watch?v=vk4I_BCSnN4&list=UUFo7SJLrES5KKatPccr0lFQ <br /><br />My thanks to NicolSD (who visited the moving creation museum and spoke to Ian \"off-the-charts-IQ\" Juby) for providing me with the rushes of his video interview. Take a look at his channel, URL above, to see his hilarious tour of the museum and the full interview with Juby. <br /><br /><div>I won't insult the intelligence of the majority of subscribers by giving a source for information about Newton's Laws of Motion or the laws that govern orbiting bodies. Any school science textbook will have them.</div><div><br /></div><div>Licensing information retrieved from: <br /></div><div><a href=\"https://www.youtube.com/watch?v=UpeYDmDpma8\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=UpeYDmDpma8</a><br /></div>",
+        "attribution_url": "https://archive.org/details/theimmoveableearthmoregoldencrocoducknominees",
+        "creator": "potholer54",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 558.67,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:63cdfdc145568da48cc23209",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9808
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
@@ -36720,13 +36996,13 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T22:36:18.188854+00:00",
+    "started_at": "2026-12-26T22:49:01.749739+00:00",
     "attempted_ids": [
-      "90fe61e3e7d8b828",
-      "6e3bd29129b6383f",
-      "cd21408feb091893",
-      "b863cace6048f764",
-      "fdfc1198e7757c7e"
+      "022a7449508190f8",
+      "00c9a606ac0a3cba",
+      "0924bb53a304e5df",
+      "9a70a55fe751cc5a",
+      "26e576b325ca3dc8"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -36736,47 +37012,47 @@
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 2,
-      "discovered": 7,
+      "queries": 20,
+      "discovered": 6,
       "eligible": 5,
       "attempted": 5,
-      "already_tried": 2,
+      "already_tried": 1,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 5,
+      "search_records": 39,
+      "search_filtered": 34,
       "providers": {
-        "nasa": {
-          "calls": 2,
+        "peertube": {
+          "calls": 13,
+          "cached": 7,
+          "errors": 0,
+          "empty": 13,
+          "records": 15
+        },
+        "archive": {
+          "calls": 20,
           "cached": 0,
           "errors": 0,
-          "empty": 2,
+          "empty": 11,
+          "records": 24
+        },
+        "nasa": {
+          "calls": 20,
+          "cached": 0,
+          "errors": 0,
+          "empty": 20,
           "records": 0
         },
         "gov_library": {
-          "calls": 2,
+          "calls": 20,
           "cached": 0,
-          "errors": 2,
-          "empty": 0,
+          "errors": 18,
+          "empty": 2,
           "records": 0,
-          "last_error_type": "Wait"
-        },
-        "peertube": {
-          "calls": 2,
-          "cached": 0,
-          "errors": 0,
-          "empty": 1,
-          "records": 1
-        },
-        "archive": {
-          "calls": 2,
-          "cached": 0,
-          "errors": 0,
-          "empty": 0,
-          "records": 11
+          "last_error_type": "Hold"
         }
       }
     },
-    "finished_at": "2026-12-26T22:40:18.881281+00:00",
+    "finished_at": "2026-12-26T22:59:20.986267+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -37140,24 +37416,6 @@
       ]
     }
   },
-  "local_query_cursor": 28,
-  "local_source_bank": [
-    {
-      "query": "short documentary",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/spitfire-944-a-short-documentary/Spitfire%20944%20-%20a%20short%20documentary.webm",
-        "title": "Spitfire 944 A Short Documentary",
-        "description": "A short documentary about a flight surgeon who filmed a plane crash landing in Britian.  The grandson of the surgeon finds the pilot who survived the crash and shows him the film<br />",
-        "attribution_url": "https://archive.org/details/spitfire-944-a-short-documentary",
-        "creator": "Davenport 3-2614",
-        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "duration_seconds": 878.59,
-        "language": "eng",
-        "has_audio": null,
-        "source_group": "archive:bac2faf836829402ccabca99"
-      }
-    }
-  ]
+  "local_query_cursor": 48,
+  "local_source_bank": []
 }
