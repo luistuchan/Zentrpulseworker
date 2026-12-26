@@ -16323,9 +16323,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:07.818209+00:00",
       "id": "8bfc4437aa6e5ab9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:13.795280+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:50:40.592142+00:00",
+      "blocker": "Editor rejected candidate: The source text consists of unrelated mixed news snippets and promotional content without sufficient verified primary investigative reporting or cohesive narrative depth to produce"
     },
     "a32845891d965d35": {
       "title": "‘Absolute disgrace’ fume Scots as major Christmas musical cancelled last-minute - The Scottish Sun",
@@ -24545,9 +24548,12 @@
       "discovered_at": "2026-12-22T00:06:58.498906+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "aa9898fe880262c5",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:08.657076+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:47:15.579630+00:00",
+      "blocker": "Editor rejected candidate: The candidate source text discusses Troy Deeney's Premier League Team of the Week selections, but lacks the specific real-world match footage, video clips, or player audio required"
     },
     "aae0d988dca0636a": {
       "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
@@ -24561,9 +24567,12 @@
       "discovered_at": "2026-12-22T00:06:58.623234+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "aae0d988dca0636a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:07:08.773985+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:47:17.415650+00:00",
+      "blocker": "Editorial gate: actual subject footage required; select another story or original clip"
     },
     "4203e4a9ff56319e": {
       "title": "'She's world-class' - Greaves' stock continues to rise",
@@ -27810,12 +27819,12 @@
       "discovered_at": "2026-12-23T01:41:08.695400+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2740613a21fac9a3",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:41:40.961498+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T19:16:01.962525+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "e027a418a9f0afff": {
       "title": "This bacteria-powered computer gets more powerful as it grows",
@@ -30503,9 +30512,82 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:25:25.664354+00:00",
       "id": "e631a6cbec0460fa",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-24T20:25:32.471494+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:47:23.125209+00:00",
+      "stock_reviews": {
+        "83e54adc50a2b41d2718b1da43e6181f4d1c2d050e2e3817ccd3896d6c8f04d7": {
+          "matches": true,
+          "reason": "The frame shows a computer chip mounted on a circuit board, which is directly relevant to the video topic about semiconductor export controls."
+        },
+        "bd8408b179eba55fcced4769e68e501c4b8520402c083796c477a0659f7b03d0": {
+          "matches": true,
+          "reason": "The frame features a close-up of a computer processor or chip, directly illustrating semiconductor technology discussed in the video."
+        },
+        "02ba1bc96168f4660fbdbba80096b3ad0165417101bd3545aef8aa66d20d3913": {
+          "matches": true,
+          "reason": "The frame displays abstract digital technology and microchip aesthetics, which are meaningful B-roll for a story about semiconductor export controls."
+        },
+        "971129e08a7337ee467f65ef66a57159cad347cbf5e284a64a9185623d067520": {
+          "matches": true,
+          "reason": "The frame shows a detailed view of a circuit board and microchips, directly representing the subject matter of the video."
+        },
+        "617fc60802ea9029a9490eaacab0a8d941695c82c6d71c83db2c2b78d7bb1cbd": {
+          "matches": true,
+          "reason": "The image shows a computer motherboard and CPU socket, which is relevant to semiconductor chips and hardware export controls."
+        },
+        "f03133ae63b68274c2149a34e43744f80b9a13357d1da797a68c15c83baf0c05": {
+          "matches": true,
+          "reason": "The image clearly shows computer hardware components like a CPU and RAM installed on a motherboard, fitting the topic of semiconductor chips."
+        },
+        "a5deb21fd331819898e565b06317eb9e87e73726052e4f85698791b2e6f61b65": {
+          "matches": true,
+          "reason": "The frame shows a computer circuit board, which directly relates to the semiconductor chips discussed in the video topic."
+        },
+        "64c98cee6bbb34bb954a8d9ff038e66b5ebdedfafdd95113a7e917d8e3d32fd5": {
+          "matches": true,
+          "reason": "The frame features electronic components on a printed circuit board, providing relevant visual context for semiconductor export controls."
+        },
+        "c8ef67f84bf11e26f4ea297238db06af2ed0b5601734e80a9d9bb8ae203f0e2b": {
+          "matches": true,
+          "reason": "The frame depicts a close-up of a green circuit board with microchips and circuitry, matching the overall topic of computer chips."
+        },
+        "7d94d708be0d93f6942ea9c7b103f489ffa2599a69162756be218d1d4d62d795": {
+          "matches": false,
+          "reason": "Generic city skyline shot unrelated to US government policy or semiconductor export controls."
+        },
+        "7d79e031501f7de52d27e1a09258cb6b145f91c6beba6e56956cf644b4239043": {
+          "matches": true,
+          "reason": "Shows the US Capitol building, which is fitting for a story involving Congress and federal legislation regarding chip export controls."
+        },
+        "7f9d49043adc61962ebabf1be5626f76573474d86acbc58ca95cf06b7bc85f8a": {
+          "matches": true,
+          "reason": "Interior of a government capitol building, relevant to actions taken by Congress."
+        },
+        "b7713b0d91a518eb9c92521d49e1316d51db5eeeec91708336f495af692cf8d2": {
+          "matches": true,
+          "reason": "Aerial view of a state capitol building, representing government legislation and policymaking context."
+        },
+        "1cf1a1df9fd3a9bd6121e29642db608b044cc7add291321e1cca0914eebb0df5": {
+          "matches": false,
+          "reason": "The frame shows a scrap metal recycling yard, which is unrelated to semiconductor export controls and US-China trade tensions."
+        },
+        "5444c938c660f382be8d6c34fe3d520f8d05a9d3a307090b6624d18bd099e3b7": {
+          "matches": true,
+          "reason": "The frame shows an active container port and shipping terminal, which visually relates to international trade, exports, and supply chain topics discussed in the video."
+        },
+        "345b7b6fa5ba46c5d383f1d9bb6899b2139b53cbf501b814a48714993526cd8d": {
+          "matches": true,
+          "reason": "The wide aerial view of a port and industrial area is relevant as B-roll for international trade and shipping policy."
+        },
+        "6f2447a7a17aff5e0b14da344ba1377abc90b9b430a7bd0ca49a47f830fb86db": {
+          "matches": true,
+          "reason": "The busy cargo port and shipping containers illustrate global commerce and export controls relevant to the news report."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "0d2831c0a1038a81": {
       "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
@@ -30519,9 +30601,10 @@
       "discovered_at": "2026-12-24T20:24:57.498944+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0d2831c0a1038a81",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:25:32.681426+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f617d840d36ddf66": {
       "title": "Three killed, several injured in Damascus taxi explosion",
@@ -30535,9 +30618,10 @@
       "discovered_at": "2026-12-24T20:24:57.677997+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f617d840d36ddf66",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:25:32.858798+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fc38ce08f57b801c": {
       "title": "Trump will sign sweeping export controls bill despite reservations - NBC News",
@@ -30709,9 +30793,10 @@
       "discovered_at": "2026-12-24T20:40:02.503278+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0e12219eec5c62de",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:40:47.961360+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "28f1e680f6f6c2cb": {
       "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
@@ -30724,9 +30809,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:40:40.238677+00:00",
       "id": "28f1e680f6f6c2cb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:40:48.277511+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:49:48.198937+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "705c65b597433a83": {
       "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
@@ -31816,9 +31904,10 @@
       "discovered_at": "2026-12-24T22:42:06.296437+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d94accf4ffce4598",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:46.817535+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b9a4ae9cc1595aa1": {
       "title": "DOJ arrests soldier who made $400,000 betting on Maduro's removal - ABC News - Breaking News, Latest News and Videos",
@@ -33824,7 +33913,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "7eba5aa171d50367": {
       "id": "7eba5aa171d50367",
@@ -33850,7 +33939,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "b1c3bf6a7f773db2": {
       "id": "b1c3bf6a7f773db2",
@@ -33876,7 +33965,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "e94dded0311ffdfe": {
       "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
@@ -34139,7 +34228,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "a5b0b08da94c44d8": {
       "id": "a5b0b08da94c44d8",
@@ -34165,7 +34254,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "dd7351194f502846": {
       "id": "dd7351194f502846",
@@ -34191,7 +34280,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "6cd0156d7c6a0080": {
       "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
@@ -34781,7 +34870,7 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
     },
     "8c4e2fa5abfab167": {
       "id": "8c4e2fa5abfab167",
@@ -34807,18 +34896,127 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Downloaded source has no original audio or video"
+      "blocker": "Excluded by Pulse editorial category policy"
+    },
+    "6166e38f905c4568": {
+      "title": "Can the US block China’s access to AI chips?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:04:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:36:12.539022+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6166e38f905c4568",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:04.275251+00:00",
+      "attempts": 0
+    },
+    "679dc6134afebe91": {
+      "title": "US military repositions key aircraft near Cuba: AFP analysis - The Australian",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdW5ZX0ZyNWxsN0tpNFg2bXdyUEU1dXBEem5YdUxKMjc0STdWSlJuaTdCVWhtV29NYURVc1hUTnp4TjVZQkF4VEdmRkxUTDB2ckZsVktSYVFDQlRwVktJWDU4bE55NjZBZXgtQmZERjZxRE9hMGxCS090WmZHMzJ1dkVKcW5UcWo5aEQ4XzVzaEFlZFpBT1VzVS1YbHJBTGQ4TnFoWkVLODV4ajFxZ3BpQ216VHlXNzlyTll5Sm1sVlBudFZnZGg0aVl1V0VXZy1JOTBkdEVBUTJDaWNfOEwwRDhuQUl1OS1L?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:06:55+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:36:58.348406+00:00",
+      "id": "679dc6134afebe91",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:04.561358+00:00",
+      "attempts": 0
+    },
+    "9744e2d6e7c6638d": {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:19:58+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:36:06.711032+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9744e2d6e7c6638d",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:04.805703+00:00",
+      "attempts": 0
+    },
+    "e35bf3a9debe6089": {
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:13:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:36:15.349495+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e35bf3a9debe6089",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:05.065114+00:00",
+      "attempts": 0
+    },
+    "4a4f87700b858b91": {
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel - Yahoo",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0hjU3lXQWx0UktUc1EwS3NTelRzWl9FS0RmeHVKQ21FQ1JPNVB6c29XVVdSY3NjR2dQaHo0TklwcDJoNWVWUEtrb3llWGxlTExjQmIybnIyY3ZnSFNrcW9iWGhHRGJhREU5QXFiS09lc0pKcWRQaWg4UTJFdHNNaTNlSXhfY0RSSGttYVpLMmZ1WU9GcXVldw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T04:19:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:36:59.780981+00:00",
+      "id": "4a4f87700b858b91",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:05.359555+00:00",
+      "attempts": 0
+    },
+    "bdcceaa363de596e": {
+      "title": "Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights - TradingView",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSGxvd09qV0dqTW1Ed3dVcnROTWYxQ29CSWtDY0JtakYtOHYtaUE2OEY0Yi13YXBRT3Rkb3NXRlA3Zl9RNjh2bUNIVTFpNnBnVmFaeFhOUF9lNDY1dFNwTTRZMlV1OU9mY0tFMXk5M19ESmlWV0tra3hNLVhWckdCdTFUUk5hdzNjaGM0b1FEQzFqR1NydXU4LXFkUmx4UkxnU2ZQeEM2bnVIQXlvbHhrUlBPakhfdjFZZGVHWWFfRFppV2RKV0p5Q3BiamE4TjRTRTNTTTlvVDJpQUhNQzlOb19wQXJiY19tbWhRVk9Haw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T01:02:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:37:03.394390+00:00",
+      "id": "bdcceaa363de596e",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:05.741727+00:00",
+      "attempts": 0
+    },
+    "dfdbb0947f5d48c5": {
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:36:46.721116+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dfdbb0947f5d48c5",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:37:06.013995+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 56,
-    "pixabay": 36
+    "ai": 68,
+    "pixabay": 42
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 0,
   "content_batch": {
-    "category": "sports",
+    "category": "world_news",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -34826,41 +35024,44 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T19:15:57.257214+00:00",
+    "started_at": "2026-12-26T19:37:06.074619+00:00",
     "attempted_ids": [
-      "e13bf0c1f50e87fb",
-      "2740613a21fac9a3",
-      "6ee5480bc4a144ab",
-      "34ce8b51962692b8",
-      "8c4e2fa5abfab167"
+      "aa9898fe880262c5",
+      "aae0d988dca0636a",
+      "e631a6cbec0460fa",
+      "28f1e680f6f6c2cb",
+      "8bfc4437aa6e5ab9"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "e13bf0c1f50e87fb": 2,
-      "2740613a21fac9a3": 3,
-      "6ee5480bc4a144ab": 8
+      "aa9898fe880262c5": 1,
+      "aae0d988dca0636a": 2,
+      "e631a6cbec0460fa": 8,
+      "28f1e680f6f6c2cb": 0,
+      "8bfc4437aa6e5ab9": 1
     },
     "attempted": 5,
     "completed": 0,
-    "categories_deferred": [
-      "movies",
-      "culture"
-    ],
-    "deferred_draft_ids": [
-      "6ee5480bc4a144ab"
-    ],
-    "finished_at": "2026-12-26T19:17:52.506184+00:00",
-    "local_fallback": "attempt_budget_exhausted",
+    "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 2,
-      "eligible": 2,
-      "attempted": 2,
-      "already_tried": 0,
+      "queries": 23,
+      "discovered": 1,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 1,
       "metadata_rejected": 0
     },
-    "gemini_request_attempts": 13
+    "categories_deferred": [
+      "sports",
+      "president",
+      "music"
+    ],
+    "deferred_draft_ids": [
+      "e631a6cbec0460fa"
+    ],
+    "finished_at": "2026-12-26T19:50:42.563459+00:00",
+    "gemini_request_attempts": 12
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -35223,6 +35424,6 @@
       ]
     }
   },
-  "local_query_cursor": 33,
+  "local_query_cursor": 56,
   "local_source_bank": []
 }
