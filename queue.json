@@ -21298,11 +21298,11 @@
       "discovered_at": "2026-12-16T01:54:39.990433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0e4335196445080e",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:50.348670+00:00",
-      "attempts": 0,
+      "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-25T21:08:34.125868+00:00",
+      "last_attempt_at": "2026-12-26T19:11:04.033656+00:00",
       "stock_reviews": {
         "8d194833d08d9a38e91e85dff9bf1b8502f87fa7cab53e084d63c0a64251b98a": {
           "matches": true,
@@ -21319,8 +21319,77 @@
         "ca2499290c37b4e64279c8642cb39b23a41bedfc70b984c7f23d7fccbb4a18ee": {
           "matches": true,
           "reason": "The image features a researcher conducting tests with lab tubes, appropriately serving as B-roll representing technical analysis and development work."
+        },
+        "15355efeac3052a3cc5c2bb6f8755ba9e973803a06961d5745fad070dd176c81": {
+          "matches": true,
+          "reason": "Shows hands working on hardware and programming, which directly relates to interns integrating mission design software and testing hardware."
+        },
+        "0c65b06331ac1722dfc296ac963feadfaa950ace0833b52c8b899a80f9dcac52": {
+          "matches": true,
+          "reason": "Displays a memory diagnostic screen, representing technical work and software testing relevant to mission design and data processing."
+        },
+        "016bf2acbf2b40f73a34ccdd11f908bc7e2fe1edd3cc66eab8038ceb1bafedc3": {
+          "matches": true,
+          "reason": "Shows server rack equipment and networking cables, fitting the theme of technical systems and mission software integration."
+        },
+        "128a4c76a96158d18ded6750b19fb2e6c31651d513e14af45c1e25a5d464d9fd": {
+          "matches": false,
+          "reason": "The candidate shows a generic desert landscape with a distant hang glider or paraglider, which is unrelated to NASA spacecraft parachute mortar assemblies or mission design software."
+        },
+        "93a59a57e1d1ec1fc6f89c02fb20e7a6c929c4db55b20bce518618cc6201831c": {
+          "matches": false,
+          "reason": "The candidate shows recreational parasailing over the ocean, which is unrelated to Orion spacecraft parachutes or aerospace engineering."
+        },
+        "7e502369260330855146e0f9371589386d0192115a6d0190bff2afff1779a128": {
+          "matches": false,
+          "reason": "The candidate shows paragliders over a lake and mountains, representing recreational sports rather than spacecraft parachute testing or NASA missions."
+        },
+        "80a7d6cd039a242893de5f980be71ceae605eadaf8ef7e14ac50493a4f6055e0": {
+          "matches": false,
+          "reason": "The candidate shows a coastal tourist area with recreational parasailing, which has no connection to NASA interns or spacecraft engineering."
+        },
+        "8db538257a8ef833d359f2af95959d87d0cd1b8154850b465d2605d071274388": {
+          "matches": false,
+          "reason": "The frame shows a barren landscape with smoke and burned trees, which is unrelated to NASA space missions, interns, or engineering work."
+        },
+        "e14e12de53d706f1ff777cf85e76b2fcf69c9fac9ff9d3ce59cd47c2c0529157": {
+          "matches": false,
+          "reason": "The frame depicts a field of poppy buds in front of trees, which does not relate to NASA, space exploration, or engineering projects."
+        },
+        "95108da0c338876c4b06268947121dda1bc6544c242cd604d236a6f3fb5bdeee": {
+          "matches": false,
+          "reason": "The frame shows a person exercising on gym equipment, which is unrelated to NASA space missions or intern engineering contributions."
+        },
+        "f7e0478e378d7f82e8bb3dec41c63aaf0ef58dff2dc80aec4f0b9e4cddea9c62": {
+          "matches": false,
+          "reason": "The frame shows a medical professional examining a patient's leg, which is unrelated to the video topic about NASA interns and aerospace engineering."
+        },
+        "8d44d1e04082e82cbc439fadfdae448d678ce9b9d4c35664918c2620e32a8082": {
+          "matches": true,
+          "reason": "Shows automated laboratory equipment and testing processes, which fits the context of engineering hardware and mission software testing at NASA."
+        },
+        "0a706283408ee248954510f53bc65ede8efc6d16fac3952c7686bbaeaff99588": {
+          "matches": false,
+          "reason": "Shows a medical or optometry checkup setting, which is unrelated to NASA aerospace engineering, spacecraft testing, or internships."
+        },
+        "26a6a548081b63b73a6cf309bfa58edb68ad7ddfa10a45a1aa1cc8e4c2ded239": {
+          "matches": false,
+          "reason": "A butterfly on a flower is unrelated to NASA space missions, aerospace engineering, or internships."
+        },
+        "f4aa0b8dd964c1b421fa2f23b869c16b357276d5138019c15651616782bf1c43": {
+          "matches": true,
+          "reason": "An airplane flying in front of a green screen relates to aerospace engineering, flight testing, and aircraft development mentioned in the video context."
+        },
+        "127ca8184d911a67c4a3c09fc618351dba72964f7eeadbb081e0e628e82411f6": {
+          "matches": false,
+          "reason": "Birds flying over water at sunset is generic nature footage with no meaningful connection to NASA missions."
+        },
+        "efa292585ec9d13451d32ac7db29ec6140ca1b5ddee377a4e71f1a54ec0584ba": {
+          "matches": false,
+          "reason": "Surfers in the ocean represent generic recreational activity and do not relate to the video topic about NASA interns."
         }
-      }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "93eeb8bc2a58d271": {
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -21334,9 +21403,90 @@
       "discovered_at": "2026-12-16T01:54:40.097787+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "93eeb8bc2a58d271",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-16T01:54:50.450706+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:11:21.734050+00:00",
+      "stock_reviews": {
+        "92bf127e394ed94271aff349d8cf9d127f9e5493d93827d9d34eecd084af2e3d": {
+          "matches": true,
+          "reason": "Shows celestial footage of the sun, which relates well to space topics such as space station operations."
+        },
+        "2422b1c8d960b72a825761af63c9d27e5d96ea26c0843585d0303321a8ee3200": {
+          "matches": true,
+          "reason": "Shows an astronomical event or sun, which is relevant to space-themed content."
+        },
+        "23d92f427a2b4b1962dc941511bb3d62c7f19dcbda70d87f4b5e4b60ce0b7643": {
+          "matches": false,
+          "reason": "Shows a field of poppy seed pods on Earth, which is completely unrelated to space station activities."
+        },
+        "314b17852d7d8c5684a48d74b0254d58f568a2f613d98d5695d8087774cad060": {
+          "matches": false,
+          "reason": "Shows a close-up of a red poppy flower on Earth, having no relation to NASA or spacecraft missions."
+        },
+        "adbd36db055747a72b307c9147b9c4d2cd4d9f104794e3d49f8c25b4fc5712fd": {
+          "matches": false,
+          "reason": "The footage shows an industrial scrap yard and recycling facility, which has no meaningful relation to the NASA Crew-13 Dragon space station relocation."
+        },
+        "19bb135a2efb86afaa9aefc4045fcec0759c026159cbdbdfcac9a5704e3b01b6": {
+          "matches": false,
+          "reason": "The footage shows fishing boats in a harbor, which is unrelated to space exploration or the ISS crew vehicle relocation."
+        },
+        "220001050b5dcfbb2a96149d195f11c44b8531b194a6acab790b449775b80f09": {
+          "matches": false,
+          "reason": "The footage shows an industrial port area with cargo ships, which is not meaningfully related to the NASA space station event."
+        },
+        "01f2d13a55de86ed239054aa42ac0ced69b058d29b1974a4edec873360d0cb2a": {
+          "matches": false,
+          "reason": "The footage depicts a cargo ship docked at an industrial port, unrelated to the topic of NASA spacecraft relocation."
+        },
+        "987b0b49608571b2bdf0e5c11dfad7f0dc33c60c76f78c7f713c01adcfe09319": {
+          "matches": false,
+          "reason": "The frame shows baby turtles, which is completely unrelated to NASA spacecraft relocation and operations."
+        },
+        "60a0db592f76bcfa75b17a3d8950f133142c8aa880be1ea03b940275eee4c9ec": {
+          "matches": true,
+          "reason": "The frame displays a view of Earth and space, which is meaningfully related to the video topic about space station operations."
+        },
+        "dbc8a6ad0cc627a6e12ea652e550404815d022ec881e80a66d4e702703751897": {
+          "matches": true,
+          "reason": "The frame shows aerospace hardware panels, fitting well as illustrative B-roll for spacecraft operations and missions."
+        },
+        "5ed355559292816dbe2a493a15ba4efb2ce558d7314ce3cc82bc868748a04ca4": {
+          "matches": true,
+          "reason": "The frame depicts a spacecraft on a launch pad, which is relevant to upcoming spacecraft operations and missions."
+        },
+        "6673cbbe00542eb5201d70bf09cf091eaffaf051c68ddec9854750c968dec80f": {
+          "matches": true,
+          "reason": "Shows a spacecraft in flight, which is relevant to space missions and spacecraft operations mentioned in the video topic."
+        },
+        "7e63efc93980a38768d320d54984076dade30b9a1931f8adda1df1303d2a220c": {
+          "matches": true,
+          "reason": "Shows spacecraft engine area with sparks, depicting aerospace ground operations relevant to mission preparations."
+        },
+        "efab7b7b269ecddf622151baa63ffca0edeb17ce17ae91db5b94b4355c7b23f5": {
+          "matches": true,
+          "reason": "Shows a rocket engine test or launch with significant smoke and fire, directly related to spacecraft operations."
+        },
+        "513c2b7d152ca7981be26fa16b1746d13eb8a1d0ebbbc724b214e38a299b79ad": {
+          "matches": true,
+          "reason": "Shows a close-up of spacecraft engines firing with sparks, relevant to rocket and spacecraft operations."
+        },
+        "b209b84f65989d0e2cfdec4b14557ce27c588f211d31ae1cb099bfd809669f48": {
+          "matches": false,
+          "reason": "The candidate shows a generic landscape at night, which is unrelated to NASA space station operations or spacecraft relocation."
+        },
+        "67e632e2131499cfb4863dbdc0ebfa7f83088c130eea645a979ba3d261836722": {
+          "matches": false,
+          "reason": "The candidate shows computer and camera components on a desk, which is unrelated to NASA or spacecraft docking."
+        },
+        "8003ed2cd316cc4905735d004bc1aaa4b3887a141b2b27fcfe276df4c068c0e2": {
+          "matches": false,
+          "reason": "The candidate shows abstract swirling orange liquid or smoke, which is not meaningfully related to the video topic."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "4ee672363ce5aa66": {
       "title": "Great Egret at NASA Kennedy",
@@ -27413,11 +27563,11 @@
       "discovered_at": "2026-12-23T01:41:08.068670+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cd7ec39f767e0b8e",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-23T01:41:40.354192+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T01:28:02.848502+00:00",
+      "last_attempt_at": "2026-12-26T19:11:54.551536+00:00",
       "stock_reviews": {
         "2050a5e2ec79b7947b96c613fc9663212a243979f751f971ecf283697ee00c5a": {
           "matches": true,
@@ -27494,9 +27644,55 @@
         "e9cec5426a74235cfbfdeb10b5e511e0b4b42525d860717488786ad02ec5184f": {
           "matches": true,
           "reason": "Shows a composer working in a studio with multiple monitors, a keyboard, and mixing equipment, fitting the film scoring topic."
+        },
+        "a639dc3acdbb19f1f8a06e46d865b291d8f11327b999dc32cf5dbbbf10323165": {
+          "matches": true,
+          "reason": "Shows a musical ensemble and conductor, fitting the theme of scoring and musical performance."
+        },
+        "a0baa46f7f3b2857895852adae8ab7e755a05cc964fa571c8c6983e8991dd088": {
+          "matches": false,
+          "reason": "Shows an empty modern auditorium or balcony with no connection to recorders or the video topic."
+        },
+        "2dae003d8089a39ed61ae82fa1fb718fbd89d3c5961a99b6150edd4730f146b0": {
+          "matches": false,
+          "reason": "Shows an empty indoor hallway, completely unrelated to music or the topic."
+        },
+        "8c7bcef9fce5919ce67c9e771855ae2c765061c6b0c06e2e7f95faa9677a5b76": {
+          "matches": false,
+          "reason": "Shows the interior of an ornate mosque or historical building, unrelated to the score or recorders."
+        },
+        "75bfadf6b9512f3d500f716b3d7931b0eea4dcbc2cadf09fcf8e0c143e1f8d9b": {
+          "matches": true,
+          "reason": "The frame shows a close-up of a reel-to-reel tape recorder, which directly relates to audio recording and music production discussed in the video."
+        },
+        "57dfe10a4718d712cc6b50164f7499e319a1817d1687794102c30faeda9c5435": {
+          "matches": true,
+          "reason": "The frame displays a reel-to-reel audio recorder/player, fitting the overall theme of music recording and scoring for the film."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "edit_analysis": {
+        "video_sha256": "cdff01724441106330333ef1a7f45ba0665bfdac2a19e8a16ced98b669e34f8b",
+        "duration_seconds": 24.85,
+        "cut_times": [
+          4.729036,
+          20.713021
+        ]
+      },
+      "video_sha256": "cdff01724441106330333ef1a7f45ba0665bfdac2a19e8a16ced98b669e34f8b",
+      "completed_at": "2026-12-26T19:12:45.985627+00:00",
+      "source_story_urls": [
+        "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
+      ],
+      "rendered_pixabay_creators": [
+        "Coverr-Free-Footage",
+        "Engin_Akyurt",
+        "Helena1962",
+        "Jofae",
+        "Josh_Malic",
+        "TPMotion",
+        "blackmarketmusic",
+        "mootlak"
+      ]
     },
     "e13bf0c1f50e87fb": {
       "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
@@ -31012,9 +31208,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T21:29:03.490423+00:00",
       "id": "16e2253a0fca5da6",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T21:29:09.431724+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "31d2decf7c5ee538": {
       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -31709,9 +31906,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:48:55.457837+00:00",
       "id": "86de46223c934680",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:49:02.272385+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8257903fa80c11fd": {
       "title": "Can India challenge China’s manufacturing dominance?",
@@ -34246,48 +34444,153 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T19:03:53.567291+00:00",
       "attempts": 0
+    },
+    "772269d71b5b6324": {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T16:14:23+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:07:39.784899+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "772269d71b5b6324",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.096531+00:00",
+      "attempts": 0
+    },
+    "b2854b28b1141d9f": {
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:46:05+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:07:44.999159+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b2854b28b1141d9f",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.272196+00:00",
+      "attempts": 0
+    },
+    "7eca84c738c8d077": {
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:43:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:07:45.188797+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7eca84c738c8d077",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.459534+00:00",
+      "attempts": 0
+    },
+    "41ea3b6953a1989d": {
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:10:13.277215+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "41ea3b6953a1989d",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.628997+00:00",
+      "attempts": 0
+    },
+    "a1b5a199c9c93d88": {
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:10:13.430985+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a1b5a199c9c93d88",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.776504+00:00",
+      "attempts": 0
+    },
+    "9e21918ca8066d4b": {
+      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:10:13.602222+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9e21918ca8066d4b",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:11:03.941344+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 28,
-    "pixabay": 14
+    "ai": 43,
+    "pixabay": 29
   },
-  "content_cycle_index": 2,
+  "content_cycle_index": 3,
   "content_batch": {
-    "category": "creators",
-    "completed": 3,
+    "category": "movies",
+    "completed": 2,
     "story_keys": [
-      "have you heard ishowspeed gets his kicks twitch chat gets into gta vi and bereal gets a new ceo",
-      "the creator universe shows the biggest youtube channels of 2026 in every country",
-      "fox creator studios is turning brands into co stars for a new slate of shows starring food theorists emelia hartford speeed and more"
+      "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here",
+      "forget the full orchestra how the wicker score found magic in recorders"
     ],
     "media_hashes": [],
     "source_urls": [
-      "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/",
-      "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/",
-      "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/"
+      "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
+      "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T19:03:53.624684+00:00",
+    "started_at": "2026-12-26T19:11:03.986824+00:00",
     "attempted_ids": [
-      "eb9986f48fc40103"
+      "0e4335196445080e",
+      "93eeb8bc2a58d271",
+      "cd7ec39f767e0b8e"
     ],
     "completed_ids": [
-      "eb9986f48fc40103"
+      "cd7ec39f767e0b8e"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "eb9986f48fc40103": 9
+      "0e4335196445080e": 5,
+      "93eeb8bc2a58d271": 8,
+      "cd7ec39f767e0b8e": 2
     },
-    "attempted": 1,
+    "attempted": 3,
     "completed": 1,
-    "finished_at": "2026-12-26T19:05:05.630681+00:00",
+    "deferred_draft_ids": [
+      "0e4335196445080e",
+      "93eeb8bc2a58d271"
+    ],
+    "categories_deferred": [
+      "science"
+    ],
+    "finished_at": "2026-12-26T19:12:46.025532+00:00",
     "local_fallback": "not_needed",
-    "gemini_request_attempts": 9
+    "gemini_request_attempts": 15
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -34612,6 +34915,17 @@
     }
   },
   "deferred_content_batches": {
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -34623,28 +34937,6 @@
       "source_urls": [
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
-      ]
-    },
-    "movies": {
-      "category": "movies",
-      "completed": 1,
-      "story_keys": [
-        "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/"
-      ]
-    },
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
       ]
     }
   },
