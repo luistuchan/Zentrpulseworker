@@ -2631,6 +2631,59 @@ def local_fallback_eligible(media, query=''):
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
 
 
+def recheck_cached_editorial_hold(state, target, deadline, *, api):
+    """Reconsider at most one real cached source after the editorial gate changes.
+
+    A stricter or improved editor may now identify a valid passage in an old
+    transcript. Do not redownload held sources or reset attempts; the current
+    rights, transcript, source hash, framing and editorial gates still apply.
+    """
+    import clipper
+    import public_media
+    checked = 0
+    candidates = [job for job in state['jobs'].values()
+                  if job.get('category') == 'local_fallback' and job.get('status') == 'HOLD'
+                  and job.get('blocker') == 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff'
+                  and job.get('editorial_checked_version', 0) < clipper.EDITORIAL_GATE_VERSION
+                  and job.get('attempts', 0) < 5]
+    # Prefer reputable, explicitly attributed public-domain originals and
+    # confident English, then recently examined sources.
+    def rank(job):
+        media = job.get('media', {})
+        official = public_media.archive_mark_supported(media.get('creator'), media.get('description'))
+        return (not official, -float(job.get('asr_language_check', {}).get('probability', 0) or 0),
+                str(job.get('id', '')))
+    for job in sorted(candidates, key=rank):
+        if checked >= 24 or time.monotonic() >= deadline:
+            break
+        checked += 1
+        job['editorial_checked_version'] = clipper.EDITORIAL_GATE_VERSION
+        media = job.get('media', {})
+        if not local_fallback_eligible(media, job.get('discovery_query', '')) or not clipper.editorial_allowed(job):
+            continue
+        folder = api.WORK / job['id']
+        try:
+            source = api.load(folder / 'source.json', {})
+            transcript = api.load(folder / 'transcript.json', {})
+            sha = source.get('sha256')
+            path = folder / str(source.get('filename', 'source.mp4'))
+            if (not sha or source.get('source_url') != media.get('source_url')
+                    or transcript.get('source_sha256') != sha or transcript.get('language_verified') != 'en'
+                    or not path.is_file() or not path.resolve().is_relative_to(folder.resolve())):
+                continue
+            words = clipper.normalize_asr_words(transcript.get('words', []), api.duration(path), api)
+            clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
+            if api.digest(path) != sha:
+                continue
+        except (Hold, Wait, ValueError, TypeError, OSError):
+            continue
+        job.update(status='WAITING', prior_editorial_blocker=job['blocker'],
+                   blocker='Editorial gate updated; cached English excerpt passed recheck',
+                   editorial_recheck_pending=True)
+        return checked, 1
+    return checked, 0
+
+
 def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=None):
     """Separate review-only local route; never calls Gemini or changes editorial rotation."""
     import clipper
@@ -2654,8 +2707,10 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0,
                                                 'already_tried': 0, 'metadata_rejected': 0,
                                                 'search_records': 0, 'search_filtered': 0, 'providers': {}}
-    # Resume a temporary failure before requesting new media. Never recycle held
-    # or already delivered excerpts, including alternate encodes of the same item.
+    stats['editorial_rechecks'], stats['editorial_reopened'] = recheck_cached_editorial_hold(
+        state, target, deadline, api=api)
+    # Resume a temporary failure or specifically revalidated prior excerpt
+    # before requesting new media. Do not recycle arbitrary held candidates.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
                   if j.get('category') == 'local_fallback' and j.get('status') == 'REVIEW_REQUIRED'}
     # Different encodes of failed original content cannot fix language, embedded
@@ -2715,7 +2770,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                 (previous.get('status') not in ('WAITING', 'PRODUCING') or previous.get('attempts', 0) >= 5)):
             stats['already_tried'] += 1
             return False
-        if previous.get('status') == 'WAITING' and previous.get('last_attempt_at'):
+        if (previous.get('status') == 'WAITING' and previous.get('last_attempt_at')
+                and not previous.get('editorial_recheck_pending')):
             try:
                 if datetime.fromisoformat(previous['last_attempt_at']) > datetime.now(timezone.utc) - timedelta(hours=1):
                     return False
@@ -2728,6 +2784,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
         if not clipper.editorial_allowed(job):
             return False
+        job.pop('editorial_recheck_pending', None)
+        job['editorial_checked_version'] = clipper.EDITORIAL_GATE_VERSION
         stats['eligible'] += 1
         state['jobs'][job_id] = job
         info['attempted_ids'].append(job_id)
@@ -2764,7 +2822,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             atomic_json(STATE / 'queue.json', state)
         return False
 
-    for job in list(state['jobs'].values()):
+    pending = sorted(state['jobs'].values(), key=lambda j: not j.get('editorial_recheck_pending'))
+    for job in pending:
         if job.get('category') == 'local_fallback' and job.get('status') in ('WAITING', 'PRODUCING'):
             if try_media(job.get('media', {})):
                 return

@@ -229,3 +229,52 @@ class LocalFallbackTests(unittest.TestCase):
         fallback.assert_called_once()
         batch.assert_not_called()
         self.assertEqual(len(s['last_run']['attempted_ids']), 5)
+
+    def test_cached_prior_editorial_hold_rechecked_only_when_current_gate_passes(self):
+        from datetime import datetime, timezone
+        blocker = 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff'
+        s = state()
+        good = media('valid')
+        weak = media('weak')
+        mismatched = media('mismatched')
+        for i, candidate in enumerate((good, weak, mismatched)):
+            jid = hashlib.sha256(('local-fallback:' + candidate['source_url']).encode()).hexdigest()[:16]
+            s['jobs'][jid] = {'id': jid, 'title': candidate['title'], 'category': 'local_fallback',
+                'content_type': 'clipper', 'status': 'HOLD', 'blocker': blocker, 'attempts': 1,
+                'last_attempt_at': datetime.now(timezone.utc).isoformat(), 'media': candidate,
+                'editorial_checked_version': clipper.EDITORIAL_GATE_VERSION - 1,
+                'asr_language_check': {'probability': 1 - i*.01}}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            good_text = ('Animals and plants shed cellular material into their environment, which researchers can collect '
+                         'from water samples. Estimates are that I am dropping about 40,000 skin cells an hour '
+                         'just around my environment and marine animals do that too.')
+            for job in s['jobs'].values():
+                folder = root / job['id']
+                folder.mkdir()
+                source = folder / 'source.mp4'
+                source.write_bytes(b'fixture')
+                sha = w.digest(source)
+                w.atomic_json(folder/'source.json', {'source_url': job['media']['source_url'],
+                    'filename': 'source.mp4', 'sha256': sha})
+                text = good_text if job['media'] != weak else 'People are meeting to talk about the usual plan and welcome back to this discussion of the mission because we like to support our work.'
+                words = [{'word': token, 'start': n*.55, 'end': (n+1)*.55} for n,token in enumerate(text.split())]
+                w.atomic_json(folder/'transcript.json', {'source_sha256': sha if job['media'] != mismatched else 'wrong',
+                    'language_verified': 'en', 'words': words})
+            with patch.object(w, 'WORK', root), patch.object(w, 'STATE', root), \
+                    patch.object(w, 'duration', return_value=60), \
+                    patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])), \
+                    patch.object(clipper, 'process', side_effect=w.Hold('Fixture continued to media quality')) as process:
+                w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+                self.assertEqual(process.call_count, 1)
+                self.assertEqual(process.call_args.args[0]['media']['source_url'], good['source_url'])
+                self.assertEqual(process.call_args.args[0]['attempts'], 2)
+                self.assertEqual(s['last_run']['local_fallback_diagnostics']['editorial_reopened'], 1)
+                self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w)[1], 0)
+
+    def test_new_editorial_hold_is_not_reopened_without_gate_change(self):
+        s = state()
+        s['jobs']['new'] = {'id': 'new', 'category': 'local_fallback', 'status': 'HOLD',
+            'blocker': 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff',
+            'editorial_checked_version': clipper.EDITORIAL_GATE_VERSION, 'attempts': 1, 'media': media()}
+        self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w), (0, 0))
