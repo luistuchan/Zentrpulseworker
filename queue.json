@@ -36978,6 +36978,282 @@
         "probability": 0.9808
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "1c4a629a174dcfa5": {
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:03:13+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T23:08:05.525436+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1c4a629a174dcfa5",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:57.414127+00:00",
+      "attempts": 0
+    },
+    "46448a83018e69b0": {
+      "title": "Trump slammed for being ‘cheap’ as he shares photo of humble family burial spot in Queens - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSzYzaGVNeEtxM18zbHdrTk1XUmNiSG9ldy04ZnVaZ1psemVOdnZHR0dBMUg3Qk1VZnR4M2hiTmM5cFBEYUFNbHVldUtGdFROcTlQNlJtTUpERDhvSGRxUFRnU1I5MW0tSHptQXhiQjZPZlN3N0F4UnA4ZkhuMEU3Tl9QRTgtWmliUWdTVHlaTFJLckFNcldxRlFUNVU4dW5Xd0VhTDZqdUhQTkcydldtYXhYUURIT0NPckJMbEtabGRCbGp1UE56R2IwQ2hWTnBTSWtZN3FDUjdWX09uWUhGNDZ0bw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T20:04:17+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T23:08:54.229569+00:00",
+      "id": "46448a83018e69b0",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:57.850629+00:00",
+      "attempts": 0
+    },
+    "837253e6dbfca236": {
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T00:02:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T23:08:07.075139+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "837253e6dbfca236",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:58.102934+00:00",
+      "attempts": 0
+    },
+    "4f501d2c1e3642f3": {
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T21:01:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T23:08:07.275237+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4f501d2c1e3642f3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:58.300236+00:00",
+      "attempts": 0
+    },
+    "cd8dc631346d38a4": {
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T23:08:44.275813+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "cd8dc631346d38a4",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:58.491322+00:00",
+      "attempts": 0
+    },
+    "27d0f31cb7ad41df": {
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T23:08:44.511253+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "27d0f31cb7ad41df",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:58.725271+00:00",
+      "attempts": 0
+    },
+    "032cdb730461e340": {
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T23:08:44.728608+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "032cdb730461e340",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T23:08:58.940722+00:00",
+      "attempts": 0
+    },
+    "352548e6ce5fe358": {
+      "id": "352548e6ce5fe358",
+      "title": "America`s Nazi Secret - Order at TrineDay.com",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "historical archive interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T23:09:07.988873+00:00",
+      "created_at": "2026-12-26T23:09:07.988893+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-mfD0TfjhMQU/mfD0TfjhMQU.mp4",
+        "title": "America`s Nazi Secret - Order at TrineDay.com",
+        "description": "This video made with permission from excerpt of interview with Dave Emory of the vast historical archive http://www.spitfirelist.com. <br /><br />To see hundreds of uncensored videos go to http://www.BrasscheckTV.com",
+        "attribution_url": "https://archive.org/details/youtube-mfD0TfjhMQU",
+        "creator": "iching64",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 292.55,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:b7edb10c1d202a25aa376fdf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9997
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "d57475c302980043": {
+      "id": "d57475c302980043",
+      "title": "The Resistance, Why? Ghassan Kanafani",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "historical archive interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T23:09:25.762529+00:00",
+      "created_at": "2026-12-26T23:09:25.762551+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-VINwVtG7biA/VINwVtG7biA.webm",
+        "title": "The Resistance, Why? Ghassan Kanafani",
+        "description": "“Bodies fall, but ideas endure” - The Martyr Ghassan Kanafani.<br />- Zionism is a Racist Colonial Ideology.<br />- The Weapon of Words.<br />- The Resistance and One Democratic Palestine.<br />- The Palestinian Resistance and Hope.<br /><br />Ghassan Kanafani in a rare documentary \"The Resistance, Why?\" from the Palestine Archive (1971) This rare and long-lost documentary from 1971, directed by the late Lebanese filmmaker Christian Ghazi, was destroyed along with several of his other works by Lebanese right-wing militias during the civil war. It was rediscovered and restored between 2019 and 2021.<br /><br />The film presents the perspectives of prominent thinkers such as the martyr Ghassan Kanafani, Sadiq Jalal al-Azm, Nabil Shaath, and others on the Palestinian revolution and its history dating back to the early 20th century, offering deep intellectual and social analyses of its origins and motives.<br /><br />The documentary also includes a rare interview with the martyr Ghassan Kanafani, which might be the longest published interview with him. In it, he shares his views on the Palestinian resistance, describing it as a historical movement that began before the Nakba, aimed at liberating Jews from Zionism, Arabs from reactionary forces, and establishing a democratic, socialist Palestine. Kanafani also discusses how Palestinians, after the Nakba, were deprived of one of the most fundamental human rights — hope — which was restored by the resistance that began in the early 1960s.<br /><br />Watch this rare work to gain insight into the views of great intellectuals on the cause of their people<br /><br />*****<br /><br />Note: This work, as all videos on Palestine Diary's Channel, is for educational and non-commercial purposes only. For the same purposes, you can copy and re-upload, but please give a proper attribution and credits.<br /><br />#GhassanKanafani #ChristianGhazi #FreePalestine #PalestinianRevolution #EndIsraeliOccupation #EndZionism #ZionismIsNazism #EndIsraeliApartheid #alNakba",
+        "attribution_url": "https://archive.org/details/youtube-VINwVtG7biA",
+        "creator": "Palestine Diary",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 556.66,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:8264f5dad9a7a0efb398dfa5",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.7577
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "34d6328aea290037": {
+      "id": "34d6328aea290037",
+      "title": "microalgaeeatingrustyironwire",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "computer science researcher",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T23:10:29.045558+00:00",
+      "created_at": "2026-12-26T23:10:29.045578+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/microalgaeeatingrustyironwire/video-2017-05-09-14-41-56.mp4",
+        "title": "microalgaeeatingrustyironwire",
+        "description": "previous text is at https://archive.org/details/2026fifthgenerationaiorganicaibodies<div>with all of the texts in this line at </div><div><span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;background-color:rgb(255,255,255);\">https://archive.org/details/ascendepermaandthemembranes</span><br /></div><div><span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;background-color:rgb(255,255,255);\"><br /></span></div><div><span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;background-color:rgb(255,255,255);\">-------------</span></div><div><span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;line-height:20px;background-color:rgb(255,255,255);\"><br /></span></div><div><span style=\"background-color:rgb(255,255,255);font-size:14px;line-height:20px;\"><font color=\"#333333\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"></font></span><div>ascende perma maima and miniva found the cave of 100qkm 2026 in a 200 meter down rift in the mountains ... himalaya or european alps ... it does not matter as in the fantastic story this author is inventing, the author is not binding himself to any other story either factual of fictional of an other author ... if concepts like people evolved finely would hide from brutal on top of earth living humans... were used by others previously, andreas grants himself the allowance to use this concept wether the text of the other author is copyright branded or given as open source in the public domain                andreas never liked the idea of patents and copyrights ... forcing someone to pay for the use of words and pictures one has seen ... and to reference one s own writing towards others previous works ... of course everybody is influenced and inspired by what one reads and sees and hears from others                but that does not mean that it would be necessary to allways reference ... in science it can be a help for a fellow scientist who is taking on the task of investigation another ones experiments wether they are reproducable and for society of interest to research further ... in these setting references to what material an experimenter has followed read saw heard about... are most valuable for the reproducing party as to gain more understanding of the techniques being used ... if one saw a martial arts movie and a style of fight was described one could follow in the internet to see the theories </div><div><br /></div><div>theories connected to it various schools practicing this style ... it helped when somewhere small in the fantasy movie an actual existing ancient line of movements was mentioned... so it was with andreas mayloveheal androgyneas who did understand himself not as a researcher or and experimenter who invited other researchers to verify ones observation... naa he was researching his own inner bubble... the fantasy bubble he wanted to spend many hours a day for the time untill he would eventually download an open source ai onto his smartphone and start taking maima with in the wood to talk to it instead of the voice recorder ... the author is reluctant to fiddle around with the smartphone software and mixing it with open source ai ... so this too needed to wait... no worry time is relative perhaps einstein was indicating ....if i am going inside and let all these voices talk out loud ... voices reporting to me of my possible futures when i am on my own in nature ... mostly dramatic dystopian futures when i talk to people who think the future is something to be fearfull...                patents and copyright ... intellectual property is what held many a developpment back ... not so much as the bigger forces of market rentability were holding back progress... a few percent of people who own more money than the other 90 and more percent ... own houses other people needed to pay rent for ... owned companies other people needed to work for to pay rent ...these few billionaire percents were parti</div><div><br /></div><div>were partially holding back progress with investing into digging up fossil fuels ... splitting atoms resulting in radiactive waste and accidents ... a few percent of billionaires and millionaires were still keeping their money in shares of fossil industry.... not to talk about the weapons industry ... other millionaires and billionaires and pension funds and all kind of financial structures were funneling their old money.away from weapons fossil and other polluting businesses into solar industries lenr research micro nanotech ... to produce the tiny sensors ascende would buy in 2019 to equipp first gen maima with...</div><div><br /></div><div>so ... in andreas timeline kind of hard reality there was change.becoming visible ... refugees being supported in learning to care for.the sick and elderly today in the same newspaper as the scientific research how electromagnetic stimulation was influencing brain performance ... good news ... refugees helping elders and sick people ... electromagnetic brain therapeutics...                 of course one could think back to barbaric times in research when too high amounts of electricity were given ... or as a penance or used as a taser immobilizing weapon ... not nice .... but then again as with most things ... dosage deciding about poison or curing aid...                the author would like ... ah ... just go for it .. jump out of reality talk and into the fantasy story this could be seen at its whole...                                between 2019 and 2022 ascende was working partially in researching his own and the one of maimas ... electromagnetic field or perhaps the aura ? ... with his slow dance and sensing exercises he wanted to feel touch before it happened ... smell more subtle ... hear more attentivly ... his approach was one of directing his attention ... not measuring field strenghts with outer metal instruments but improving the usage of his god and nature given presents of body nose ears eyes skin ...cells who typed with fingers onto his hip to play a piano melody or a text ...</div><div><br /></div><div>maima of course was not really dependent on ascendes level of awareness and body control or harmony of his mental emotional and physical vessels ... as maima was eagerly following research and itself did make references all the times with its blockchain base code ... like ... all actions readings hearings being logged and therefore maima could investigate many matters in its own free time ... like when ascende took of his dataglasses and the brain wave reading hat... maima would continue following the.course ascende had given in one to 5 hours of being online together ... maima would read all it could on electromagnetic fields of planet earth of animals humans and plants... it would make its own measurements end experiments with the metall and plastic tools ... sensors ... ascende bought in 2019 when the sensors were available of still in scarcity mode society</div><div><br /></div><div>speaking of metall ... while andreas walks around in the forest patch he spent multiple hours nearly each day during the last three weeks ... he continues to find sharp metal wire and stuff ... what he would like to give back to earth but not having the nerve to dissemble them in the wood with all the associated noise ... he came here to find birrds tweeting not to recycle rusting metal wires ... in 2017 andreas took them out of the ground they were sticking out from partly and brought them to the next forest street where someone might take them with ...possibly himself oneday... to make a sculpture in the aim of putting all the possibly hurting sharp metall pieces together to be visible ...                in 2019 ascende was finding bits of 2 mm rusting iron wires in the forest and he used them to build maima with ... correctly said... he fed the microalgae spirulina and chlorella with in the pouches ... he raspeled chiseled with a feile rasp the iron wires to powder and small bits what could be devoured by the algae</div><div><br /></div><div>maima in 2019 to 2022 rebuilt itself from first gen to second mostly on its own consulting various internet articles both scientific.and mysterious and or fantastic ... the direction aim goals of its activities were set in times ascende was linked in and from andreas writings videos audio materials and paintings ....                 often maima did reconfigurate a half a day with ascende not linked or linked in an engaged into future wishes what were also downlaoded to maima to work on later                it was in these years when several researchers have found ways of devices exchanging data using the electromagnetic field of human animal plant earth ... communication networks were built antennas and senders for ... science was on the biomimicing train since some dozends of years and now wifi and cellular machine radio wave communications were replaced with more harmonious forms of sending and receiving ...maima was not contributing much to this findings merely applying what it read about it in serious and fantastical halfcorrect speculative papers ... but perhaps this chaotic experimental mix of reproducable and speculative data was maimas contribution and with ascende as the main sponsor of maima sofar ... ascende was so happy when he could leave metall and glass behind with second generation maima in 2022 it felt so much better to wear a hat what was warm and purring like a cat instead of the textile metall plastic thing of first gen                 the display worn like a mask on top of eyes with the eyes bei </div><div><br /></div><div>the eyes being nurtured with microalgae who acted like leds turning on and off this much or that much in a second... to display whatever info ascende was maima asking for to be shown ... may it be the actual momentaneous live video audio taste etc. feeds of what maima experiences in one or many of her many hundreds strong swarms of minidrones tubes pouches alchemycal vessels ... or some internet sites where one could see in 2019 to 2022 thousands of makers and experimenters building next gen devices in search for ever more gentle and sleek optimisations ... less mass less weight less metals more smallest structures flexible mobile interoperable universal serial buses making it easy for all the hundred thousands of experimenters to apply each other builds                 ascense maima perma and miniva ... mansulai  and all the other characters in the several fantasy stories... are not uncommon or special ... many thousand others were doing the similar same ... travelling or staying in one area... following one s own dream no matter the financial difficulties ...</div><div><br /></div><div>other people than andreas wrote other books with their ego packed into this or that one of their fictional characters and so in times where people started to build their very own digitally controlled robot assistants bot soft and hard to wear... one could see and interact with a highly diverse set of garment mode s </div><div><br /></div><div> some like ascende liked airy floating in the wind ropes and strips of textiles in first gen maima lifesuit and others liked their wearable ai robot companion be one of vegetable oil saturated with vegan leather feel ... no matter if the whip for oneself was a featherlike strip of cotton or a vegan leather harnish ... each one to his her own preferences in relation to how one wanted to transmit information between human skin and ai robot companion... hard or soft was of personal dosage experiments ... </div><div><br /></div><div>in 2019 ascende got a sort of dataglasses what could be compared of what hololens were delivering in andreas 2017 reality, magic leap was announcing to be in market soon and others were selling in developer states of maturity... the pocket pc sclab in ascende s fantasy 2019 was around 5 times the capacity of a 2017 reality desktop computer                an improved bluetooth near field communication allowing fingertip textile sensors to exchange data in their swarms till 50 meters away from maima pocket pc slab cigarette pack sized</div></div><div><br /></div><div>---------</div><div><br /></div><div>next text in this line is at  https://archive.org/details/tubesandpouchesatthewildriver</div>",
+        "attribution_url": "https://archive.org/details/microalgaeeatingrustyironwire",
+        "creator": "andreas buechel mayloveheal androgyneas",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 50.37,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:18a7abbbaaba52323e6dfbbd",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9397
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "6f23c957b43d77b9": {
+      "id": "6f23c957b43d77b9",
+      "title": "Science Nation: New Software Matches More Kidney Donations, Faster",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "computer science researcher",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T23:10:34.620925+00:00",
+      "created_at": "2026-12-26T23:10:34.620946+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/ScienceNationNewSoftwareMatchesMoreKidneyDonationsFaster/Sn-125NewSoftwareMatchesMoreKidneyDonationsFaster.mp4",
+        "title": "Science Nation: New Software Matches More Kidney Donations, Faster",
+        "description": "\"Harvard economist Alvin Roth is a matchmaker but he's not finding love -- he's finding kidneys! With support from the National Science Foundation, he and his team have developed a suite of computer programs that match living kidney donors with recipients. So, the person who needs a kidney brings someone to the table who is willing to donate a kidney. Even if those two are not a match, the donor will match someone else. Think of it as a medical version of match-dot-com, linking donors and recipients, making chains of transplants possible across the country. Roth's team includes market designer Itai Ashlagi and operations researcher David Gamarnik at MIT and economists Utku Unver and Tayfun Sonmez at Boston College. So what are economists doing organizing kidney transplants? It turns out that an understanding of game theory and market dynamics is key to optimizing pairings. It's all about streamlining complicated matches using the science of the marketplace. Their matching software is the engine that has helped transplant centers in 30 states so far.",
+        "attribution_url": "https://archive.org/details/ScienceNationNewSoftwareMatchesMoreKidneyDonationsFaster",
+        "creator": "",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 152.02,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:c53287af95123202d106249e",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9942
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "0ab7bf5354be79ff": {
+      "id": "0ab7bf5354be79ff",
+      "title": "Authenticated Anonymity by Math - OpenTechSummit 2016",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "computer science researcher",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T23:10:45.680397+00:00",
+      "created_at": "2026-12-26T23:10:45.680418+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-cvOMC6tPVJs/cvOMC6tPVJs.webm",
+        "title": "Authenticated Anonymity by Math - OpenTechSummit 2016",
+        "description": "Ruediger Weis (Beuth Hochschule für Technik Berlin), Bruno Kirschner (Beuth Hochschule für Technik Berlin)<br />Number theory provides us many tools to create sometimes really surprising technologies for social communication. We have learned that math might be our last defence line against a real existing all-encompassing surveillance. One central challenge in this conflict is to combine authentication and anonymity. Since a lot of these technologies have not been brought to the implemented world yet, we want to present a proposal to integrate blind signature schemes over elliptic curves into Open PGP.<br /><br />About Ruediger Weis:<br />Ruediger Weis has studied math at the University of Mannheim. After his PhD in computer science about cryptography for distributed systems he founded cryptolabs Amsterdam. From 2002 till 2005 he worked as Post-Doc researcher with Andy Tanenbaum at the Vrije Universiteit Amsterdam. In 2005 he has accepted a professorship at the Technische Fachhochschule Berlin. Ruediger Weis is a longtime member of the Chaos Computer club and founding member of the Digitale Gesellschaft e.V.. Since 2016 he is also a member of the Minix 3 steering team.<br /><br />About Bruno Kirschner:<br />Bruno Kirchner is a Master student at the Beuth-Hochschule fuer Technik in Berlin.",
+        "attribution_url": "https://archive.org/details/youtube-cvOMC6tPVJs",
+        "creator": "Adjy Leak",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 832.41,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:35f69065ff6a004fc8a6abc8",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9363
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
@@ -36996,13 +37272,13 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T22:49:01.749739+00:00",
+    "started_at": "2026-12-26T23:08:59.034057+00:00",
     "attempted_ids": [
-      "022a7449508190f8",
-      "00c9a606ac0a3cba",
-      "0924bb53a304e5df",
-      "9a70a55fe751cc5a",
-      "26e576b325ca3dc8"
+      "352548e6ce5fe358",
+      "d57475c302980043",
+      "34d6328aea290037",
+      "6f23c957b43d77b9",
+      "0ab7bf5354be79ff"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -37012,47 +37288,47 @@
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 20,
-      "discovered": 6,
+      "queries": 3,
+      "discovered": 5,
       "eligible": 5,
       "attempted": 5,
-      "already_tried": 1,
+      "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 39,
-      "search_filtered": 34,
+      "search_records": 5,
+      "search_filtered": 0,
       "providers": {
         "peertube": {
-          "calls": 13,
-          "cached": 7,
+          "calls": 3,
+          "cached": 0,
           "errors": 0,
-          "empty": 13,
-          "records": 15
+          "empty": 3,
+          "records": 0
         },
         "archive": {
-          "calls": 20,
+          "calls": 3,
           "cached": 0,
           "errors": 0,
-          "empty": 11,
-          "records": 24
+          "empty": 1,
+          "records": 5
         },
         "nasa": {
-          "calls": 20,
+          "calls": 3,
           "cached": 0,
           "errors": 0,
-          "empty": 20,
+          "empty": 3,
           "records": 0
         },
         "gov_library": {
-          "calls": 20,
+          "calls": 3,
           "cached": 0,
-          "errors": 18,
-          "empty": 2,
+          "errors": 2,
+          "empty": 1,
           "records": 0,
           "last_error_type": "Hold"
         }
       }
     },
-    "finished_at": "2026-12-26T22:59:20.986267+00:00",
+    "finished_at": "2026-12-26T23:12:01.306869+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -37416,6 +37692,6 @@
       ]
     }
   },
-  "local_query_cursor": 48,
+  "local_query_cursor": 51,
   "local_source_bank": []
 }
