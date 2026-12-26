@@ -139,3 +139,16 @@ class PublicMediaTests(unittest.TestCase):
                    'files': [{'name': 'video.mp4', 'size': 2000}]}
         with patch.object(api, 'json_http', create=True, side_effect=[search, details]):
             self.assertEqual(list(p.archive('science interview', api)), [])
+
+    def test_archive_group_is_stable_across_creator_aliases_without_raw_uploader(self):
+        api = API()
+        docs = {'response': {'docs': [{'identifier': k, 'title': 'Science interview'} for k in ('first', 'second')]}}
+        def detail(creator):
+            return {'metadata': {'title': 'Science interview', 'licenseurl': 'https://creativecommons.org/licenses/by/4.0/',
+                                'creator': creator, 'uploader': 'fixture@example.invalid'},
+                    'files': [{'name': 'speech.mp4', 'size': 2000}]}
+        with patch.object(api, 'json_http', create=True, side_effect=[docs, detail('Alias A'), detail('Alias B')]):
+            records = list(p.archive('science interview', api))
+        self.assertEqual(len(records), 2)
+        self.assertEqual(records[0]['source_group'], records[1]['source_group'])
+        self.assertNotIn('fixture@example.invalid', str(records))

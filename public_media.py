@@ -145,6 +145,11 @@ def archive(query, api):
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
             continue
+        # Use a stable opaque publisher grouping even when an archive
+        # uploader changes the visible creator name across similar uploads.
+        uploader = meta.get('uploader')
+        group = ('archive:' + hashlib.sha256(uploader.strip().lower().encode()).hexdigest()[:24]
+                 if isinstance(uploader, str) and uploader.strip() else None)
         def audio_state(f):
             codec = str(f.get('audio_codec') or '').strip().lower()
             return False if codec in ('none', 'no audio', 'silent') else True if codec else None
@@ -169,7 +174,7 @@ def archive(query, api):
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url,
                    'duration_seconds': media_seconds(f.get('length') or f.get('duration') or meta.get('runtime')),
                    'language': language,
-                   'has_audio': audio_state(f)})
+                   'has_audio': audio_state(f), 'source_group': group})
         if item_files:
             yield item_files[0]
             # Keep one audio-confirmed alternative after distinct items.
@@ -325,7 +330,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v10' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = 'public-media-v11' if provider.__name__ == 'archive' else 'public-media-v7'
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)

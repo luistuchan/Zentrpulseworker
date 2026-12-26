@@ -196,3 +196,35 @@ class LocalFallbackTests(unittest.TestCase):
         for title in ('Superhuman On China TV News', 'Swiss Radio And Television News', 'Sat. 1 Clever'):
             self.assertFalse(w.local_fallback_eligible(media(title=title, license_url=marked)))
         self.assertTrue(w.local_fallback_eligible(media(title='USGS Volcano Science Demonstration', license_url=marked)))
+
+    def test_distinct_uploader_aliases_do_not_consume_two_attempts(self):
+        s = state()
+        first = media('first', source_group='archive:group-a')
+        alias = media('alias', source_group='archive:group-a')
+        other = media('other', source_group='archive:group-b')
+        s['local_source_bank'] = [{'media': item, 'query': ''} for item in (first, alias, other)]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Source spoken language is not confidently English')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+        self.assertEqual([call.args[0]['media']['source_url'] for call in process.call_args_list],
+                         [first['source_url'], other['source_url']])
+        self.assertEqual(s['last_run']['attempted'], 2)
+
+    def test_daily_quota_exhaustion_gives_local_route_all_five_attempts(self):
+        s = state()
+        s['jobs'] = {}
+        budget = w.Budget(s)
+        budget.counts['ai'] = 96
+        deadline = time.monotonic() + 60
+        def local(state, target, until, **kwargs):
+            self.assertEqual(deadline, until)
+            self.assertNotIn('max_attempts', kwargs)
+            state['last_run']['attempted_ids'] = ['a', 'b', 'c', 'd', 'e']
+        with patch.dict(__import__('os').environ, {'MAX_AI_CALLS': '96', 'MAX_CANDIDATES_PER_RUN': '5'}), \
+             patch.object(w, 'produce_local_fallback', side_effect=local) as fallback, \
+             patch.object(w, 'produce_batch') as batch:
+            w.run_production_routes(s, budget, 30, deadline)
+        fallback.assert_called_once()
+        batch.assert_not_called()
+        self.assertEqual(len(s['last_run']['attempted_ids']), 5)

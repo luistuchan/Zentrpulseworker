@@ -2411,7 +2411,8 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
     pending = sorted(state['jobs'].values(), key=lambda job: (clip_rank(job), priority(job)))
     # Clipper jobs use local editing and remain eligible when AI is unavailable.
     ai_cap = int(os.getenv('MAX_AI_CALLS', '96'))
-    ai_unavailable = budget.counts.get('ai', 0) >= ai_cap
+    ai_unavailable = (budget.counts.get('ai', 0) >= ai_cap
+                      or budget.run_counts.get('ai', 0) >= int(os.getenv('MAX_AI_CALLS_PER_RUN', '32')))
     # Try other categories in this same run when the current category has
     # no usable candidate. Never break an in-progress three-video rotation.
     deferred = set()
@@ -2675,8 +2676,20 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         if (item and old.get('status') == 'HOLD' and old.get('content_type') == 'clipper'
                 and any(reason in str(old.get('blocker', '')).lower() for reason in no_av)):
             audio_failures[item] = audio_failures.get(item, 0) + 1
+    # Avoid exhausting the run on different archive items from the same
+    # uploader, including aliases in creator metadata. Same-item alternatives
+    # still use the explicit audio-confirmed exception above.
+    tried_groups = {}
+    for jid in info['attempted_ids']:
+        old_media = state['jobs'].get(jid, {}).get('media', {})
+        if old_media.get('source_group'):
+            tried_groups[old_media['source_group']] = old_media.get('attribution_url') or old_media.get('source_url')
+
     def rejected_item(media):
         item = media.get('attribution_url')
+        group = media.get('source_group')
+        if group in tried_groups and tried_groups[group] != (item or media.get('source_url')):
+            return True
         failures = audio_failures.get(item, 0)
         return item in used_items or failures >= 2 or (failures == 1 and media.get('has_audio') is not True)
     seen = set()
@@ -2715,6 +2728,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         stats['eligible'] += 1
         state['jobs'][job_id] = job
         info['attempted_ids'].append(job_id)
+        if media.get('source_group'):
+            tried_groups[media['source_group']] = media.get('attribution_url') or url
         remaining -= 1
         stats['attempted'] += 1
         atomic_json(STATE / 'queue.json', state)
@@ -2817,6 +2832,35 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             continue
     info['local_fallback'] = ('deadline_exhausted' if time.monotonic() >= deadline else
                               'attempt_budget_exhausted' if remaining <= 0 else 'no_review_ready_source')
+
+
+def run_production_routes(state, budget, target, production_deadline):
+    previous_run = state.get('last_run', {})
+    ai_available = (budget.counts.get('ai', 0) < int(os.getenv('MAX_AI_CALLS', '96'))
+                    and budget.run_counts.get('ai', 0) < int(os.getenv('MAX_AI_CALLS_PER_RUN', '32')))
+    if not ai_available:
+        state['last_run'] = new_run()
+        state['last_run']['local_priority_reason'] = 'AI request allowance exhausted'
+        produce_local_fallback(state, target, production_deadline)
+        batch = current_batch(state)
+        # Cached, independently approved work may still finish if the local
+        # route did not use all five attempts. Never attempt fresh paid work.
+        if (not state['last_run']['completed'] and time.monotonic() < production_deadline
+                and len(state['last_run']['attempted_ids']) < candidate_limit()):
+            batch = produce_batch(state, budget, target, reuse_run=True, deadline=production_deadline)
+        return batch
+    if previous_run and not previous_run.get('completed'):
+        state['last_run'] = new_run()
+        window = max(30, (production_deadline - time.monotonic()) * .65)
+        produce_local_fallback(state, target, min(production_deadline, time.monotonic() + window),
+                               max_attempts=max(1, candidate_limit() - 2))
+        batch = current_batch(state)
+        if not state['last_run']['completed']:
+            batch = produce_batch(state, budget, target, reuse_run=True, deadline=production_deadline)
+    else:
+        batch = produce_batch(state, budget, target, reserve_local=True, deadline=production_deadline)
+        produce_local_fallback(state, target, production_deadline)
+    return batch
 
 
 def produce_supplied_gameplay(state, budget, title, url):
@@ -3112,21 +3156,7 @@ def main():
             raise Hold('TARGET_SECONDS must be between 20 and 70')
         try:
             production_deadline = time.monotonic() + max(60, min(1200, int(os.getenv('PRODUCTION_SECONDS', '900'))))
-            # Recover on the next watchdog run before expensive Gemini work can
-            # consume the entire window. Both paths share a single five-candidate cap.
-            previous_run = state.get('last_run', {})
-            local_first = bool(previous_run and not previous_run.get('completed'))
-            if local_first:
-                state['last_run'] = new_run()
-                window = max(30, (production_deadline - time.monotonic()) * .65)
-                produce_local_fallback(state, target, min(production_deadline, time.monotonic() + window),
-                                       max_attempts=max(1, candidate_limit() - 2))
-                batch = current_batch(state)
-                if not state['last_run']['completed']:
-                    batch = produce_batch(state, budget, target, reuse_run=True, deadline=production_deadline)
-            else:
-                batch = produce_batch(state, budget, target, reserve_local=True, deadline=production_deadline)
-                produce_local_fallback(state, target, production_deadline)
+            batch = run_production_routes(state, budget, target, production_deadline)
             if state.get('last_run', {}).get('categories_deferred'):
                 warnings.append('Stalled categories tried: ' +
                                 ', '.join(state['last_run']['categories_deferred']))
