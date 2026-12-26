@@ -16305,9 +16305,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:06.959066+00:00",
       "id": "8f1dd291330a0cb7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-12T20:54:13.690457+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T07:30:16.966459+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "8bfc4437aa6e5ab9": {
       "title": "Patti LaBelle to Perform at Miramar Cultural Center - NewsBreak: Local News & Alerts",
@@ -23767,9 +23770,12 @@
       "discovered_at": "2026-12-22T00:00:56.316139+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "69a770c411fa7271",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-22T00:01:10.405927+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T07:28:26.165712+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "575c59ed72f82dfd": {
       "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
@@ -23783,9 +23789,12 @@
       "discovered_at": "2026-12-22T00:00:56.503943+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "575c59ed72f82dfd",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:10.580846+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T07:28:41.652394+00:00",
+      "blocker": "Editor rejected candidate: The candidate source text lacks actual video footage and the required specific play-by-play details of the match, as the source only provides basic headline descriptions and mentio"
     },
     "f4fcc8a3aea7fc2e": {
       "title": "Process Reality, Agency, and the Return of Organicism - Science and Culture Today",
@@ -26807,7 +26816,7 @@
       "discovered_at": "2026-12-23T01:31:20.265485+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "61bf5f09337e8389",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-23T01:31:42.254082+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -26898,7 +26907,7 @@
           "reason": "The image shows a crowded street scene in a South Asian country, which is completely unrelated to the video topic about Hallmark Christmas movies being filmed in Winnipeg, Canada."
         }
       },
-      "blocker": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
     },
     "90e38ce315baf514": {
       "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
@@ -29150,9 +29159,94 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T07:55:43.473726+00:00",
       "id": "8c0aea3137265ca5",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-24T07:55:44.615603+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T07:28:46.590915+00:00",
+      "stock_reviews": {
+        "7c197e47ba0fa436a555b3f51e480456e4eab399b09830b4337a6f334d707699": {
+          "matches": true,
+          "reason": "The heavy snow setting visually fits the context of a holiday ceasefire and winter season mentioned in the story."
+        },
+        "7a1a9411518855b878fd3bde6d19a91298e0ffca1ac0e5eef1dfc90a66d46cb9": {
+          "matches": true,
+          "reason": "The snowfall against the building matches the winter holiday theme discussed in the video context."
+        },
+        "933d35efadce3162faa54db35a804e3498e98fab57aff1de80ebb85d97d23355": {
+          "matches": false,
+          "reason": "The sunny summer scene with a specific national flag is unrelated and misleading regarding the winter holiday truce topic."
+        },
+        "187b6b3476201d7cb179cdd7e5312f90dfb8dcd0430e36ec9dbda05d483854b1": {
+          "matches": false,
+          "reason": "The black and white sailing scene is unrelated to the Ukraine-Russia conflict and holiday truce."
+        },
+        "aadd8f33440da09633b2f02d2753d54f712ca23bd21e84df36112502348f025f": {
+          "matches": true,
+          "reason": "The snowy forest landscape visually represents the winter and holiday context discussed in the news story about the ceasefire."
+        },
+        "b83f195a066b9019ec7f8adc8b0754359178cd9ce4d5ce1d810009396c285381": {
+          "matches": true,
+          "reason": "The snowy outdoor setting aligns with the winter/holiday theme of the Christmas truce report."
+        },
+        "31b6dbd42094e198890857d427b5df8949bcfb8f5e2ea72827a6ae1716764382": {
+          "matches": true,
+          "reason": "The overhead shot of snowy evergreen trees matches the winter seasonal atmosphere of the holiday ceasefire topic."
+        },
+        "e00fec2ebb2c8c0dfbcd0c1268bcb8efe1e039c850cb70f2f1afa49251d159bb": {
+          "matches": true,
+          "reason": "The nighttime aerial view of a town in winter serves as suitable B-roll for a news report involving a holiday truce."
+        },
+        "4028e597a9fb3cbc7cc4fac600bb1ff7d249e71e510bdb7dd377637522b24874": {
+          "matches": false,
+          "reason": "Generic top-down view of people writing on paper, unrelated to the news story about a ceasefire agreement."
+        },
+        "ca4961caafc0411b3a3f5624060e5e0c87e2654ea273cf9516f8fb37a714b90b": {
+          "matches": false,
+          "reason": "Close-up shot of a man holding a small object, lacking any clear connection to international politics or the Ukraine-Russia truce."
+        },
+        "9669401aba32b9b2973a9a5918e9dcf7ca5ff84e5b65520d749283b0bc6e0385": {
+          "matches": false,
+          "reason": "People working at laptops in an office environment, irrelevant to the context of peace negotiations."
+        },
+        "c9d15a1e141857fb5892b2f9061d169f27bb31ff9324dce35ee768650939b10c": {
+          "matches": false,
+          "reason": "A presentation in an office setting, which does not relate to the specific geopolitical news topic."
+        },
+        "83f2f9c1ee610021e4f91490864a65ac4b5570bf5c393d1a46e624d5a7d0f8fb": {
+          "matches": false,
+          "reason": "The video is about an international truce and peace agreement between Ukraine and Russia, whereas this clip depicts a domestic courtroom trial or legal proceedings which are not relevant."
+        },
+        "243a7b9725da95bfa72799e74519f3b9c8305c8a6f37a90bcc1905ef6cffab0d": {
+          "matches": false,
+          "reason": "The video covers a geopolitical ceasefire agreement between nations, while this candidate shows a person signing legal documents in a courtroom or law office setting."
+        },
+        "67ba3eea948f849725f7364a1ab77ce58df2312522e097163566a742abeb1766": {
+          "matches": false,
+          "reason": "This clip shows a judge's gavel close up, which symbolizes judicial verdicts or legal trials, unrelated to a political truce and international peace negotiations."
+        },
+        "4d6db2557a89ce6fba823fc4539cd8affb2ec31dc30d8e7ded3b10f4eab6ac74": {
+          "matches": false,
+          "reason": "The footage features law books, scales of justice, and a gavel, representing domestic legal settings and trials rather than diplomatic agreements between Ukraine and Russia."
+        },
+        "f4d1bd01d346310cb6ff24448579281df585005db0099f311c0955771822b7ef": {
+          "matches": false,
+          "reason": "The library corridor is generic and does not relate to political news or a ceasefire."
+        },
+        "842f6ede5fddf13f2fa5f73c80cd95976e8c22f44bd41e4967226ed1884e3d96": {
+          "matches": true,
+          "reason": "Silhouettes of people in a transit area can serve as general B-roll for travel, diplomacy, or news contexts."
+        },
+        "8678aa0f599016844d07d3d20d62e88721af604cfe1382502da95eb9d82dfce2": {
+          "matches": false,
+          "reason": "An interior shot of a modern hotel atrium or elevator is generic and unrelated to the news topic."
+        },
+        "ed50ef405933a6b82f65874543e140cd5fbb782f85d13c7f726955193160b02e": {
+          "matches": false,
+          "reason": "A restaurant table scene with a wine glass is completely unrelated to political news about a ceasefire."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "2c9218324387e8fe": {
       "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
@@ -29182,9 +29276,10 @@
       "discovered_at": "2026-12-24T07:55:17.279257+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4580b067371508ae",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:44.917502+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "55dabfde233290f9": {
       "title": "Asian stocks track Wall Street higher as tech enjoys bounce - France 24",
@@ -29197,9 +29292,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T07:55:42.411764+00:00",
       "id": "55dabfde233290f9",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:45.061401+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ed2af02b844830fc": {
       "title": "Trump warns Iran to 'behave' or face further US action - Anadolu Ajansı",
@@ -29370,9 +29466,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T15:45:31.522281+00:00",
       "id": "7f2c63c7fde24dec",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T15:45:35.375336+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T07:29:50.070970+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 0. Service HTTP 405; no paid fallback attempted"
     },
     "46cb98a356217e8d": {
       "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
@@ -30130,9 +30229,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:40:45.538136+00:00",
       "id": "21713e3ba4856f67",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:40:49.319148+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "b140ae0bb7aaf0d5": {
       "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
@@ -30224,9 +30324,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:56:29.544654+00:00",
       "id": "992472cf170a73c0",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:56:32.668477+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fdd5e0b851ec2b36": {
       "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
@@ -30271,9 +30372,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:56:28.067639+00:00",
       "id": "46ecdd3465de4f59",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:56:33.167725+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1b68f32e24eda5de": {
       "title": "US nearing deal with Russia to free multiple jailed Americans: Sources - ABC News - Breaking News, Latest News and Videos",
@@ -30286,9 +30388,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:56:27.880701+00:00",
       "id": "1b68f32e24eda5de",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:56:33.416146+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "108cdd206414071c": {
       "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
@@ -31364,9 +31467,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-24T22:48:55.930434+00:00",
       "id": "8f44ecea4759edbf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:49:03.149020+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "88e2d71f64780a9c": {
       "title": "Experts say Trump's plan to license Patriot missiles for Ukraine could take years - ABC News - Breaking News, Latest News and Videos",
@@ -31379,9 +31483,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:49:01.776304+00:00",
       "id": "88e2d71f64780a9c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:49:03.543269+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "15cf5a1af7c8dbe0": {
       "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
@@ -32814,17 +32919,189 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T01:27:32.957092+00:00",
       "attempts": 0
+    },
+    "616419e408de8159": {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T07:05:51+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T07:17:26.931076+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "616419e408de8159",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:06.610114+00:00",
+      "attempts": 0
+    },
+    "b04042cb53fb0207": {
+      "title": "Edsource: New President Appointed At College Of Alameda - SFGATE",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVzV6YXV0VUJDZkRnU3lSMk9pbENFdEhiY2tQSkJ1UjI3Zl85dW9fRHFoempzUGpQWXFHaDlXTGJhdFVxSHFLTV9NdDB6Nk4tMzQ0ZFVBQWdnTENXMUlYQ3hpLV9RbTB1NldsNWpKUi1PZkNQSEFzZ09RUll4bU9UdTlzNVJPTXJ4LXZmMC1WczBDUFVWR0NHTzhYcnNQWW9BLWk4a01R?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T06:24:50+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T07:18:01.864030+00:00",
+      "id": "b04042cb53fb0207",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:06.770369+00:00",
+      "attempts": 0
+    },
+    "41e270bf187ac4af": {
+      "title": "Humiliation is a pillar of Zionism",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T07:00:34+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T07:17:29.988843+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "41e270bf187ac4af",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:06.870266+00:00",
+      "attempts": 0
+    },
+    "59265a4cd27d6a65": {
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T06:26:45+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T07:17:30.164054+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "59265a4cd27d6a65",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.032878+00:00",
+      "attempts": 0
+    },
+    "30ca9d5f9d4e8731": {
+      "title": "Kazakh President congratulates Trump on 35th anniversary of diplomatic relations - jiji press",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5abjRhN2x4cG5sc0gwVURVLUlCdkpfVS1xTEdmV0QtQ184UEwtdl9VcV83SkpxMVcyYTNjOHI2Zm9WSkNsZG0zWDgxdTNuWHA3VDYwUl9janMtZ2hQMG9wVHhvSjhjbV9DaE9wZHJRODdoRU1qZTVnUTB6bEhnUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T05:24:37+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T07:18:06.207972+00:00",
+      "id": "30ca9d5f9d4e8731",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.253979+00:00",
+      "attempts": 0
+    },
+    "25bfb2527672aca2": {
+      "title": "China vows to retaliate against US chip export controls - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWZEc1haa1cxeHV1TC1aaFp4SXpibzBPR0lFMEloeWEydDE1cVBHcmFnVy1pZUgyM0l5cGdEU29aYU5xOHlRaVEyZHVJclNna2VQbGR4MVhFb2tnRVJoby1JRmROX1JLN1lPS2JKd3hNdVBtX0xYdDVDeU43bmtXSG1mZVV3elB2b1pkb0RTekhDTXBNcmJlMDBRdGI1Z2ZWLVMtUw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T14:13:40+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T07:18:02.422318+00:00",
+      "id": "25bfb2527672aca2",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.425858+00:00",
+      "attempts": 0
+    },
+    "2a49b0800f15fc87": {
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T07:17:48.408345+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2a49b0800f15fc87",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.576369+00:00",
+      "attempts": 0
+    },
+    "e1d8bf3796697c0b": {
+      "title": "The reasons behind Liverpool's curious running stats",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T07:17:56.316070+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e1d8bf3796697c0b",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.716186+00:00",
+      "attempts": 0
+    },
+    "1b3602365e392f30": {
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T07:17:56.485658+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1b3602365e392f30",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:07.875945+00:00",
+      "attempts": 0
+    },
+    "7e47ec10167cc637": {
+      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T07:17:58.047266+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7e47ec10167cc637",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:08.063833+00:00",
+      "attempts": 0
+    },
+    "8ecc36da8086b1d8": {
+      "title": "Rosalía: LUX Tour concert film from Miami online now - KarloBag.eu",
+      "category": "music",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUp6Rl9MWVNGV0MxQTEzb0xCeXFKN1A4T21QZGRRV1Vpb18yTDYxZFRfRGhVRk82UFhWbGhHa0VmaTZsMVd1QXhhMXlpWjJKQ0dncm02YkYtOU85MDlrM05XbzNPU1Y5Sm16d0N5cHFKT0ZzOVNjcDUxcVlXTXN1SC1ib2VadmZzbDVpbTRuSjBFUjl1ZDh5aWQtak9vZ09HVnlVY3Zkb21aSnMwVWNUZVNvXzlvMGs?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T07:17:59.617416+00:00",
+      "id": "8ecc36da8086b1d8",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T07:18:08.232201+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-25",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 68,
-    "pixabay": 43
+    "ai": 81,
+    "pixabay": 48
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 0,
   "content_batch": {
-    "category": "sports",
+    "category": "world_news",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -32832,40 +33109,44 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T01:27:33.032147+00:00",
+    "started_at": "2026-12-26T07:18:08.277121+00:00",
     "attempted_ids": [
-      "61bf5f09337e8389",
-      "cd7ec39f767e0b8e",
-      "cba572bd16ae795d"
+      "69a770c411fa7271",
+      "575c59ed72f82dfd",
+      "8c0aea3137265ca5",
+      "7f2c63c7fde24dec",
+      "8f1dd291330a0cb7"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "61bf5f09337e8389": 1,
-      "cd7ec39f767e0b8e": 8,
-      "cba572bd16ae795d": 7
+      "69a770c411fa7271": 3,
+      "575c59ed72f82dfd": 1,
+      "8c0aea3137265ca5": 9,
+      "7f2c63c7fde24dec": 0,
+      "8f1dd291330a0cb7": 0
     },
-    "attempted": 3,
+    "attempted": 5,
     "completed": 0,
-    "deferred_draft_ids": [
-      "cd7ec39f767e0b8e",
-      "cba572bd16ae795d"
-    ],
-    "categories_deferred": [
-      "movies",
-      "culture"
-    ],
-    "finished_at": "2026-12-26T01:29:15.995600+00:00",
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 24,
+      "queries": 19,
       "discovered": 0,
       "eligible": 0,
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0
     },
-    "gemini_request_attempts": 16
+    "categories_deferred": [
+      "sports",
+      "president",
+      "music"
+    ],
+    "deferred_draft_ids": [
+      "8c0aea3137265ca5"
+    ],
+    "finished_at": "2026-12-26T07:30:51.099698+00:00",
+    "gemini_request_attempts": 13
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -33175,6 +33456,6 @@
       ]
     }
   },
-  "local_query_cursor": 13,
+  "local_query_cursor": 32,
   "local_source_bank": []
 }
