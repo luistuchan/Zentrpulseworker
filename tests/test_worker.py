@@ -61,7 +61,7 @@ class WorkerTests(unittest.TestCase):
                 **{f'bad{i}': {'id': f'bad{i}', 'title': f'Science {i}', 'category': 'science',
                               'status': 'QUEUED', 'attempts': 0, 'created_at': str(i)}
                    for i in range(5)},
-                'good': {'id': 'good', 'title': 'A movie effect', 'category': 'movies',
+                'good': {'id': 'good', 'title': 'A movie effect', 'category': 'movies', 'assets': {'s01': {'path': 'fixture.mp4'}},
                          'status': 'QUEUED', 'attempts': 0, 'created_at': '6'},
             }, 'content_cycle_index': w.CONTENT_CYCLE.index('science')}
             def process(job, budget, target):

@@ -40,3 +40,21 @@ class PulseQualityContractTests(unittest.TestCase):
         self.assertGreaterEqual(speaker['foreground_height_fraction'], .65)
         self.assertGreaterEqual(stock['visible_source_fraction'], .62)
         self.assertEqual(uncertain['visible_source_fraction'], 1.)
+
+    def test_preflight_does_not_spend_attempts_on_missing_primary_footage(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            state = {'jobs': {'movie': {'id': 'movie', 'title': 'Film interview', 'category': 'movies',
+                                      'content_type': 'explainer', 'status': 'QUEUED'}},
+                     'content_cycle_index': w.CONTENT_CYCLE.index('movies')}
+            with patch.object(w, 'STATE', root), patch.object(w, 'WORK', root), patch.object(w, 'process') as process:
+                w.produce_batch(state, w.Budget(state), 30)
+                process.assert_not_called()
+                self.assertEqual(state['jobs']['movie']['status'], 'SOURCE_PENDING')
+                self.assertEqual(state['last_run']['attempted_ids'], [])
+                self.assertEqual(state['last_run']['missing_primary_footage'], 1)
+                state['jobs']['movie']['assets'] = {'s01': {'path': 'fixture.mp4'}}
+                process.side_effect = w.Hold('Fixture asset still needs verification')
+                w.produce_batch(state, w.Budget(state), 30)
+                process.assert_called_once()
+                self.assertEqual(state['last_run']['attempted_ids'], ['movie'])

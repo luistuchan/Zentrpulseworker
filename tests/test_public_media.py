@@ -124,3 +124,18 @@ class PublicMediaTests(unittest.TestCase):
                    'files': [{'name': 'video.mp4', 'size': 2000}]}
         with patch.object(api, 'json_http', create=True, side_effect=[search, detail]):
             self.assertEqual(list(p.archive('science interview', api)), [])
+
+    def test_related_archive_urls_do_not_match_actual_clip(self):
+        text = 'Selected objects from the museum. Related: https://archive.org/details/nps-museum-interview'
+        self.assertFalse(p.relevant('museum interview', text))
+        self.assertTrue(p.relevant('museum interview', 'Interview with a museum curator'))
+        self.assertFalse(p.relevant('engineering interview', '<a href="https://example.org/engineering-interview">Other video</a>'))
+
+    def test_unverified_third_party_mirror_not_auto_ingested(self):
+        api = API()
+        search = {'response': {'docs': [{'identifier': 'mirror', 'title': 'Science interview'}]}}
+        details = {'metadata': {'title': 'Science interview', 'licenseurl': 'https://creativecommons.org/licenses/by/3.0/',
+                                'collection': ['altcensored', 'fringe']},
+                   'files': [{'name': 'video.mp4', 'size': 2000}]}
+        with patch.object(api, 'json_http', create=True, side_effect=[search, details]):
+            self.assertEqual(list(p.archive('science interview', api)), [])

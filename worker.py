@@ -705,10 +705,19 @@ def validate_plan(plan, sources, target, min_sources=2, *, sparse=False):
     return plan
 
 
+def primary_footage_required(entry):
+    return (entry.get('content_type') != 'clipper'
+            and (entry.get('category') in {'creators', 'movies', 'sports', 'music'}
+                 or entry.get('content_type') == 'clip_commentary'))
+
+
+PRIMARY_FOOTAGE_PENDING = 'Editorial gate: actual subject footage required; awaiting scene-matched source media'
+
+
 def require_primary_footage(plan, entry):
     # For clip-led categories a news article cannot stand in for real media.
     # Actual footage must be explicitly scene-matched and rights-checked by select_asset.
-    if entry.get('category') in {'creators', 'movies', 'sports', 'music'} or entry.get('content_type') == 'clip_commentary':
+    if primary_footage_required(entry):
         if not any(scene.get('requires_exact_footage') and scene['id'] in entry.get('assets', {})
                    for scene in plan['scenes']):
             raise Hold('Editorial gate: actual subject footage required; select another story or original clip')
@@ -2036,6 +2045,8 @@ def process(entry, budget, target):
         return
     if content_type not in ('explainer', 'info', 'clip_commentary', 'news_update'):
         raise Hold('Unsupported content type')
+    if primary_footage_required(entry) and not entry.get('assets'):
+        raise Hold(PRIMARY_FOOTAGE_PENDING)
     if content_type == 'news_update' and not news_is_fresh(entry.get('source_published_at')):
         raise Hold('News candidate expired or publication time missing; discover a recent story')
     folder = WORK / entry['id']
@@ -2328,8 +2339,20 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                 -int(entertaining), -int(job.get('views', 0) or 0))
     import clipper
     for job in state['jobs'].values():
+        if primary_footage_required(job):
+            if job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING') and not job.get('assets'):
+                # This route cannot acquire an exact primary asset automatically.
+                # Do not burn a production attempt or Gemini plan to reach the
+                # same deterministic editorial rejection.
+                job.update(status='SOURCE_PENDING', blocker=PRIMARY_FOOTAGE_PENDING)
+                state['last_run']['missing_primary_footage'] = state['last_run'].get('missing_primary_footage', 0) + 1
+            elif (job.get('status') == 'SOURCE_PENDING' and job.get('blocker') == PRIMARY_FOOTAGE_PENDING
+                    and job.get('assets')):
+                job.update(status='QUEUED')
+                job.pop('blocker', None)
         if job.get('status') in ('QUEUED', 'WAITING', 'PRODUCING', 'SOURCE_PENDING') and (job_category(job) in ('gaming', 'true_events') or (job.get('content_type') == 'clipper' and not clipper.editorial_allowed(job))):
             job.update(status='HOLD', blocker='Excluded by Pulse editorial category policy')
+    atomic_json(STATE / 'queue.json', state)
     pending = sorted(state['jobs'].values(), key=lambda job: (clip_rank(job), priority(job)))
     # Clipper jobs use local editing and remain eligible when AI is unavailable.
     ai_cap = int(os.getenv('MAX_AI_CALLS', '96'))
@@ -2628,7 +2651,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             except (ValueError, TypeError):
                 pass
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
-               'content_type': 'clipper', 'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
+               'content_type': 'clipper', 'discovery_query': query or previous.get('discovery_query', ''),
+               'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
                'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
         if not clipper.editorial_allowed(job):

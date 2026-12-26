@@ -34,7 +34,7 @@ def language_state(value):
 def source_priority(media):
     """Prefer known English speech-oriented sources and short, manageable files."""
     language = language_state(media.get('language'))
-    text = str(media.get('title') or '') + ' ' + str(media.get('description') or '')
+    text = searchable_text(str(media.get('title') or '') + ' ' + str(media.get('description') or ''))
     speech = bool(re.search(r'\b(interview|podcast|discussion|speaks|explains|question|lecture|talk|conversation|demonstration)\b', text, re.I))
     seconds = media_seconds(media.get('duration_seconds'))
     return (0 if language == 'english' else 1 if language == 'unknown' else 2,
@@ -47,9 +47,16 @@ def terms(query):
     return set(re.findall(r'[a-z0-9]{3,}', query.lower())) - {'the', 'and', 'for', 'with', 'video', 'footage'}
 
 
+def searchable_text(value):
+    # URLs, HTML attributes, and linked sibling filenames aren't evidence
+    # that this particular clip depicts the requested topic.
+    text = html.unescape(re.sub(r'<[^>]*>', ' ', str(value or '')))
+    return re.sub(r'https?://[^\s<>]+', ' ', text, flags=re.I)
+
+
 def relevant(query, description):
     wanted = terms(query)
-    return bool(wanted) and len(wanted & terms(description)) >= min(2, len(wanted))
+    return bool(wanted) and len(wanted & terms(searchable_text(description))) >= min(2, len(wanted))
 
 
 def commons(query, api):
@@ -122,8 +129,18 @@ def archive(query, api):
         except (api.Hold, api.Wait, ValueError, TypeError):
             continue
         meta = item.get('metadata',{})
+        # altCensored is a third-party mirror of removed YouTube content;
+        # an archive item license alone does not establish the uploader's rights.
+        collections = meta.get('collection') or []
+        if isinstance(collections, str):
+            collections = [collections]
+        if 'altcensored' in {str(c).lower() for c in collections}:
+            continue
         language = meta.get('language') or doc.get('language')
         if language_state(language) == 'other':
+            continue
+        if not relevant(query, str(meta.get('title') or doc.get('title') or '') + ' ' +
+                        str(meta.get('description') or doc.get('description') or '')):
             continue
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
@@ -308,7 +325,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v9' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = 'public-media-v10' if provider.__name__ == 'archive' else 'public-media-v7'
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)
