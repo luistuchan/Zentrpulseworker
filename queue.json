@@ -23971,9 +23971,12 @@
       "discovered_at": "2026-12-22T00:00:48.527006+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb249f43cafc4d3b",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:09.078666+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T20:17:13.223850+00:00",
+      "blocker": "Editorial gate: actual subject footage required; select another story or original clip"
     },
     "361abe866f037acb": {
       "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/20/2026",
@@ -23987,9 +23990,12 @@
       "discovered_at": "2026-12-22T00:00:48.687495+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "361abe866f037acb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:09.231072+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T20:17:24.553688+00:00",
+      "blocker": "Editorial gate: actual subject footage required; select another story or original clip"
     },
     "086aceeec2c4a790": {
       "title": "YouTube is making collaborations more visible on channels that don’t belong to the video owner",
@@ -30497,9 +30503,10 @@
       "discovered_at": "2026-12-24T20:24:57.286370+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "133575246a6154c7",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:25:32.215811+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e631a6cbec0460fa": {
       "title": "Trump says will not veto US chip export control bill: NBC News - Yahoo News Singapore",
@@ -30512,7 +30519,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:25:25.664354+00:00",
       "id": "e631a6cbec0460fa",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:25:32.471494+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -30587,7 +30594,7 @@
           "reason": "The busy cargo port and shipping containers illustrate global commerce and export controls relevant to the news report."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "0d2831c0a1038a81": {
       "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
@@ -30957,9 +30964,12 @@
       "discovered_at": "2026-12-24T20:55:57.963752+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "278637c706149a50",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:56:32.437737+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T20:16:10.622167+00:00",
+      "blocker": "Editor rejected candidate: The provided sources contain only brief headline mentions and syndicated listings of complex news events without sufficient corroborating detail, context, or verified primary trans"
     },
     "992472cf170a73c0": {
       "title": "Trump says he'd 'stand by' Hegseth even if he's impeached - ABC News - Breaking News, Latest News and Videos",
@@ -30989,9 +30999,12 @@
       "discovered_at": "2026-12-24T20:55:58.130767+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fdd5e0b851ec2b36",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:56:32.836691+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T20:16:41.960064+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "7238a305ec886fa8": {
       "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
@@ -31608,9 +31621,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:34:07.686263+00:00",
       "id": "973072e69fadc983",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:12.761574+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "890043d641cf4e01": {
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -31888,9 +31902,10 @@
       "discovered_at": "2026-12-24T22:42:08.293279+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e2878ace79509245",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:46.630966+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d94accf4ffce4598": {
       "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
@@ -35006,62 +35021,214 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T19:37:06.013995+00:00",
       "attempts": 0
+    },
+    "ff6e6f96f2e3565b": {
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:31:34+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T20:05:34.875330+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ff6e6f96f2e3565b",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:22.312632+00:00",
+      "attempts": 0
+    },
+    "2ad76df01dbb299e": {
+      "title": "US military repositions key aircraft near Cuba: AFP analysis - Yahoo News Singapore",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMTg4bG1VaWxyVUJXaE9SdlUwV3l2cFZ6YzJyYVp1cmxRcml5dzJqWjBNS0JiLUEwcXFfOUhzam1ielM4dThVYk1tTkN3blhyWV8tZENkZ3JlNnJNYnNwenhwTGlQSkkzVy0tWFRGbm9TdGxnSFY1SFBEWjZwenB1Y29TOA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:06:55+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T20:06:17.502074+00:00",
+      "id": "2ad76df01dbb299e",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:22.601090+00:00",
+      "attempts": 0
+    },
+    "f9d6d9ecf6cc79f5": {
+      "title": "Fears Trump is about to start another war as he weighs action in Cuba and sides with Putin - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ19ndGNTREV4eHVNM0ZrbkNNYUVKQjJlanpHck1rZVg0bjgtZlNrU0cyU2l5N1JqUkZxNTVkNHdIQm13RjMycV94aGQ1LXRQSGRDaHEzSmpCcFlJZFg0LXptbVlXVTNGdXo3NFpKOFlwaG9CNFczZDVvdlJ5UHRRTWdDa0pXbkxZb2FFWGNoYXE5SjBpaXZiRWZZa3hrUHRHc01MOVd0THh5bFF1MXBWSTQwLTVQeXlVZzZvWDNTWksxZW5uSGRYWEdNVGF4QUFUdzZTOEZPaGR0WTdBeXdRUkN6ZnlNY2s?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T18:52:48+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T20:06:14.894533+00:00",
+      "id": "f9d6d9ecf6cc79f5",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:23.023203+00:00",
+      "attempts": 0
+    },
+    "40fc1ad6604fdb58": {
+      "title": "US storm continues to disrupt holiday travel",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:12:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T20:05:30.632884+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "40fc1ad6604fdb58",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:23.193021+00:00",
+      "attempts": 0
+    },
+    "b038a18226105b25": {
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:05:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T20:05:37.891210+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b038a18226105b25",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:23.459275+00:00",
+      "attempts": 0
+    },
+    "e2d97a8963f6f186": {
+      "title": "Cuba: US warship sighted off the coast. The President: “If they attack, it will be hell” - la Repubblica",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMWNWT015bmh2a0NoVWJfX244WlE3bDJOMVZmRWpKU1p0WjFTYUllWFZSc1FXMDRXSWxuVjVDS3dWRm80Y0JPSVNWRWV5dXMycmlRelY5YW1PMGZ4WFQ0V00wQVctRmdZZ2xuWmpzN2pHOXB2OVREZG90bk1CQlBraThIakJlakp0OEdwV3lCdkQ1TmJyQ1E4Tm9QZU1RUmxo?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T14:42:23+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T20:06:21.385475+00:00",
+      "id": "e2d97a8963f6f186",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:23.790720+00:00",
+      "attempts": 0
+    },
+    "205ed2b110474dff": {
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T20:06:05.778481+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "205ed2b110474dff",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:24.025094+00:00",
+      "attempts": 0
+    },
+    "8df88cd1b7a37005": {
+      "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T20:06:07.209753+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8df88cd1b7a37005",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T20:06:24.230518+00:00",
+      "attempts": 0
+    },
+    "15c9aa8091f3862c": {
+      "id": "15c9aa8091f3862c",
+      "title": "Joseph Carrillo Interview - Ultimate Celebrity Blackout",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T20:09:39.271591+00:00",
+      "created_at": "2026-12-26T20:09:39.271608+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/josephcarrillointerviewultimatecelebrityblackout/Joseph%20Carrillo%20Interview%20-%20Ultimate%20Celebrity%20Blackout.mp4",
+        "title": "Joseph Carrillo Interview - Ultimate Celebrity Blackout",
+        "description": "<span style=\"color:rgb(13,13,13);font-family:Roboto, Arial, sans-serif;font-size:14px;white-space:pre-wrap;background-color:rgb(249,249,249);\">An in depth TV interview starring Famous Celebrity <a href=\"https://en.everybodywiki.com/Joseph_Carrillo\" rel=\"ugc nofollow\">Joseph Carrillo</a> about his debut music album <a href=\"https://www.allmusic.com/album/ultimate-celebrity-blackout-mw0003285582\" rel=\"ugc nofollow\">Ultimate Celebrity Blackout</a>. </span><div><span style=\"color:rgb(13,13,13);font-family:Roboto, Arial, sans-serif;font-size:14px;white-space:pre-wrap;background-color:rgb(249,249,249);\"><br /></span></div><div><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(13,13,13);font-family:Roboto, Arial, sans-serif;white-space:pre-wrap;background-color:rgb(249,249,249);\">Joseph Whitfield Carrillo (born June 11, 1989) is an American Singer-songwriter, and Actor from Santa Clara County, CA, who created the 2018 \"Pop, A Cappella\" studio album \"Ultimate Celebrity Blackout\" which went viral on social media sites. \"Ultimate Celebrity Blackout\" is about preventing media Blackouts and censorship while promoting free-speech and free-press. Carrillo has also released music videos which he starred in including \"Don't Black Me Out\" and \"Don't Need School to be a Celebrity\" he currently uploads videos on his YouTube channel about various topics including singing, and acting.</span><span style=\"color:rgb(13,13,13);font-family:Roboto, Arial, sans-serif;white-space:pre-wrap;background-color:rgb(249,249,249);\"><br /></span></div><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(13,13,13);font-family:Roboto, Arial, sans-serif;white-space:pre-wrap;background-color:rgb(249,249,249);\"><br /></span></div><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><a href=\"http://www.isni.org/isni/0000000478735832\" style=\"color:rgb(66,139,202);\" rel=\"ugc nofollow\">http://www.isni.org/isni/0000000478735832</a></div></div>",
+        "attribution_url": "https://archive.org/details/josephcarrillointerviewultimatecelebrityblackout",
+        "creator": "Joseph W Carrillo",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 193.52,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 68,
+    "ai": 74,
     "pixabay": 42
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 2,
   "content_batch": {
-    "category": "world_news",
-    "completed": 0,
-    "story_keys": [],
+    "category": "science",
+    "completed": 2,
+    "story_keys": [
+      "new protein discovery helps solve maternal dna inheritance mystery",
+      "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
+      "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T19:37:06.074619+00:00",
+    "started_at": "2026-12-26T20:06:24.286398+00:00",
     "attempted_ids": [
-      "aa9898fe880262c5",
-      "aae0d988dca0636a",
-      "e631a6cbec0460fa",
-      "28f1e680f6f6c2cb",
-      "8bfc4437aa6e5ab9"
+      "15c9aa8091f3862c",
+      "278637c706149a50",
+      "fdd5e0b851ec2b36",
+      "eb249f43cafc4d3b",
+      "361abe866f037acb"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "aa9898fe880262c5": 1,
-      "aae0d988dca0636a": 2,
-      "e631a6cbec0460fa": 8,
-      "28f1e680f6f6c2cb": 0,
-      "8bfc4437aa6e5ab9": 1
+      "278637c706149a50": 1,
+      "fdd5e0b851ec2b36": 0,
+      "eb249f43cafc4d3b": 3,
+      "361abe866f037acb": 2
     },
     "attempted": 5,
     "completed": 0,
     "local_fallback": "deadline_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 23,
+      "queries": 19,
       "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 1,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 0,
       "metadata_rejected": 0
     },
+    "finished_at": "2026-12-26T20:17:31.338249+00:00",
     "categories_deferred": [
-      "sports",
-      "president",
-      "music"
+      "world_news",
+      "creators"
     ],
-    "deferred_draft_ids": [
-      "e631a6cbec0460fa"
-    ],
-    "finished_at": "2026-12-26T19:50:42.563459+00:00",
-    "gemini_request_attempts": 12
+    "gemini_request_attempts": 6
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -35386,19 +35553,6 @@
     }
   },
   "deferred_content_batches": {
-    "science": {
-      "category": "science",
-      "completed": 2,
-      "story_keys": [
-        "new protein discovery helps solve maternal dna inheritance mystery",
-        "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
-        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
-      ]
-    },
     "movies": {
       "category": "movies",
       "completed": 2,
@@ -35424,6 +35578,6 @@
       ]
     }
   },
-  "local_query_cursor": 56,
+  "local_query_cursor": 16,
   "local_source_bank": []
 }
