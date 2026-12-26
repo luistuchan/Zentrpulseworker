@@ -28330,9 +28330,12 @@
       "discovered_at": "2026-12-23T08:03:00.538943+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "30aba1539ec75548",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T08:03:25.736956+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T21:08:51.647028+00:00",
+      "blocker": "Editor rejected candidate: The source text is an interview article about a fictional streaming series Nocturne with no direct video assets provided. Under the rules for creator, film, game, music, or sports "
     },
     "31fabca27fcc3b69": {
       "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
@@ -28346,9 +28349,12 @@
       "discovered_at": "2026-12-23T08:03:00.743944+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "31fabca27fcc3b69",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-23T08:03:25.934975+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T21:09:00.683348+00:00",
+      "blocker": "Editorial gate: actual subject footage required; select another story or original clip"
     },
     "65205e5ac0867bcf": {
       "title": "Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96",
@@ -31662,9 +31668,10 @@
       "discovered_at": "2026-12-24T22:33:34.412874+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fe2a520d2bc43944",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:13.132629+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ba18c29aabe38301": {
       "title": "Trump rolls out the red carpet for China's Xi - ABC News - Breaking News, Latest News and Videos",
@@ -31878,9 +31885,10 @@
       "discovered_at": "2026-12-24T22:42:06.688812+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9108b34ebe3e242d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:46.140974+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "09ee7b1ac1145862": {
       "title": "Trump says he 'will not sign' bipartisan housing bill, but doesn't threaten veto either - ABC News - Breaking News, Latest News and Videos",
@@ -35400,93 +35408,303 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "3b3d0fd6e59345c3": {
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T20:47:28+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:06:52.759454+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3b3d0fd6e59345c3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:26.563167+00:00",
+      "attempts": 0
+    },
+    "a3da0dfb3957eff2": {
+      "title": "Trump’s Christmas message to Americans reiterates focus on crime - NewsNation",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmNqVWJKZUdiMmt5Y2t6c0tLSXg0ZXE5SUpMYTJvZ055c1Z0dmxDSGJwRERTTGhmQmE3LUE0aUdEaHI2ZmtacDFKY0szVDNxUXdZeHhvbWFzTDhueUdZd0ZBQWdxZGRvOXkzb2dOQU9Gb3QwNS0zSkVsUjF6T3RqRFVfMFDSAYoBQVVfeXFMUFVBbmplV0luWXd5OWNXMmV4OGtVdUkySUFDV3ZNakV3SzlEenJZTG1Jb21GQUFrclVkZEJWOHB0d2xUdERIVmFOQnJMeE9hNlFRaXlYTkxUOXBxVk1vUjloci1nRFpub283bm55VmJ1cHVHZmF0TWxfb2lLdTlXb1RTN2NYTTMtQVZn?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T17:53:13+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:07:20.099468+00:00",
+      "id": "a3da0dfb3957eff2",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:26.800746+00:00",
+      "attempts": 0
+    },
+    "8b816715fddd86a8": {
+      "title": "Fox News viewers hit out at Trump as he boasts 'America is great again' in Christmas message - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU1FsVWV1TjJCX0NsLTZOTkdBenBqNkM4VEpQRTlLMEdkZGJhdjZ4RzRDYmZJUnc4TUxzeW9oV3BFSW96UERKNkFwS3N1U3ZPaVJBWC1BOFB5MGcxY3dWWjg3VmhuOFdyUHJ0bkUycGJkWGdtRHhoSVRUMnNkSHlWS1pXaWt3YVFzUmVsZk0weW8yQnY4U0RaRE16VHpHckNiUWh4YkJ0d2k5TEl6a2Y1WlFDdmhtYUZLN3F0Y3dzQWJOM2p5c2V5R0RZWFZiVWhFSFpZMmdEWE9CaHZTMDlWVUZ0OUpXcWM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T16:37:58+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:07:19.854963+00:00",
+      "id": "8b816715fddd86a8",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:27.149969+00:00",
+      "attempts": 0
+    },
+    "bcb13c0b6beea49b": {
+      "title": "Our Defense Intelligence Officers Have Obtained Clear Information That Russia Is Preparing New Strikes; There Could Be a Massive Attack a Few Days Before New Year’s – Address by the President — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2NkeGNNZGE3WFI0VzVtZ0ZUcHNJMDZ6bUNaQnVrckhIV0hDMGJJZFJJLW1XQ2ZHeERnUDdBZzNJY0VkTlR4UVNScEdJZEpYR1lMSG9jLTdUZllLdmY0SzZIZ2Iyd0hKMWF3dUFsOFJLZEI2NGNqM1VmMWdSZFNoN3h1ek13X2piMXZsUjNNSmtYbEU1SUI4SUVsdjBvUHVZMzcyd05Naw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T14:35:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:07:20.891643+00:00",
+      "id": "bcb13c0b6beea49b",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:27.752658+00:00",
+      "attempts": 0
+    },
+    "71f3fee9f159e9a1": {
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T13:13:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:06:56.522461+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "71f3fee9f159e9a1",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:27.958757+00:00",
+      "attempts": 0
+    },
+    "b611758bc8a18c07": {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T13:05:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:06:46.599298+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b611758bc8a18c07",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:28.189268+00:00",
+      "attempts": 0
+    },
+    "14a5ea541d9d5e71": {
+      "title": "Gomez unsure why he was asked to leave pitch",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T21:07:15.405325+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "14a5ea541d9d5e71",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:28.332266+00:00",
+      "attempts": 0
+    },
+    "66c005898e5686e0": {
+      "title": "Scientists find surprise link between grey hair and cancer - The Independent",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNel85d3Qtd0hZNjJjSTdCNlo1d2EySUpfNFBOZnZTY1RIRVFPWlJpMUhfbXFLX1NudXBHeF9hd1ZWU2FlYlJiQzJKamc0MEhHMTlxOTIydGQzbjlHT2tDcHFpX2o4OUtNME54bHpLZTFKU2N2Nmx0UWc2cmZva1RfT0pBblFPYXhZdGcxcnRhdEQ4QzRnc0x1MkNhUVl6ODNjMkZpTEtfYVZPcEpuX3VWUmNYZXRvdw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:07:10.749436+00:00",
+      "id": "66c005898e5686e0",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:07:28.555193+00:00",
+      "attempts": 0
+    },
+    "e2247d6614079c66": {
+      "id": "e2247d6614079c66",
+      "title": "Youthprise Summit - Innovations in Youth Work",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:07:48.135142+00:00",
+      "created_at": "2026-12-26T21:07:48.135157+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Youthprise_Summit_-_Innovations_in_Youth_Work/Youthprise_Summit_-_Innovations_in_Youth_Work.mp4",
+        "title": "Youthprise Summit - Innovations in Youth Work",
+        "description": "The Youthprise Summit: Accelerating Leadership and Innovation Beyond the Classroom was held on October 9, 2013 at the Science Museum of MN. SPNN Youth Producers were there to interview attendees about their impressions of the conference.",
+        "attribution_url": "https://archive.org/details/Youthprise_Summit_-_Innovations_in_Youth_Work",
+        "creator": "Saint Paul Neighborhood Network",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 253.82,
+        "language": "English",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.996
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "45387a4579ee8e6d": {
+      "id": "45387a4579ee8e6d",
+      "title": "Selected Objects from the Aleutian World War II Museum (Aleutian Islands World War II National Historic Area, NPS video)",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:08:02.449954+00:00",
+      "created_at": "2026-12-26T21:08:02.449972+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/nps-video-aleu-selected-objects-from-the-aleutian-world-war-ii-museum/ALEU-museum-objects_480x270.mp4",
+        "title": "Selected Objects from the Aleutian World War II Museum (Aleutian Islands World War II National Historic Area, NPS video)",
+        "description": "Selected Objects from the Aleutian World War II Museum\n\nSUMMARY (from the NPS AudioVideo record)\nFeatured here are a handful of key objects found in the Aleutian World War II Museum. They are emblematic of the equipment issued to servicemen in the Aleutians Campaign.\n\nMORE FROM ALEUTIAN ISLANDS WORLD WAR II NATIONAL HISTORIC AREA IN THIS MIRROR (17 other titles)\nhttps://archive.org/details/nps-video-aleu-bill-green-interview-part-1\nhttps://archive.org/details/nps-video-aleu-bill-green-interview-part-2\nhttps://archive.org/details/nps-video-aleu-bill-green-interview-part-3\nhttps://archive.org/details/nps-video-aleu-bill-green-interview-part-4\nhttps://archive.org/details/nps-video-aleu-bob-brocklehurst-interview\nhttps://archive.org/details/nps-video-aleu-harold-cross-interview\nhttps://archive.org/details/nps-video-aleu-interview---al-weber-part-one\nhttps://archive.org/details/nps-video-aleu-interview---al-weber-part-two\n+9 more titles from the same park in this mirror.\n\nCREDIT (as published by NPS)\nNPS / Frank Broderick\n\nSOURCE\nhttps://www.nps.gov/media/video/view.htm?id=CCE10B66-F66C-44A3-852F-2211D2B4AF05\nDirect file: https://www.nps.gov/nps-audiovideo/legacy/aleu/CD0EEEDD-1DD8-B71C-07FB593A31CFC9C6/ALEU-museum-objects_480x270.mp4\n\nRIGHTS\nNo U.S. copyright. Federal work produced by or for the National Park\nService as part of official duties (17 U.S.C. sec. 105). Basis for\nthis mirror: the NPS-published credit line \"NPS / Frank Broderick\" on the source\nrecord. No endorsement of this mirror by NPS is implied.\n\nPROVENANCE (this copy)\nMirrored from the NPS AudioVideo portal (nps.gov) with no processing.\n\nMirrored to archive.org by the Hessel Digital Library (HDL) for\npreservation access.",
+        "attribution_url": "https://archive.org/details/nps-video-aleu-selected-objects-from-the-aleutian-world-war-ii-museum",
+        "creator": "NPS / Frank Broderick",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 148.54,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Downloaded source has no original audio or video"
+    },
+    "4ae0fe5c478ec6f4": {
+      "id": "4ae0fe5c478ec6f4",
+      "title": "Kachelmann liebt Chemtrails.flv",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:08:47.519518+00:00",
+      "created_at": "2026-12-26T21:08:47.519540+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-Tx6fynLSu8U/Tx6fynLSu8U.webm",
+        "title": "Kachelmann liebt Chemtrails.flv",
+        "description": "Quelle : http://www.youtube.com/user/MainstreamSmasherTV<br /><br />Folgende Informationen wurden an mich durch den User jambowoana herangetragen, mit der Bitte ein Video daraus zu machen(er kann selber keine Videos machen).<br /><br />Bitte verbeitet dieses Video und setzt damit ganz deutlich ein Zeichen, daß der Lügner Kachelmann und seine Helfershelfer mit unzähligen Fake-Accounts hier auf YouTube<br />nichts verloren hat.<br /><br />Herr Kachelmann scheint nicht zu wissen, was Nazi eigentlich bedeutet.<br /><br />Nasi (נָשִׂיא) ist ein hebräischer Ausdruck, der in etwa Fürst bedeutet. Er bezeichnet einen Mann, der neben Gott als Obrigkeit genannt wird (2 Mos 22,27 EU: „Du sollst<br /><br />Gott nicht verächtlich machen und den Fürsten deines Volkes nicht verfluchen.\"), aber auch im Plural die Stammesfürsten/-väter der Israeliten (vgl. 2 Mos 35,27 EU).<br /><br />Im Altertum bezeichnete Nasi den Vorsitzenden des Sanhedrin, auch als Hoher Rat bekannt. Einige Personen der jüdischen Geschichte tragen den Titel als Beinamen, z. B.<br /><br />Jehuda ha-Nasi.<br /><br />Im Neuhebräischen bezeichnet der Ausdruck einen demokratisch gewählten Staatspräsidenten.<br /><br />Noch besser wäre es, Herr Kachelmann würde nicht nur den Wetterpropheten quasi als Wettermessias spielen, sondern einmal gründlich die Protokolle studieren.<br /><br />Aber auch Herr D. Storr ist nicht ohne:<br /><br />Man sollte sich die Aussagen des Herrn Storr ganz genau durchlesen. 2 Dinge stechen hierbei ins Auge, die seine Vertrauenswürdigkeit nicht gerade erhöhen.<br /><br />1. Storr bringt Chemtrails ausschließlich mit „Geo Engineering\" bzw. „Climate Engineering\", also Wettermanipulationen, in Verbindung. Ich denke, hierbei handelt es sich lediglich um die Spitze des Eisbergs. Storr erwähnt in keiner Silbe das viel brisantere Thema MIND CONTROL und reiht sich damit ein in die Pseudoaufklärungen von Greenpeace, den Grünen oder Bundesregierung.<br /><br />Unser Chemtrail- und HAARP-Experte Egon Tech wird es bestätigen können, daß Chemtrails als Trägerschicht für elektromagnetische Wellen fungieren, die von Antennenanlagen wie HAARP, LUIS und ICECAT emittiert werden und dazu verwendet werden, die Psyche des Menschen zu beeinflussen. Genau aus diesem Grunde wurde das Thema über Jahre hinweg totgeschwiegen und Leute, die es trotzdem wagten, darüber zu reden, mit Brachialgewalt zum Schweigen gebracht (siehe Kachelmann).<br /><br />Heute, wo das Thema Chemtrails von immer mehr Menschen wahr genommen wird, hat man es wohl eingesehen, daß man es nicht mehr ganz ignorieren kann. Um die Glaubwürdigkeit nicht ganz zu verlieren, räumt man die Existenz von Chemtrails zwar ein, gibt aber als ausschließlichen Grund Wettermanipulationen an. Würde es Storr um ehrliche Aufklärung gehen, würde er das viel brisantere Thema MIND CONTROL zumindest ansprechen.<br /><br />2. Storr sieht im „industriell-militärischen Komplex\" den Machthaber dieser Welt. Man erinnere sich, daß ein Horst Mahler, als er in den 70er Jahren als Rechtsanwalt der „Rote Armee Fraktion\" agierte, das selbe Weltbild hatte. Als Mahler schließlich realisierte, daß nicht ein abstraktes Gebilde namens „industriell-militärischer Komplex\" alle Fäden in der Hand hält, sondern jüdische Großbankiers, konvertierte er vom Linken zur Gallionsfigur der „rechten Szene\".<br /><br />In Zeiten des Internet, wo derartige Zusammenhänge sehr rasch eruiert werden können, erscheint es mir mehr als unglaubwürdig, wenn ein zweifellos intelligenter Mensch wie Herr Storr noch an derart antiquierten Weltbildern festhält. Storr weiß es mit Sicherheit besser.<br /><br />Fazit: Auch wenn es nicht bewiesen ist, daß es sich bei Dominik Storr um einen „Logenbruder\" handelt, so zeigt sein Handeln doch eher die Merkmale eines Pseudoaufklärers.<br /><br />[...]<br /><br />Das Thema Chemtrails hat wieder an Fahrt aufgenommen. Letzte Woche wurde vom Berliner Landgericht eine einstweilige Verfügung gegen Jörg Kachelmann verhängt:<br /><br />Dieser hatte behauptet, achtzig Prozent der Chemtrail-Aktivisten seien Neonazis oder Verrückte. Vor kurzem wurde außerdem bekannt, dass die Bundesregierung,<br /><br />wenngleich auch verschlüsselt, unter dem Begriff des Climate Engineering auf der Homepage nun Stellung zu dem brisanten Thema bezieht. Wir haben ein Interview mit<br /><br />dem Rechtsanwalt Dominik Storr geführt. Er hat die richterliche Verfügung gegen Jörg Kachelmann erwirkt und engagiert sich selbst für die Aufklärung der von den Gegnern<br /><br />als Verschwörungstheorien bezeichneten Themen Chemtrails und HAARP.<br /><br />„In den USA hat der Chemiker Clifford E. Carnicom, Autor des beeindruckenden Dokumentarfilms Aerosol Crimes, die Existenz der Chemtrails anhand zahlreicher<br /><br />wissenschaftlicher Untersuchungen belegt. Kurz nach Erscheinen seiner Webseite wurde diese vom Pentagon, vom US-Senat, von mehreren Air-Force-Basen,<br /><br />Geheimdiensten, Flugzeugfabrikanten, Flugzeugteileherstellern, pharmazeutischen Unternehmen, Arzneimittelfirmen, Forschungsanstalten und Waffenunternehmern",
+        "attribution_url": "https://archive.org/details/youtube-Tx6fynLSu8U",
+        "creator": "TheMrmainstreamer",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 261.76,
+        "language": null,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.5679
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 78,
+    "ai": 83,
     "pixabay": 42
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 4,
   "content_batch": {
-    "category": "movies",
-    "completed": 2,
+    "category": "culture",
+    "completed": 1,
     "story_keys": [
-      "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here",
-      "forget the full orchestra how the wicker score found magic in recorders"
+      "meta resolves outage after instagram facebook and whatsapp go down"
     ],
     "media_hashes": [],
     "source_urls": [
-      "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
-      "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T20:36:53.987445+00:00",
+    "started_at": "2026-12-26T21:07:28.607532+00:00",
     "attempted_ids": [
-      "4b780cbf35fc0d60",
-      "2154196279b38c97",
-      "e1e4c76a0ca57fcd",
-      "4ee672363ce5aa66",
-      "cbc6a384400d6cb8"
+      "e2247d6614079c66",
+      "45387a4579ee8e6d",
+      "4ae0fe5c478ec6f4",
+      "30aba1539ec75548",
+      "31fabca27fcc3b69"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "4ee672363ce5aa66": 1,
-      "cbc6a384400d6cb8": 3
+      "30aba1539ec75548": 3,
+      "31fabca27fcc3b69": 2
     },
     "attempted": 5,
     "completed": 0,
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 4,
-      "discovered": 3,
+      "queries": 2,
+      "discovered": 5,
       "eligible": 3,
       "attempted": 3,
       "already_tried": 0,
-      "metadata_rejected": 0,
-      "search_records": 19,
-      "search_filtered": 14,
+      "metadata_rejected": 2,
+      "search_records": 6,
+      "search_filtered": 3,
       "providers": {
         "peertube": {
           "calls": 1,
-          "cached": 3,
+          "cached": 1,
           "errors": 0,
           "empty": 1,
-          "records": 4
+          "records": 1
         },
         "archive": {
-          "calls": 4,
+          "calls": 2,
           "cached": 0,
           "errors": 0,
-          "empty": 1,
-          "records": 15
+          "empty": 0,
+          "records": 5
         },
         "nasa": {
-          "calls": 4,
+          "calls": 2,
           "cached": 0,
           "errors": 0,
-          "empty": 4,
+          "empty": 2,
           "records": 0
         },
         "gov_library": {
-          "calls": 4,
+          "calls": 2,
           "cached": 0,
-          "errors": 3,
-          "empty": 1,
+          "errors": 2,
+          "empty": 0,
           "records": 0,
           "last_error_type": "Wait"
         }
       }
     },
-    "finished_at": "2026-12-26T20:40:22.259382+00:00",
+    "finished_at": "2026-12-26T21:09:06.873027+00:00",
     "categories_deferred": [
-      "science"
+      "movies"
     ],
-    "gemini_request_attempts": 4
+    "gemini_request_attempts": 5
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -35811,17 +36029,6 @@
     }
   },
   "deferred_content_batches": {
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -35834,41 +36041,21 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "movies": {
+      "category": "movies",
+      "completed": 2,
+      "story_keys": [
+        "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here",
+        "forget the full orchestra how the wicker score found magic in recorders"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
+        "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
+      ]
     }
   },
-  "local_query_cursor": 20,
-  "local_source_bank": [
-    {
-      "query": "science demonstration",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/SRF1SwissRadioAndTelevisionNewsMagneticManProfAlexSchneider_201410/SRF%201%20%28%20Swiss%20Radio%20and%20Television%20%29%20-%20News%20-%20Magnetic%20Man%20-%20Prof%20Alex%20Schneider.mp4",
-        "title": "SRF 1 ( Swiss Radio And Television ) News Magnetic Man Prof Alex Schneider",
-        "description": "SRF 1 ( Swiss Radio and Television ) - News - Magnetic Man - Prof Alex Schneider<br /><br />SRF 1 ( Swiss Radio and Television ) reports about Miroslaw Magola alias Magnetic Man who gives lecture with Demonstration in Switzerland.<br /><br />Nina Kulagina, Eusapia Palladino, Swami Rama and Miroslaw Magola are some of the famous people who have claimed and demonstrated telekinetic abilities. ( Wikipedia source)<br /><br />The control and power of telekinesis is largely unknown, but many parapsychologists believe people can train their mind in order to affect the physical world.<br /><br />Metaphysics expert Dr Ellie Crystal said: 'Everyone has the potential to be able to be telekinetic.<br /><br />\"Telekinesis is created by higher levels of consciousness. It cannot be created by \"wishing it\" to happen on the physical level.<br /><br />The energy to move or bend an object is created by a person's thoughts created by their subconscious mind.\"<br /><br />The history of telekinesis and scientific studies. The mystery behind ESP and telekinesis. Is telekinesis possible ?<br /><br />Telekinesis definition: The movement or change of physical objects without the application of physical force1, mind over matter.<br /><br /><br />Dr. Michio Kaku is the author of several widely acclaimed science books, including Parallel Worlds, Visions, Beyond Einstein, Hyperspace and Physics of the Impossible, the basis for his Science Channel TV show, Sci Fi Science: Physics of the Impossible and the host of two radio programs, Explorations and Science Fantastic said in his latest work, The Future of the Mind, uses his brand of theoretical physics - a beguiling mix of quantumness and consciousness - to push past the current frontiers of neuroscience. The worlds media spoke with this bravely unusual mind about where today’s most daring scientific research is taking our brains. Our sit-down adventure included storied science notions like telekinesis, implantable knowledge, memory erasure, and even sentient robots.<br /><br /><br />Presently many TV Channel like the ITV \"Beyond Belief\" hosted by BBC broadcaster Sir David Frost who became known for his television interviews with senior political figures, among them The Nixon Interviews with former United States President Richard Nixon in 1977, which were adapted into a stage play and film, \"Beyond Belief - Fact or Fiction\" - or \"X-Factor\"  an American television anthology series created by Lynn Lehmann, presented by Dick Clark Productions, aired by the Fox network, Discovery and History Channel- \"Stan Lee's Superhumans - Mind Force\" hosted by Stan Lee and Daniel Browning Smith ( Magneto , X-Men ), German TV Prosieben - Galileo \"Magnet Mann\" hosted by Aiman Abdallah and Stefan Gödde and \"Arabella\" hosted by Cosima Arabella-Asereba Kiesbauer, known professionally as Arabella Kiesbauer and TV Sat.1 \"Clever - The incredible forces of nature!\" hosted by Wigald Boning and Barbare Eligmann produced by Constantin Entertainment ,RTL2 , France Channel TF1 \"La Soirée de l'Etrange\" - Night of the Strange - hosted by Christophe Dechavanne and Patrice Carmouze produced by Coyote, TV SRT - Swiss Radio and Television and TV telebasel \"7vor7\"  Albert Einstein - The theory of relativity , Fuji Television (Japan) „Unbelievable,  China CCTV and History India Channel - Superhuman, The Huffington Post - Miroslaw Magola claims he's a human magnet, Daily Mail - Meet the real life Magneto - German psychic claims he uses telepathic powers to manipulate metal just like X-Men supervillain,  Journal of Parapsychology, many blogs and social media are featuring and writing about Miroslaw Magola who have the ability to attract objects to his body.<br /><br />",
-        "attribution_url": "https://archive.org/details/SRF1SwissRadioAndTelevisionNewsMagneticManProfAlexSchneider_201410",
-        "creator": "Jack Hook",
-        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "duration_seconds": 63.02,
-        "language": "eng",
-        "has_audio": null
-      }
-    },
-    {
-      "query": "science demonstration",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/ConsciousnessBrainSuperhumansMiroslwMagolaSat.1Clever/Consciousness%20-%20Brain%20-%20Superhumans%20-%20Miroslw%20Magola%20-%20Sat.1%20clever.mp4",
-        "title": "Consciousness Brain Superhumans Miroslw Magola Sat. 1 Clever",
-        "description": "Telekinesis - scientific proof is found, telekinesis is not fiction but fact<br />Cever! – Die Show, die Wissen schafft hosted by Barbara Eligmann and Wigald Boning.<br />The Sat.1  program  Clever ! received  2005 German Television Award (ARD, ZDF, RTL, Sat.1). German Television Award is equivalent to the Emmy Awards.<br />Barbara Eligmann works for German broadcaster Sat.1 ( clever! ) and RTL Television ( Explosiv – Das Magazin ).<br />Wigald Boning German actor, singer, writer and television presenter.<br />Superhuman from Munich Magola appeared on Stan Lee's Superhumans - Mind Force  aired on Discovery and History Channel one of the most watched TV documentary in the U.S  and worldwide.<br />Verona Pooth is a German television personality, beauty pageant winner, and an occasional actress. In 1993, she was Miss Germany and Miss Intercontinental and represented Germany at the Miss Universe contest. She received the German \"Bambi\" media prize in 2004 and 2006.<br />Sido, is a famous German rapper.<br />Dr. Dr. Walter von Lucadou  is famous German parapsychologist.<br />One of the psychic powers featured in program \" clever \"  is psychokinesis, also known as telekinesis or  \"mind over matter.\" <br />Miroslaw Magola shows as \"Magnetic Man\" in his demonstration that he can lift objects off the floor, hold them against his head and hands and move them vertically, horizontally or in circles, without the use of any aids.<br /><br />He currently lectures on psychokinesis, Franz Anton Mesmer animal magnetism, qigong, and mediation. He is also an avid painter and author of \"Moc Mozgu\".<br /><br /><br />Miroslaw Magola alias Magnetic Man, one of the most well known  psychics in all the world who become widely known after appearing on a British ITV \" Beyond Belief\" hosted by BBC broadcaster Sir David Frost , Discovery Channel  and History \" Stan Lee's Superhumans - Mind Force \" hosted by Stan Lee and Daniel Browning Smith , German TV Prosieben \"Galileo\" \"Magnet Mann\" hosted by Aiman Abdallah and Stefan Goedde , TV PRO7  \"Arabella\" hosted by Cosima Arabella Kiesbauer, German TV Sat.1 \"Clever \" Die Show, die Wissen schafft \" hosted by Wigald Boning and Barbare Eligmann with Verona Pooth and Sido  produced by Constantin Entertainment , RTL2 , France Channel TF1 \" La Soirée de l'etrange \" hosted by Christophe Dechavanne and Patrice Carmouze produced by Coyote, TV SRT - Swiss Radio and Television  Albert Einstein - The theory of relativity, Swiss TV Telebasel hosted by Tamara Wernli –Basel Psi-Tage - Alex Schneider , Fuji Television (Japan) „ Unbelievable \" hosted by  Takeshi Kitano, China Television CCTV America and India TV History \" Superhuman \".<br /> <br />Meet the real life Magneto - German psychic claims he uses telepathic powers to manipulate metal just like X-Men supervillain,  <br /><br />Moreover this phenomenon deals with overcoming the power of gravity, which according to the known and generally accepted laws of physics should not be possible, and yet, as can be clearly seen by people who have witnissed Magola, is absolutely possible.<br /><br />Besides the remarkable feats of Magola , Russian Nina Kulagina’s telekinetic powers were captured on film, and Stanislawa Tomczyk, a Polish woman living in early 1900s, demonstrated her remarkable telekinesis abilities in a controlled testing environment in front of many witnesses.<br /><br />Nina Kulagina, Eusapia Palladino, Swami Rama, Uri Geller and Miroslaw Magola are some of the famous people who have claimed and demonstrated telekinetic. <br /><br />Source: www.thefullwiki.org/Telekinesis .<br /> <br />The control and power of telekinesis is largely unknown, but many parapsychologists believe people can train their mind in order to affect the physical world.<br />Metaphysics expert Dr. Ellie Crystal said: \"Everyone has the potential to be able to be telekinetic. \"Telekinesis is created by higher levels of consciousness. It cannot be created by \"wishing it\" to happen on the physical level. The energy to move an object is created by a person's thoughts created by their subconscious mind.\"<br /><br />Dr. Michio Kaku is the author of several widely acclaimed science books, including Parallel Worlds, Visions, Beyond Einstein, Hyperspace and Physics of the Impossible, the basis for his Science Channel TV show, Sci Fi Science: Physics of the Impossible and the host of two radio programs, Explorations and Science Fantastic said in his latest work, The Future of the Mind, uses his brand of theoretical physics - a beguiling mix of quantumness and consciousness - to push past the current frontiers of neuroscience. The worlds media spoke with this bravely unusual mind about where today’s most daring scientific research is taking our brains. Our sit-down adventure included storied science notions like telekinesis, implantable knowledge, memory erasure, and even sentient robots.<br /><br />Even Hollywood and Bollywood<br /><br />",
-        "attribution_url": "https://archive.org/details/ConsciousnessBrainSuperhumansMiroslwMagolaSat.1Clever",
-        "creator": "Franz mesmer",
-        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-        "duration_seconds": 47.53,
-        "language": "eng",
-        "has_audio": null
-      }
-    }
-  ]
+  "local_query_cursor": 22,
+  "local_source_bank": []
 }
