@@ -23289,12 +23289,12 @@
       "discovered_at": "2026-12-21T17:56:41.002433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1813db0ef3f6b6ef",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T17:56:57.173947+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T18:59:57.492560+00:00",
-      "blocker": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source"
     },
     "2c57cfd9548cf652": {
       "title": "Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world",
@@ -23308,12 +23308,12 @@
       "discovered_at": "2026-12-21T17:56:41.198112+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2c57cfd9548cf652",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-21T17:56:57.352906+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T19:00:05.335006+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "eb9986f48fc40103": {
       "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
@@ -23327,9 +23327,100 @@
       "discovered_at": "2026-12-21T17:56:41.448281+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb9986f48fc40103",
-      "status": "QUEUED",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-21T17:56:57.584094+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:03:53.722006+00:00",
+      "stock_reviews": {
+        "c01df99bb724130cfdacc94fa2ea9ae237bb9bb476ab00f042303d3fdd2234ce": {
+          "matches": false,
+          "reason": "This is generic aerial footage of a landscape and highway, unrelated to the video topic of brand-sponsored entertainment and creators."
+        },
+        "34a853ca3a7da5b4789a6af43be777e3bbe2560e292baa2ea127ab7dee2bc8d0": {
+          "matches": false,
+          "reason": "This is a generic shot of people skiing in the mountains, which is unrelated to the video topic."
+        },
+        "7363bbb625020618fcf8ab9e4efa68607287ffa865f2e6ffe8a58a7e306f2305": {
+          "matches": true,
+          "reason": "This candidate shows car stunt driving on a track, which relates well to the automotive brands (Toyota, Dodge) and action content mentioned in the video."
+        },
+        "8d312617f30cc59998f98bff5c84e981d22b3ff408af4474ec0ba6e2de4c6513": {
+          "matches": false,
+          "reason": "This is a generic shot of ski lifts in foggy weather, unrelated to the video topic."
+        },
+        "dbde277f4f34d5d51318b337861650eacfb85992cd67709abcc17bd6dbdd02a0": {
+          "matches": true,
+          "reason": "The footage shows a person interacting with a mobile device, which fits the digital creator and entertainment format context."
+        },
+        "334d7a1990821da7c2835c9c74819cef034e4a2c319a5f5b029699dbda4ddd4f": {
+          "matches": false,
+          "reason": "The footage is completely blurred and out of focus, making it unusable as illustrative B-roll."
+        },
+        "bf1f6719b4d1a65eaaacdbdce6dcac39a87e01bb2e5ca128b7e66b62b2ea10b2": {
+          "matches": true,
+          "reason": "The footage shows a person using a smartphone, which is relevant to digital creator shows and mobile content consumption."
+        },
+        "be984733b28be6cb36121f1a6b29aeee598b22f9635e20b9c65633d14e913220": {
+          "matches": true,
+          "reason": "The footage depicts someone typing on a smartphone, fitting the theme of digital creators and connected media."
+        },
+        "189ff010e26bd151a0ebb610a7053fabee6ae2bf0cdd922962653a23c375381b": {
+          "matches": true,
+          "reason": "The footage shows off-road activity relevant to automotive brand partnerships mentioned in the video context."
+        },
+        "39cd6597e67de19e500b61015cbbb68169f86ad75f7fd69af4b1091f572b6698": {
+          "matches": true,
+          "reason": "The shot of a car driving through an open landscape fits well with the mention of automakers like Toyota and Dodge."
+        },
+        "969f4e7f716b5f54c0f08a185cbdaf9a2aaf42a029a0f529e350b5033320097f": {
+          "matches": true,
+          "reason": "The vehicle driving across a dusty terrain aligns with the automotive and action themes in the video."
+        },
+        "049691e5d5b44ab997ff5e08acef6d3aff45e975a2a8fa0e6d08646c65192b24": {
+          "matches": true,
+          "reason": "The high-action dirt track footage connects well with automotive and creator action content mentioned in the script."
+        },
+        "794a7e1b63fbdb25eeeceea82da707a27c12d3fc43bec869c9eb857b3295ce1d": {
+          "matches": true,
+          "reason": "The frame shows a beverage being poured into a glass, which relates to brands like Modelo mentioned in the video context."
+        },
+        "da7447b79514623ac51fd0ac9de9bfd1fba27ca468f33e5bc11d15aa673ab915": {
+          "matches": true,
+          "reason": "The close-up of a carbonated drink with foam relates to beverage brands like Modelo involved in new entertainment formats."
+        },
+        "d92b6ef662752d132778f0c9d24fd5a5443309efe5de015653a419b3a9572ae8": {
+          "matches": false,
+          "reason": "The shattering bottle is abstract and violent, not meaningfully related to the video context of brand partnerships and creator shows."
+        },
+        "66fa01d36212114f61c6d9f0776491dce3e74318f0cb62f12220e1e1ee3fa9db": {
+          "matches": true,
+          "reason": "The shot of a filled glass of beer with foam aligns well with the mention of brands like Modelo building entertainment formats."
+        }
+      },
+      "edit_analysis": {
+        "video_sha256": "b9b09a924238ee741400d871f6b810291c9f0fe7197605ad6035b317d6b59ec5",
+        "duration_seconds": 22.71,
+        "cut_times": [
+          3.429036,
+          6.36237,
+          10.802344,
+          18.604362
+        ]
+      },
+      "video_sha256": "b9b09a924238ee741400d871f6b810291c9f0fe7197605ad6035b317d6b59ec5",
+      "completed_at": "2026-12-26T19:05:05.580736+00:00",
+      "source_story_urls": [
+        "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/"
+      ],
+      "rendered_pixabay_creators": [
+        "Activedia",
+        "BreakDownPictures",
+        "Coverr-Free-Footage",
+        "Kanenori",
+        "flegmatik95",
+        "ninosouza"
+      ]
     },
     "27baa03baade27bf": {
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -33998,50 +34089,205 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T18:59:23.445477+00:00",
       "attempts": 0
+    },
+    "32b52e4d55f5640a": {
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T17:05:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:03:04.500866+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "32b52e4d55f5640a",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:51.153587+00:00",
+      "attempts": 0
+    },
+    "16b66db0910a80ac": {
+      "title": "Seoul begins work on nuclear-powered submarine, seeks US fuel: President - Khaleej Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGpkc2RyMXM4dmZYS0dlZzY5MGdfTkVRMjhyd3oyT0lrYXVmcGlBTTduZG9Id1JVZ29GY0hIZ0FhYkVmQThJdzFyZVp1cjVOS2hIRGx3ZDRsV2Y5MVdnZFJidlN0OENCTGRmRVk3eEY2NHNMa3F3YThjOXJSbmdRNGYzOWZwTm1Tejh0U0ZlUDJxMWg3V2fSAZ4BQVVfeXFMUDdNU1JvQW91eWpzNXpoSk54SXJseTVrTm95aDBodlB4QkpoZ0xtdW5ILVNBUkJMSFVEbXMtb0dObnBWZ0c4bjYxQm42dmVKcVdTLTc0dGZSWFVuMHUwT1QxR3p4SzY1TUQyQ011VXBLOTNhVUdPbndOanRWalMxRjdSR0xLZTNCXzBvX3d1RVNycXlkOUxHRzRXUkduZkE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T12:55:48+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:03:49.550763+00:00",
+      "id": "16b66db0910a80ac",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:51.472443+00:00",
+      "attempts": 0
+    },
+    "831730d7a1ef34b7": {
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T16:55:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:03:04.755270+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "831730d7a1ef34b7",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:51.723858+00:00",
+      "attempts": 0
+    },
+    "3ddcbc1a0e44aae3": {
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T16:39:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T19:03:05.035515+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3ddcbc1a0e44aae3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:52.001764+00:00",
+      "attempts": 0
+    },
+    "b4bce400097024cf": {
+      "title": "US warship carrying helicopters spotted off Cuba | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3J5S3pTYTctOWJpMlFOaUlPUW05ZWNMZTJkUGM1MllCVGJGLXpGTk5pX2VQcWpCaE9DcjJpNHNmNThVbVd3X0hvbGhTcXBuaUN3TWZxZm8xU3dOczV0aDZsWHo5dFJRLUhWb0FvLUU0WFZJTUdrSUI0YVNBQXFPZWs3NVpLall5ZXdrenRMdDU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T06:43:57+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:03:46.862932+00:00",
+      "id": "b4bce400097024cf",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:52.322246+00:00",
+      "attempts": 0
+    },
+    "7d83cd33ac9cb595": {
+      "title": "Europe hits back at Trump tariff threat over Greenland - New Age BD",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE5FMjM2THRpeGNDQmhuQmxmSEVRUkh3WHBfcmJsT0ItR1JiN2R5cjZfNllLX3U2QnF0ZVZLbXMzZzJaU1dJUUNJc21nQjlCREdPMU8zSTBxXzBQRlEyNWY4RnhsenpIU1l4NC1MUy1EbC11dw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T06:40:23+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T19:03:46.552967+00:00",
+      "id": "7d83cd33ac9cb595",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:52.593540+00:00",
+      "attempts": 0
+    },
+    "97391899ea6f0531": {
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:03:35.403909+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "97391899ea6f0531",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:52.906658+00:00",
+      "attempts": 0
+    },
+    "3fc4a7e3b85992bc": {
+      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:03:38.990032+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3fc4a7e3b85992bc",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:53.165927+00:00",
+      "attempts": 0
+    },
+    "deb91821c4ca3db0": {
+      "title": "Dragons end 22-game losing streak against Cardiff",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:03:39.197220+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "deb91821c4ca3db0",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:53.369750+00:00",
+      "attempts": 0
+    },
+    "8958d635e29b0090": {
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T19:03:39.398493+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8958d635e29b0090",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T19:03:53.567291+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 19,
-    "pixabay": 8
+    "ai": 28,
+    "pixabay": 14
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 2,
   "content_batch": {
     "category": "creators",
-    "completed": 2,
+    "completed": 3,
     "story_keys": [
       "have you heard ishowspeed gets his kicks twitch chat gets into gta vi and bereal gets a new ceo",
-      "the creator universe shows the biggest youtube channels of 2026 in every country"
+      "the creator universe shows the biggest youtube channels of 2026 in every country",
+      "fox creator studios is turning brands into co stars for a new slate of shows starring food theorists emelia hartford speeed and more"
     ],
     "media_hashes": [],
     "source_urls": [
       "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/",
-      "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/"
+      "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/",
+      "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T18:59:23.500638+00:00",
+    "started_at": "2026-12-26T19:03:53.624684+00:00",
     "attempted_ids": [
-      "a48b1c4a5ea2aa4c",
-      "1813db0ef3f6b6ef",
-      "2c57cfd9548cf652"
+      "eb9986f48fc40103"
     ],
     "completed_ids": [
-      "a48b1c4a5ea2aa4c"
+      "eb9986f48fc40103"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "a48b1c4a5ea2aa4c": 2,
-      "1813db0ef3f6b6ef": 3,
-      "2c57cfd9548cf652": 0
+      "eb9986f48fc40103": 9
     },
-    "attempted": 3,
+    "attempted": 1,
     "completed": 1,
-    "finished_at": "2026-12-26T19:00:44.284807+00:00",
+    "finished_at": "2026-12-26T19:05:05.630681+00:00",
     "local_fallback": "not_needed",
-    "gemini_request_attempts": 5
+    "gemini_request_attempts": 9
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -34344,6 +34590,23 @@
           "text": "Mapping the World's Biggest YouTube Channels of 2026\n\nAn explainer detailing AIR Media-Tech's Creator Universe 3D globe visualizing top YouTube channels across 242 countries.\n\nSources:\nhttps://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/\n\nFootage credits:\nNerd_Nonsense | Pixabay | https://pixabay.com/videos/id-201404/ | https://pixabay.com/service/license-summary/ | Edited for this video\nninosouza | Pixabay | https://pixabay.com/videos/id-26537/ | https://pixabay.com/service/license-summary/ | Edited for this video\npadrinan | Pixabay | https://pixabay.com/videos/id-9038/ | https://pixabay.com/service/license-summary/ | Edited for this video\nCoverr-Free-Footage | Pixabay | https://pixabay.com/videos/id-3188/ | https://pixabay.com/service/license-summary/ | Edited for this video\nspoot | Pixabay | https://pixabay.com/videos/id-30902/ | https://pixabay.com/service/license-summary/ | Edited for this video\nblackmarketmusic | Pixabay | https://pixabay.com/videos/id-122737/ | https://pixabay.com/service/license-summary/ | Edited for this video\n\n#Mapping #the #World #Biggest #YouTube #ZENTRPulse",
           "status": "DELIVERED",
           "message_id": 172
+        }
+      ]
+    },
+    "f0a99eab275819b4dba894bd46f958f7f9155594f73cf60235d2c50b0a055cbb": {
+      "status": "DELIVERED",
+      "video_sha256": "b9b09a924238ee741400d871f6b810291c9f0fe7197605ad6035b317d6b59ec5",
+      "started_at": "2026-12-26T19:05:07.991196+00:00",
+      "message_id": 173,
+      "completed_at": "2026-12-26T19:05:10.872302+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": [
+        {
+          "text": "Fox Creator Studios Pairs Brands With Top Creators\n\nAn overview of how Fox Creator Studios is integrating major brands like Toyota and Dodge as direct co-stars in creator-led shows across YouTube, TikTok, and Instagram.\n\nSources:\nhttps://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/\n\nFootage credits:\nflegmatik95 | Pixabay | https://pixabay.com/videos/id-1137/ | https://pixabay.com/service/license-summary/ | Edited for this video\nKanenori | Pixabay | https://pixabay.com/videos/id-235285/ | https://pixabay.com/service/license-summary/ | Edited for this video\nninosouza | Pixabay | https://pixabay.com/videos/id-190002/ | https://pixabay.com/service/license-summary/ | Edited for this video\nActivedia | Pixabay | https://pixabay.com/videos/id-1360/ | https://pixabay.com/service/license-summary/ | Edited for this video\nCoverr-Free-Footage | Pixabay | https://pixabay.com/videos/id-10797/ | https://pixabay.com/service/license-summary/ | Edited for this video\nBreakDownPictures | Pixabay | https://pixabay.com/videos/id-67395/ | https://pixabay.com/service/license-summary/ | Edited for this video\n\n#TechNews #Fox #Creator #Studios #Pairs #ZENTRPulse",
+          "status": "DELIVERED",
+          "message_id": 174
         }
       ]
     }
