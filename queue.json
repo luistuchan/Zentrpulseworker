@@ -22601,11 +22601,11 @@
       "discovered_at": "2026-12-21T08:56:39.140997+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a48b1c4a5ea2aa4c",
-      "status": "WAITING",
+      "status": "REVIEW_REQUIRED",
       "created_at": "2026-12-21T08:56:59.184369+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T18:55:41.002860+00:00",
+      "last_attempt_at": "2026-12-26T18:59:23.563176+00:00",
       "stock_reviews": {
         "57e36018f31dd1a3929e46dcfc9fc785309cccff4de86cc670f52655679c8681": {
           "matches": true,
@@ -22654,9 +22654,60 @@
         "564907279b34ab5ea8bbefca52b02dd7ea0eaecfd249f72ed601a98123a9a254": {
           "matches": false,
           "reason": "The frame shows a person driving a car, which is unrelated to the video topic about YouTube channels worldwide."
+        },
+        "23cc70979d0755043b4c54dc4ea17562cf008feb89c3b8815a70cdb8f64f1938": {
+          "matches": true,
+          "reason": "Shows hands typing on a keyboard, representing digital content creation and interacting with online platforms like YouTube."
+        },
+        "d45f8fb797c01f3cf53234fcd9cc558e719d20f10053242ee41aa3385da24480": {
+          "matches": true,
+          "reason": "Shows a person using a mobile device, which connects well to viewers discovering and watching YouTube channels globally."
+        },
+        "aae5c6ab5bee43d92d504d579bb3df027e9766e3977f55ae009fd53a2260ce34": {
+          "matches": true,
+          "reason": "Shows server hardware and networking equipment, symbolizing global data processing, internet connectivity, and tracking top channels worldwide."
+        },
+        "2ac5a8b28d1cf934a353c32e6722c1663834868959971043c00396192c8aff9e": {
+          "matches": true,
+          "reason": "Shows hands typing on a computer keyboard, meaningfully related to the digital and online theme of YouTube channels and data mapping."
+        },
+        "dfc261ecbc184f23c4c31bc7c55de899c2605dd8247a818042cdc891be0bf025": {
+          "matches": true,
+          "reason": "This frame shows a person by the water, which aligns well with the musical and global themes of the video."
+        },
+        "8095f00be08c692fa93ec63650143cd885ffd8bce353c68f3f16918c93e5ece2": {
+          "matches": true,
+          "reason": "This frame shows someone playing a musical instrument near the water, directly connecting to the topic of music being a unifying force."
+        },
+        "da77974aa3aaec083513f0c94eac90737a59139165acdee257de77d1ff7fe6ca": {
+          "matches": true,
+          "reason": "This frame displays gentle waves hitting a shore, serving as relevant scenic B-roll."
+        },
+        "1178fa3f46514f9e21f34a91115cb1ceddba21785e4c414b2c72f54de19b499b": {
+          "matches": true,
+          "reason": "This frame displays audio editing software on a laptop, which directly relates to the music and digital content creation context of the video."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "edit_analysis": {
+        "video_sha256": "8b3c405e59b3cc46b5fc90f819ef5c1f45ceb99461f220848300ebe7f2de32e9",
+        "duration_seconds": 24.25,
+        "cut_times": [
+          7.463672
+        ]
+      },
+      "video_sha256": "8b3c405e59b3cc46b5fc90f819ef5c1f45ceb99461f220848300ebe7f2de32e9",
+      "completed_at": "2026-12-26T18:59:57.437743+00:00",
+      "source_story_urls": [
+        "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/"
+      ],
+      "rendered_pixabay_creators": [
+        "Coverr-Free-Footage",
+        "Nerd_Nonsense",
+        "blackmarketmusic",
+        "ninosouza",
+        "padrinan",
+        "spoot"
+      ]
     },
     "416eaa0d60214ef6": {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -23238,9 +23289,12 @@
       "discovered_at": "2026-12-21T17:56:41.002433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1813db0ef3f6b6ef",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:57.173947+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T18:59:57.492560+00:00",
+      "blocker": "Evidence quote not found in fetched source"
     },
     "2c57cfd9548cf652": {
       "title": "Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world",
@@ -23254,9 +23308,12 @@
       "discovered_at": "2026-12-21T17:56:41.198112+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2c57cfd9548cf652",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-21T17:56:57.352906+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T19:00:05.335006+00:00",
+      "blocker": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
     },
     "eb9986f48fc40103": {
       "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
@@ -33755,60 +33812,236 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Downloaded source has no original audio or video"
+    },
+    "6cd0156d7c6a0080": {
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T18:44:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T18:58:44.470962+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6cd0156d7c6a0080",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:20.813502+00:00",
+      "attempts": 0
+    },
+    "5a7e27accb2a3750": {
+      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute - WHEC.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckEzQng3T1VyckNYWURYajU1SkZ4aXdZc3lLSTVBMFpyb0p3clgxcUFQaTAyb3IxVXdlZnl6QXVLaW4wMm16Nm93T0VXSXFzMXcwQU1yb2JRNV9Wb1ZMMmpxYlV2MTBoZWlhZ0VZRHAwcjcwZUpUTFduTDl2R2hiZlUxd2QzSHNONHdBdm9vRms4WXJjdGh6Mi1kd1Q3UjNqMlBMcTdCRTh6cmpOSFh4M1JJaGx3Z09seTBWbG1ReXcxTGhDM193UEhB?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T15:04:56+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T18:59:15.079875+00:00",
+      "id": "5a7e27accb2a3750",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:21.169889+00:00",
+      "attempts": 0
+    },
+    "3ffb67c99287a762": {
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T17:24:30+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T18:58:44.915556+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3ffb67c99287a762",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:21.361701+00:00",
+      "attempts": 0
+    },
+    "bfa413381b78b4cf": {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T17:10:46+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T18:58:43.321715+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "bfa413381b78b4cf",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:21.564585+00:00",
+      "attempts": 0
+    },
+    "481ed08b0b318246": {
+      "title": "Trumpiana: Red cross, blue cross, hot cross buns! - The Times of India",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3hVVHBJWEc3REJaZ2wzVWxMbWFYWG9PcWd3OGU1N2ZZZHZ3b2Fhc0c1WEpXVGdUcXlTSGJ4bUZxeEY0SHZqV1RkbEV6OXZkaFFNdGdZOGJoSHZpTTd4dWdmX3RrNTVOTWpRTXl3N1BWS1JDeDhhUFB1a2dFa2t3amhPWW9LWUJ1SmtiTXpqc09Oa1BTMllZV0xQd0tHR3FRQzRmOHU0bmNxTjJPSWttTzlqMHdWdFnSAbwBQVVfeXFMT1FkQjFvRGdVbXk5MmV5QjE2ZVJ1R2tnUnJGVEVYMTctaVFDU1NPekVwMUVtajUtVEhIOFE2V21sei1lN0thTEJJMTZ0ZmlfSkVSQlNiLUFTb2F1OG9vWEQtSzlZSndweTc4TDA0eGJkcUI4bmhzY0NZREFNTFBMSjhyMFF2eHF6ODNFVFlscVNjOXFybUY0OXZQc21UZXB5QWZBNzZLOFpwQTkzcXhlcXpDSHZYRzdHNUJvOHI?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T14:08:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T18:59:16.176789+00:00",
+      "id": "481ed08b0b318246",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:21.799355+00:00",
+      "attempts": 0
+    },
+    "8c3eac6d0efdc71c": {
+      "title": "'Sickos' and 'barbarians': Trump calls out violent criminals in Christmas rant - WJAR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcnYzNjAxUFdEOUM2Vkgwcjg5TDBVWkNsWmNUMWN0dVl0UmxZNkt5UWJnS0NXcVZWYlVMVm1vLWpLV2s1dERvVUJQbkRfRVpfUkFoMURuc2ZYVERFd19ZeGtQQ1pGeTltNGc4bFBWNmdHOWRZQzlpOFl1UG5leFNJbC1FV0Z2Nm5kZXhsOHBhbmRjV2w5VXVYaWtuT2FyY1puOVp4bmlhVHc4SjhjMXdhSDR6cW1CVktBbm14STVOSlh6eHBSRGpqeVZvaGlxNFUtMXRNYjVNcHRsTUdLZndOSEM2SEhlR0FyNjZmUGRkdEQwck0zeVlkemZyN3RqTzk0UDhrLTRMeW52WEhyRUdKc3NvWUE2WjNwTVhkaW90andkU3hPVU05clpYVHRCZzFxNGpiSjVRV2dlZEw1WFdBV1FZTFJpS2NqMGRlRGNwOWFVeVJyNzBNQU9B?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T14:07:45+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T18:59:13.410827+00:00",
+      "id": "8c3eac6d0efdc71c",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:22.062852+00:00",
+      "attempts": 0
+    },
+    "7e5bb2c9edcb379f": {
+      "title": "Mathematicians asked OpenAI to explain its AI discovery. No one was willing to do so — scientists suspect the company itself doesn't understand them - dev.ua",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQnY3M0xGbXdJSk5iZ3lVb1QtNXJ0a0NITV9oZXluZXktb0hSbi1EOFFBbXdnVENhbnJoTWk1ZFFLRWNwcVpXSlA1eXZUMlNyX09CdzMtSzlGRVQtM3pDNDJGMVZuSndaM2pvbjk1MHVCSHE5ZmFOQktmeUxPU0E2bTE0dHo0dWN4YVhkNmZXZzhuNTBk?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T18:59:06.609523+00:00",
+      "id": "7e5bb2c9edcb379f",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:22.556953+00:00",
+      "attempts": 0
+    },
+    "b4154ce8e3f0ed61": {
+      "title": "Lulamba becomes joint-youngest King George winner",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T18:59:09.106374+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b4154ce8e3f0ed61",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:22.734879+00:00",
+      "attempts": 0
+    },
+    "516e237ae676a105": {
+      "title": "Boundary pegs removed after injury to Root",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T18:59:09.272673+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "516e237ae676a105",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:22.893063+00:00",
+      "attempts": 0
+    },
+    "59872ec58950f95d": {
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T18:59:09.497806+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "59872ec58950f95d",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:23.109129+00:00",
+      "attempts": 0
+    },
+    "3320998aa17182a3": {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T18:59:05.266512+00:00",
+      "id": "3320998aa17182a3",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:23.354324+00:00",
+      "attempts": 0
+    },
+    "d122fb61446953c8": {
+      "title": "Otto Hahn - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGc3JBTldxOWpaWmNkOVdvdTh5REZ1eGV0bUE3a2JjdnNRa1dhdTdZRkdrd0NoQ01RbG1IVzZVX01MMmtpcGt3Y09wRHlCU1VkVmw3RUJGS1p0UQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T18:59:05.832535+00:00",
+      "id": "d122fb61446953c8",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T18:59:23.445477+00:00",
+      "attempts": 0
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 14,
-    "pixabay": 6
+    "ai": 19,
+    "pixabay": 8
   },
   "content_cycle_index": 1,
   "content_batch": {
     "category": "creators",
-    "completed": 1,
+    "completed": 2,
     "story_keys": [
-      "have you heard ishowspeed gets his kicks twitch chat gets into gta vi and bereal gets a new ceo"
+      "have you heard ishowspeed gets his kicks twitch chat gets into gta vi and bereal gets a new ceo",
+      "the creator universe shows the biggest youtube channels of 2026 in every country"
     ],
     "media_hashes": [],
     "source_urls": [
-      "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/"
+      "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/",
+      "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/"
     ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T18:54:59.639730+00:00",
+    "started_at": "2026-12-26T18:59:23.500638+00:00",
     "attempted_ids": [
-      "9d49d9fc8c4b09f4",
-      "a5b0b08da94c44d8",
-      "dd7351194f502846",
-      "6b2d31e62361a97a",
-      "a48b1c4a5ea2aa4c"
+      "a48b1c4a5ea2aa4c",
+      "1813db0ef3f6b6ef",
+      "2c57cfd9548cf652"
     ],
     "completed_ids": [
-      "6b2d31e62361a97a"
+      "a48b1c4a5ea2aa4c"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "6b2d31e62361a97a": 2,
-      "a48b1c4a5ea2aa4c": 9
+      "a48b1c4a5ea2aa4c": 2,
+      "1813db0ef3f6b6ef": 3,
+      "2c57cfd9548cf652": 0
     },
-    "attempted": 5,
+    "attempted": 3,
     "completed": 1,
-    "local_fallback": "attempt_budget_exhausted",
-    "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 3,
-      "eligible": 3,
-      "attempted": 3,
-      "already_tried": 0,
-      "metadata_rejected": 0
-    },
-    "finished_at": "2026-12-26T18:56:26.272246+00:00",
-    "deferred_draft_ids": [
-      "a48b1c4a5ea2aa4c"
-    ],
-    "gemini_request_attempts": 11
+    "finished_at": "2026-12-26T19:00:44.284807+00:00",
+    "local_fallback": "not_needed",
+    "gemini_request_attempts": 5
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -34094,6 +34327,23 @@
           "text": "Creator Industry Updates: iShowSpeed Sneakers and GTA VI Twitch Chat Mods\n\nA quick look at iShowSpeed's new sneaker line inspired by Japanese bullet trains and a streamer integrating Twitch chat inside Grand Theft Auto VI.\n\nSources:\nhttps://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/\n\nFootage credits:\nrocky_lonse | Pixabay | https://pixabay.com/videos/id-188159/ | https://pixabay.com/service/license-summary/ | Edited for this video\nKanenori | Pixabay | https://pixabay.com/videos/id-205346/ | https://pixabay.com/service/license-summary/ | Edited for this video\nCoverr-Free-Footage | Pixabay | https://pixabay.com/videos/id-3627/ | https://pixabay.com/service/license-summary/ | Edited for this video\nzillurrahman1 | Pixabay | https://pixabay.com/videos/id-133077/ | https://pixabay.com/service/license-summary/ | Edited for this video\nninosouza | Pixabay | https://pixabay.com/videos/id-26619/ | https://pixabay.com/service/license-summary/ | Edited for this video\nActivedia | Pixabay | https://pixabay.com/videos/id-1360/ | https://pixabay.com/service/license-summary/ | Edited for this video\n\n#Creator #Industry #Updates #iShowSpeed #Sneakers #ZENTRPulse",
           "status": "DELIVERED",
           "message_id": 170
+        }
+      ]
+    },
+    "51227bf1dd8375731d7199b587bdfbece13b2fc65cf42e40da4e4f815ffa6fef": {
+      "status": "DELIVERED",
+      "video_sha256": "8b3c405e59b3cc46b5fc90f819ef5c1f45ceb99461f220848300ebe7f2de32e9",
+      "started_at": "2026-12-26T19:00:46.524341+00:00",
+      "message_id": 171,
+      "completed_at": "2026-12-26T19:00:51.975832+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": [
+        {
+          "text": "Mapping the World's Biggest YouTube Channels of 2026\n\nAn explainer detailing AIR Media-Tech's Creator Universe 3D globe visualizing top YouTube channels across 242 countries.\n\nSources:\nhttps://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/\n\nFootage credits:\nNerd_Nonsense | Pixabay | https://pixabay.com/videos/id-201404/ | https://pixabay.com/service/license-summary/ | Edited for this video\nninosouza | Pixabay | https://pixabay.com/videos/id-26537/ | https://pixabay.com/service/license-summary/ | Edited for this video\npadrinan | Pixabay | https://pixabay.com/videos/id-9038/ | https://pixabay.com/service/license-summary/ | Edited for this video\nCoverr-Free-Footage | Pixabay | https://pixabay.com/videos/id-3188/ | https://pixabay.com/service/license-summary/ | Edited for this video\nspoot | Pixabay | https://pixabay.com/videos/id-30902/ | https://pixabay.com/service/license-summary/ | Edited for this video\nblackmarketmusic | Pixabay | https://pixabay.com/videos/id-122737/ | https://pixabay.com/service/license-summary/ | Edited for this video\n\n#Mapping #the #World #Biggest #YouTube #ZENTRPulse",
+          "status": "DELIVERED",
+          "message_id": 172
         }
       ]
     }
