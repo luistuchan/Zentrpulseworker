@@ -12522,12 +12522,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:35.389505+00:00",
       "id": "7a6fce276f300808",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:20:45.279454+00:00",
       "attempts": 2,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-08T04:23:16.897683+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0711efc1a7dba391": {
       "title": "Culture Calendar: The New Trend in Brand Marketing - Agency Reporter",
@@ -12540,12 +12540,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:35.488450+00:00",
       "id": "0711efc1a7dba391",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:20:45.371815+00:00",
       "attempts": 1,
       "source_pipeline_version": 5,
       "last_attempt_at": "2026-12-08T04:22:52.320628+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "adef5c9965129906": {
       "title": "\"The Heat Of The Physical Activity Activated The Decaying Human Fluids\": This Woman Thought She Was Sharing A Relatable Story About Her Pilates Class, But Her Post Left The Internet In Shambles - BuzzFeed",
@@ -12576,7 +12576,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:38.916284+00:00",
       "id": "32839eaf71358833",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:20:45.742608+00:00",
       "attempts": 4,
       "source_pipeline_version": 6,
@@ -12699,7 +12699,8 @@
           "reason": "The footage shows a generic blue glass skyscraper and cloudy sky, which is too unrelated and generic for the specific video topic."
         }
       },
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cb3d49fdcb5d1707": {
       "title": "Jarret and Raja Productions Shark Tank Update – Shark Tank Season 7 - Shark Tank Blog",
@@ -12795,12 +12796,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:20:39.181749+00:00",
       "id": "501feaaedc8025ae",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:20:45.985723+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:21:35.628813+00:00",
-      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 50 words; need 54-90 for 30 seconds",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8e7e28c10830820b": {
       "title": "India’s Modi mocked over staged ‘act of devotion’",
@@ -13257,12 +13259,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.461513+00:00",
       "id": "f54ac3be4bc9d998",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:22:52.155782+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-13T08:21:45.409568+00:00",
-      "recovery_reason": "Script length outside target range: 43 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 43 words; need 54-90 for 30 seconds",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "51cacd6044bf299f": {
       "title": "Fred again.. Brings His Live Show To India For The First Time With Three Major Concerts - That Eric Alper",
@@ -13275,7 +13278,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-08T04:22:47.587521+00:00",
       "id": "51cacd6044bf299f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-08T04:22:52.272139+00:00",
       "attempts": 4,
       "source_pipeline_version": 6,
@@ -13458,7 +13461,8 @@
           "reason": "The footage features a musician playing an acoustic guitar during a live performance setup, relevant to the concert-themed video."
         }
       },
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "38240a4c5a47e58b": {
       "title": "The Nigerian girls filming their way back to school",
@@ -14520,9 +14524,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:23.565613+00:00",
       "id": "3271aa76bcebf83f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-10T12:06:33.006543+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ae46e29a32a57ae5": {
       "title": "The Next Cost Curve in Biology: Predictions Meet Petri Dishes - CSIS | Center for Strategic and International Studies",
@@ -14817,12 +14822,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:06:27.632941+00:00",
       "id": "a00988d6635ff933",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-10T12:06:33.393742+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T01:42:24.691944+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5f395ae519e72744": {
       "title": "Nigeria demands justice after citizen is shot dead by South African police",
@@ -15247,12 +15253,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:50.871087+00:00",
       "id": "f8a8c7e5bdd39bec",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-10T12:18:55.992026+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T21:01:08.726914+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "13624010b1453f64": {
       "title": "Korea's PHANTOM OF THE OPERA Producer Says the Country Needs Three or Four More 1,500-Seat Musical Theaters - NewsBreak: Local News & Alerts",
@@ -15265,7 +15271,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-10T12:18:51.155098+00:00",
       "id": "13624010b1453f64",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-10T12:18:56.152461+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -15347,7 +15353,8 @@
           "matches": false,
           "reason": "An exterior view of a large white mosque is culturally and contextually unrelated to musical theater venues in South Korea."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "eb129eddc128e9d5": {
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
@@ -15699,12 +15706,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T00:39:14.158921+00:00",
       "id": "593be881b4040e0f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-11T00:39:20.191757+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T21:02:01.420369+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5b6b55f7a19b2fd2": {
       "title": "Raging floods deluge parts of northeast Afghanistan",
@@ -15975,12 +15983,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T02:25:56.715099+00:00",
       "id": "3a1183a0d7846f0d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-11T02:26:03.117731+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T15:50:39.303761+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c5eb096928803663": {
       "title": "Who is Time Person of The Year Dario Amodei?",
@@ -16092,12 +16101,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-11T05:03:42.152966+00:00",
       "id": "421db2485944a785",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-11T05:03:49.039749+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T15:50:57.607569+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "22ff19087c67453a": {
       "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
@@ -16290,9 +16300,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:03.193316+00:00",
       "id": "62571d2216504a16",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-12T20:54:13.582585+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8f1dd291330a0cb7": {
       "title": "Where to Watch Broadway Online: The Theater Lover’s Guide to Streaming - Broadway Direct",
@@ -16305,12 +16316,13 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:06.959066+00:00",
       "id": "8f1dd291330a0cb7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-12T20:54:13.690457+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T07:30:16.966459+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8bfc4437aa6e5ab9": {
       "title": "Patti LaBelle to Perform at Miramar Cultural Center - NewsBreak: Local News & Alerts",
@@ -16341,9 +16353,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:08.030525+00:00",
       "id": "a32845891d965d35",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-12T20:54:13.912558+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8385e083b67238c9": {
       "title": "Italian police fire water cannon as clashes erupt at Rome protest",
@@ -16724,9 +16737,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:57:08.939267+00:00",
       "id": "1732a178fabaccd2",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-12T21:57:12.962205+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aa1e27cd69465c32": {
       "title": "Marti Pellow’s Scrooge Musical Canceled at Last Minute, New Opening Date and Refund Details Revealed - Aktualita.co",
@@ -16739,9 +16753,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T21:57:09.189790+00:00",
       "id": "aa1e27cd69465c32",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-12T21:57:13.067645+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "bb4b9f9630456782": {
       "title": "French right-wing mayor to hold first major presidential campaign rally",
@@ -17113,9 +17128,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T05:26:52.642451+00:00",
       "id": "f1f1352dc6881a03",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-13T05:26:59.967979+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "32397e4c7258f228": {
       "id": "32397e4c7258f228",
@@ -18443,12 +18459,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-13T09:24:10.747540+00:00",
       "id": "2590bda5264340cb",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-13T09:24:22.215929+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T17:58:33.587508+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ecccf2fae52167bf": {
       "title": "Photos: Drought and war leave Darfur struggling for survival",
@@ -18575,9 +18591,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T10:32:12.437926+00:00",
       "id": "5868ad3cbf4e7c68",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-13T10:32:18.162964+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "87a7c9931a535bc9": {
       "title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
@@ -18872,9 +18889,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-13T11:57:53.182340+00:00",
       "id": "909abb2bc3bdba00",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-13T11:57:59.260834+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e46b1b426d6bf8e3": {
       "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Yahoo",
@@ -19933,12 +19951,12 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:34.969312+00:00",
       "id": "f3631909f3244b5e",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:50.342432+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T17:58:58.771899+00:00",
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 503; no paid fallback attempted"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aaa1ae06fb6f3f87": {
       "title": "Bouma Ending Explained: What really happens at Rose Villa? The shocking climax decoded - Mathrubhumi English",
@@ -19951,7 +19969,7 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:35.167540+00:00",
       "id": "aaa1ae06fb6f3f87",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:50.530175+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -20013,7 +20031,8 @@
           "matches": false,
           "reason": "Generic cooking footage showing a red onion being chopped, irrelevant to the video's horror/thriller plot summary."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "79e4525ea0d622a6": {
       "title": "Marvel: Who Made Shang-Chi’s Ten Rings? The Answer Is Hidden In The Flop Movie - Koimoi",
@@ -20026,9 +20045,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:35.340528+00:00",
       "id": "79e4525ea0d622a6",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:50.694203+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2577ad08055d7af1": {
       "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -20400,12 +20420,13 @@
       "headline_score": 1,
       "discovered_at": "2026-12-16T01:47:40.159418+00:00",
       "id": "e580e9a3e2ef2d9e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:51.430131+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-21T08:52:44.045402+00:00",
-      "recovery_reason": "Script length outside target range: 39 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 39 words; need 54-90 for 30 seconds",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "bdd346f86efa7ed9": {
       "title": "Mechanical Gaming Microphone Market Forecast to 2035, Driven by Creator Economy and Premium Audio Demand - IndexBox",
@@ -20418,9 +20439,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:36.060952+00:00",
       "id": "bdd346f86efa7ed9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:51.628019+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "93bcefd7feba5075": {
       "title": "CEO Janice Chin's significance lies in steering a traditional news aggregation app into a creator-driven media ecosystem - Newswav",
@@ -20433,9 +20455,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:36.310910+00:00",
       "id": "93bcefd7feba5075",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:51.865274+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4c1f6b4c794a1ce6": {
       "title": "Researchers identify vascular mechanism linking osteoarthritis and hypertension - News-Medical",
@@ -20478,9 +20501,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:40.724530+00:00",
       "id": "4a49f9fccad08748",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:52.223064+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5400cee7472e92a7": {
       "title": "Round ‘Midnight’: How YouTube creator Todrick Hall hopes to bring his hit downtown musical to Broadway - Gold Derby",
@@ -20493,9 +20517,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:41.056061+00:00",
       "id": "5400cee7472e92a7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:52.428642+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0b4329cf2f44b81b": {
       "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos - Business Insider",
@@ -20508,9 +20533,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:47:41.265277+00:00",
       "id": "0b4329cf2f44b81b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:47:52.624405+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2670313962f63982": {
       "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
@@ -21020,7 +21046,7 @@
       "discovered_at": "2026-12-16T01:54:36.740049+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "58177af939090e48",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:49.730281+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -21107,7 +21133,8 @@
           "reason": "A timelapse of a flower blooming is completely unrelated to YouTube channel banners and video branding."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "981f4b5c35d91e2e": {
       "title": "2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights",
@@ -21121,12 +21148,13 @@
       "discovered_at": "2026-12-16T01:54:36.871675+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "981f4b5c35d91e2e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:49.848121+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-23T21:04:33.514413+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c5ca719d1fa4baa5": {
       "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
@@ -21140,12 +21168,13 @@
       "discovered_at": "2026-12-16T01:54:36.994346+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c5ca719d1fa4baa5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:49.958693+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T21:32:00.433239+00:00",
-      "stock_reviews": {}
+      "stock_reviews": {},
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "814ab701ac8d21cc": {
       "title": "Karan Johar on ending 'Koffee', single parenting and AI",
@@ -21522,12 +21551,13 @@
       "discovered_at": "2026-12-16T01:54:41.054704+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b72d44688771650c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:50.608358+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T22:20:49.564949+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Source text missing, too short, or blocked",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "eb9635f6482c5ff0": {
       "title": "Teenager Self becomes second-youngest main-draw winner",
@@ -21678,12 +21708,13 @@
       "discovered_at": "2026-12-16T01:54:41.247828+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "75b3a12502e511b1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:50.792894+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-22T22:21:16.618153+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0c6cd42852c4f47c": {
       "title": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater - Yahoo",
@@ -21696,9 +21727,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:42.305095+00:00",
       "id": "0c6cd42852c4f47c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:50.907677+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e07d84db143968be": {
       "title": "Grammy Nominations 2027: New Categories, Ceremony Date And Most Awarded Artists Of All Time | NileFM | EGYPT'S#1 FOR HIT MUSIC - NileFM",
@@ -21711,9 +21743,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:42.495766+00:00",
       "id": "e07d84db143968be",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:51.086299+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8d857459b0d74377": {
       "title": "Auditoria brings immersive sound to Eid Al Etihad celebrations - LSi Online",
@@ -21726,9 +21759,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-16T01:54:42.622980+00:00",
       "id": "8d857459b0d74377",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-16T01:54:51.205851+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d30de8895a71880f": {
       "title": "Two more ships attacked in Hormuz as Iran remains defiant",
@@ -22013,9 +22047,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:50:38.374213+00:00",
       "id": "44d2463fc2821d95",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:01.377219+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ccb5b309e9107c17": {
       "title": "Avengers: Doomsday Ending Explained: The Table Is Set for Secret Wars in 4 Ways - ComicBook.com",
@@ -22028,9 +22063,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:50:38.770240+00:00",
       "id": "ccb5b309e9107c17",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:01.581863+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "bb4e125baaf589bd": {
       "title": "What Happens in the Avengers: Doomsday Post-Credits Scene? The Red Hulks, Dinosaurs and Secret Wars Clue Explained (Spoilers) - JubileeCast",
@@ -22043,9 +22079,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:50:39.493033+00:00",
       "id": "bb4e125baaf589bd",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:01.869952+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a5b9b5ad21cb940a": {
       "title": "Why was Anthropic's 'Claude-led' CRISPR-like discovery controversial? What it means for the Conjectures - Nacionale",
@@ -22073,9 +22110,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-21T08:50:43.946668+00:00",
       "id": "b47f80566a5428d4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:02.284170+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6d08465b7b299c2b": {
       "title": "I asked an AI bot to make my phone calls. Here's what happened",
@@ -22229,7 +22267,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:48.908809+00:00",
       "id": "61f3dd176f4b5c53",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:03.408612+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -22395,7 +22433,8 @@
           "matches": false,
           "reason": "This is a close-up portrait of a woman looking down, offering no contextual connection to spray tanning or the bond between Andrew Garfield and Jude Law."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e31bab802913aaf0": {
       "title": "Music - Theories of musical meaning since the 19th century - Britannica",
@@ -22408,9 +22447,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:49.454992+00:00",
       "id": "e31bab802913aaf0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:03.565429+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c8938d3484bf1e23": {
       "title": "Watertown HS can't replace banned 'Flashdance,' but community theater can - Milwaukee Journal Sentinel",
@@ -22423,9 +22463,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:49.685326+00:00",
       "id": "c8938d3484bf1e23",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:03.779203+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "19face142a29230e": {
       "title": "Outlander is heading to the Spanish stage: a musical production is in the works - Winter is Coming",
@@ -22438,9 +22479,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:50:50.147563+00:00",
       "id": "19face142a29230e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:51:03.994346+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4ce3d0e2ba6af6ef": {
       "title": "Iran’s security establishment is taking over rationing and losing cover",
@@ -22552,9 +22594,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:56:35.176914+00:00",
       "id": "2e83aa0cd99b219f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:56:58.112089+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8c879382233d945c": {
       "title": "Avengers: Doomsday Post-Credit Scene, Explained - How Are Hulk & Dinosaurs Connected To Secret Wars? - Koimoi",
@@ -22567,9 +22610,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:56:35.766046+00:00",
       "id": "8c879382233d945c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:56:58.334639+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a740b53fd0210b81": {
       "title": "Avengers: Doomsday Post-Credits Scenes Explained: Red Hulks, Devil Dinosaur And What They Mean For Secret Wars - International Business Times Australia",
@@ -22582,9 +22626,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T08:56:37.036865+00:00",
       "id": "a740b53fd0210b81",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:56:58.649572+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6eec44e877c4a81f": {
       "title": "TikTok’s next original microdrama is a festive fright",
@@ -22598,12 +22643,13 @@
       "discovered_at": "2026-12-21T08:56:38.704464+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6eec44e877c4a81f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:56:58.776421+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-25T21:07:47.289984+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6b2d31e62361a97a": {
       "title": "Have you heard? iShowSpeed gets his kicks, Twitch chat gets into ‘GTA VI’, and BeReal gets a new CEO",
@@ -23043,7 +23089,7 @@
       "discovered_at": "2026-12-21T08:56:45.212708+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1cdab71977209f86",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:56:59.924577+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -23113,7 +23159,8 @@
           "matches": false,
           "reason": "Blank black frame provides no visual context."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "523d80e7711e9ac4": {
       "title": "Professional & disciplined England is just what was needed - Agnew",
@@ -23127,7 +23174,7 @@
       "discovered_at": "2026-12-21T08:56:45.376102+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "523d80e7711e9ac4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:57:00.075164+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -23197,7 +23244,8 @@
           "matches": true,
           "reason": "The image shows intricate clockwork gears operating with precision, which effectively serves as a visual metaphor for discipline, a new regime, and a well-oiled system matching the video context."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "452062ea85a67839": {
       "title": "Introducing Claude Conjectures - Anthropic",
@@ -23255,9 +23303,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:46.873394+00:00",
       "id": "5d6ee0f0e95ec573",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:57:00.804407+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d791790d9483a7a4": {
       "title": "Blue Square Marks 15 Years With 9 Million Visitors: Nol Universe's Hit-Driven Plan - 매일경제",
@@ -23270,9 +23319,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:47.078608+00:00",
       "id": "d791790d9483a7a4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:57:00.998753+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c799ce9a60b560c9": {
       "title": "Music festival - Britannica",
@@ -23285,9 +23335,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T08:56:47.155526+00:00",
       "id": "c799ce9a60b560c9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T08:57:01.071361+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "299130c188e741a1": {
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -23399,9 +23450,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T17:56:38.705073+00:00",
       "id": "8d91768426ca0576",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:56.700353+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "dddb1b303b59fe60": {
       "title": "‘Avengers: Doomsday’ Post-Credits Scene Explained: A Deep Dive Into Marvel’s Wild ‘Secret Wars’ Tease - Screen Realm",
@@ -23414,9 +23466,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-21T17:56:39.658825+00:00",
       "id": "dddb1b303b59fe60",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:56.891697+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5ec44bd284dd0f25": {
       "title": "Avengers: Doomsday Post-Credits Scenes Explain What Happens Before Secret Wars - NewsBreak: Local News & Alerts",
@@ -23429,9 +23482,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-21T17:56:34.893859+00:00",
       "id": "5ec44bd284dd0f25",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:57.077407+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1813db0ef3f6b6ef": {
       "title": "TikTok wants you to spend the holidays in its DMs",
@@ -23445,12 +23499,13 @@
       "discovered_at": "2026-12-21T17:56:41.002433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1813db0ef3f6b6ef",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:57.173947+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T18:59:57.492560+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2c57cfd9548cf652": {
       "title": "Nathan for burritos: ‘You Can See Everything’ star is helping Chipotle make it in this competitive world",
@@ -23464,12 +23519,13 @@
       "discovered_at": "2026-12-21T17:56:41.198112+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2c57cfd9548cf652",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:57.352906+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T19:00:05.335006+00:00",
-      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. No relevant publisher articles found",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "eb9986f48fc40103": {
       "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
@@ -23769,9 +23825,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:46.435160+00:00",
       "id": "0f56674fc33114ca",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:58.516155+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6239af61913d3b42": {
       "title": "First Date announces cast for Wakefield production - Northern Arts Review",
@@ -23784,9 +23841,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:47.997109+00:00",
       "id": "6239af61913d3b42",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:58.647484+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aec18ce9133eac96": {
       "title": "Swan Lake ballet tickets in Palma de Mallorca 2027 - KarloBag.eu",
@@ -23799,9 +23857,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:48.174564+00:00",
       "id": "aec18ce9133eac96",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:58.764367+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ad46d7b9b373b910": {
       "title": "Qatar Al Thuraya nurtures talent and national identity among QF students - The Peninsula Qatar",
@@ -23814,9 +23873,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-21T17:56:48.348637+00:00",
       "id": "ad46d7b9b373b910",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-21T17:56:58.927234+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4a07bab7e9adda8c": {
       "title": "North Korea adopts new measures to strengthen nuclear arsenal",
@@ -23928,9 +23988,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:00:40.937560+00:00",
       "id": "16cb282d5cae3b09",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:08.398134+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "556401faa68ef12d": {
       "title": "'Avengers: Doomsday' is full of secret cameos and Easter eggs. These are the biggest surprises. - Yahoo",
@@ -23943,9 +24004,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:00:41.311098+00:00",
       "id": "556401faa68ef12d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:08.628944+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a5af9db2d2f76c48": {
       "title": "What is Battleworld in Avengers: Doomsday? Decoding Doctor Doom's world, hidden Easter eggs and major Secr - The Economic Times",
@@ -23958,9 +24020,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:00:42.178018+00:00",
       "id": "a5af9db2d2f76c48",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:08.908104+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "eb249f43cafc4d3b": {
       "title": "Top 5 Branded Videos of the Week: MrBeast haters, hooligans, and homicide",
@@ -24012,9 +24075,10 @@
       "discovered_at": "2026-12-22T00:00:48.924483+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "086aceeec2c4a790",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:09.451078+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6ee5480bc4a144ab": {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -24028,11 +24092,11 @@
       "discovered_at": "2026-12-22T00:00:49.814924+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6ee5480bc4a144ab",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-22T00:01:09.628787+00:00",
-      "attempts": 1,
+      "attempts": 2,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T19:16:09.381318+00:00",
+      "last_attempt_at": "2026-12-26T21:37:14.852005+00:00",
       "stock_reviews": {
         "6b72a508965c370251c345ba5dfce8e7398fc9e181b379cae9af6cde1a12a347": {
           "matches": false,
@@ -24113,9 +24177,45 @@
         "73018620f474e976a49024d5aa3eae29e72654020d7f7e20ced5338da16eff14": {
           "matches": true,
           "reason": "The footage displays a fire burning, directly supporting the metaphor about discovering fire referenced in the script."
+        },
+        "559efa2720fc0a211e6b79ba5fbb1ff3569704e92957cc828a8b468448ca177b": {
+          "matches": false,
+          "reason": "The candidate image is completely black and contains no usable visual information."
+        },
+        "96a4e119b20b9ac49b5422788763e0919856982bfc3becbd2eb8adeb14ad674c": {
+          "matches": false,
+          "reason": "Smoke or vapor against a dark background is too abstract and does not clearly relate to the topic of AI costs or discovering fire."
+        },
+        "2743572af46357d8b389119bb9294797f836ec6b835ee022abb11818035514be": {
+          "matches": false,
+          "reason": "Vapor rising from a glass is too abstract and disconnected from the narrative about AI model costs and fire."
+        },
+        "2d469c561dc93813c33aba695c475397b942f7b21228c4e3d849081456ac4fc4": {
+          "matches": false,
+          "reason": "Clouds over a treeline depict an outdoor landscape unrelated to the core themes of AI, tech costs, or fire."
+        },
+        "6bf48ea02af0830f1b0cfcc7ed2c854ae1370e44014aea13a96bb3bedbdbdb51": {
+          "matches": false,
+          "reason": "Shows volcanic activity and flowing lava, which does not relate to the video topic about AI costs or Microsoft CEO."
+        },
+        "896e849ff03634281cd6486cdb25107662feba5f44271f628f94c3f3cb3a07c0": {
+          "matches": false,
+          "reason": "Shows heavy smoke in the sky over a landscape, which is unrelated to the video topic of AI and its hidden costs."
+        },
+        "2ee5c6905c142d15cad9bbd9f42eec78357943ac8c58601d3e5aaaa2068693dd": {
+          "matches": false,
+          "reason": "Shows a smoky sky with a hazy sun over a horizon, which is not meaningfully related to the topic of AI models and taxes."
+        },
+        "318e056c85a1de5a7db06bee6106dd5add4a34c491d0f7d18869af6cde4d62da": {
+          "matches": false,
+          "reason": "Shows a landscape at sunset or dusk with haze, which does not connect to the video topic regarding AI security costs and Microsoft."
+        },
+        "76fbc164f8259a3c816c5c0f941abfc18fc9690ee638611d4ce883b9e74c72fd": {
+          "matches": false,
+          "reason": "The image is completely black and does not provide any illustrative B-roll or visual context for the video topic."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "Output duration outside target tolerance"
     },
     "02801f9685855e98": {
       "title": "China vows measures against US laws to restrict AI chip exports",
@@ -24129,9 +24229,90 @@
       "discovered_at": "2026-12-22T00:00:49.987062+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "02801f9685855e98",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-22T00:01:09.790794+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T21:37:42.251208+00:00",
+      "stock_reviews": {
+        "c14ded9193c01a5ddfc2d820472a8c9b9c39623f47756fc489196bd34a97320f": {
+          "matches": true,
+          "reason": "The image shows a computer motherboard and CPU socket, which is relevant to semiconductors and AI chips."
+        },
+        "bf9fa3e75d420c4bba15310549ae01e3a3364d27d9aa49e2cacbc6d215239aac": {
+          "matches": true,
+          "reason": "The image shows a close-up of a computer processor chip, directly relating to the topic of AI chip exports and semiconductor trade."
+        },
+        "7b2ef214c5935a10adfb4afe21c8745211a312cecd57b30ca940b4877d761537": {
+          "matches": true,
+          "reason": "The abstract digital circuit and hardware visualization relates well to technology and AI chip discussions."
+        },
+        "2d7db54d690188bbc2f2d15e2c7fbe51a5e4676aae2e6bc9aba2239e140e2516": {
+          "matches": true,
+          "reason": "The image features a microchip processor mounted on a circuit board, making it directly relevant to the video topic."
+        },
+        "ffb55ceb584c63e841dcb8c1291c7981c505e3f0d1958e66687b0baa991f24b2": {
+          "matches": true,
+          "reason": "The frame shows a professional business meeting, which serves as suitable illustrative b-roll for corporate policies and trade disputes regarding technology."
+        },
+        "d3a0032710a2428ba770f3b84680b17ccb59db863bada41294acc970aa3d87da": {
+          "matches": true,
+          "reason": "The shot depicts business professionals walking outdoors, fitting well as corporate b-roll for international relations and trade discussions."
+        },
+        "fbb5faceac2e984a49a3a698a45cdb7a838cd224b7aaf7397e118bd173d698fe": {
+          "matches": false,
+          "reason": "The image is heavily blurred and out of focus, making it unsuitable for professional b-roll."
+        },
+        "d523dc713cdf53d854c7f887766f7897332d27897e7889793529d47596a2fa0d": {
+          "matches": true,
+          "reason": "An overhead shot of business people in a modern architectural complex works effectively as establishing b-roll for corporate or geopolitical news segments."
+        },
+        "4690ad65fbc1bd2443029fe9b93edcad1af70b5c51841e3d1f4976bbbb0902ce": {
+          "matches": true,
+          "reason": "The aerial view of a busy shipping port relates well to international semiconductor trade, export controls, and supply chain tracking discussed in the video."
+        },
+        "4c9efa3c16d40806dc8c09946a15576fa55a343b4ede8c48d109a4dde10a4b3e": {
+          "matches": true,
+          "reason": "Shows shipping containers being handled in a yard, effectively illustrating supply chain logistics and cargo management related to the topic of trade and chip exports."
+        },
+        "7176ef96197ae50620dd63b7bb51afcac3b4cf8e4377328c030a41e4eb9ba62d": {
+          "matches": true,
+          "reason": "An overhead shot of container terminals and cargo ships provides strong B-roll context for international shipping, trade measures, and export restrictions."
+        },
+        "2fa34e5e4eace57fcbacb6567849ac1c06835f5e360431a7fbe7d9b093297f8a": {
+          "matches": true,
+          "reason": "A cargo ship transporting containers on a waterway fits the overall theme of global trade and semiconductor supply chains."
+        },
+        "948e0d4154c0e74774365657e4616ce36e9b9e2e171e1a167573d7a95617584a": {
+          "matches": true,
+          "reason": "The warehouse setting with stacked pallets and forklift operations relates to semiconductor trade, logistics, and supply chain tracking."
+        },
+        "a2407d70d7fbd86dd7405cab7114ba51c089a5d9ea2b8af512102ec1017fcf39": {
+          "matches": false,
+          "reason": "Car parts stored on racks are irrelevant to the topic of AI chip export controls and semiconductor trade."
+        },
+        "91689a4bf40b53c67bd9f5bb67ef8df54f98542369d5a4e41ff7451b2df01345": {
+          "matches": true,
+          "reason": "A large warehouse or logistics facility interior directly supports the theme of tracking, inventory control, and supply chain management for hardware."
+        },
+        "f88e3f9758a14fdca6986aaa8effc31342395fb1676cfa8c39c7b3e3dddbcea6": {
+          "matches": true,
+          "reason": "A person scanning inventory or using a tracking device in a warehouse relates well to firm tracking and controls aimed at stopping smuggling of restricted goods."
+        },
+        "40793b51ec2628ccf117795c0d6d737bfce4a4e073a29c432ae4e07f56a9b144": {
+          "matches": false,
+          "reason": "Shows an industrial smoke stack at sunset, which is generic environmental/industrial footage unrelated to semiconductor trade or AI chip exports."
+        },
+        "cfda1ced44a3e7788dbbbbd5a7e965cfac3f0989e4e796f713c6f8ac85e1d1a4": {
+          "matches": false,
+          "reason": "Shows woodworking, which has no connection to AI chips, trade controls, or manufacturing regulations."
+        },
+        "60cad115703bf1963d340188944c9e8ec89abd2ee3cd3cc8136fd0c9f4d917e8": {
+          "matches": false,
+          "reason": "Shows a textile or yarn manufacturing facility, which is unrelated to semiconductor production and advanced AI chips."
+        }
+      },
+      "blocker": "Stock footage review allowance reached for this draft; saved progress"
     },
     "a2178def230ecb29": {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -24176,7 +24357,7 @@
       "discovered_at": "2026-12-22T00:00:56.178403+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "34a99a3853af9573",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:10.277667+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -24254,7 +24435,8 @@
           "matches": false,
           "reason": "This candidate shows a laptop with technical software and laboratory equipment, which does not relate to financial audits, legal appeal hearings, or sports."
         }
-      }
+      },
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "69a770c411fa7271": {
       "title": "Self, 17, wins thriller but Aspinall out of Worlds",
@@ -24268,12 +24450,12 @@
       "discovered_at": "2026-12-22T00:00:56.316139+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "69a770c411fa7271",
-      "status": "WAITING",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:10.405927+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T07:28:26.165712+00:00",
-      "blocker": "Script planning reached its three-request limit"
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "575c59ed72f82dfd": {
       "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
@@ -24335,9 +24517,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:00:58.631634+00:00",
       "id": "81a23658ac5d87b2",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:11.087517+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5cf4f9ad6acdd74b": {
       "title": "Swan Lake in Parma: tickets for Tchaikovsky's ballet with Fondazione Arena di Verona at Teatro Regio - KarloBag.eu",
@@ -24350,9 +24533,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:00:58.919367+00:00",
       "id": "5cf4f9ad6acdd74b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:11.358271+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "919d0b1fdcb54079": {
       "title": "Dellafuente announces five Madrid concerts in 2027 - KarloBag.eu",
@@ -24365,9 +24549,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:00:59.082911+00:00",
       "id": "919d0b1fdcb54079",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:01:11.510944+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "959979015e3d8f51": {
       "title": "Why Canada is asking citizens to keep cash on hand",
@@ -24479,9 +24664,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:06:45.277155+00:00",
       "id": "204bb348646fa49c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:07.756018+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9632815363f76c9e": {
       "title": "Avengers: Doomsday's Most Confusing Moments Explained - Looper",
@@ -24494,9 +24680,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:06:45.616228+00:00",
       "id": "9632815363f76c9e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:07.874093+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6e1dafff7a592044": {
       "title": "Avengers: Doomsday Easter Eggs: 10 Fun Hidden Scenes You Must Catch, From Kang's Helmet to Stan Lee's Nod - International Business Times Australia",
@@ -24509,9 +24696,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:06:45.890176+00:00",
       "id": "6e1dafff7a592044",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:08.149196+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "452a58c350e68317": {
       "title": "Tamara Joseph publishes 34-page document about the Ethan Klein affair, as he returns to H3 Podcast’s YouTube channel alone",
@@ -24525,9 +24713,10 @@
       "discovered_at": "2026-12-22T00:06:51.790476+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "452a58c350e68317",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:08.381988+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "878ab858e63f195b": {
       "title": "As sponsored post rates rose in 2026, the biggest creators got the biggest raises",
@@ -24541,9 +24730,10 @@
       "discovered_at": "2026-12-22T00:06:51.957976+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "878ab858e63f195b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:08.542644+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aa9898fe880262c5": {
       "title": "Who has made Troy's Premier League team of the week?",
@@ -24595,9 +24785,10 @@
       "discovered_at": "2026-12-22T00:06:58.735923+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4203e4a9ff56319e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:08.880155+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1a2234ec8fdfa656": {
       "title": "Yale astrophysicist Priyamvada Natarajan urges students to embrace curiosity at Murty Science Spark event - The Times of India",
@@ -24655,9 +24846,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:07:01.021033+00:00",
       "id": "912dc793c3a4fbe4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:09.542441+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0919d1b65ee397e0": {
       "title": "Carpenter Brut's 2027 European tour cancellation over insufficient ticket sales and automatic refunds for fans - KarloBag.eu",
@@ -24670,9 +24862,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T00:07:01.254230+00:00",
       "id": "0919d1b65ee397e0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:07:09.773309+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b2cd5bb518e16f4c": {
       "id": "b2cd5bb518e16f4c",
@@ -24830,9 +25023,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:47:37.821850+00:00",
       "id": "9760fb6d25a5a69f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:54.667315+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "16d852d3b2df0bbd": {
       "title": "What DOOMSDAY’S Post-Credits Scene Reveals About SECRET WARS - Nerdist",
@@ -24845,9 +25039,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:47:38.210234+00:00",
       "id": "16d852d3b2df0bbd",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:54.770320+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4bfbd9fae930a30c": {
       "title": "‘Avengers: Doomsday’ Fan Theory Reveals Why Doctor Doom Had to Get Rid of Spider-Man — One ‘No Way Home’ Scene May Explain Everything - JubileeCast",
@@ -24860,9 +25055,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T00:47:38.655083+00:00",
       "id": "4bfbd9fae930a30c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:54.957823+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cbc6a384400d6cb8": {
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -24928,9 +25124,10 @@
       "discovered_at": "2026-12-22T00:47:47.012942+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e82fe25e35a7c5d6",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:55.331009+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9911ef57c0712ab6": {
       "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
@@ -24944,9 +25141,10 @@
       "discovered_at": "2026-12-22T00:47:47.610950+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9911ef57c0712ab6",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:55.436963+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "7bd0b4903761ed71": {
       "title": "England assistant Barry on Ipswich job shortlist",
@@ -24960,9 +25158,10 @@
       "discovered_at": "2026-12-22T00:47:47.684796+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7bd0b4903761ed71",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T00:47:55.507562+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "68ad405ccd7ffcf3": {
       "title": "Why cleaning human waste in Pakistan is a question of caste",
@@ -25074,9 +25273,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-22T07:05:11.756642+00:00",
       "id": "e8635c0b774d9cb1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:30.967358+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4b65e5c16f219026": {
       "title": "3 Marvel Battleworld Domains Seen in DOOMSDAY, Explained - Nerdist",
@@ -25089,9 +25289,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T07:05:09.514917+00:00",
       "id": "4b65e5c16f219026",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:31.102447+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d385bb979902a827": {
       "title": "Is Ant-Man Alive? Avengers: Doomsday Cake Theory Explained - EkSukoon",
@@ -25104,9 +25305,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T07:05:12.253697+00:00",
       "id": "d385bb979902a827",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:31.237672+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f2d3ad0579536712": {
       "title": "US passes bill to ban prediction market bets on death and war",
@@ -25151,9 +25353,10 @@
       "discovered_at": "2026-12-22T07:05:20.717122+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8cee20db140c0311",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:31.718087+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "fc4c05751846a143": {
       "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
@@ -25167,9 +25370,10 @@
       "discovered_at": "2026-12-22T07:05:21.475820+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fc4c05751846a143",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:31.863272+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "26ec7b32986582cd": {
       "title": "Stokes named Kolkata Knight Riders captain",
@@ -25183,9 +25387,10 @@
       "discovered_at": "2026-12-22T07:05:21.570650+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "26ec7b32986582cd",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:31.959100+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "3c764b9eeb6eadfd": {
       "title": "Live Review: Spilt Milk 2026 – A Festival Defined by Music Diversity - Sheldon Ang Media",
@@ -25198,9 +25403,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:05:22.575302+00:00",
       "id": "3c764b9eeb6eadfd",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:32.132283+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5ae914d1757d88b8": {
       "title": "Swan Lake Tickets in Dessau - Anhaltisches Theater - KarloBag.eu",
@@ -25213,9 +25419,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:05:23.926359+00:00",
       "id": "5ae914d1757d88b8",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:05:32.266107+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aae64e42d5794eaa": {
       "id": "aae64e42d5794eaa",
@@ -25375,9 +25582,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T07:11:30.697833+00:00",
       "id": "3bc3c7366002db1e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:52.829254+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "91a8db5d386c1481": {
       "title": "Burnley under transfer embargo for late accounts",
@@ -25391,9 +25599,10 @@
       "discovered_at": "2026-12-22T07:11:41.526809+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "91a8db5d386c1481",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:52.952689+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "221ced08a7d79189": {
       "title": "Buzz off! Swarm of bees stops game in Benin",
@@ -25407,9 +25616,10 @@
       "discovered_at": "2026-12-22T07:11:41.643189+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "221ced08a7d79189",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:53.063902+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c32112720fde856a": {
       "title": "Hurdles and one-handed catches in NFL plays of the week",
@@ -25423,9 +25633,10 @@
       "discovered_at": "2026-12-22T07:11:41.783918+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c32112720fde856a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:53.198550+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "896d99e1f5f98c9a": {
       "title": "What’s Doom’s Deal in Avengers: Doomsday? - Vulture",
@@ -25438,9 +25649,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:11:24.998213+00:00",
       "id": "896d99e1f5f98c9a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:53.318717+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d0f422b3eafd4f03": {
       "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY - Nerdist",
@@ -25453,9 +25665,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T07:11:25.126139+00:00",
       "id": "d0f422b3eafd4f03",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T07:11:53.441837+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e3eff04209855796": {
       "title": "Rewriting Physics Laws to Test AI? 13 Cutting-Edge Models Challenged Across 22 Simulated Worlds – Top Pass Rate Hits Only 73% - 36Kr",
@@ -25582,9 +25795,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-22T15:01:37.097590+00:00",
       "id": "e30a15183e2b3c16",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:05.417176+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "35515abe157fafce": {
       "title": "Who Dies In ‘Avengers: Doomsday’? Every Death, Disappearance And Survivor Explained - Forbes",
@@ -25597,9 +25811,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T15:01:36.414555+00:00",
       "id": "35515abe157fafce",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:05.617332+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c10aa662a7065598": {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
@@ -25661,9 +25876,10 @@
       "discovered_at": "2026-12-22T15:01:52.476063+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b181be87eae08dac",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:06.219758+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "110babfbca782629": {
       "title": "With Smith set to return, what are England's options?",
@@ -25677,9 +25893,10 @@
       "discovered_at": "2026-12-22T15:01:52.625137+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "110babfbca782629",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:06.358802+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6a8c0cfd275f5dd4": {
       "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
@@ -25693,9 +25910,10 @@
       "discovered_at": "2026-12-22T15:01:52.800564+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6a8c0cfd275f5dd4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:06.522127+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4d4580a08b54d41b": {
       "title": "Here’s What I Think Was Going On With Old Steve Rogers Given What We Know Now In Avengers: Doomsday - The Direct",
@@ -25708,9 +25926,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T15:01:38.268257+00:00",
       "id": "4d4580a08b54d41b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T15:02:06.783165+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6a9c83c4b351bd6c": {
       "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
@@ -25822,9 +26041,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-22T20:53:58.354895+00:00",
       "id": "d55776ea7f4ece6a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:28.389680+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "dfb389158406850c": {
       "title": "“Misinfo-Wrapped” reveals the misleading and deceptive YouTube videos you watched this year",
@@ -25838,9 +26058,10 @@
       "discovered_at": "2026-12-22T20:54:04.324904+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dfb389158406850c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:28.623669+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "16d348f8a95d873a": {
       "title": "‘You Can See Everything’ hype is helping Chipotle launch a new ad campaign",
@@ -25854,9 +26075,10 @@
       "discovered_at": "2026-12-22T20:54:05.907255+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "16d348f8a95d873a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:28.822603+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9b66b54ab42362ec": {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -25886,9 +26108,10 @@
       "discovered_at": "2026-12-22T20:54:13.579433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c951e6a1bef77058",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:29.261811+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a2b67412e180b523": {
       "title": "Brook to come out of retirement to face Eubank in Manchester",
@@ -25902,9 +26125,10 @@
       "discovered_at": "2026-12-22T20:54:13.760614+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a2b67412e180b523",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:29.439009+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e8859fc0ffe48fe3": {
       "title": "Man Utd consider move for England striker Toney",
@@ -25918,9 +26142,10 @@
       "discovered_at": "2026-12-22T20:54:13.906909+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e8859fc0ffe48fe3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:29.581283+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0b1a341417503831": {
       "title": "What Does Childish Gambino’s “Letter Home” Mean? The 2011 Song Explained - RouteNote",
@@ -25933,9 +26158,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-22T20:54:15.927863+00:00",
       "id": "0b1a341417503831",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:29.800685+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9d4e1dbb68ba2b93": {
       "title": "What the Heck Did I Just Witness in That Avengers: Doomsday Post-Credits Scene!? - IGN",
@@ -25948,9 +26174,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:00.878084+00:00",
       "id": "9d4e1dbb68ba2b93",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:30.028281+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ef7d7fadfc89b05e": {
       "title": "‘Avengers: Doomsday’ Fans Spot Mysterious Scarlet Witch Clue in Post-Credits Scene — Is Wanda Already Fighting Back Against Doctor Doom? - JubileeCast",
@@ -25963,9 +26190,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:01.239810+00:00",
       "id": "ef7d7fadfc89b05e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:30.387821+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "28fb5a8a9120441d": {
       "title": "5 pills that could reverse ageing (including some you may already take) - BBC Science Focus Magazine",
@@ -25993,9 +26221,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:15.317860+00:00",
       "id": "54f230ab6b2bd578",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:30.826991+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "05f496e82572f777": {
       "title": "Who Is North West? Age, Parents, Siblings and Music Career - poptvculture.com",
@@ -26008,9 +26237,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T20:54:17.510760+00:00",
       "id": "05f496e82572f777",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T20:54:31.022702+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9009002cc2edc41f": {
       "id": "9009002cc2edc41f",
@@ -26153,9 +26383,10 @@
       "discovered_at": "2026-12-22T22:14:43.252884+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "edb029a05931f9ea",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:06.316160+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "830b3d65d928440f": {
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
@@ -26217,9 +26448,10 @@
       "discovered_at": "2026-12-22T22:14:52.057386+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "07fa96aa66fcd44f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:06.866422+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4b4893c08ad25a43": {
       "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
@@ -26233,9 +26465,10 @@
       "discovered_at": "2026-12-22T22:14:52.196284+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4b4893c08ad25a43",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:07.001242+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "31cd7635a00fddc3": {
       "title": "Ipswich close to appointing England assistant Barry",
@@ -26249,9 +26482,10 @@
       "discovered_at": "2026-12-22T22:14:52.626717+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "31cd7635a00fddc3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:07.140559+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "df9b599f310285b8": {
       "title": "Avengers: Doomsday Post-Credit - The Savage Land Story - Mashable India",
@@ -26264,9 +26498,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:40.583590+00:00",
       "id": "df9b599f310285b8",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:07.308530+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1e073abafd074c6a": {
       "title": "Avengers: Doomsday Easter Eggs: 10 Comic Book References And Links To The Wider MCU — Spoilers - ComicBookMovie.com",
@@ -26279,9 +26514,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:40.847796+00:00",
       "id": "1e073abafd074c6a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:07.565629+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6591f5931bdb3218": {
       "title": "AVENGERS DOOMSDAY BREAKDOWN! 300 Easter Eggs & Details You Missed! - YouTube - Howl.link",
@@ -26294,9 +26530,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-22T22:14:41.943111+00:00",
       "id": "6591f5931bdb3218",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:15:07.760747+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "423cc3360a1d50ff": {
       "id": "423cc3360a1d50ff",
@@ -26436,12 +26673,13 @@
       "discovered_at": "2026-12-22T22:19:45.514535+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c625f097c629756d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:14.088959+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:05:15.684585+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c11a96d4287cbc5b": {
       "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
@@ -26455,7 +26693,7 @@
       "discovered_at": "2026-12-22T22:19:45.816267+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c11a96d4287cbc5b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:14.372174+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -26526,7 +26764,8 @@
           "reason": "Shows cash, a calculator, and a coffee cup, visually representing financial calculations and incentives relevant to the discussion of film tax credits."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "696742e3734630cc": {
       "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
@@ -26540,12 +26779,13 @@
       "discovered_at": "2026-12-22T22:19:46.100891+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "696742e3734630cc",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:14.641551+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:06:14.973306+00:00",
-      "recovery_reason": "Script length outside target range: 45 words; need 54-90 for 30 seconds"
+      "recovery_reason": "Script length outside target range: 45 words; need 54-90 for 30 seconds",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ed066e381804a04f": {
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
@@ -26607,9 +26847,10 @@
       "discovered_at": "2026-12-22T22:19:59.406537+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3c519bd0e7d61ca7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:15.365693+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "07e04b6d27f08ac7": {
       "title": "Test your knowledge on men's World Cup nations",
@@ -26623,9 +26864,10 @@
       "discovered_at": "2026-12-22T22:19:59.560627+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "07e04b6d27f08ac7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:15.507521+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "13c2e5e4f49e734f": {
       "title": "Can you name every club in the Premier League and EFL?",
@@ -26639,9 +26881,10 @@
       "discovered_at": "2026-12-22T22:19:59.733057+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "13c2e5e4f49e734f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-22T22:20:15.669957+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "11cd3a652341b117": {
       "id": "11cd3a652341b117",
@@ -26894,12 +27137,13 @@
       "discovered_at": "2026-12-23T01:25:06.115545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b6dd681ea10e8144",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:36.272398+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-24T08:06:23.183039+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "87d2cdd0cf4ad01a": {
       "title": "‘Artificial’ Screenwriter Simon Rich on AI: ‘We Can’t Stop the Storm. The Storm’s Already Here’",
@@ -26998,12 +27242,13 @@
       "discovered_at": "2026-12-23T01:25:07.360234+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3e3d8813c6cf26dd",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:36.719239+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:22:33.934307+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "101d2530176e490d": {
       "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
@@ -27017,9 +27262,10 @@
       "discovered_at": "2026-12-23T01:25:08.214935+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "101d2530176e490d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:36.891760+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "efefedfd523a81cc": {
       "title": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
@@ -27033,9 +27279,10 @@
       "discovered_at": "2026-12-23T01:25:08.454574+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "efefedfd523a81cc",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:37.126584+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f09943a2f10b8820": {
       "title": "Why TV prices are beating inflation",
@@ -27113,9 +27360,10 @@
       "discovered_at": "2026-12-23T01:25:21.283019+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cbc4c883ef843964",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:37.996367+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "43d4ffcac83fa110": {
       "title": "Could you recall every F1 world drivers' champion?",
@@ -27129,9 +27377,10 @@
       "discovered_at": "2026-12-23T01:25:21.427002+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "43d4ffcac83fa110",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:38.134445+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cb18610ed4c9fc1f": {
       "title": "Golf genius? Name every European Masters winner",
@@ -27145,9 +27394,10 @@
       "discovered_at": "2026-12-23T01:25:21.574807+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cb18610ed4c9fc1f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:38.277260+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e4d3f1cdbc576125": {
       "title": "Every Apple Music Hall Performance So Far, From Elton John to Baby Keem - Complex",
@@ -27160,9 +27410,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T01:25:22.543876+00:00",
       "id": "e4d3f1cdbc576125",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:25:38.490227+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d28a79abf560c28f": {
       "id": "d28a79abf560c28f",
@@ -27305,12 +27556,13 @@
       "discovered_at": "2026-12-23T01:31:20.125545+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1a911a2fcf91d422",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:42.120581+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:22:47.341884+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "61bf5f09337e8389": {
       "title": "Why Do Hallmark Christmas Movies Look Like They Could Take Place Anywhere? Blame Canada.",
@@ -27324,7 +27576,7 @@
       "discovered_at": "2026-12-23T01:31:20.265485+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "61bf5f09337e8389",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:42.254082+00:00",
       "attempts": 2,
       "source_pipeline_version": 6,
@@ -27415,7 +27667,8 @@
           "reason": "The image shows a crowded street scene in a South Asian country, which is completely unrelated to the video topic about Hallmark Christmas movies being filmed in Winnipeg, Canada."
         }
       },
-      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene."
+      "recovery_reason": "Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene.",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "90e38ce315baf514": {
       "title": "People Are Going to Movie Theaters Regularly Again — Cinema United Says 34 Percent See at Least Six Films a Year",
@@ -27429,12 +27682,13 @@
       "discovered_at": "2026-12-23T01:31:20.442774+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "90e38ce315baf514",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:42.428717+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T01:23:48.826177+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f6722c0ee861c835": {
       "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
@@ -27496,9 +27750,10 @@
       "discovered_at": "2026-12-23T01:31:33.180815+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "38f2363c0827d6e1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:42.881357+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "657708376e185d02": {
       "title": "NBA approves new franchise in Las Vegas",
@@ -27512,9 +27767,10 @@
       "discovered_at": "2026-12-23T01:31:33.352779+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "657708376e185d02",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:42.952747+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d3888f4081c67594": {
       "title": "Real Madrid's Bellingham given freedom of Dudley",
@@ -27528,9 +27784,10 @@
       "discovered_at": "2026-12-23T01:31:33.434329+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d3888f4081c67594",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:31:43.034285+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ec63684dcb34b723": {
       "id": "ec63684dcb34b723",
@@ -27832,12 +28089,13 @@
       "discovered_at": "2026-12-23T01:41:08.695400+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2740613a21fac9a3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:41:40.961498+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T19:16:01.962525+00:00",
-      "recovery_reason": "Evidence quote not found in fetched source"
+      "recovery_reason": "Evidence quote not found in fetched source",
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e027a418a9f0afff": {
       "title": "This bacteria-powered computer gets more powerful as it grows",
@@ -27899,9 +28157,10 @@
       "discovered_at": "2026-12-23T01:41:24.592743+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4de3270687daf2e3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:41:41.687946+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f82b157bd5284112": {
       "title": "Bellingham on 'unconditional love' for hometown Dudley",
@@ -27915,9 +28174,10 @@
       "discovered_at": "2026-12-23T01:41:24.904977+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f82b157bd5284112",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:41:41.841822+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "071d2bf0fed9a18c": {
       "title": "Patriots beat Chiefs after dramatic late touchdown",
@@ -27931,9 +28191,10 @@
       "discovered_at": "2026-12-23T01:41:25.246509+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "071d2bf0fed9a18c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T01:41:41.999792+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f5f155e128e45b9d": {
       "id": "f5f155e128e45b9d",
@@ -28095,9 +28356,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-23T07:54:17.487462+00:00",
       "id": "bd5926618e6a2759",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:46.263555+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "496a3df85dd2a852": {
       "title": "Ray Gunn Explained: Ending, Songs & True Meaning - Auralcrave",
@@ -28110,9 +28372,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-23T07:54:18.125783+00:00",
       "id": "496a3df85dd2a852",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:46.432137+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2260c6bf24c6f8f0": {
       "title": "Avengers Doomsday Post-Credits Scenes: Is Tony Stark REALLY Alive? Red Hulk On Dinosaurs Explained - Times Now",
@@ -28125,9 +28388,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-23T07:54:18.436027+00:00",
       "id": "2260c6bf24c6f8f0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:46.733354+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "da6ac9fd8701db6a": {
       "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
@@ -28141,9 +28405,10 @@
       "discovered_at": "2026-12-23T07:54:28.368993+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "da6ac9fd8701db6a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:46.931885+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e876c41bf59b4a1c": {
       "title": "Who am I? Plus today's other quizzes",
@@ -28157,9 +28422,10 @@
       "discovered_at": "2026-12-23T07:54:29.278681+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e876c41bf59b4a1c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:47.052105+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c7ad0548b2409eb2": {
       "title": "NBA approves new Las Vegas franchise worth reported $13bn",
@@ -28173,9 +28439,10 @@
       "discovered_at": "2026-12-23T07:54:30.746682+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c7ad0548b2409eb2",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T07:54:47.222226+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "54b98028b7738987": {
       "title": "Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow - Medtruth",
@@ -28368,9 +28635,10 @@
       "discovered_at": "2026-12-23T08:03:00.876733+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "65205e5ac0867bcf",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T08:03:26.063120+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ac7be158c788f14c": {
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
@@ -28432,9 +28700,10 @@
       "discovered_at": "2026-12-23T08:03:14.164308+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cd6dc2dd03d92927",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T08:03:26.586155+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5c86ee58473b6846": {
       "title": "Sunderland want Amad return - Wednesday's gossip",
@@ -28448,9 +28717,10 @@
       "discovered_at": "2026-12-23T08:03:15.226542+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5c86ee58473b6846",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T08:03:26.681514+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b169eaaa143d15e9": {
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -28464,9 +28734,10 @@
       "discovered_at": "2026-12-23T08:03:15.567968+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b169eaaa143d15e9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T08:03:26.824817+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c3f6145d4880e33d": {
       "title": "Is Iran’s influence in the Middle East waning?",
@@ -28587,9 +28858,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-23T20:57:36.561034+00:00",
       "id": "d176cf50ebc111ed",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:52.737438+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a071dca33a48b7dc": {
       "title": "What Is a Card Rip? Pack Rips vs Card Breaks Explained - Everything-PR",
@@ -28602,9 +28874,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-23T20:57:40.248325+00:00",
       "id": "a071dca33a48b7dc",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:52.842874+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "de319739aa205e78": {
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -28650,9 +28923,10 @@
       "discovered_at": "2026-12-23T20:57:44.639331+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0a82a8fc6daf76b4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.139218+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "606caed769f8dc72": {
       "title": "Doumbe charges Paul at chaotic weigh-in",
@@ -28666,9 +28940,10 @@
       "discovered_at": "2026-12-23T20:57:44.709732+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "606caed769f8dc72",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.207585+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "008f25e517f253f8": {
       "title": "Arsenal must 'minimise risk' to Saka - Arteta",
@@ -28682,9 +28957,10 @@
       "discovered_at": "2026-12-23T20:57:44.785990+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "008f25e517f253f8",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.281611+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b19105bddc914b8e": {
       "title": "\"Cheap\" knowledge accelerated by large models - 36Kr",
@@ -28742,9 +29018,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T20:57:45.659971+00:00",
       "id": "59282123f98b732e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.639903+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "61c74533b5fdb783": {
       "title": "Shen Yun San Jose: Tickets for the Live Stage Show - KarloBag.eu",
@@ -28757,9 +29034,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T20:57:45.903603+00:00",
       "id": "61c74533b5fdb783",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.742079+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "017bca8c4b8ca4f1": {
       "title": "Swan Lake Tickets in Unna - Classical Ballet Performance - KarloBag.eu",
@@ -28772,9 +29050,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-23T20:57:46.345594+00:00",
       "id": "017bca8c4b8ca4f1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-23T20:57:53.848018+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b1dbe4730503dc24": {
       "id": "b1dbe4730503dc24",
@@ -28961,9 +29240,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-24T01:30:35.956838+00:00",
       "id": "d59376b4dca160e1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:56.679008+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "791b2faed750aab2": {
       "title": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
@@ -28977,9 +29257,10 @@
       "discovered_at": "2026-12-24T01:30:39.159726+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "791b2faed750aab2",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:56.871565+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a554b55c5f065949": {
       "title": "Have you heard? LaurenZside’s gender gap, Jesser’s award, and Asmongold’s deep clean.",
@@ -28993,9 +29274,10 @@
       "discovered_at": "2026-12-24T01:30:39.361902+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a554b55c5f065949",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:57.065049+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "100063a6123d735b": {
       "title": "Walmart is putting creators to work for major retail brands",
@@ -29009,9 +29291,10 @@
       "discovered_at": "2026-12-24T01:30:39.512614+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "100063a6123d735b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:57.209846+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9735871def6b9033": {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -29073,9 +29356,10 @@
       "discovered_at": "2026-12-24T01:30:45.267441+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bf62945cf7e591d9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:57.774258+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ba39bd7e1c0e2e03": {
       "title": "West Brom 'great escape' hero Hoult dies aged 54",
@@ -29089,9 +29373,10 @@
       "discovered_at": "2026-12-24T01:30:45.387260+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ba39bd7e1c0e2e03",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:57.889708+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9a2c7ba011904b9c": {
       "title": "Woods to use career money exemption to play on 2027 Tour",
@@ -29105,9 +29390,10 @@
       "discovered_at": "2026-12-24T01:30:45.530952+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9a2c7ba011904b9c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:58.027564+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8fe33295b2b4fab1": {
       "title": "Swan Lake - tickets for Imperial Heritage Ballet in Marseille at Le Cepac Silo - KarloBag.eu",
@@ -29120,9 +29406,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:47.914750+00:00",
       "id": "8fe33295b2b4fab1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:58.237714+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c9c8e3a9219bed74": {
       "title": "Vlieg Met Me Mee tickets at Zaantheater in Zaandam - KarloBag.eu",
@@ -29135,9 +29422,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:48.243956+00:00",
       "id": "c9c8e3a9219bed74",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:58.392269+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "56267f0f96e0cb69": {
       "title": "Vlieg Met Me Mee: Musical Tickets in Venlo - KarloBag.eu",
@@ -29150,9 +29438,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:30:48.387437+00:00",
       "id": "56267f0f96e0cb69",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:30:58.527918+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "930d9d95d4be8dcf": {
       "id": "930d9d95d4be8dcf",
@@ -29292,9 +29581,10 @@
       "discovered_at": "2026-12-24T01:37:57.713713+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a25630000da251fb",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:19.693597+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "fce2554137d91908": {
       "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet",
@@ -29308,9 +29598,10 @@
       "discovered_at": "2026-12-24T01:37:57.972533+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fce2554137d91908",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:19.937691+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "3970160fe1a87019": {
       "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
@@ -29324,9 +29615,10 @@
       "discovered_at": "2026-12-24T01:37:58.136658+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3970160fe1a87019",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:20.091207+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "073a3ed75da1f069": {
       "title": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
@@ -29340,9 +29632,10 @@
       "discovered_at": "2026-12-24T01:37:59.529989+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "073a3ed75da1f069",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:20.266872+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "aa2707f241bbc9b0": {
       "title": "Christmas in Low Earth Orbit",
@@ -29404,9 +29697,10 @@
       "discovered_at": "2026-12-24T01:38:08.946799+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ccec38d9871771ab",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:20.799632+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "3e7fc2e8566f41fc": {
       "title": "Why a teen with a viral running style is a sprint sensation",
@@ -29420,9 +29714,10 @@
       "discovered_at": "2026-12-24T01:38:09.190110+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3e7fc2e8566f41fc",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:20.938836+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "590ec55f39624550": {
       "title": "About the fan who visited 2,000 grounds across 54 years",
@@ -29436,9 +29731,10 @@
       "discovered_at": "2026-12-24T01:38:09.317639+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "590ec55f39624550",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:21.061414+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "eff2ac641b2d540b": {
       "title": "Best Concerts in New York City This Weekend: Dec 25–27 - Ones To Watch",
@@ -29451,9 +29747,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T01:38:10.239458+00:00",
       "id": "eff2ac641b2d540b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:38:21.202636+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b4a34f27c2988767": {
       "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
@@ -29566,9 +29863,10 @@
       "discovered_at": "2026-12-24T01:44:56.413415+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "081ef5f3a263a65f",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:21.970614+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2dad623927620482": {
       "title": "‘Werwulf’ Review: Robert Eggers’ Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years",
@@ -29582,9 +29880,10 @@
       "discovered_at": "2026-12-24T01:44:56.724280+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2dad623927620482",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:22.270953+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "473df30ae8bfbab5": {
       "title": "‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only",
@@ -29598,9 +29897,10 @@
       "discovered_at": "2026-12-24T01:44:56.974130+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "473df30ae8bfbab5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:22.510585+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e47ba9cec28d9d54": {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -29662,9 +29962,10 @@
       "discovered_at": "2026-12-24T01:45:10.348341+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1104c8a352bab1e7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:23.173162+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "69b182474e7dd013": {
       "title": "What happened to former England international David Batty",
@@ -29678,9 +29979,10 @@
       "discovered_at": "2026-12-24T01:45:10.491340+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "69b182474e7dd013",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:23.312332+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8126b5e90a07e632": {
       "title": "Which supplements athletes take and why",
@@ -29694,9 +29996,10 @@
       "discovered_at": "2026-12-24T01:45:10.594354+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8126b5e90a07e632",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T01:45:23.412646+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ae8a901cacee6b90": {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -29893,9 +30196,10 @@
       "discovered_at": "2026-12-24T07:55:26.958613+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "34eada3759f390fb",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:45.389945+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ce26195655e483f5": {
       "title": "With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
@@ -29909,9 +30213,10 @@
       "discovered_at": "2026-12-24T07:55:27.208431+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ce26195655e483f5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:45.621308+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "7d5f5aac4ee6e632": {
       "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
@@ -29925,9 +30230,10 @@
       "discovered_at": "2026-12-24T07:55:27.408211+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7d5f5aac4ee6e632",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:45.807102+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "89f06d2934306050": {
       "title": "Discovery of a new antibiotic in Saskatchewan targeting tuberculosis bacteria with an unprecedented mechanism - arabcanadanews.ca",
@@ -29956,9 +30262,10 @@
       "discovered_at": "2026-12-24T07:55:35.165889+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8dfc663d07b1d6fb",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:46.151068+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "66deae476ba93973": {
       "title": "Are female athletes being left behind in battle for brand power?",
@@ -29972,9 +30279,10 @@
       "discovered_at": "2026-12-24T07:55:35.411652+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "66deae476ba93973",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:46.284955+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "bb9661608b2a31e5": {
       "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
@@ -29988,9 +30296,10 @@
       "discovered_at": "2026-12-24T07:55:35.644881+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "bb9661608b2a31e5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:46.414027+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "92130d63d43d57e6": {
       "title": "Shen Yun Zürich: Tickets for Dance and Music - KarloBag.eu",
@@ -30003,9 +30312,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T07:55:38.064748+00:00",
       "id": "92130d63d43d57e6",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T07:55:46.531648+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b8ee92d960bf825f": {
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -30123,9 +30433,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-24T15:45:18.028180+00:00",
       "id": "cef5f316b873f030",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:36.064277+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "959ac1adfd73f4cc": {
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -30187,9 +30498,10 @@
       "discovered_at": "2026-12-24T15:45:27.680855+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "78ad108caa4a10ec",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:36.548908+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "25f36120cb3c838e": {
       "title": "How England might reshuffle with Tribe 'in isolation' after illness",
@@ -30203,9 +30515,10 @@
       "discovered_at": "2026-12-24T15:45:27.801947+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "25f36120cb3c838e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:36.662513+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b2737eb181201587": {
       "title": "'In the dark ages' - or is rugby finally letting stars shine?",
@@ -30219,9 +30532,10 @@
       "discovered_at": "2026-12-24T15:45:27.910612+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b2737eb181201587",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:36.764334+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c1dcccc682fbffea": {
       "title": "7 trends that defined dating in 2026 | Mashable - Howl.link",
@@ -30234,9 +30548,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T15:45:19.966665+00:00",
       "id": "c1dcccc682fbffea",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:36.862313+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ea1c7768efff47c0": {
       "title": "2026 in Review: How Kenyan Theatre Is Expanding Its Creative Boundaries - Sinema Focus",
@@ -30249,9 +30564,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T15:45:28.902351+00:00",
       "id": "ea1c7768efff47c0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T15:45:37.001648+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "137bc53b884a2b51": {
       "id": "137bc53b884a2b51",
@@ -30389,9 +30705,10 @@
       "discovered_at": "2026-12-24T16:01:11.156638+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "89746ec64f3a14f4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T16:01:39.865180+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "352ac8a6940fee0c": {
       "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
@@ -30453,9 +30770,10 @@
       "discovered_at": "2026-12-24T16:01:27.447427+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "93f99b8f079abe05",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T16:01:40.583750+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "565080d02c816727": {
       "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
@@ -30469,9 +30787,10 @@
       "discovered_at": "2026-12-24T16:01:27.620905+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "565080d02c816727",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T16:01:40.753107+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d34ad97706446565": {
       "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
@@ -30485,9 +30804,10 @@
       "discovered_at": "2026-12-24T16:01:27.754879+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d34ad97706446565",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T16:01:40.884260+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b7df7733e6be466e": {
       "title": "Milokssy Resto Identifies the Caribbean as Entertainment’s Next Growth Opportunity in Fifth Global Media’s 2027 Outlook - The Des Moines Register",
@@ -30500,9 +30820,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T16:01:14.628071+00:00",
       "id": "b7df7733e6be466e",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T16:01:41.213914+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "133575246a6154c7": {
       "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
@@ -30686,9 +31007,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-24T20:25:07.460173+00:00",
       "id": "cbb68d89fcae0647",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:25:33.557176+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0bcc7d98a569e370": {
       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -30750,9 +31072,10 @@
       "discovered_at": "2026-12-24T20:25:19.609755+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ce71fc890d848d33",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:25:34.244799+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5b33b12a16b26e3c": {
       "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
@@ -30766,9 +31089,10 @@
       "discovered_at": "2026-12-24T20:25:19.817804+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5b33b12a16b26e3c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:25:34.445447+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1723a3d8764d5737": {
       "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
@@ -30782,9 +31106,10 @@
       "discovered_at": "2026-12-24T20:25:20.334845+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1723a3d8764d5737",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:25:34.597757+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "edb765bbc1695739": {
       "title": "Shen Yun in Baton Rouge: tickets for Chinese dance, live orchestral music and theatrical storytelling - KarloBag.eu",
@@ -30797,9 +31122,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:25:22.287160+00:00",
       "id": "edb765bbc1695739",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:25:34.917717+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "0e12219eec5c62de": {
       "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
@@ -30961,9 +31287,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-24T20:40:34.785382+00:00",
       "id": "d4486e6b031500d1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:40:50.243082+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "278637c706149a50": {
       "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
@@ -31128,9 +31455,10 @@
       "discovered_at": "2026-12-24T20:56:22.857268+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e5cfdf2823d87402",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:56:34.069608+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "3960783c89afb30a": {
       "title": "Darts legend auctions toe 27 years after amputation",
@@ -31144,9 +31472,10 @@
       "discovered_at": "2026-12-24T20:56:23.109525+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3960783c89afb30a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:56:34.196846+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f0f990a801de0a35": {
       "title": "Why penis injections became a Winter Olympics talking point",
@@ -31160,9 +31489,10 @@
       "discovered_at": "2026-12-24T20:56:23.254620+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f0f990a801de0a35",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T20:56:34.337101+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2271a5832d7f6541": {
       "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
@@ -31275,9 +31605,10 @@
       "discovered_at": "2026-12-24T21:17:31.695352+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d2a7980131a3eeee",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:17:46.154147+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cc49b3988291b842": {
       "title": "'Just pack it in' - manager hounded by imposter",
@@ -31291,9 +31622,10 @@
       "discovered_at": "2026-12-24T21:17:31.851934+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cc49b3988291b842",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:17:46.307646+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "52e984840199ea37": {
       "title": "Medallist admits to affair in live TV interview",
@@ -31307,9 +31639,10 @@
       "discovered_at": "2026-12-24T21:17:32.024476+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "52e984840199ea37",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:17:46.475683+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "c669afd52c9a73b3": {
       "id": "c669afd52c9a73b3",
@@ -31497,9 +31830,10 @@
       "discovered_at": "2026-12-24T21:28:58.188450+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d0dd47ca4a8f2294",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:29:10.353757+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "083c784a54f8faf7": {
       "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
@@ -31513,9 +31847,10 @@
       "discovered_at": "2026-12-24T21:28:58.507769+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "083c784a54f8faf7",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:29:10.497761+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "42420f991f270499": {
       "title": "Why Dragons are hoping it's 24th time lucky",
@@ -31529,9 +31864,10 @@
       "discovered_at": "2026-12-24T21:28:58.926067+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "42420f991f270499",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T21:29:10.619673+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2c1cbf44686fb5bd": {
       "id": "2c1cbf44686fb5bd",
@@ -31620,9 +31956,10 @@
       "discovered_at": "2026-12-24T22:33:38.532168+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3a539cebdc6b126c",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:12.583606+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "973072e69fadc983": {
       "title": "Trump says will not veto US chip export control bill: NBC News - France 24",
@@ -31652,9 +31989,10 @@
       "discovered_at": "2026-12-24T22:33:34.570442+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "890043d641cf4e01",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:12.915169+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fe2a520d2bc43944": {
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -31717,9 +32055,10 @@
       "discovered_at": "2026-12-24T22:33:46.320961+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "5e676258657a2ff5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:34:13.820380+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "78428d8026d4a9a9": {
       "title": "Internet slang of 2026: The viral words and phrases, explained. - Mashable",
@@ -31748,9 +32087,10 @@
       "discovered_at": "2026-12-24T22:34:03.324171+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f8fea07be4f7bdb0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:34:14.107320+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6b826a109c0b005d": {
       "title": "Will you beat our mega football nicknames quiz?",
@@ -31764,9 +32104,10 @@
       "discovered_at": "2026-12-24T22:34:03.445473+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6b826a109c0b005d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:34:14.225749+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8354b211b5b2a2f0": {
       "title": "Name every team who has played in the Premier League",
@@ -31780,9 +32121,10 @@
       "discovered_at": "2026-12-24T22:34:03.584072+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8354b211b5b2a2f0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:34:14.361411+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d3be46b6a56bf096": {
       "id": "d3be46b6a56bf096",
@@ -32000,9 +32342,10 @@
       "discovered_at": "2026-12-24T22:42:36.474094+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a4d57188f98685d5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:42:47.661111+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6320d9ae013ccafa": {
       "title": "Welsh sports quiz: 12 months, 12 questions, how many can you get?",
@@ -32016,9 +32359,10 @@
       "discovered_at": "2026-12-24T22:42:36.623130+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6320d9ae013ccafa",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:42:47.806930+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d194477d1d614245": {
       "title": "Can you name Prem rugby's all-time top try-scorers?",
@@ -32032,9 +32376,10 @@
       "discovered_at": "2026-12-24T22:42:36.757337+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d194477d1d614245",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:42:47.938782+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "10baf6f79c2edaaa": {
       "id": "10baf6f79c2edaaa",
@@ -32200,9 +32545,10 @@
       "discovered_at": "2026-12-24T22:48:45.071229+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "15cf5a1af7c8dbe0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:49:03.742838+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cf677eb9b46c6706": {
       "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
@@ -32216,9 +32562,10 @@
       "discovered_at": "2026-12-24T22:48:49.621466+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cf677eb9b46c6706",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:49:03.977622+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "879578e6604ee923": {
       "title": "Saracens sign England and Lions prop Sinckler",
@@ -32232,9 +32579,10 @@
       "discovered_at": "2026-12-24T22:48:49.785102+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "879578e6604ee923",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-24T22:49:04.138216+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1775969240739352": {
       "title": "Australian mainland set for first white Christmas in 20 years",
@@ -32344,9 +32692,10 @@
       "discovered_at": "2026-12-25T00:08:06.250971+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a7245fc913d68e52",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T00:08:21.426634+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "95d29c1cf0faf102": {
       "title": "Paul knocked out before farcical KSI confrontation",
@@ -32360,9 +32709,10 @@
       "discovered_at": "2026-12-25T00:08:06.560695+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "95d29c1cf0faf102",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T00:08:21.567759+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9cdca5401494e890": {
       "title": "Liverpool favour Fajardo as new technical director",
@@ -32376,9 +32726,10 @@
       "discovered_at": "2026-12-25T00:08:10.403532+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9cdca5401494e890",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T00:08:21.706456+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a5a8c3e47ee80487": {
       "id": "a5a8c3e47ee80487",
@@ -32749,9 +33100,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-25T08:08:07.242768+00:00",
       "id": "7889d59c399661aa",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T08:08:33.547881+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "7bf2171f0700df42": {
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -32780,9 +33132,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T08:08:10.749598+00:00",
       "id": "8c66f4831ecd5879",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T08:08:33.797871+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "accd1f3f7dde3989": {
       "title": "Top 10 Album/EPs of 2026: The projects that defined Nigerian music - NotjustOk",
@@ -32795,9 +33148,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T08:08:26.932885+00:00",
       "id": "accd1f3f7dde3989",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T08:08:33.940970+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b16420d021e9e1ff": {
       "id": "b16420d021e9e1ff",
@@ -32985,9 +33339,10 @@
       "discovered_at": "2026-12-25T15:44:22.502231+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7b2e2c4ef809f576",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T15:44:52.337406+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d23a5a56e4b5f330": {
       "title": "‘The Other Bennet Sister’ Christmas Special Review: A True Treat, Just in Time for the Holidays",
@@ -33001,9 +33356,10 @@
       "discovered_at": "2026-12-25T15:44:22.753868+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d23a5a56e4b5f330",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T15:44:52.590979+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d393c602cda43e67": {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -33049,9 +33405,10 @@
       "discovered_at": "2026-12-25T15:44:40.543189+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cdcf0919842b0f9c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T15:44:53.176321+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "59909dfdacb47b03": {
       "title": "The 26 best sports photos of 2026 - and the stories behind them",
@@ -33065,9 +33422,10 @@
       "discovered_at": "2026-12-25T15:44:40.820280+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "59909dfdacb47b03",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T15:44:53.343438+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6328e9b204370fa9": {
       "title": "Tribe out of tour after Christmas Eve eye surgery",
@@ -33081,9 +33439,10 @@
       "discovered_at": "2026-12-25T15:44:40.971888+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6328e9b204370fa9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T15:44:53.492724+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4cb56bb16e8dc6f2": {
       "id": "4cb56bb16e8dc6f2",
@@ -33171,9 +33530,10 @@
       "discovered_at": "2026-12-25T20:55:22.958007+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "c84e099325458f6d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:57:59.774233+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "515431a8ff9f3679": {
       "title": "‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
@@ -33187,9 +33547,10 @@
       "discovered_at": "2026-12-25T20:55:23.216289+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "515431a8ff9f3679",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:58:00.031918+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9ee2430a8a94f3b8": {
       "title": "‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been",
@@ -33203,9 +33564,10 @@
       "discovered_at": "2026-12-25T20:55:23.516817+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9ee2430a8a94f3b8",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:58:00.329749+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "d6442a731cf2a662": {
       "title": "When England's players held a Christmas panto",
@@ -33219,9 +33581,10 @@
       "discovered_at": "2026-12-25T20:57:14.320362+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "d6442a731cf2a662",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:58:00.452841+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "6e0024f984603674": {
       "title": "What is it like to play sport on Christmas Day?",
@@ -33235,9 +33598,10 @@
       "discovered_at": "2026-12-25T20:57:14.586930+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "6e0024f984603674",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:58:00.583228+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "99bc1bd1b5891052": {
       "title": "BBC Sport's big cricket quiz of the year",
@@ -33251,9 +33615,10 @@
       "discovered_at": "2026-12-25T20:57:15.330986+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "99bc1bd1b5891052",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-25T20:58:00.694400+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b1d89c94ce02dcab": {
       "id": "b1d89c94ce02dcab",
@@ -33385,9 +33750,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-26T01:11:43.791708+00:00",
       "id": "e36d44233d2c5942",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:12:12.514220+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5b49c198c0074756": {
       "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -33417,9 +33783,10 @@
       "discovered_at": "2026-12-26T01:12:01.712408+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "57b5fa664975bcf9",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:12:12.829852+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b2a535edddced6ef": {
       "title": "Quiz: Name every European winner of the Masters",
@@ -33433,9 +33800,10 @@
       "discovered_at": "2026-12-26T01:12:01.844566+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b2a535edddced6ef",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:12:12.958262+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "73c588589d58cda3": {
       "title": "Why women might be better than men at endurance running",
@@ -33449,9 +33817,10 @@
       "discovered_at": "2026-12-26T01:12:03.094248+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "73c588589d58cda3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:12:13.106381+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2c610cd18005e014": {
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
@@ -33558,9 +33927,10 @@
       "discovered_at": "2026-12-26T01:26:49.542912+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b87b70bd8393d414",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:27:31.810831+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1865d6b154a8ed6c": {
       "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
@@ -33574,9 +33944,10 @@
       "discovered_at": "2026-12-26T01:26:49.830971+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1865d6b154a8ed6c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:27:32.089358+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "2979df2f044630b2": {
       "title": "Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million",
@@ -33590,9 +33961,10 @@
       "discovered_at": "2026-12-26T01:26:51.285964+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2979df2f044630b2",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:27:32.464046+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "dd3540debc830266": {
       "title": "How 'the Beyonce of Somalia' was targeted by a terror group",
@@ -33606,9 +33978,10 @@
       "discovered_at": "2026-12-26T01:27:17.050241+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dd3540debc830266",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:27:32.703158+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a20e3facfccd44af": {
       "title": "About the sheer hell of a race that thwarts even the greats",
@@ -33622,9 +33995,10 @@
       "discovered_at": "2026-12-26T01:27:17.308366+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a20e3facfccd44af",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T01:27:32.957092+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "616419e408de8159": {
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -33747,9 +34121,10 @@
       "discovered_at": "2026-12-26T07:17:56.316070+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "e1d8bf3796697c0b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T07:18:07.716186+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "1b3602365e392f30": {
       "title": "Unlicensed betting sponsors to be banned from Premier League",
@@ -33763,9 +34138,10 @@
       "discovered_at": "2026-12-26T07:17:56.485658+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1b3602365e392f30",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T07:18:07.875945+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "7e47ec10167cc637": {
       "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
@@ -33779,9 +34155,10 @@
       "discovered_at": "2026-12-26T07:17:58.047266+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "7e47ec10167cc637",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T07:18:08.063833+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8ecc36da8086b1d8": {
       "title": "Rosalía: LUX Tour concert film from Miami online now - KarloBag.eu",
@@ -33794,9 +34171,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-26T07:17:59.617416+00:00",
       "id": "8ecc36da8086b1d8",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T07:18:08.232201+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "55e37834f9fbcef7": {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -33902,9 +34280,10 @@
       "headline_score": 2,
       "discovered_at": "2026-12-26T14:16:20.907490+00:00",
       "id": "e4400934021e9601",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T14:16:35.180584+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "17ad3350e92b62eb": {
       "title": "Is Science Finally Moving Closer To The Creator? - WE News English",
@@ -34104,9 +34483,10 @@
       "discovered_at": "2026-12-26T18:54:21.038052+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "81459aa081df64a0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:54:57.523296+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "cb803bb3f6e5ccc0": {
       "title": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
@@ -34120,9 +34500,10 @@
       "discovered_at": "2026-12-26T18:54:21.383422+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cb803bb3f6e5ccc0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:54:57.857697+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "e94a7afcd4e1b8f9": {
       "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -34200,9 +34581,10 @@
       "discovered_at": "2026-12-26T18:54:43.283859+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8c5025a36be71248",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:54:59.123376+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "88da2dd7f0c79a9a": {
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
@@ -34216,9 +34598,10 @@
       "discovered_at": "2026-12-26T18:54:43.560406+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "88da2dd7f0c79a9a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:54:59.386673+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "80954e4093a3f4d6": {
       "title": "Six-try Bristol beat Newcastle to go top of Prem",
@@ -34232,9 +34615,10 @@
       "discovered_at": "2026-12-26T18:54:43.764499+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "80954e4093a3f4d6",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:54:59.581610+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9d49d9fc8c4b09f4": {
       "id": "9d49d9fc8c4b09f4",
@@ -34434,9 +34818,10 @@
       "discovered_at": "2026-12-26T18:59:09.106374+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b4154ce8e3f0ed61",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:59:22.734879+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "516e237ae676a105": {
       "title": "Boundary pegs removed after injury to Root",
@@ -34450,9 +34835,10 @@
       "discovered_at": "2026-12-26T18:59:09.272673+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "516e237ae676a105",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:59:22.893063+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "59872ec58950f95d": {
       "title": "Pochettino wants Man Utd players to ignore transfer rumours",
@@ -34466,9 +34852,10 @@
       "discovered_at": "2026-12-26T18:59:09.497806+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "59872ec58950f95d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T18:59:23.109129+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "3320998aa17182a3": {
       "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
@@ -34621,9 +35008,10 @@
       "discovered_at": "2026-12-26T19:03:38.990032+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "3fc4a7e3b85992bc",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:03:53.165927+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "deb91821c4ca3db0": {
       "title": "Dragons end 22-game losing streak against Cardiff",
@@ -34637,9 +35025,10 @@
       "discovered_at": "2026-12-26T19:03:39.197220+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "deb91821c4ca3db0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:03:53.369750+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8958d635e29b0090": {
       "title": "Garnacho wants to leave Villa in January - Emery",
@@ -34653,9 +35042,10 @@
       "discovered_at": "2026-12-26T19:03:39.398493+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8958d635e29b0090",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:03:53.567291+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "772269d71b5b6324": {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -34717,9 +35107,10 @@
       "discovered_at": "2026-12-26T19:10:13.277215+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "41ea3b6953a1989d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:11:03.628997+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a1b5a199c9c93d88": {
       "title": "Why Donnarumma is struggling - and what Man City should do",
@@ -34733,9 +35124,10 @@
       "discovered_at": "2026-12-26T19:10:13.430985+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a1b5a199c9c93d88",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:11:03.776504+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "9e21918ca8066d4b": {
       "title": "Bears seal play-off spot as Bills close in on AFC top seed",
@@ -34749,9 +35141,10 @@
       "discovered_at": "2026-12-26T19:10:13.602222+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9e21918ca8066d4b",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:11:03.941344+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "656e18e43ae68674": {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -34858,9 +35251,10 @@
       "discovered_at": "2026-12-26T19:15:44.930701+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a41c093c1b13616a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:15:57.087684+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "00505c9a9c82cb94": {
       "title": "South African sprinter Munyai dies aged 28",
@@ -34874,9 +35268,10 @@
       "discovered_at": "2026-12-26T19:15:45.058093+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "00505c9a9c82cb94",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:15:57.210629+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "34ce8b51962692b8": {
       "id": "34ce8b51962692b8",
@@ -35035,9 +35430,10 @@
       "discovered_at": "2026-12-26T19:36:46.721116+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "dfdbb0947f5d48c5",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T19:37:06.013995+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ff6e6f96f2e3565b": {
       "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
@@ -35144,9 +35540,10 @@
       "discovered_at": "2026-12-26T20:06:05.778481+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "205ed2b110474dff",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T20:06:24.025094+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "8df88cd1b7a37005": {
       "title": "Parry hat-trick inspires Ospreys win against Scarlets",
@@ -35160,9 +35557,10 @@
       "discovered_at": "2026-12-26T20:06:07.209753+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "8df88cd1b7a37005",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T20:06:24.230518+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "15c9aa8091f3862c": {
       "id": "15c9aa8091f3862c",
@@ -35295,9 +35693,10 @@
       "discovered_at": "2026-12-26T20:36:40.461716+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "9ebfdd840f76cd5a",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T20:36:53.574719+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "63e11e0b23b54727": {
       "title": "Gloucester go third after edging to win at Sale",
@@ -35311,9 +35710,10 @@
       "discovered_at": "2026-12-26T20:36:42.461345+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "63e11e0b23b54727",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T20:36:53.729981+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "985eee86d8b8fef1": {
       "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
@@ -35327,9 +35727,10 @@
       "discovered_at": "2026-12-26T20:36:42.963862+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "985eee86d8b8fef1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T20:36:53.911249+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "4b780cbf35fc0d60": {
       "id": "4b780cbf35fc0d60",
@@ -35514,9 +35915,10 @@
       "discovered_at": "2026-12-26T21:07:15.405325+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "14a5ea541d9d5e71",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T21:07:28.332266+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "66c005898e5686e0": {
       "title": "Scientists find surprise link between grey hair and cancer - The Independent",
@@ -35620,91 +36022,314 @@
         "probability": 0.5679
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "91c2b86e7ceb1608": {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T21:25:48+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:35:28.439890+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "91c2b86e7ceb1608",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:58.553609+00:00",
+      "attempts": 0
+    },
+    "3dd0fc92c5456728": {
+      "title": "Myanmar president to visit China for regional summit ahead of peace conference - New Age BD",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmxQbVVsOTNUN3J1N3BMX3BoZl9waHpaek1DWlFaemFITE5SS0VnZUhDRExHV1lOVVJUeDZXZU5QZTR2N0tNNUUyVUNkWFFvSjR0LVJDS0hoa1R5X1MtTkNobmxjMXNQeXIwWi1xT2MtWUhKSDRhSDYycGdNa2FBbWF1MG1zVHVBUDNxYTFWdG5GeUlIekppRWI4Vll5SU9qZmFGVUp2ZUN2NDJ1Rm56R3VEX3FsdXB3azdtMA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T06:18:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:35:58.001243+00:00",
+      "id": "3dd0fc92c5456728",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:58.872533+00:00",
+      "attempts": 0
+    },
+    "b43c9cb40318c951": {
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T21:21:51+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:35:28.561583+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b43c9cb40318c951",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:59.001242+00:00",
+      "attempts": 0
+    },
+    "65ffc4f5be7fa28a": {
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T20:33:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T21:35:27.062580+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "65ffc4f5be7fa28a",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:59.107252+00:00",
+      "attempts": 0
+    },
+    "f0a7a716d8b0e146": {
+      "title": "China warns US chip bill will trigger ‘massive disruption and chaos’ in supply chains - Nine.com.au",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDl1ZWxxNXRfcnllT2NHRGxZbUs2d2piYXFLeVRtN2lkcDN5LWExdG14ZnNJVmZTc19pbG5nQTFjTE9hWmJ5TWhab3pUOE5tWUh6NkFuR1FtNHJzUFdDM3RTS2pEd01ON1M5V3M0Q0k2UkFqVTV2S1JVX0l3MFZydWRCV0FnZllJTjMyVjRHeUp4WUFWMFNIczljREFLWkJvbjVHRklMeGszdw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T00:34:16+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:35:58.200463+00:00",
+      "id": "f0a7a716d8b0e146",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:59.311323+00:00",
+      "attempts": 0
+    },
+    "197edb7f6f70e705": {
+      "title": "Judge blocks Trump official from sending religious Christmas wishes to federal workers - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWlhlMmprMjVkekVFRGRQRFZZaXdWLVk4a1BVdktBRmJMUlR2dVpwVzZqRm5pRWllb1NFSklmbHZFWFhwdnVDUzhiY3R1NWhGNTVVOUMxRGNuMVJUMUxPV2RDYzltZXFuTmd1OUJyNEg3WmMyUGpSb1lVV3FyX3JnaTlCUm1FeGtKa1FEczRYRDdudFdXZkhxOUxjU3BDRmdKSlNPVmV5WmpkbF80MmN6cjl6VThpaE1ZdVNCc3pia1JxblVSb3BwT1FKdkVWS0hYVlFydURVdkFraXZLcmlOaDVn?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T23:26:52+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T21:35:57.324972+00:00",
+      "id": "197edb7f6f70e705",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T21:35:59.543365+00:00",
+      "attempts": 0
+    },
+    "f631986736515977": {
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T21:35:47.886073+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f631986736515977",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-26T21:35:59.692085+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9aada070378bf679": {
+      "title": "Rotherham apologise after music played as fan treated",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-26T21:35:48.703514+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9aada070378bf679",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-26T21:35:59.813235+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "7738593b7ec60325": {
+      "id": "7738593b7ec60325",
+      "title": "Interview With Scott Kelly One Year Crew Member",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "space station interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:36:33.143598+00:00",
+      "created_at": "2026-12-26T21:36:33.143613+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/InterviewWithScottKellyOneYearCrewMember/Interview%20with%20Scott%20Kelly%20-%20One%20Year%20Crew%20Member.mp4",
+        "title": "Interview With Scott Kelly One Year Crew Member",
+        "description": "Interview with Scott Kelly, conducted at the Baikonur Cosmodrome, marking six months before his launch on a year-long mission to the International Space Station.  Kelly discusses his thoughts about his upcoming trip to space with cosmonaut Mikhail Kornienko and the significance of this mission designed to put crew members on board the ISS for a full year for the first time.",
+        "attribution_url": "https://archive.org/details/InterviewWithScottKellyOneYearCrewMember",
+        "creator": "NASA",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 261.52,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9941
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "0150da482ead76b9": {
+      "id": "0150da482ead76b9",
+      "title": "STS-135 Flight Day 8 Crew Wake Up Call",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "space station interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:36:49.945240+00:00",
+      "created_at": "2026-12-26T21:36:49.945258+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Sts-135FlightDay8CrewWakeUpCall/STS135_CrewWake_FD08_720p.mp4",
+        "title": "STS-135 Flight Day 8 Crew Wake Up Call",
+        "description": "Paul McCartney and Beatles favorite \"Good Day Sunshine\" greet the Atlantis crew of Chris Ferguson, Doug Hurley, Sandy Magnus and Rex Walheim first thing on Flight Day 8. Sir Paul and the Beatles' music have awakened a dozen past shuttle crews. \"Good Day Sunshine\" was played for two Discovery crews of STS-121 and STS-128. On learning the popular Beatles song was used to rouse the shuttle crew of STS-121, McCartney treated the Expedition 12 crew aboard the International Space Station with a live musical wakeup call during a first-ever concert linkup in November 2005. The wakeup call during which McCartney performed \"Good Day Sunshine\" and \"English Tea,\" came from McCartney's \"US\" Tour performance in Anaheim, California. During the live linkup, McCartney said,\" I can't believe we're actually transmitting to space\" as Bill McArthur performed a zero-g flip for the 17,000 Earth bound concert-goers. In an interview about the \"Good Day Sunshine\" wakeup calls, McCartney said, \"I think it hit a chord with American audiences, because...well they're American, Number 1, and that's their space shuttle going up there.\" McCartney and \"Good Day Sunshine\" hit a chord with the crewmembers of the final space shuttle crew in NASA's history: \"Good morning guys, wake up! And good luck on this, your last mission. Well done.\"",
+        "attribution_url": "https://archive.org/details/Sts-135FlightDay8CrewWakeUpCall",
+        "creator": "NASA",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 104.32,
+        "language": null,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9673
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "f6904fd3e11f467f": {
+      "id": "f6904fd3e11f467f",
+      "title": "A tour of Space Launch Complex 40 - SpacePod 2011.05.23",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "space station interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T21:36:58.038325+00:00",
+      "created_at": "2026-12-26T21:36:58.038342+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/Spacevidcast-ATourOfSpaceLaunchComplex40SpacePod20110523858-2/Spacevidcast-ATourOfSpaceLaunchComplex40SpacePod20110523858_512kb.mp4",
+        "title": "A tour of Space Launch Complex 40 - SpacePod 2011.05.23",
+        "description": "CAPE CANAVERAL â The manner in which Space Exploration Technologies (SpaceX) handles its operations is all about reducing cost while maintaining efficiency. A large part of this is displayed in the use of horizontal as opposed to vertical integration. This however is just one of many technical innovations that the company employs at Space Launch Complex 40 (SLC 40) at Cape Canaveral Air Force Station in Florida. The Falcon 9 rocket rests on two dollies that have wheels that allow for the Falcon 9 rocket to be rotated around much in the same manner as a rotisserie chicken. Moreover, the entire rocket can be moved without electrical power â with as little as four people required to move it. ; If something where to fall (and in many cases has fallen) from the upper decks of Launch Complex 39A (the space shuttle launch pad) damage can and has occurred to the vehicle being serviced on the pad. The likelihood of that happening at SLC 40 â is highly unlikely. If a tool was to fall â it would fall at maximum approximately 15 feet â as opposed to potentially hundreds of feet at LC39A or other vertical integration-based structures in the surrounding area. The Liquid Oxygen (LOX) tank is another example of the company's ability to cut cost. The tank was purchased for one dollar over the cost of scrap value. But the efficiency doesn't stop there. It turned out that the flame trench needed to reduce the risk of damage to the rocket due to acoustic vibration was too short. One estimate from a traditional source put the cost to refurbish the site in the millions of dollars. SpaceX consulted a young engineer who created a more efficient method â for $65,000. The more one spends out at SLC 40, the more one can tell that the firm is working to reinvent the manner in which rockets are sent into orbit. SpaceX's CEO, Elon Musk, pushes his workers to do it better, faster and at less cost than traditional methods. \"We've been tasked by Elon to get the Falcon 9 out of the hangar and ready to launch within an hour,\" said SpaceX's Vice-President of Communications Bobby Block. \"We're not there yet â but we're working on it.\" The full 10+ minute tour is available to Spacevidcast epic subscribers. Additionally epic subscribers have access to exclusive member-only content such as an interview with SpaceX CEO and founder Elon Musk. Help Spacevidcast continue to bring you the space geek content you want! Subscribe to epic today at http://www.spacevidcast.com/epic",
+        "attribution_url": "https://archive.org/details/Spacevidcast-ATourOfSpaceLaunchComplex40SpacePod20110523858-2",
+        "creator": "",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 351.47,
+        "language": null,
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9792
+      },
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
     }
   },
   "budget": {
     "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 83,
-    "pixabay": 42
+    "ai": 95,
+    "pixabay": 51
   },
-  "content_cycle_index": 4,
+  "content_cycle_index": 6,
   "content_batch": {
-    "category": "culture",
-    "completed": 1,
-    "story_keys": [
-      "meta resolves outage after instagram facebook and whatsapp go down"
-    ],
+    "category": "president",
+    "completed": 0,
+    "story_keys": [],
     "media_hashes": [],
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    ]
+    "source_urls": []
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T21:07:28.607532+00:00",
+    "started_at": "2026-12-26T21:35:59.853324+00:00",
     "attempted_ids": [
-      "e2247d6614079c66",
-      "45387a4579ee8e6d",
-      "4ae0fe5c478ec6f4",
-      "30aba1539ec75548",
-      "31fabca27fcc3b69"
+      "7738593b7ec60325",
+      "0150da482ead76b9",
+      "f6904fd3e11f467f",
+      "6ee5480bc4a144ab",
+      "02801f9685855e98"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "30aba1539ec75548": 3,
-      "31fabca27fcc3b69": 2
+      "6ee5480bc4a144ab": 4,
+      "02801f9685855e98": 8
     },
     "attempted": 5,
     "completed": 0,
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 2,
-      "discovered": 5,
+      "queries": 1,
+      "discovered": 3,
       "eligible": 3,
       "attempted": 3,
       "already_tried": 0,
-      "metadata_rejected": 2,
-      "search_records": 6,
-      "search_filtered": 3,
+      "metadata_rejected": 0,
+      "search_records": 4,
+      "search_filtered": 1,
       "providers": {
-        "peertube": {
+        "nasa": {
           "calls": 1,
-          "cached": 1,
+          "cached": 0,
           "errors": 0,
           "empty": 1,
-          "records": 1
-        },
-        "archive": {
-          "calls": 2,
-          "cached": 0,
-          "errors": 0,
-          "empty": 0,
-          "records": 5
-        },
-        "nasa": {
-          "calls": 2,
-          "cached": 0,
-          "errors": 0,
-          "empty": 2,
           "records": 0
         },
         "gov_library": {
-          "calls": 2,
+          "calls": 1,
           "cached": 0,
-          "errors": 2,
+          "errors": 1,
           "empty": 0,
           "records": 0,
           "last_error_type": "Wait"
+        },
+        "peertube": {
+          "calls": 1,
+          "cached": 0,
+          "errors": 0,
+          "empty": 1,
+          "records": 0
+        },
+        "archive": {
+          "calls": 1,
+          "cached": 0,
+          "errors": 0,
+          "empty": 0,
+          "records": 4
         }
       }
     },
-    "finished_at": "2026-12-26T21:09:06.873027+00:00",
-    "categories_deferred": [
-      "movies"
+    "finished_at": "2026-12-26T21:38:32.999041+00:00",
+    "missing_primary_footage": 291,
+    "deferred_draft_ids": [
+      "02801f9685855e98"
     ],
-    "gemini_request_attempts": 5
+    "categories_deferred": [
+      "culture"
+    ],
+    "gemini_request_attempts": 12
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -36054,8 +36679,19 @@
         "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
+    },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
     }
   },
-  "local_query_cursor": 22,
+  "local_query_cursor": 23,
   "local_source_bank": []
 }
