@@ -152,3 +152,9 @@ class PublicMediaTests(unittest.TestCase):
         self.assertEqual(len(records), 2)
         self.assertEqual(records[0]['source_group'], records[1]['source_group'])
         self.assertNotIn('fixture@example.invalid', str(records))
+
+    def test_public_domain_mark_requires_matching_official_provenance(self):
+        self.assertTrue(p.archive_mark_supported('NOAA Ocean Exploration', 'Public domain. Source https://oceanexplorer.noaa.gov/video'))
+        self.assertFalse(p.archive_mark_supported('Private documentary producer', 'Public domain'))
+        self.assertFalse(p.archive_mark_supported('NOAA Ocean Exploration', 'Public domain https://noaa.gov.example.com/video'))
+        self.assertFalse(p.archive_mark_supported('NOAA Ocean Exploration', 'Source https://oceanexplorer.noaa.gov/video'))

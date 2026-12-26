@@ -195,7 +195,8 @@ class LocalFallbackTests(unittest.TestCase):
         marked = 'https://creativecommons.org/publicdomain/mark/1.0/'
         for title in ('Superhuman On China TV News', 'Swiss Radio And Television News', 'Sat. 1 Clever'):
             self.assertFalse(w.local_fallback_eligible(media(title=title, license_url=marked)))
-        self.assertTrue(w.local_fallback_eligible(media(title='USGS Volcano Science Demonstration', license_url=marked)))
+        self.assertTrue(w.local_fallback_eligible(media(title='USGS Volcano Science Demonstration', license_url=marked, creator='USGS', description='Public domain. Original https://www.usgs.gov/video/example')))
+        self.assertFalse(w.local_fallback_eligible(media(title='Modern documentary', license_url=marked, creator='Individual uploader')))
 
     def test_distinct_uploader_aliases_do_not_consume_two_attempts(self):
         s = state()

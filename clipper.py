@@ -507,7 +507,7 @@ def sentences(words):
     return groups
 
 
-def choose_highlight(words, target, api, feedback=(), *, shortlist=False):
+def choose_highlight(words, target, api, feedback=(), *, shortlist=False, candidate_filter=None):
     feedback = ' '.join(feedback).lower()
     hook_weight = .9 if 'weak' in feedback or 'strongest' in feedback else .35
     pace_weight = 2.5 if 'quickly' in feedback or 'boring' in feedback else 1.0
@@ -537,8 +537,11 @@ def choose_highlight(words, target, api, feedback=(), *, shortlist=False):
                 score -= .40 * bool(re.search(r'\b(welcome back|subscribe|sponsor|today we are going to|thanks for watching)\b', opening))
             score -= 1.5 * bool(re.search(r'\b(welcome back|subscribe|sponsor|today we are going to|thanks for watching)\b', opening))
             score += .4 * bool(re.search(r'\b(no way|what happened|are you serious|wait|crazy|unbelievable)\b', opening))
-            candidates.append((score, start, end, list(selected)))
+            if candidate_filter is None or candidate_filter(selected):
+                candidates.append((score, start, end, list(selected)))
     if not candidates:
+        if candidate_filter is not None:
+            raise api.Hold('Editorial gate: no worthwhile excerpt with a grounded introduction and payoff')
         # Keep a short exchange when no complete passage fits the preferred duration.
         # For a long continuous monologue, cut at a word boundary.
         chosen = max((group for group in groups
@@ -941,9 +944,19 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
 
 # Versioned editorial contract: a concrete, source-grounded teaser plus a
 # substantive original excerpt. The free route is intentionally conservative.
-EDITORIAL_GATE_VERSION = 2
+EDITORIAL_GATE_VERSION = 3
 _ADMIN = re.compile(r'\b(best practices|core part of our mission|our mission|advocate for federal policy|organizations serving youth|strategic priorities|welcome back|subscribe|sponsor)\b', re.I)
 _EVENT = re.compile(r'\b(discovered|found|realized|revealed|unexpected|surprised|failed|collapsed|exploded|escaped|survived|invented|changed|dropped|rose|doubled|tripled|lost|won|caught|refused|proved|tested|saved|mistake|danger|risk|broke|crashed|impossible|never|first time|because|instead|turns out)\b|\b\d+(?:\.\d+)?\s*(?:percent|seconds?|minutes?|hours?|days?|years?|dollars?|miles?|degrees?)\b', re.I)
+
+# A precise concrete measurement can be a standalone factual hook even
+# when a scientist uses no dramatic event verbs. Keep this narrow: a large
+# explicitly qualified count of a physical entity over a time unit.
+_QUANTIFIED_RATE = re.compile(
+    r'\b(?:about|around|roughly|approximately)\s+'
+    r'(?:\d{1,3}(?:\s*,\s*\d{3})+|\d{3,})\s+'
+    r'(?:skin cells|cells|particles|molecules|liters|gallons|kilograms|miles|kilometers|meters)'
+    r'\s+(?:an?|per|each)\s+(?:second|minute|hour|day|year)s?\b', re.I)
+
 
 def editorial_teaser(words, api):
     """Extract a concise factual teaser, not a claim generated from metadata."""
@@ -953,6 +966,15 @@ def editorial_teaser(words, api):
     groups = sentences(words)
     for group in groups:
         phrase = ' '.join(w['word'] for w in group).strip()
+        match = _QUANTIFIED_RATE.search(phrase)
+        if match and len(words) - len(group) >= 12:
+            evidence = match.group(0)
+            spoken = re.sub(r'\s*,\s*(?=\d)', ',', evidence)
+            return {'narration': spoken[0].upper() + spoken[1:] + '?',
+                    'evidence': evidence, 'method': 'extractive qualified measurement teaser',
+                    'gate_version': EDITORIAL_GATE_VERSION}
+    for group in groups:
+        phrase = ' '.join(w['word'] for w in group).strip()
         # Complete, short clauses from the original transcript; avoid vague pronouns.
         clauses = re.split(r'\s+(?:but|and then|which)\s+|[,;:]', phrase)
         for clause in clauses:
@@ -960,7 +982,7 @@ def editorial_teaser(words, api):
             tokens = clause.split()
             if not 5 <= len(tokens) <= 12 or not _EVENT.search(clause):
                 continue
-            if re.match(r'^(?:it|this|that|they|he|she|and|but|so|because|what|we|i|you)\b', clause, re.I):
+            if re.match(r'^(?:it|this|that|they|he|she|and|but|so|because|what|we|i|you|then|there|when|while|which|although)\b', clause, re.I):
                 continue
             remaining = len(words) - len(group)
             if remaining < 12:
@@ -1004,17 +1026,16 @@ def prepend_editorial_intro(source, start, end, intro, folder, output, api, targ
 
 
 def editorial_highlight(words, target, api, feedback, budget, folder, source_hash):
-    ranked = choose_highlight(words, target, api, feedback, shortlist=True)
-    eligible = []
-    for option in ranked:
+    def has_grounded_teaser(chunk):
         try:
-            editorial_teaser(option[3], api)
-            eligible.append(option)
+            editorial_teaser(chunk, api)
+            return True
         except api.Hold:
-            continue
-    if not eligible:
-        raise api.Hold('Editorial gate: no worthwhile excerpt with a grounded introduction and payoff')
-    ranked = eligible
+            return False
+    # Apply the editorial filter before the six non-overlapping shortlist
+    # positions. A weak high-scoring passage must not hide a sound excerpt.
+    ranked = choose_highlight(words, target, api, feedback, shortlist=True,
+                              candidate_filter=has_grounded_teaser)
     _, start, end, chosen = ranked[0]
     if os.getenv('PULSE_CLIPPER_GEMINI', '0') != '1' or budget is None or len(ranked) < 2 or os.getenv('FREE_TIER_CONFIRMED') != '1':
         return start, end, chosen, 'local heuristic'

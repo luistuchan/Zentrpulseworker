@@ -16,6 +16,33 @@ def permitted_license(value):
                 or re.fullmatch(r'cc by [1-4]\.0|cc0(?: 1\.0)?|public domain', value))
 
 
+def archive_mark_supported(creator, description):
+    # The Public Domain Mark is a label, not a grant of rights. A modern
+    # documentary uploaded by someone other than its author cannot be
+    # presumed reusable solely because the uploader selected that label.
+    # Limit unattended ingestion of marked Archive copies to attributed
+    # government material with matching official provenance and rights text.
+    description = str(description or '')
+    if not re.search(r'public domain|no u\.s\. copyright|not subject to copyright', description, re.I):
+        return False
+    agencies = ((r'\bNOAA\b|National Oceanic and Atmospheric Administration', 'noaa.gov'),
+                (r'\bNASA\b|National Aeronautics and Space Administration', 'nasa.gov'),
+                (r'\bUSGS\b|Geological Survey', 'usgs.gov'),
+                (r'\bNPS\b|National Park Service', 'nps.gov'))
+    hosts = set()
+    for url in re.findall(r'https://[^\s<>"]+', description):
+        try:
+            parsed = u.urlsplit(url)
+            if parsed.hostname and not parsed.username and not parsed.password:
+                hosts.add(parsed.hostname)
+        except ValueError:
+            continue
+    for agency, domain in agencies:
+        if re.search(agency, str(creator or ''), re.I) and any(host == domain or host.endswith('.' + domain) for host in hosts):
+            return True
+    return False
+
+
 def language_state(value):
     """Metadata triage only. Unknown is permitted; actual speech still needs ASR."""
     if isinstance(value, dict):
@@ -144,6 +171,8 @@ def archive(query, api):
             continue
         license_url = meta.get('licenseurl','')
         if not isinstance(license_url,str) or not permitted_license(license_url):
+            continue
+        if '/publicdomain/mark/' in license_url.lower() and not archive_mark_supported(meta.get('creator'), meta.get('description')):
             continue
         # Use a stable opaque publisher grouping even when an archive
         # uploader changes the visible creator name across similar uploads.
@@ -330,7 +359,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v11' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = 'public-media-v12' if provider.__name__ == 'archive' else 'public-media-v7'
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)

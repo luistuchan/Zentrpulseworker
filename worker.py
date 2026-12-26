@@ -39,7 +39,7 @@ SOURCE_PIPELINE_VERSION = 6
 STOCK_PIPELINE_VERSION = 6
 SCRIPT_PIPELINE_VERSION = 4
 NARRATION_STYLE_VERSION = 4
-EDITORIAL_GATE_VERSION = 2
+EDITORIAL_GATE_VERSION = 3
 MAX_SHOT_SECONDS = 5.5
 NARRATION_TARGET_SECONDS = 5.35
 DEFAULT_NARRATOR_VOICE = "en-US-AndrewNeural"
@@ -2603,6 +2603,9 @@ def local_fallback_eligible(media, query=''):
         return False
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
+            return False
+        if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
+                and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
             return False
     elif provider == 'NASA':
         if (parsed.hostname not in ('images-assets.nasa.gov', 'images.nasa.gov')
