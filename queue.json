@@ -16305,12 +16305,12 @@
       "headline_score": 0,
       "discovered_at": "2026-12-12T20:54:06.959066+00:00",
       "id": "8f1dd291330a0cb7",
-      "status": "HOLD",
+      "status": "QUEUED",
       "created_at": "2026-12-12T20:54:13.690457+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
       "last_attempt_at": "2026-12-26T07:30:16.966459+00:00",
-      "blocker": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
+      "recovery_reason": "Need 1 readable source URL(s); retrieved 0. Service HTTP 403; no paid fallback attempted"
     },
     "8bfc4437aa6e5ab9": {
       "title": "Patti LaBelle to Perform at Miramar Cultural Center - NewsBreak: Local News & Alerts",
@@ -21298,7 +21298,7 @@
       "discovered_at": "2026-12-16T01:54:39.990433+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "0e4335196445080e",
-      "status": "WAITING",
+      "status": "QUEUED",
       "created_at": "2026-12-16T01:54:50.348670+00:00",
       "attempts": 0,
       "source_pipeline_version": 6,
@@ -21320,8 +21320,7 @@
           "matches": true,
           "reason": "The image features a researcher conducting tests with lab tubes, appropriately serving as B-roll representing technical analysis and development work."
         }
-      },
-      "blocker": "Gemini model gemini-3.5-flash-lite: Service HTTP 429; no paid fallback attempted"
+      }
     },
     "93eeb8bc2a58d271": {
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -29144,9 +29143,10 @@
       "discovered_at": "2026-12-24T07:55:12.933280+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "ae8a901cacee6b90",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:44.424498+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "8c0aea3137265ca5": {
       "title": "Trump calls Christmas truce between Ukraine and Russia crucial step toward peace - UkrMedia News",
@@ -29159,7 +29159,7 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T07:55:43.473726+00:00",
       "id": "8c0aea3137265ca5",
-      "status": "WAITING",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:44.615603+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
@@ -29246,7 +29246,7 @@
           "reason": "A restaurant table scene with a wine glass is completely unrelated to political news about a ceasefire."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "News candidate expired; discover a recent story"
     },
     "2c9218324387e8fe": {
       "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
@@ -29260,9 +29260,10 @@
       "discovered_at": "2026-12-24T07:55:17.122726+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "2c9218324387e8fe",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T07:55:44.767303+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "4580b067371508ae": {
       "title": "Malaysia king orders ministers who resigned to stay on amid political row",
@@ -29451,9 +29452,12 @@
       "discovered_at": "2026-12-24T15:45:10.371439+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "b8ee92d960bf825f",
-      "status": "QUEUED",
+      "status": "WAITING",
       "created_at": "2026-12-24T15:45:35.239976+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T14:17:34.365502+00:00",
+      "blocker": "Script planning reached its three-request limit"
     },
     "7f2c63c7fde24dec": {
       "title": "US President Trump signs Farm Bill to strengthen agricultural economy - Fibre2Fashion",
@@ -29485,9 +29489,12 @@
       "discovered_at": "2026-12-24T15:45:13.496665+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "46cb98a356217e8d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T15:45:35.485667+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "source_pipeline_version": 6,
+      "last_attempt_at": "2026-12-26T14:18:27.004863+00:00",
+      "blocker": "Need 2 readable source URL(s); retrieved 1. No relevant publisher articles found"
     },
     "4500fee524779563": {
       "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
@@ -29516,9 +29523,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T15:45:31.381091+00:00",
       "id": "ba6a738ecde27cbb",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T15:45:35.755980+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f46b6c4d4aa1e69d": {
       "title": "Trump warns Iran to 'behave' or face further US action - Yeni Safak English",
@@ -29531,9 +29539,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T15:45:33.130665+00:00",
       "id": "f46b6c4d4aa1e69d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T15:45:35.889324+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cef5f316b873f030": {
       "title": "Avengers: Doomsday Post-Credits Scene Explained - Trying to Make Sense of What We Just Saw - IGN Southeast Asia",
@@ -29728,9 +29737,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T16:01:38.320543+00:00",
       "id": "36194059fca60960",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T16:01:38.896866+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "1d4b989bccce06e2": {
       "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
@@ -29775,9 +29785,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T16:01:34.558178+00:00",
       "id": "bdd70547443affbf",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T16:01:39.426080+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "f703cb76e37766a8": {
       "title": "US Supreme Court allows Trump's refugee ban to proceed - Yeni Safak English",
@@ -29790,9 +29801,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T16:01:37.395895+00:00",
       "id": "f703cb76e37766a8",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T16:01:39.611359+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "89746ec64f3a14f4": {
       "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
@@ -30214,9 +30226,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T20:40:45.740366+00:00",
       "id": "dd794e0709d7b106",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T20:40:48.957581+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "21713e3ba4856f67": {
       "title": "Trump discloses 21,000 securities trades during first year in office - ABC News - Breaking News, Latest News and Videos",
@@ -30563,9 +30576,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T21:17:42.392420+00:00",
       "id": "f36d23073a0c4e1a",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T21:17:45.749249+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "20a055907df75d95": {
       "title": "Next US presidential debate to be held virtually - Yeni Safak English",
@@ -30578,9 +30592,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T21:17:39.581341+00:00",
       "id": "20a055907df75d95",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T21:17:45.984634+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d2a7980131a3eeee": {
       "title": "Cricketer causes a scandal by clicking his fingers",
@@ -30779,9 +30794,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T21:29:08.290532+00:00",
       "id": "272d9f061c0d5c55",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T21:29:10.026339+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e2126e0f8de32299": {
       "title": "U.S. House to draft impeachment charges against Trump: Pelosi - Yeni Safak English",
@@ -30794,9 +30810,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T21:29:06.347480+00:00",
       "id": "e2126e0f8de32299",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T21:29:10.225595+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "d0dd47ca4a8f2294": {
       "title": "Is Barrett the biggest signing in Prem history?",
@@ -30995,9 +31012,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:34:09.450189+00:00",
       "id": "ba18c29aabe38301",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:13.350375+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "96fd129f99dc4228": {
       "title": "Vice President JD Vance and second lady Usha Vance welcome 4th child - ABC News - Breaking News, Latest News and Videos",
@@ -31010,9 +31028,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:34:11.529128+00:00",
       "id": "96fd129f99dc4228",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:34:13.603245+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "5e676258657a2ff5": {
       "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
@@ -31209,9 +31228,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:42:44.080817+00:00",
       "id": "09ee7b1ac1145862",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:46.441274+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e2878ace79509245": {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
@@ -31256,9 +31276,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:42:42.943815+00:00",
       "id": "b9a4ae9cc1595aa1",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:47.065215+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "bb5fc6f828385f6e": {
       "title": "Pentagon plans to keep National Guard in DC into 2029, 2 US officials say - ABC News - Breaking News, Latest News and Videos",
@@ -31271,9 +31292,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-24T22:42:45.938682+00:00",
       "id": "bb5fc6f828385f6e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-24T22:42:47.325331+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "ef42e035691af87f": {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -31610,9 +31632,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T00:08:16.909729+00:00",
       "id": "04d194c084048881",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T00:08:20.962622+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "cce32768413eb3e4": {
       "title": "Senate passes 2nd Epstein files transparency bill, sends it to Trump - ABC News - Breaking News, Latest News and Videos",
@@ -31625,9 +31648,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T00:08:19.888039+00:00",
       "id": "cce32768413eb3e4",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T00:08:21.240304+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "a7245fc913d68e52": {
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
@@ -31788,9 +31812,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-25T01:20:50.905222+00:00",
       "id": "c4ef0aa7b896009d",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:53.194196+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "fece85118a59e0ef": {
       "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
@@ -31835,9 +31860,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T01:20:49.624998+00:00",
       "id": "65a3983ff50f5b40",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:53.876270+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c013a229dcfa9109": {
       "title": "US Taiwan policy will be watched closely during Trump's China visit - ABC News - Breaking News, Latest News and Videos",
@@ -31850,9 +31876,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T01:20:50.333464+00:00",
       "id": "c013a229dcfa9109",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:54.157270+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "756ee0b0a760cbb3": {
       "title": "Study may explain how the adult brain can learn new information quickly - MIT News",
@@ -33091,17 +33118,217 @@
       "status": "QUEUED",
       "created_at": "2026-12-26T07:18:08.232201+00:00",
       "attempts": 0
+    },
+    "55e37834f9fbcef7": {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T13:50:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T14:15:53.778321+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "55e37834f9fbcef7",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:33.414880+00:00",
+      "attempts": 0
+    },
+    "7fbeae53f563bc65": {
+      "title": "Does Trump Have Dementia: What Is Known About the US President’s Health - Foreign Policy Journal",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaV9wMnN1S2dYQTRiNDhLSWhGdXZkUGpTZnY0MFpEWkRIcG5aVTJmcGVpWlRkWmhla1dEQ3RoSmxwQzAwVFNKSzh4aEUxeFgyLTFFQ3Zncl9KMkpSa202QkY0aEJlVHhtc0ROUzZ2UUFWN19zNzFpQWVCbXZJeno0NDItSS1xLWsyZFg5SUh5RzFiRk9wRHZlazlfSWhkRF9TNnlyUkgxS1FILUJOcmJPMHJ6YS1USll1amc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T12:10:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T14:16:30.525940+00:00",
+      "id": "7fbeae53f563bc65",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:33.738491+00:00",
+      "attempts": 0
+    },
+    "2fcf0d2029b34d33": {
+      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T13:42:22+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T14:15:59.906182+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2fcf0d2029b34d33",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:33.980534+00:00",
+      "attempts": 0
+    },
+    "b3c9b074178f658b": {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T13:13:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-26T14:16:00.151682+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b3c9b074178f658b",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:34.220110+00:00",
+      "attempts": 0
+    },
+    "8f595a06e5a72b11": {
+      "title": "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump - The Motley Fool",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEJXMHA1dHNjN0xScmMtaVFHYU5Tb0ZnTHBIZmRFVmZxZ0tOVHpKemUxTXB5ZkVaTTJMQVRpMFRUMFh1M0ZpUWktR3BlVGxXYjlvRGY2UkdxaEdXMHRtOTNEUGVHenpRVE9DbkVlUUtBVW1TRWdYUjZXcDZrTWdsZFpkS2pIMVM1dXVnV0lEQ0tZeGkzSmx5eVo2NWRyZjUzT0JPZU1VdXNzT2lSN0xNckxFVFphcDRyNFFJTlVrSDYzel9UTHp1UjVkaDRvcUdKU3NfYnFUMHM0V0pGN0R2cw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T11:36:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T14:16:27.321140+00:00",
+      "id": "8f595a06e5a72b11",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:34.617542+00:00",
+      "attempts": 0
+    },
+    "28347c23132dd2fb": {
+      "title": "South Korea Begins Building Nuclear-Powered Submarine | Asia News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjE1VVBiTEwtSVVXSTBNSTBrSkpZUHlPMG9RdlN0VlBUTXp4N0VOWlVhTWRvLVVtWkNvam90RHBtVWt2VzBqcU5tc3lNNkY0MG0tX0RfbDhRdERLdS1rRGdDdFBId0hLbkRqVzJCMGx5c19YUzdMc054V1BNTE1lbmZDSkVzVFJUTFNiRE9NUWxaNUZycFl3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T11:29:17+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T14:16:28.998528+00:00",
+      "id": "28347c23132dd2fb",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:34.900139+00:00",
+      "attempts": 0
+    },
+    "e4400934021e9601": {
+      "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules - inkl",
+      "category": "sports",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVJaaUVCV1NvTHExWXdmVUNyRWJ1dy1ZMHlLbEdEbkpZNFRTU3JMdm1NbVF1emxQTGItamswVUhkYlI2SXJ5MlFqejdwazVqSWFQRkNwajdVVnUzQ28zQkIxeVJkdURuMUcwNzNIR01rb1c3OFFsVkg4NnhFaEl0Nnl4VmV5RWhfbElvZXkxc3J4M3lyMXVTOGJDT3k5NEhQLUhhTA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 2,
+      "discovered_at": "2026-12-26T14:16:20.907490+00:00",
+      "id": "e4400934021e9601",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:35.180584+00:00",
+      "attempts": 0
+    },
+    "17ad3350e92b62eb": {
+      "title": "Is Science Finally Moving Closer To The Creator? - WE News English",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dTJWaXQ0WTBGTG4tTlUtaU5BbV9QR0ExdTN3cjgwWlIxdDk4bl90SC1raEJrT3pEblY1bm8wSHBzWkVzVENJcXhvUmtUalpiTW5SMGY2RmZtNDZqSXhzSHdOcHRpcFNNeEFvR3pOU0lpWXJFQ2plUkNPclNrTTA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-26T14:16:20.267528+00:00",
+      "id": "17ad3350e92b62eb",
+      "status": "QUEUED",
+      "created_at": "2026-12-26T14:16:35.409253+00:00",
+      "attempts": 0
+    },
+    "466c53f776da7a85": {
+      "id": "466c53f776da7a85",
+      "title": "[Palomar Stock Footage II]",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T14:17:28.072234+00:00",
+      "created_at": "2026-12-26T14:17:28.072251+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r01_access.HD.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 131.39,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Downloaded source has no original audio or video"
+    },
+    "7eba5aa171d50367": {
+      "id": "7eba5aa171d50367",
+      "title": "[Palomar Stock Footage II]",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T14:17:30.173048+00:00",
+      "created_at": "2026-12-26T14:17:30.173064+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r02_access.HD.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 206.6,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Downloaded source has no original audio or video"
+    },
+    "b1c3bf6a7f773db2": {
+      "id": "b1c3bf6a7f773db2",
+      "title": "[Palomar Stock Footage II]",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T14:17:32.654830+00:00",
+      "created_at": "2026-12-26T14:17:32.654844+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r06_access.HD.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 196.79,
+        "language": "eng",
+        "has_audio": null,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "blocker": "Downloaded source has no original audio or video"
     }
   },
   "budget": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "reset_timezone": "America/Los_Angeles",
-    "ai": 81,
-    "pixabay": 48
+    "ai": 3
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 1,
   "content_batch": {
-    "category": "world_news",
+    "category": "creators",
     "completed": 0,
     "story_keys": [],
     "media_hashes": [],
@@ -33109,44 +33336,36 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T07:18:08.277121+00:00",
+    "started_at": "2026-12-26T14:16:35.497154+00:00",
     "attempted_ids": [
-      "69a770c411fa7271",
-      "575c59ed72f82dfd",
-      "8c0aea3137265ca5",
-      "7f2c63c7fde24dec",
-      "8f1dd291330a0cb7"
+      "466c53f776da7a85",
+      "7eba5aa171d50367",
+      "b1c3bf6a7f773db2",
+      "b8ee92d960bf825f",
+      "46cb98a356217e8d"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {
-      "69a770c411fa7271": 3,
-      "575c59ed72f82dfd": 1,
-      "8c0aea3137265ca5": 9,
-      "7f2c63c7fde24dec": 0,
-      "8f1dd291330a0cb7": 0
+      "b8ee92d960bf825f": 3,
+      "46cb98a356217e8d": 0
     },
     "attempted": 5,
     "completed": 0,
-    "local_fallback": "deadline_exhausted",
+    "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 19,
-      "discovered": 0,
-      "eligible": 0,
-      "attempted": 0,
+      "queries": 1,
+      "discovered": 3,
+      "eligible": 3,
+      "attempted": 3,
       "already_tried": 0,
       "metadata_rejected": 0
     },
+    "finished_at": "2026-12-26T14:18:53.008238+00:00",
     "categories_deferred": [
-      "sports",
-      "president",
-      "music"
+      "world_news"
     ],
-    "deferred_draft_ids": [
-      "8c0aea3137265ca5"
-    ],
-    "finished_at": "2026-12-26T07:30:51.099698+00:00",
-    "gemini_request_attempts": 13
+    "gemini_request_attempts": 3
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -33456,6 +33675,87 @@
       ]
     }
   },
-  "local_query_cursor": 32,
-  "local_source_bank": []
+  "local_query_cursor": 33,
+  "local_source_bank": [
+    {
+      "query": "observatory astronomer",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r02_access.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 206.57,
+        "language": "eng",
+        "has_audio": null
+      }
+    },
+    {
+      "query": "observatory astronomer",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r03_access.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 387.15,
+        "language": "eng",
+        "has_audio": null
+      }
+    },
+    {
+      "query": "observatory astronomer",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r06_access.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 196.76,
+        "language": "eng",
+        "has_audio": null
+      }
+    },
+    {
+      "query": "observatory astronomer",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r11_access.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 325.52,
+        "language": "eng",
+        "has_audio": null
+      }
+    },
+    {
+      "query": "observatory astronomer",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/capsca_00004/capsca_00004_r10_access.mp4",
+        "title": "[Palomar Stock Footage II]",
+        "description": "<b>Description</b>: Focuses on operation of the Palomar 200-inch Hale Telescope.<br /> \nPart 1: Establishing shots. Exterior views of landscape surrounding the dome of the 200-inch Hale Telescope on Palomar Mountain. Medium shot and close-up of dome rotating and dome slot opening.<br />\nPart 2: Long shot, medium shot and close-up taken from floor of dome. Astronomer consults with night assistant at 200-inch control console. Astronomer starts to ascend stairs to elevator. Night assistant operates controls that move telescope to required position.<br />\nPart 3: Medium shot of astronomer and night assistant at control console. View of 200-inch mirror support system and the 12 red fans around mirror's undersurface which help to compensate for minor variations of temperature in dome. View of lower end of yoke that supports the telescope and of the four-wheeled trucks that support the dome as it rotates on circular rails.<br />\nPart 4: Long shot, medium shot of astronomer climbing stairs, then riding elevator up to point where, with telescope tube tilted in proper position, he can step across into observer's cage. Medium shot of astronmer descending in elevator.<br />\nPart 5: Medium shot and close-up of astronomer in cage working with plate holder and focusing with knife edge. Closeup of knife edge and adjustment of guide telescope. Close-up of nebular spectrograph and use of telescope controls to keep star image in proper position.<br />\nPart 6: Medium shot and close-up of astronomer in coude room loading and unloading spectrograph plate holder. Astronomer removes cover from diffraction grating, then adjusts spectrograph. Close-up of diffraction grating showing full color spectrum. Astronomer enters coude control room, adjusts telescope on a star at coude focus. Close-up of astronomer at coude focus. Close-up of astronomer's hands pushing buttons for control of telescope in coude room. Close-up of slit head of spectrograph in coude room.<br />\nPart 7: Shots of various instruments used by astronomers at Palomar. These include comparison arc for spectrograph; the vibrating string clock, which is the main clock for drive of telescope; phantom telescope which automatically turns the dome to keep the slot in front of the telescope; the one-twelfth-horsepower motor which turns the 530-ton telescope.\n<br /><br /><b>Source</b>: 7 Reels of 11: Film: 16mm<br /><br /><b>Source</b><b>Note</b>: Reels 5, 7, 8 and 9 not digitized.<br /><br /><a href=\"http://www.oac.cdlib.org/findaid/ark:/13030/kt8z09s22j\" rel=\"ugc nofollow\">Palomar Observatory motion pictures collection</a><br /><br /><b>Rights</b>: Public domain. No restrictions on use.<br /><br />\nDigitized by the <a href=\"http://www.archive.org/details/californialightandsound\" rel=\"ugc nofollow\">California Audiovisual Preservation Project (CAVPP)</a>.",
+        "attribution_url": "https://archive.org/details/capsca_00004",
+        "creator": "California Institute of Technology",
+        "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 488.15,
+        "language": "eng",
+        "has_audio": null
+      }
+    }
+  ]
 }
