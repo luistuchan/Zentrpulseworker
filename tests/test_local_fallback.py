@@ -1,4 +1,5 @@
 import hashlib
+from datetime import datetime, timezone
 import tempfile
 import time
 import unittest
@@ -11,7 +12,10 @@ from test_worker import w
 
 
 def media(name='first', **changes):
-    return {'provider': 'Internet Archive', 'source_url': f'https://archive.org/download/{name}/video.mp4',
+    provider = changes.get('provider','Internet Archive')
+    basis = {'Internet Archive':'original_item_date','PeerTube':'originally_published','NASA':'date_created'}.get(provider)
+    return {'source_content_date':datetime.now(timezone.utc).date().isoformat(),'source_date_basis':basis,
+            'provider': 'Internet Archive', 'source_url': f'https://archive.org/download/{name}/video.mp4',
             'attribution_url': f'https://archive.org/details/{name}',
             'title': 'A remarkable discovery', 'description': 'Science interview with a researcher',
             'license_url': 'https://creativecommons.org/licenses/by/4.0/', **changes}
@@ -120,7 +124,7 @@ class LocalFallbackTests(unittest.TestCase):
         search = {'response': {'docs': [
             {'identifier': 'broken', 'title': 'Science interview'},
             {'identifier': 'good', 'title': 'A discovery', 'description': 'Science interview'}]}}
-        details = {'metadata': {'title': 'A discovery', 'licenseurl': 'https://creativecommons.org/licenses/by/4.0/'},
+        details = {'metadata': {'title': 'A discovery', 'date':datetime.now(timezone.utc).date().isoformat(), 'licenseurl': 'https://creativecommons.org/licenses/by/4.0/'},
                    'files': [{'name': 'video.mp4', 'size': '123'}]}
         with patch.object(api, 'json_http', create=True, side_effect=[search, w.Wait('unavailable'), details]):
             results = list(public_media.archive('science interview', api))
@@ -253,9 +257,9 @@ class LocalFallbackTests(unittest.TestCase):
                 'asr_language_check': {'probability': 1 - i*.01}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            good_text = ('Animals and plants shed cellular material into their environment, which researchers can collect '
-                         'from water samples. Estimates are that I am dropping about 40,000 skin cells an hour '
-                         'just around my environment and marine animals do that too.')
+            good_text = ('The athlete shattered the record on Saturday. Nobody expected her to finish because she '
+                         'had been running behind the leaders until the final lap. She caught both runners in '
+                         'the last straight and crossed the line first. The crowd jumped up and cheered.')
             for job in s['jobs'].values():
                 folder = root / job['id']
                 folder.mkdir()

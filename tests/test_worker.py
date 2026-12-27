@@ -111,7 +111,9 @@ class WorkerTests(unittest.TestCase):
             self.assertEqual(state['jobs']['old']['attempts'], 4)
 
     def test_publisher_backup_excludes_existing_topics(self):
-        rss = b'<rss><channel><item><title>Old duplicate scientific report</title><link>https://example.org/old</link></item><item><title>Fresh experiment reveals a mechanism</title><link>https://example.org/new</link></item></channel></rss>'
+        from email.utils import format_datetime
+        published = format_datetime(datetime.now(timezone.utc))
+        rss = f'<rss><channel><item><title>Old duplicate scientific report</title><link>https://example.org/old</link></item><item><title>Fresh experiment reveals a mechanism</title><link>https://example.org/new</link><pubDate>{published}</pubDate></item></channel></rss>'.encode()
         with patch.object(w, 'http', return_value=(rss, '', 'application/rss+xml')):
             leads = w.backup_publisher_leads('science', ['Old duplicate scientific report'])
         self.assertEqual([x['source_urls'] for x in leads], [['https://example.org/new']])

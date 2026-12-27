@@ -3,7 +3,7 @@ name: ZENTR Pulse Production
 on:
   schedule:
     # Watchdog only: normal production is chained on completion.
-    - cron: '17,47 * * * *'
+    - cron: '7,22,37,52 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'action_story.py', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
@@ -242,10 +242,21 @@ jobs:
             echo 'Autonomous continuation disabled for non-public repository.'
             exit 0
           fi
-          # The twice-hourly watchdog retries failures with a fresh queue and
-          # daily budget reset. Never chain an empty or failed run indefinitely.
-          if [ "$PREVIOUS_RESULT" != success ]; then
-            echo 'No finished production; next scheduled watchdog will retry.'
+          # Allow one immediate recovery after an isolated failure; a repeated
+          # failure in the last 30 minutes falls back to the quarter-hour watchdog.
+          # This preserves the free/public and five-candidate per-run limits.
+          if [ "$PREVIOUS_RESULT" = failure ]; then
+            recent=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow pulse.yml --branch main --limit 30 --json databaseId,status,conclusion,createdAt)
+            failed=$(printf '%s' "$recent" | jq --arg current "$GITHUB_RUN_ID" '[.[] | select((.databaseId|tostring) != $current and .status == "completed" and .conclusion == "failure" and ((.createdAt|fromdateiso8601) > (now-1800)))] | length')
+            if [ "$failed" -gt 0 ]; then
+              echo 'Repeated recent failure; quarter-hour watchdog will retry without chaining.'
+              exit 0
+            fi
+            echo 'Isolated failure: scheduling one bounded recovery.'
+          fi
+          current_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$current_sha" != "$GITHUB_SHA" ]; then
+            echo 'A newer main revision will run its own production.'
             exit 0
           fi
           # A watchdog or code push may already have queued the next run.

@@ -14,7 +14,7 @@ class SilentFilmTests(unittest.TestCase):
 
     def test_exact_vetted_silent_film_and_movies_category(self):
         self.assertTrue(p.verified_commons_film(self.record))
-        self.assertTrue(w.local_fallback_eligible(self.record))
+        self.assertFalse(w.local_fallback_eligible(self.record))
         self.assertEqual(w.local_editorial_category('',self.record),'movies')
         self.assertEqual(a.validate_recipe(self.record,w),self.record)
         for field,value in [('source_url','https://example.com/fake.webm'),('has_audio',True),('recorded_on','1952')]:
@@ -62,7 +62,7 @@ class LibraryArchivePerformanceTests(unittest.TestCase):
 
     def test_exact_archive_source_culture_and_checked_fixed_region(self):
         self.assertTrue(p.verified_commons_film(self.record))
-        self.assertTrue(w.local_fallback_eligible(self.record))
+        self.assertFalse(w.local_fallback_eligible(self.record))
         self.assertEqual(w.local_editorial_category('',self.record),'culture')
         self.assertEqual(a.validate_recipe(self.record,w),self.record)
         for field,value in [('source_url','https://example.org/fake.mp4'),('parent_source','ntscrm.00000000'),('recorded_on','1952'),('source_audio_exact_zero',False)]:

@@ -4,7 +4,7 @@ Provider metadata is not proof of ownership; all output is review-only.
 import hashlib
 import json
 from pathlib import Path
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import html
 from itertools import islice
 from html.parser import HTMLParser
@@ -86,13 +86,59 @@ def language_state(value):
     return 'other'
 
 
+# A recent upload or rights-check is not evidence that an old recording is new.
+PREFERRED_CONTENT_AGE_DAYS = 30
+MAX_CONTENT_AGE_DAYS = 90
+_ARCHIVAL_TITLE = re.compile(r"\b(?:archival footage|archive footage|silent film|historical footage|historic footage|throwback|old footage|vintage footage|classic film|restored footage|reupload|re-upload)\b", re.I)
+
+
+def content_date(value):
+    """Require a complete calendar day, never a year or upload timestamp guess."""
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}(?:T[0-9:.]+(?:Z|[+-]\d{2}:\d{2})?)?", value):
+        return None
+    try:
+        return date.fromisoformat(value[:10])
+    except ValueError:
+        return None
+
+
+def date_age(value, *, today=None):
+    day = content_date(value)
+    age = ((today or datetime.now(timezone.utc).date()) - day).days if day else None
+    return age if age is not None and age >= 0 else None
+
+
+def source_age(media, *, today=None):
+    provider = media.get('provider')
+    if provider in ('DVIDS verified editorial','White House verified Commons editorial',
+                     'Public domain silent film verified Commons editorial','Library of Congress verified silent archival editorial'):
+        value = media.get('recorded_on')
+    else:
+        basis = {'Internet Archive':'original_item_date', 'PeerTube':'originally_published',
+                 'NASA':'date_created', 'Library of Congress':'recorded_date'}.get(provider)
+        if not basis or media.get('source_date_basis') != basis:
+            return None
+        value = media.get('source_content_date')
+    return date_age(value, today=today)
+
+
+def fresh_source(media, *, today=None):
+    age = source_age(media, today=today)
+    return (age is not None and age <= MAX_CONTENT_AGE_DAYS
+            and not _ARCHIVAL_TITLE.search(str(media.get('title') or '')))
+
+
 def source_priority(media):
     """Prefer known English speech-oriented sources and short, manageable files."""
     language = language_state(media.get('language'))
     text = searchable_text(str(media.get('title') or '') + ' ' + str(media.get('description') or ''))
     speech = bool(re.search(r'\b(interview|podcast|discussion|speaks|explains|question|lecture|talk|conversation|demonstration)\b', text, re.I))
     seconds = media_seconds(media.get('duration_seconds'))
-    return (0 if language == 'english' else 1 if language == 'unknown' else 2,
+    age = source_age(media)
+    compelling = bool(re.search(r"\b(?:unexpected|surprise|funny|reaction|record|comeback|wins?|rescued?|reunion|celebration|challenge|reveal)\b", text, re.I))
+    return (0 if age is not None and age <= PREFERRED_CONTENT_AGE_DAYS else 1 if age is not None and age <= MAX_CONTENT_AGE_DAYS else 2,
+            0 if compelling else 1, age if age is not None else 999999,
+            0 if language == 'english' else 1 if language == 'unknown' else 2,
             0 if media.get('has_audio') is True else 1,
             0 if speech else 1,
             0 if seconds is not None and 30 <= seconds <= 420 else 1)
@@ -347,11 +393,17 @@ def reverify_commons_film(media,api,route=None):
             and media['recorded_on'] in page)
 
 
-def verified_dvids_candidates(api, *, excluded_urls=(), diagnostics=None):
+def verified_dvids_candidates(api, *, excluded_urls=(), diagnostics=None, recent_only=False):
     def note(media,result,route=None):
         if diagnostics is not None:
             diagnostics.append({'provider':media.get('provider','unknown'),'title':media.get('title','')[:140],'result':result,**(route or {})})
-    for media in islice((m for m in dvids_catalog() if isinstance(m,dict) and not m.get('editorial_veto') and m.get('source_url') not in excluded_urls),12):
+    records = [m for m in dvids_catalog() if isinstance(m,dict) and not m.get('editorial_veto') and m.get('source_url') not in excluded_urls]
+    if recent_only:
+        for media in records:
+            if not fresh_source(media):
+                note(media,'stale or undated original footage')
+        records = sorted((m for m in records if fresh_source(m)),key=source_priority)
+    for media in records[:12]:
         try:
             if verified_commons_film(media):
                 route={}
@@ -424,7 +476,7 @@ def media_seconds(value):
         return None
 
 
-def archive(query, api):
+def archive(query, api, *, recent_only=False):
     safe = ' '.join(re.findall(r'[a-zA-Z0-9]+',query))[:100]
     if not safe:
         return
@@ -435,9 +487,13 @@ def archive(query, api):
     license_terms = ' OR '.join(f'"{scheme}://creativecommons.org/{path}"'
                                for scheme in ('http', 'https') for path in paths)
     search = ('mediatype:movies AND (' + ' AND '.join('(title:'+x+' OR description:'+x+')'
-              for x in safe.split()[:3]) + ') AND licenseurl:(' + license_terms + ')')
+              for x in safe.split()[:8]) + ') AND licenseurl:(' + license_terms + ')')
+    if recent_only:
+        today = datetime.now(timezone.utc).date()
+        search += f' AND date:[{today-timedelta(days=MAX_CONTENT_AGE_DAYS)} TO {today}]'
     params = u.urlencode([('q',search),
-        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('fl[]','language'),('rows','24'),('output','json')])
+        ('fl[]','identifier'),('fl[]','title'),('fl[]','description'),('fl[]','licenseurl'),('fl[]','language'),('fl[]','date'),('rows','24'),('output','json')]
+        + ([('sort[]','date desc')] if recent_only else []))
     data = api.json_http('https://archive.org/advancedsearch.php?'+params,retries=0)
     # Yield distinct source items first, not an entire reel's alternate encodes.
     # The discovery cache is bounded to eight records; a single archive item
@@ -459,6 +515,9 @@ def archive(query, api):
         except (api.Hold, api.Wait, ValueError, TypeError):
             continue
         meta = item.get('metadata',{})
+        original_date = meta.get('date')
+        if recent_only and not fresh_source({'provider':'Internet Archive','title':meta.get('title'),'source_content_date':original_date,'source_date_basis':'original_item_date'}):
+            continue
         if archive_unverified_copy(meta.get('title'), 'https://archive.org/details/'+ident):
             continue
         # altCensored is a third-party mirror of removed YouTube content;
@@ -508,7 +567,8 @@ def archive(query, api):
                    'creator':str(meta.get('creator','')),'license':license_url,'license_url':license_url,
                    'duration_seconds': media_seconds(f.get('length') or f.get('duration') or meta.get('runtime')),
                    'language': language,
-                   'has_audio': audio_state(f), 'source_group': group})
+                   'has_audio': audio_state(f), 'source_group': group,
+                   'source_content_date':original_date,'source_date_basis':'original_item_date'})
         if item_files:
             yield item_files[0]
             # Keep one audio-confirmed alternative after distinct items.
@@ -518,13 +578,15 @@ def archive(query, api):
     yield from alternates
 
 
-def nasa(query, api):
+def nasa(query, api, *, recent_only=False):
     params = u.urlencode({'q':query,'media_type':'video','page_size':12})
     data = api.json_http('https://images-api.nasa.gov/search?'+params,retries=0)
     for item in data.get('collection',{}).get('items',[])[:8]:
         meta = next(iter(item.get('data',[])),{})
         title = meta.get('title','')
         description = meta.get('description','')
+        if recent_only and not fresh_source({'provider':'NASA','title':title,'source_content_date':meta.get('date_created'),'source_date_basis':'date_created'}):
+            continue
         # NASA hosts third-party material too: keep potentially restricted items out.
         if not relevant(query,title+' '+description):
             continue
@@ -549,7 +611,8 @@ def nasa(query, api):
             yield {'provider':'NASA','source_url':urls[0],'title':title,
                    'description':description, 'attribution_url':'https://images.nasa.gov/details/'+u.quote(ident,safe=''),
                    'creator':'NASA '+meta['center'],'license':'Public domain (item description)',
-                   'license_url':'https://www.nasa.gov/nasa-brand-center/images-and-media/'}
+                   'license_url':'https://www.nasa.gov/nasa-brand-center/images-and-media/',
+                   'source_content_date':meta.get('date_created'),'source_date_basis':'date_created'}
 
 
 def gov_library(query, api):
@@ -583,7 +646,7 @@ def gov_library(query, api):
                         continue
                     yield {'provider':'Library of Congress','source_url':media,'title':title,
                            'description':description, 'attribution_url':url,'creator':str(record.get('contributors','')),
-                           'license':rights[:500],'license_url':url}
+                           'license':rights[:500],'license_url':url,'source_content_date':record.get('date'),'source_date_basis':'recorded_date'}
                     break
 
 
@@ -610,7 +673,7 @@ def pixabay_video(query, api):
                'license': 'Pixabay Content License', 'license_url': 'https://pixabay.com/service/license-summary/'}
 
 
-def peertube(query, api):
+def peertube(query, api, *, recent_only=False):
     """Federated video search; only public, explicitly reusable downloadable files."""
     params = u.urlencode({'search': query, 'count': 24, 'nsfw': 'false'})
     data = api.json_http('https://sepiasearch.org/api/v1/search/videos?' + params, retries=0)
@@ -630,6 +693,9 @@ def peertube(query, api):
         language = detail.get('language') or item.get('language')
         title = detail.get('name') or item.get('name') or ''
         description = detail.get('description') or item.get('description') or ''
+        original_date = detail.get('originallyPublishedAt')
+        if recent_only and not fresh_source({'provider':'PeerTube','title':title,'source_content_date':original_date,'source_date_basis':'originally_published'}):
+            continue
         if (language_state(language) == 'other' or unknown_language_risk(title, description, language)
                 or archive_unverified_copy(title, url)):
             continue
@@ -658,16 +724,17 @@ def peertube(query, api):
                'description': str(detail.get('description') or item.get('description') or ''),
                'attribution_url': url, 'creator': str((detail.get('account') or {}).get('displayName', '')),
                'license': license_url, 'license_url': license_url,
-               'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio'), 'language': language}
+               'duration_seconds': item.get('duration'), 'has_audio': f.get('hasAudio'), 'language': language,
+               'source_content_date':original_date,'source_date_basis':'originally_published'}
 
 
-def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
+def discover(query, api, *, providers=None, deadline=None, diagnostics=None, recent_only=False):
     # Cache successful searches and empty results to avoid repeated free requests.
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v13' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = ('public-media-recent-v1' if recent_only else ('public-media-v13' if provider.__name__ == 'archive' else 'public-media-v7'))
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)
@@ -685,7 +752,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
                 continue
             report['calls'] += 1
         try:
-            items = list(islice(provider(query, api), 8))
+            items = list(islice(provider(query, api, recent_only=True) if recent_only and provider in (archive, peertube, nasa) else provider(query, api), 8))
         except (api.Hold,api.Wait,ValueError,TypeError) as exc:
             if report is not None:
                 report['errors'] += 1

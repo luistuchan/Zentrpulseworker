@@ -219,6 +219,10 @@ def deliver(state):
         if review.get('editorial_gate_version') != w.EDITORIAL_GATE_VERSION:
             problems.append('Draft requires current editorial gate; regenerate before delivery')
             continue
+        job = state.get('jobs', {}).get(review.get('job_id'), {})
+        if job and (reason := w.production_freshness_blocker(job)):
+            problems.append(reason)
+            continue
         if review.get('content_type') == 'verified_action_story':
             import action_story
             if not action_story.verify_delivery_manifest(review, w):
