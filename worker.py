@@ -3086,7 +3086,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     # local route before broad search. Completed/attempted catalog items do not
     # repeat. This never changes candidate, render, or Telegram quality gates.
     catalog_seen = {j.get('media', {}).get('source_url') for j in state['jobs'].values()}
-    for verified in public_media.verified_dvids_candidates(api, excluded_urls=catalog_seen):
+    stats['catalog_verification'] = []
+    for verified in public_media.verified_dvids_candidates(api, excluded_urls=catalog_seen, diagnostics=stats['catalog_verification']):
         if remaining <= 0 or time.monotonic() >= deadline:
             break
         if local_editorial_category('', verified) not in excluded_categories:

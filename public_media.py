@@ -254,11 +254,78 @@ def verified_commons_film(media):
         return False
 
 
-def reverify_commons_film(media,api):
+class ArchiveMirrorMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.anchors=[]
+        self.text=[]
+        self.anchor=None
+
+    def handle_starttag(self,tag,attrs):
+        if tag=='a':
+            self.anchor=[dict(attrs),[]]
+
+    def handle_endtag(self,tag):
+        if tag=='a' and self.anchor:
+            self.anchors.append((self.anchor[0], ' '.join(''.join(self.anchor[1]).split())))
+            self.anchor=None
+
+    def handle_data(self,data):
+        self.text.append(data)
+        if self.anchor:
+            self.anchor[1].append(data)
+
+
+def reverify_loc_publisher_mirror(media,api):
+    # The exact existing LOC catalog record, previously verified against the
+    # primary item JSON, already binds the high-resolution original URL, date,
+    # registration and source hash. Reconfirm the institution's own released
+    # Open Images item if the LOC metadata service is unavailable; this is
+    # corroboration only, never a substitute media URL or a rights override.
+    mirror=u.urlsplit(media.get('archive_mirror_url',''))
+    profile=u.urlsplit(media.get('archive_mirror_profile',''))
+    legacy=u.urlsplit(media.get('archive_mirror_legacy_item',''))
+    if not (mirror.scheme=='https' and mirror.netloc=='euscreen.openimages.eu'
+            and re.fullmatch(r'/media/\d+/[A-Za-z0-9_-]+',mirror.path) and not mirror.query and not mirror.fragment
+            and profile==u.urlsplit('https://www.openbeelden.nl/users/loc')
+            and legacy.scheme in ('http','https') and legacy.netloc=='memory.loc.gov'
+            and legacy.path=='/cgi-bin/query/r' and re.fullmatch(r'ammem/varstg:@field\(NUMBER\(\d+\)\)',legacy.query)
+            and not legacy.fragment and media.get('archive_mirror_publication','').endswith(' '+media['recorded_on'])):
+        return False
+    raw,final,_=api.http(media['archive_mirror_url'],limit=1_000_000,retries=0)
+    if final!=media['archive_mirror_url']:
+        return False
+    parser=ArchiveMirrorMetadata()
+    parser.feed(raw.decode(errors='replace'))
+    text=' '.join(' '.join(parser.text).split())
+    # Require actual HTML link elements, not keyword matches or a quoted page.
+    license_ok=any(a.get('href')==media['license_url'] and 'license' in a.get('rel','').split() and label=='Public Domain Mark'
+                   for a,label in parser.anchors)
+    uploader_ok=any(a.get('href')==media['archive_mirror_profile'] and label=='Library of Congress'
+                    for a,label in parser.anchors)
+    legacy_ok=any(u.unquote(a.get('href',''))==media['archive_mirror_legacy_item']
+                  and a.get('title')==media['archive_title'] for a,_ in parser.anchors)
+    return bool(license_ok and uploader_ok and legacy_ok and media['archive_title'] in text
+                and media['archive_mirror_publication'] in text and media['archive_mirror_collection'] in text
+                and media['archive_mirror_creator'] in text)
+
+
+def reverify_commons_film(media,api,route=None):
     if not verified_commons_film(media):
         return False
     if media['provider']==LOC_SILENT_FILM_PROVIDER:
-        response=api.json_http(media['attribution_url']+'?fo=json',retries=0)
+        try:
+            response=api.json_http(media['attribution_url']+'?fo=json',retries=0)
+        except (api.Wait,api.Hold,json.JSONDecodeError) as error:
+            # Do not substitute a mirror for a removed/restricted/conflicting
+            # primary item. Only transport/service errors justify the fallback.
+            if not (isinstance(error,(api.Wait,json.JSONDecodeError)) or re.match(r'Service HTTP (?:403|429|5[0-9][0-9])\b|Source DNS unavailable',str(error))):
+                raise
+            if route is not None:
+                route['verification_path']='institution-published alternate catalog'
+            return reverify_loc_publisher_mirror(media,api)
+        if route is not None:
+            route['verification_path']='primary LOC catalog'
         item=response.get('item',{})
         if (item.get('access_restricted') is not False or item.get('title')!=media['archive_title']
                 or str(item.get('date'))!=media['recorded_on']
@@ -280,29 +347,43 @@ def reverify_commons_film(media,api):
             and media['recorded_on'] in page)
 
 
-def verified_dvids_candidates(api, *, excluded_urls=()):
+def verified_dvids_candidates(api, *, excluded_urls=(), diagnostics=None):
+    def note(media,result,route=None):
+        if diagnostics is not None:
+            diagnostics.append({'provider':media.get('provider','unknown'),'title':media.get('title','')[:140],'result':result,**(route or {})})
     for media in islice((m for m in dvids_catalog() if isinstance(m,dict) and not m.get('editorial_veto') and m.get('source_url') not in excluded_urls),12):
         try:
             if verified_commons_film(media):
-                if reverify_commons_film(media,api):
+                route={}
+                ok=reverify_commons_film(media,api,route=route)
+                note(media,'verified' if ok else 'provenance mismatch',route)
+                if ok:
                     yield dict(media)
                 continue
             if verified_commons_exchange(media):
-                if reverify_commons_exchange(media,api):
+                ok=reverify_commons_exchange(media,api)
+                note(media,'verified' if ok else 'provenance mismatch')
+                if ok:
                     yield dict(media)
                 continue
             if not verified_dvids_source(media):
+                note(media,'metadata ineligible')
                 continue
             raw, final, _ = api.http(media['embed_url'], limit=500_000, retries=0)
             if final != media['embed_url']:
+                note(media,'unexpected embed redirect')
                 continue
             # The publicly accessible official embed must attest the precise
             # media URL; never use download-only or authentication endpoints.
-            links = {html.unescape(x) for x in re.findall(r'https://[^\s"\'<>]+\.mp4', raw.decode(errors='replace'))}
+            links = {html.unescape(x) for x in re.findall(r"https://[^\s\"'<>]+\.mp4", raw.decode(errors='replace'))}
             if media['source_url'] not in links:
+                note(media,'exact source URL absent from embed')
                 continue
+            note(media,'verified')
             yield dict(media)
-        except (api.Hold, api.Wait, ValueError, TypeError, OSError):
+        except (api.Hold, api.Wait, ValueError, TypeError, OSError) as error:
+            status=re.match(r'Service HTTP [0-9]{3}',str(error))
+            note(media,type(error).__name__+(f': {status[0]}' if status else ''))
             continue
 
 

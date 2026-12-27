@@ -923,7 +923,13 @@
           "visual": "The troupe concludes the act as the smaller performer bows."
         }
       ],
-      "archive_contrast": 1.4
+      "archive_contrast": 1.4,
+      "archive_mirror_url": "https://euscreen.openimages.eu/media/99578/Three_jumping_Tommies",
+      "archive_mirror_profile": "https://www.openbeelden.nl/users/loc",
+      "archive_mirror_legacy_item": "http://memory.loc.gov/cgi-bin/query/r?ammem/varstg:@field(NUMBER(4005))",
+      "archive_mirror_publication": "11 March 1920",
+      "archive_mirror_collection": "AFI/Peters (S.E.) Collection of the Library of Congress",
+      "archive_mirror_creator": "Commonwealth Pictures Corp.; Spanuth, Hans A. (producer)"
     }
   ]
 }

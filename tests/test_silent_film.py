@@ -110,3 +110,34 @@ class LibraryArchivePerformanceTests(unittest.TestCase):
         self.assertTrue(a.verified_dense_motion(pairs,1.8))
         flash=[bytes([c])*1296 for c in [0,0,40,0,0,0,0]]
         self.assertEqual(a.dense_motion_pairs(flash,times),[])
+
+    def test_loc_transport_failure_uses_attributable_publisher_mirror_only(self):
+        from html import escape
+        r=self.record
+        page=(f'<a href="{r["license_url"]}" rel="license">Public Domain Mark</a>'
+              f'<a href="{r["archive_mirror_profile"]}">Library &nbsp; of Congress</a>'
+              f'<a title="{r["archive_title"]}" href="{escape(r["archive_mirror_legacy_item"],quote=True)}">Entry for this film</a>'
+              f'<h1>{r["archive_title"]}</h1><p>{r["archive_mirror_publication"]} '
+              f'{r["archive_mirror_collection"]} {r["archive_mirror_creator"]}</p>').encode()
+        with patch.object(w,'json_http',side_effect=w.Wait('Network request failed after bounded retries')),patch.object(w,'http',return_value=(page,r['archive_mirror_url'],'text/html')):
+            diagnostics=[]
+            self.assertEqual(list(p.verified_dvids_candidates(w,diagnostics=diagnostics)),[r])
+            self.assertEqual(diagnostics[0]['verification_path'],'institution-published alternate catalog')
+        for corrupted in (page.replace(b'Public Domain Mark',b'All rights reserved'),
+                          page.replace(b'/users/loc',b'/users/unknown'),
+                          page.replace(b'NUMBER(4005)',b'NUMBER(9999)')):
+            with patch.object(w,'json_http',side_effect=w.Wait('Network request failed')),patch.object(w,'http',return_value=(corrupted,r['archive_mirror_url'],'text/html')):
+                self.assertFalse(p.reverify_commons_film(r,w))
+        with patch.object(w,'json_http',return_value={'item':{'access_restricted':True}}),patch.object(w,'http') as mirror:
+            self.assertFalse(p.reverify_commons_film(r,w))
+            mirror.assert_not_called()
+        with patch.object(w,'json_http',side_effect=w.Hold('Service HTTP 404; no paid fallback attempted')),patch.object(w,'http') as mirror,self.assertRaises(w.Hold):
+            p.reverify_commons_film(r,w)
+        mirror.assert_not_called()
+
+    def test_catalog_provenance_block_is_visible_in_diagnostics(self):
+        with patch.object(w,'json_http',side_effect=w.Wait('Network request failed')),patch.object(w,'http',side_effect=w.Wait('Network request failed')):
+            d=[]
+            self.assertEqual(list(p.verified_dvids_candidates(w,diagnostics=d)),[])
+            self.assertEqual(d[0]['result'],'Wait')
+            self.assertEqual(d[0]['title'],self.record['title'])
