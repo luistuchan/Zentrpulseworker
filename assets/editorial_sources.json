@@ -117,6 +117,10 @@
           "claim_id": "f5",
           "visual": "Final source footage of a rescue basket being hoisted."
         }
+      ],
+      "duration_window": [
+        16,
+        30
       ]
     }
   ]

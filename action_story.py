@@ -15,6 +15,7 @@ import clipper
 import public_media
 
 CONTENT_TYPE = 'verified_action_story'
+TIMING_HOLD = 'Action edit does not fit the requested duration without padding'
 
 
 def recipe_hash(media):
@@ -36,6 +37,10 @@ def validate_recipe(media, api):
         raise api.Hold('Action story requires an exact, currently checked first-party recipe')
     scenes = record.get('scenes', [])
     facts = record.get('facts', {})
+    window = record.get('duration_window')
+    if (not isinstance(window,list) or len(window)!=2 or not all(type(x) in (int,float) for x in window)
+            or not 16<=window[0]<window[1]<=30):
+        raise api.Hold('Action story needs an explicit reviewed short-form duration window')
     if (not isinstance(scenes, list) or not 5 <= len(scenes) <= 8
             or not isinstance(facts, dict) or len(facts) < 3
             or len(record.get('source_sha256', '')) != 64
@@ -61,6 +66,36 @@ def validate_recipe(media, api):
         last = end
         ids.add(sid)
     return record
+
+
+def requeue_corrected_timing(state, api):
+    """Reopen only a timing-held, never delivered, same-source recipe once.
+
+    The independently selected footage and every factual line must be
+    unchanged; the sole correction is its intentional duration window.
+    """
+    count=0
+    for job in state.get('jobs',{}).values():
+        if (job.get('category')!='local_fallback' or job.get('content_type')!=CONTENT_TYPE
+                or job.get('status')!='HOLD' or job.get('blocker')!=TIMING_HOLD
+                or job.get('attempts',0)>=5 or job.get('completed_at') or job.get('video_sha256')
+                or job.get('action_timing_reopened')):
+            continue
+        old=job.get('media',{})
+        for record in public_media.dvids_catalog():
+            if (record.get('format')!='action_story' or old.get('source_url')!=record.get('source_url')
+                    or old.get('source_sha256')!=record.get('source_sha256')
+                    or old.get('duration_window')==record.get('duration_window')
+                    or any(old.get(k)!=v for k,v in record.items() if k!='duration_window')):
+                continue
+            try: validate_recipe(record,api)
+            except api.Hold: continue
+            job.update(media={**record,'rights_confirmed':True,'rights_note':old.get('rights_note','Verified DVIDS item; review before posting')},
+                       status='WAITING',blocker='Action story timing plan corrected; use natural paced narration without padding',
+                       action_timing_reopened=True,editorial_recheck_pending=True)
+            count+=1
+            break
+    return count
 
 
 def signature(source, at, api):
@@ -128,8 +163,13 @@ def render_verified(entry, record, source, folder, target, *, api):
             raise api.Hold('Action narration does not fit its reviewed source shot')
         timings.append((voice,secs))
     target_duration=sum(seconds for _,seconds in timings)
-    if not target*.75 <= target_duration <= target*1.25:
-        raise api.Hold('Action edit does not fit the requested duration without padding')
+    lower,upper=record['duration_window']
+    upper=min(upper,target*1.25)
+    entry['action_timing']={'scene_seconds':[round(n,3) for _,n in timings],
+                            'natural_narration_seconds':round(target_duration,3),
+                            'accepted_seconds':[lower,upper],'recipe_sha256':recipe_hash(record)}
+    if not lower <= target_duration <= upper:
+        raise api.Hold(TIMING_HOLD)
     pixel_differences=variation([signature(source,s['start']+n/2,api) for s,(_,n) in zip(scenes,timings)],api)
     watermark=folder/'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
@@ -159,8 +199,14 @@ def render_verified(entry, record, source, folder, target, *, api):
     out=api.OUTPUT/entry['id']/'video.mp4';out.parent.mkdir(parents=True,exist_ok=True)
     partial=out.with_name('video.partial.mp4')
     api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(manifest),'-c','copy','-movflags','+faststart',str(partial)])
-    quality=api.media_quality(partial,target)
+    # The source-specific edit length is intentional, not an excuse to insert
+    # stock, dead air or padding. Keep exact physical and final timing checks.
+    quality=api.media_quality(partial,target_duration)
+    if not lower <= quality['duration_seconds'] <= upper or abs(quality['duration_seconds']-target_duration)>.5:
+        partial.unlink(missing_ok=True)
+        raise api.Hold('Action output duration does not match its measured narration')
     quality.update(scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
+                   natural_narration_seconds=round(target_duration,3),duration_window=record['duration_window'],
                    exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration; estimated word timing',audio_edit='silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
     partial.replace(out)
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':record['curated_category'],
@@ -200,6 +246,10 @@ def verify_delivery_manifest(review, api):
                     and plan.get('title')==record['title'] and plan.get('description')==record['description'] and plan.get('scenes')==record['scenes']
                     and quality.get('exact_source_footage') is True and quality.get('decode')=='passed' and quality.get('dimensions')==[1080,1920]
                     and len(durations)==len(frames)==len(record['scenes']) and all(1.3<=n<=5.5 for n in durations)
+                    and quality.get('duration_window')==record['duration_window']
+                    and record['duration_window'][0]<=quality['duration_seconds']<=record['duration_window'][1]
+                    and abs(sum(durations)-quality['duration_seconds'])<=.5
+                    and abs(sum(durations)-quality['natural_narration_seconds'])<=.05
                     and len(diff)==len(frames)-1 and sum(x>=12 for x in diff)>=3
                     and sum(r['foreground_height_fraction']*n for r,n in zip(frames,durations))/sum(durations)>=.48
                     and review.get('attribution',{}).get('nonendorsement_notice')==public_media.DVIDS_DISCLAIMER

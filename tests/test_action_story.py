@@ -37,8 +37,9 @@ class VerifiedActionStoryTests(unittest.TestCase):
                 'editorial_review':{'status':'passed','facts':self.record['facts']},
                 'plan':{'title':self.record['title'],'description':self.record['description'],'scenes':self.record['scenes']},
                 'quality':{'exact_source_footage':True,'decode':'passed','dimensions':[1080,1920],
-                           'scene_seconds':[4.2]*n,'scene_framing':[{'foreground_height_fraction':.6}]*n,
-                           'source_pixel_differences':[25.]*(n-1)},
+                           'scene_seconds':[3.2]*n,'scene_framing':[{'foreground_height_fraction':.6}]*n,
+                           'source_pixel_differences':[25.]*(n-1),'duration_seconds':3.2*n,
+                           'natural_narration_seconds':3.2*n,'duration_window':self.record['duration_window']},
                 'attribution':{'nonendorsement_notice':p.DVIDS_DISCLAIMER},'soundtrack':{'embedded':False}}
         self.assertTrue(action.verify_delivery_manifest(review,w))
         for field,value in [('source_recipe_sha256','incorrect'),('source_media_sha256','incorrect'),('editorial_gate_version',0)]:
@@ -53,3 +54,18 @@ class VerifiedActionStoryTests(unittest.TestCase):
             self.assertEqual(len(s['last_run']['attempted_ids']),1)
             self.assertEqual(render.call_count,1);speech_only.assert_not_called()
             self.assertEqual(s['last_run']['completed_ids'],[])
+
+    def test_corrected_duration_reopens_only_undelivered_timing_hold_once(self):
+        old=copy.deepcopy(self.record);old.pop('duration_window')
+        job={'id':'held','category':'local_fallback','content_type':action.CONTENT_TYPE,'status':'HOLD','blocker':action.TIMING_HOLD,'attempts':1,'media':old}
+        s={'jobs':{'held':job}}
+        self.assertEqual(action.requeue_corrected_timing(s,w),1)
+        self.assertEqual(job['status'],'WAITING')
+        self.assertTrue(job['editorial_recheck_pending'])
+        self.assertEqual(job['media']['duration_window'],[16,30])
+        self.assertEqual(job['attempts'],1)
+        job.update(status='HOLD',blocker=action.TIMING_HOLD)
+        self.assertEqual(action.requeue_corrected_timing(s,w),0)
+        wrong=copy.deepcopy(old);wrong['source_sha256']='f'*64
+        s={'jobs':{'other':{**job,'media':wrong,'action_timing_reopened':False}}}
+        self.assertEqual(action.requeue_corrected_timing(s,w),0)

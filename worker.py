@@ -2919,6 +2919,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     stats['categories_attempted'] = {}
     stats['categories_searched'] = {}
     stats['categories_deferred'] = sorted(excluded_categories)
+    import action_story
+    stats['action_timing_reopened'] = action_story.requeue_corrected_timing(state,api)
     stats['undelivered_rechecks'], stats['undelivered_reopened'] = recheck_undelivered_local_drafts(
         state, target, deadline, api=api, excluded_categories=excluded_categories)
     if stats['undelivered_reopened']:
