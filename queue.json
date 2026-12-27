@@ -32597,9 +32597,10 @@
       "discovered_at": "2026-12-25T00:07:35.836551+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1775969240739352",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T00:08:20.062807+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "e6f77bc8cb5be82e": {
       "title": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline - Snopes.com",
@@ -32878,9 +32879,10 @@
       "discovered_at": "2026-12-25T01:20:18.922930+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "407811a63d08a257",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:53.574378+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "65a3983ff50f5b40": {
       "title": "House tables Hegseth impeachment, effectively killing it in current Congress - ABC News - Breaking News, Latest News and Videos",
@@ -36889,8 +36891,8 @@
       "content_type": "clipper",
       "discovery_query": "public science demonstration",
       "status": "HOLD",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-26T23:39:17.781631+00:00",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-27T00:09:27.102944+00:00",
       "created_at": "2026-12-26T22:57:44.266669+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -36913,9 +36915,10 @@
         "language": "en",
         "probability": 0.9997
       },
-      "blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "blocker": "Editorial gate: prolonged small foreground and no relevant visual variation",
       "editorial_checked_version": 3,
-      "prior_editorial_blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "prior_editorial_blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "subtitle_checked_version": 2
     },
     "9a70a55fe751cc5a": {
       "id": "9a70a55fe751cc5a",
@@ -37474,6 +37477,266 @@
         "probability": 0.9658
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "b831ab30a3ae2140": {
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:03:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:08:30.529465+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b831ab30a3ae2140",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:15.492113+00:00",
+      "attempts": 0
+    },
+    "64fe581359d3cbc9": {
+      "title": "Trump called a The New York Times journalist a liar after being asked about war crimes - Українські Національні Новини (УНН)",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2RoY2FzZWplNVZka1JQNVY5UTlNM0p3QlN2blBDZlljOU51YVExWmp6cVQyNnp6N0UzWFVTSE9DRTNFbjRxU3haa2E5M01jZWlJN3VWdkVVNFRjQWpMWXdaQ1ZqNkVVSERyNzZCUGxpc2J2VFBzYUh4Yml5V1VyaDJPTzlTY0RmQWdINEVMdGd6NXZGclJfYVRnQmU5R1VPMVdmSlNLbnFLN3M1cVHSAawBQVVfeXFMTTRCQktOVnlzcXc4ZkhobGo2UGFqUzc1MURWV2w2S21xWGJ1eENXU0VvTDdiZU5kRDNhZy1aM3FxUGFsd3NQY2NkQVZtSTQ0YlduNHI5eFQ3T3g5YV9BV2QzcG1BNkMxZG5FNV82Z24wVkVlZmFOVkcxSHQzTzQ2SjdhOFYtQXdSMnFhMG45TVM4eWJoMFFISGY3Vkw0Vm16MnFzbjc0aEdSRzI0cA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:05:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:09:07.882254+00:00",
+      "id": "64fe581359d3cbc9",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:15.844340+00:00",
+      "attempts": 0
+    },
+    "daf0daaabbe29bf1": {
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:26:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:08:31.652792+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "daf0daaabbe29bf1",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:16.140831+00:00",
+      "attempts": 0
+    },
+    "52ef3583a5bcc348": {
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:05:52+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:08:31.916829+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "52ef3583a5bcc348",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:16.405108+00:00",
+      "attempts": 0
+    },
+    "3f124de0b5843103": {
+      "title": "Wave of US military aircraft positioning near Cuba: AFP analysis - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFIyNzdOMm5KM2x2Z0puZm03R1NyZzBHZmNEQndreDlFVUVSLVJPekpjTDhUTWI1d09qX2hucEpoNUFDTEprSVZzN2ZJb014aXBmRW5YRG0xNmxBOGJQV3V6d1lMbHVEZGEtQUZsUGpfdlVRZ1BMcC05cVppSDJ1QjJmS0pGbFhIdWxF?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:02:32+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:09:05.326360+00:00",
+      "id": "3f124de0b5843103",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:16.695301+00:00",
+      "attempts": 0
+    },
+    "f912f55a94510df2": {
+      "title": "Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T10:11:39+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:09:08.496480+00:00",
+      "id": "f912f55a94510df2",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:17.267975+00:00",
+      "attempts": 0
+    },
+    "eb35d89e22ffb87c": {
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T00:08:57.511363+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "eb35d89e22ffb87c",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:17.536926+00:00",
+      "attempts": 0
+    },
+    "ea1316a16cd26789": {
+      "title": "JoyNews' Dr. Emmanuel Samani becomes the first African selected for ISTA's Journalist in Residence programme in Austria - MyJoyOnline",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGtySHNndTY5YXJXdHFycTdMUWtRclgtNGstQlpmdlFhaDFpa2Y1T0tydGp1dHlndG9UdnlVUzJqREpCTWpaWlVYLTFTaVFDeGQ3MV84c0lTU3JLNjhra2dKTjhERDBPMFFpZ0VIc3BDbEpZZnhVWTdPWThFYjFSZkdUSzJUTUp2ckNyRC00RzJFRGdraW5aRG11QmdUS1p4UHVLZUxwS1lJWDhfc0NiaWM4V1ZHcmFQbzdRNTJnN3ZxLTl4RnNqYzEyMnhpcl9rYWpCbjB5TENVZzFzUUE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:08:54.182620+00:00",
+      "id": "ea1316a16cd26789",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:09:18.031453+00:00",
+      "attempts": 0
+    },
+    "0fedb6089f72316a": {
+      "id": "0fedb6089f72316a",
+      "title": "Why Sadia Azmat Started Wearing a Hijab When She Was 19",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "comedian interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:10:51.877427+00:00",
+      "created_at": "2026-12-27T00:10:51.877443+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-fNsqYfh071M/fNsqYfh071M.mp4",
+        "title": "Why Sadia Azmat Started Wearing a Hijab When She Was 19",
+        "description": "Comedian and writer Sadia Azmat explains why she decided to start wearing a hijab when she 19 — and why nothing will make her take it off now.<br />Watch her full interview here: https://youtu.be/MW_wvSeltFo<br /><br />To support my show: https://www.patreon.com/hollyrandallunfiltered<br />Follow my Facebook page: https://tinyurl.com/HRUfacebook<br />Follow me on Snapchat: https://www.snapchat.com/add/hollypodcast<br />Shop my merch store! https://shophollyrandall.com/collections/all<br />Follow me on Instagram: https://www.instagram.com/hollyrandall/<br />Follow me on Twitter: https://twitter.com/hollyrandall<br />Follow me on TikTok: https://www.tiktok.com/@hollyrandallunfiltered<br />Visit my Official Podcast site: https://www.hollyrandallunfiltered.com/<br />To make a one time donation: https://www.paypal.me/hollyrandall78<br />Fan mail: 26500 Agoura Road, Suite 102-838, Calabasas CA 91302",
+        "attribution_url": "https://archive.org/details/youtube-fNsqYfh071M",
+        "creator": "Holly Randall Unfiltered",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 388.77,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:7b8c9feb924358d8dee142c6",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9316
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "2d3bded02df26bda": {
+      "id": "2d3bded02df26bda",
+      "title": "Journalist Mark Taylor-Canfield Guest on Mike Malloy Show - Anna Hazare's Anti-corruption Campaign in India - Also How Mark's Photo Became Famous!",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "actor interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:11:40.029317+00:00",
+      "created_at": "2026-12-27T00:11:40.029332+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/JournalistMarkTaylor-canfieldGuestOnMikeMalloyShow-AnnaHazares/MTCMIKEMALLOYFEB.mp4",
+        "title": "Journalist Mark Taylor-Canfield Guest on Mike Malloy Show - Anna Hazare's Anti-corruption Campaign in India - Also How Mark's Photo Became Famous!",
+        "description": "Journalist Mark Taylor-Canfield talks with Mike Malloy on his national radio program about: 1)Anna Hazare's populist movement for govt and corporate accountability in India; 2)Progressive author and radio host Thom Hartmann calls Mike Malloy his \"hero\"; 3)Seattle Mayor Mike McGinn cancels proposed drone program; 4)Washington State Representative Bob Hasagawa introduces Washington Investment Trust campaign to create a publicly owned state bank.\n\nMark is a regular guest contributor to several national media programs- \nThom Hartmann, Norman Goldman, Mike Malloy shows, etc.\n\nHe's also been interviewed by the BBC and participated in live international panel discussions. His articles can be found @ Huffington Post, Daily Kos, Truthout, CounterPunch, Alternet, Seattle Times, Crosscut, Washington Free Press, Canadian National Journal, etc.   \n\nMark Taylor-Canfield is a reporter for Free Speech radio News on the Pacifica Radio Network.\nwww.fsrn.org\nwww.pacifica.org \n\nBIO: Mark Taylor-Canfield\n\nMark is a journalist, activist, musician and actor from Seattle.\n\nHe's been a reporter for Free Speech Radio News on the Pacifica Radio Network since 2007.\nhttp://fsrn.org/audio/headlines-monday-january-7-2013/11391\n\nHuffington Post and Daily Kos:\nhttp://www.huffingtonpost.com/mark-taylorcanfield\nhttp://www.dailykos.com/blog/uid:324599\n\nMark Taylor-Canfield is a member of the Occupy Seattle Media Working Group and has been an active occupier since October 2011.\n\nhttp://www.occupyseattle.org\n\nIncluded below are samples of his writing. He's authored a monthly column entitled \"Weapons of Mass Distraction\" for the last four years. Mark's written extensively every month about the occupy movement since Sept 2011.\n\nhttp://www.huffingtonpost.com/mark-taylorcanfield/occupy-wall-street-anniversary_b_1884356.html\nhttp://www.dailykos.com/story/2012/03/04/1070830/-An-Open-Letter-To-Dr-Cornel-West-Why-Should-The-Occupy-Movement-Vote-For-Obama-\n\nMarks' writing has been published by The Seattle Times, Alternet, Truthout, CounterPunch, Op-ed News and Crosscut.\n\nhttp://seattletimes.com/html/opinion/2018239452_guest21taylorcanfield.html\nhttp://seattletimes.nwsource.com/html/opinion/2018239452_guest21taylorcanfield.html#.T7rDUJxTWvk.facebook\nhttp://www.alternet.org/story/22169/education%2C_not_ammunition/\nhttp://truth-out.org/speakout/item/11768-state-of-the-movement-lessons-learned-from-one-year-of-occupy-wall-street\nhttp://www.counterpunch.org/2012/05/07/hedges-vs-the-black-bloc-round-two/\nhttp://www.opednews.com/articles/Anniversary-of-Seattle-WTO-by-Mark-Taylor-Canfie-121130-410.html\nhttp://crosscut.com/2011/11/17/politics-government/21555/Occupy-Seattle-creates-real-change-in-local-government/\n\nMark is a regular guest on several national radio programs and Thom Hartmann's Show @ Free Speech TV.\n\nhttp://www.thomhartmann.com/forum/2012/05/daily-topics-tuesday-may-1st-2012\nhttp://www.thomhartmann.com/blog/2011/12/wednesday-30-november-11-show-notes\nhttp://directory.libsyn.com/episode/index/show/radioornot/id/2180376\nhttp://smileyandwest.ning.com/forum/topics/take-em-to-task-occupy-obama\n\nHe's also been interviewed and participated in international panel discussions @ BBC.\n\nhttps://www.youtube.com/watch?v=ngRWtH5FZfg\n\nHere's a link to his recent interview on the Leslie Marshall Show about UN envoys criticizing US police actions against Occupy Wall Street movement activists:\n\nhttps://www.youtube.com/watch?v=gkrY2lxx0R4\n\nMark's activism and music has been covered by CBS News, NPR, The Washington Post, etc.\nPhotojournalist Ted Warren's picture of Mark burning his Bank of America card went viral and helped inspire others to cut up their cards and divest from Wall Street banks.\n\nhttp://www.cbsnews.com/2100-502223_162-20121399.html\n\nMark is the host for a regular weekly national press briefing @ interoccupy.net.\n\nhttp://interoccupy.net/blog/ai1ec_event/occupy-movement-wkly-press-brief-call/?instance_id=3514517\n\nLast year Mark won a federal civil rights lawsuit against the Washington State Patrol after\nhe was illegally detained and \"banned\" from demonstrations at the state capitol. At the time, Mark was covering the sit-ins at the governor's office for several national radio programs.\nhe was wearing a press badge...\n\nhttp://www.dailykos.com/story/2011/11/29/1040971/-My-Arrest-At-The-Demonstrations-A-Personal-Statement-About-The-First-Amendment\n\nMark was represented by the Seattle law firm Keller-Rohrback. Federal District Court judge Robert J. Bryan ruled in my favor, stating that the WSP's actions were unconstitutional and violated freedom of speech and freedom of the press.\n\nhttp://slog.thestranger.com/slog/archives/2011/12/06/judge-rules-in-favor-of-occupy-protesters-suspends-trespassing-notices\n\nIn April 2011 Mark participated in a six day sit-in at the state capitol with the group \"Occupy Washington\" - long before the Occupy Wall Street movement had been born nationally.\n\nhttp://occupywa.tumblr.com/\n\nOn July 4th 2012, during the Occupy National Gathering in Philadelphia, Mark wrote a\n\"Declaration of Independence from Wall Street\".\n\nhttp://www.filterfreeradio.com/index.php/jacobs-blog/171-my-declaration-of-independence-from-wall-street-by-mark-taylor-canfield\n\nMarks testimony before the FCC on corporate media consolidation:\n\nhttp://www.reclaimthemedia.org/seattlefcc/taylor-canfield\n\nMark started as a civil rights activist and musician - He became a journalist by default because somebody had to do it - no one was reporting on the stories in his community and he knew these issues deserved news coverage - that's why he volunteered to help create the news dept at KBCS.\n\nHis first real experience on the streets with grassroots journalism was the birth of the Seattle Independent Media Center during the mass protests against the WTO in 1999. He was a founding member of the Committee For Local Government Accountability which investigated mass civil rights violations during the demonstrations. Their report was forwarded to William Kunstler at the Center For Constitutional Rights.\n\nA few years ago Mark was involved with a political stunt with the Yes Men - The video can be found on their website. They did a Bank of America spoof where the actors impersonated BOA executives.\nMark played the reporter who kept asking them whether they supported the 40 mountain top removal projects they had invested their clients money into. To make a long story short, one man got arrested and another chained himself to the Bank of America branch. The Yes Men sent out a press release on BOA stationary praising environmentalism and green technology. It took about 24 hours for the news media to figure out that the entire thing had been a hoax.\n\nhttp://rt.com/usa/news/yes-men-bank-people-510/\nhttp://theyesmen.org/blog/bofa\nhttp://www.dailymotion.com/video/xbc4a3_bank-of-america-reaffirms-commitmen_news\n\nHere are some news stories in national media quoting Mark about the Occupy Wall Street movement:\n\nhttp://www.cbsnews.com/stories/2011/10/17/politics/washingtonpost/main20121399.shtml\nhttp://latimesblogs.latimes.com/nationnow/2011/12/portland-port-shutdown-occupy-seattle.html\nhttp://smileyandwest.ning.com/forum/topics/take-em-to-task-occupy-obama\nhttp://mynorthwest.com/284/563273/The-Bill-Radke-Treatment-Tea-Party-vs-Occupy-Seattle?page=1\nhttp://www.king5.com/home/Occupy-Seattle-aims-to-shut-down-Port-of-Seattle-135434593.html?commentPage=4\nhttp://www.seattlepi.com/news/article/Judge-Seattle-college-can-evict-protesters-2341167.php\nhttp://www.examiner.com/conservative-in-spokane/seattle-college-plays-host-to-occupy-seattle-teaches-classes-supporting-protest\nhttp://latimesblogs.latimes.com/nationnow/2011/12/portland-port-shutdown-occupy-seattle.html\nhttp://seattletimes.nwsource.com/html/localnews/2017827868_seattlecentral24m.html\nhttp://www.nwcn.com/news/politics/Labor-groups-to-hold-major-rally-at-Wash-Capitol-119479419.html\nhttp://www.dailymotion.com/video/xbc4a3_bank-of-america-reaffirms-commitmen_new\n\nMark Taylor-Canfield\nIndependent Journalist\n\n\nwww.thomhartmann.com\nwww.normangoldman.com\nwww.mikemalloy.com\nwww.lesliemarshall.com\nwww.radioornot.com\nwww.spacedogradio.com\nwww.filterfreeradio.com\n\nMark Taylor-Canfield\nIndependent Journalist\n\nMark Taylor-Canfield\nIndependent Journalist\nSeattle, WA USA\nmtc2010usa@hotmail.com\nhttps://www.facebook.com/mtaylorcanfield\nhttps://twitter.com/MTaylorCanfield\n\\http://www.huffingtonpost.com/mark-taylorcanfield\nhttp://www.dailykos.com/blog/uid:324599\nYoutube:\nhttps://www.youtube.com/user/mtctvmedia\nSpace Dog Radio:\nhttp://spacedogradio.com/listen-to-the-space-dog-radio/\nhttps://www.youtube.com/watch?v=1IT1W9O5Txs\nFilter Free Radio:\nhttps://www.youtube.com/watch?v=AOz7AL9Ap2A\nRadio Or Not:\nhttps://www.youtube.com/watch?v=hJyTas_iQZA\nOccupy Media:\nhttps://www.youtube.com/watch?v=r1_hMXfcLrU\nFiredoglake:\nhttps://www.youtube.com/watch?v=pFxwktdvoPE\nSound Cloud:\nhttps://soundcloud.com/mark-taylor-canfield\nTumblr:\nwww.marktaylor-canfiled.tumblr.com\nBlogger:\nhttp://mtcbog.blogspot.com/\nLinked In:\nwww.linkedin.com/pub/mark-taylor-canfield/2/761/267 \nStorify:\nhttp://storify.com/mtsea/journalist-mark-taylor-canfield-wins-lawsuit-for-i\nStumbleUpon:\nhttp://www.stumbleupon.com/stumbler/MTaylor-Canfield\nPinterest:\nhttp://pinterest.com/mtaylorcanfield/\nBambuser:\nhttp://bambuser.com/channel/MTC3000\nReddit:\nhttp://www.reddit.com/user/MarkTaylor-Canfield/\nLinked In:\nwww.linkedin.com/pub/mark-taylor-canfield/2/761/267 \nMySpace:\nwww.myspace.com/marktaylorcanfield\nVimeo:\nhttps://vimeo.com/mtctvmedia",
+        "attribution_url": "https://archive.org/details/JournalistMarkTaylor-canfieldGuestOnMikeMalloyShow-AnnaHazares",
+        "creator": "Mark Taylor-Canfield",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 468.28,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:375dfecbafd3628e2ed19264",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9976
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "feabbc56e9101211": {
+      "id": "feabbc56e9101211",
+      "title": "Fliegt die EU nach der Wahl auseinander? - Europawahl, Brexit",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "creative podcast interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:12:22.835427+00:00",
+      "created_at": "2026-12-27T00:12:22.835442+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-fpqO1TfLxcg/Fliegt_die_EU_nach_der_Wahl_auseinander_-_Europawahl_Brexit-fpqO1TfLxcg.mp4",
+        "title": "Fliegt die EU nach der Wahl auseinander? - Europawahl, Brexit",
+        "description": "Lasst uns am 26. Mai (Sonntag) wählen gehen und der EU einen Arschtritt verpassen!\n#EuropaWahl #Brexit #EUntergang\n\n▶ Newsletter  :  http://www.hagengrell.de/newsletter\n▶ Telegram  :  https://t.me/hagengrell\n▶ Sicherungskanal  :  https://www.bitchute.com/hagengrell/\n\n----------------------------------------­------------------------------------\nNeueste Videos:\nhttps://www.youtube.com/watch?v=RsCK3lF8rEs\n\nhttps://www.youtube.com/watch?v=w-icjohYJOk\n\n✅ IBAN  :  DE38 8605 5592 1090 1636 10  /  Sparkasse Leipzig  /  BIC  :  WELADE8LXXX\n✅ Paypal  :  https://www.paypal.me/HagenGrell\n✅ Bitcoin  :  1LeebMVtXGvky19AcoYAzuZaqdEhQe6gzn\n✅ Litecoin  :  LLzhCaFjYWexWZnymHRCBftPXyNtoxAcB8\n✅ BitcoinCash  :  1665ZmMvfwTxXbcVs2W6YpxNUYPVbzXsnc\n\n▷ Dieser Kanal lebt von euren Spenden!\n▷ Bitte FÖRDERT meine Arbeit, damit es weiter geht!\n\n----------------------------------------­---------------\n\nQuellen und Links zur Folge:\n\nhttps://www.theguardian.com/politics/2019/may/19/guy-verhofstadt-brexit-interview-nationalists-london-european-elections\n\nhttps://de.wikipedia.org/wiki/Brexit_Party\n\nhttps://www.theguardian.com/politics/2019/may/20/pro-anti-brexit-parties-neck-and-neck-eu-election-poll\n\nhttps://www.telegraph.co.uk/politics/2019/05/20/brexit-party-set-win-votes-pro-remain-parties-combined-polling/\n\nhttps://www.youtube.com/watch?v=DPn0O2PRpD0\n\nhttps://www.epochtimes.de/politik/deutschland/afd-europakandidat-krah-kritisiert-europawahlprogramm-seiner-partei-a2870040.html\n\nhttps://en.wikipedia.org/wiki/Budget_of_the_European_Union\n\nhttp://www.general-anzeiger-bonn.de/news/politik/deutschland/Gericht-stoppt-Wahl-O-Mat-auf-Klage-der-Volt-Partei-article4110608.html\n\nhttps://de.wikipedia.org/wiki/Volt_Europa\n\nhttps://www.youtube.com/channel/UCnh4jI1sprNEFSzyEvhqKXw/videos\n\nhttps://www.politicalcompass.org/germany2017\n\n\n----------------------------------------­---------------\n\n\n▶ Mein HAUPTKANAL Hagen Grell:\nhttps://www.youtube.de/iprotestblog\n\n▶ Mein PodCast-Kanal \"Hagens Hirnticker:\nhttps://www.youtube.de/hagenshirnticker\n\n▶ Kontakt für Fragen (bitte maximal 1 bis 2 Absätze)\nhagengrell@gmail.com\n\nTwitter  :  https://twitter.com/HagenGrell\nInstagram  :  https://www.instagram.com/hagengrell1/\nYoutube  :  https://www.youtube.com/hagenshirnticker\nGoogle Plus: https://plus.google.com/+HagenGrell\nFacebook: https://www.facebook.com/iprotest.le/\n---------------------LinkedIn: https://www.linkedin.com/in/hagen-grell-7b4388153/\n\n\n---\nVerwendete Musik:\nHeart of the Beast von Kevin MacLeod ist unter der Lizenz \"Creative Commons Attribution\" (https://creativecommons.org/licenses/by/4.0/) lizenziert.\nQuelle: http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100209\nKünstler: http://incompetech.com/ <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=fpqO1TfLxcg\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=fpqO1TfLxcg</a><br />Uploader: <a href=\"http://www.youtube.com/user/iprotestblog\" rel=\"ugc nofollow\">Hagen Grell</a>",
+        "attribution_url": "https://archive.org/details/youtube-fpqO1TfLxcg",
+        "creator": "Hagen Grell",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 770.32,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:346bf3a3b50d158c84703f6c",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "de",
+        "probability": 0.9977
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "bfd4aabc34a2ece1": {
+      "id": "bfd4aabc34a2ece1",
+      "title": "Arab Commando Leaders",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "film interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:12:38.977670+00:00",
+      "created_at": "2026-12-27T00:12:38.977686+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.1991061/gov.archives.arc.1991061.mp4",
+        "title": "Arab Commando Leaders",
+        "description": "National Archives - Arab Commando Leaders - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This short film contains an interview with Palestinian leaders. - DVD Copied by IASL Scanner Justin Grimes. - ARC 1991061 / LI 263.1676",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.1991061",
+        "creator": "National Archives",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 114.36,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.5784
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
@@ -37492,13 +37755,13 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-26T23:39:17.722578+00:00",
+    "started_at": "2026-12-27T00:09:18.132949+00:00",
     "attempted_ids": [
       "0924bb53a304e5df",
-      "b03c8f79670d716b",
-      "5b2ee5dce6499e99",
-      "adbbe63e36d444f3",
-      "f2d48120e5a81993"
+      "0fedb6089f72316a",
+      "2d3bded02df26bda",
+      "feabbc56e9101211",
+      "bfd4aabc34a2ece1"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -37508,49 +37771,49 @@
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 10,
-      "discovered": 5,
+      "queries": 6,
+      "discovered": 7,
       "eligible": 5,
       "attempted": 5,
-      "already_tried": 0,
+      "already_tried": 2,
       "metadata_rejected": 0,
-      "search_records": 16,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 4,
       "providers": {
-        "gov_library": {
-          "calls": 10,
+        "nasa": {
+          "calls": 6,
           "cached": 0,
-          "errors": 10,
-          "empty": 0,
+          "errors": 0,
+          "empty": 6,
+          "records": 0
+        },
+        "gov_library": {
+          "calls": 6,
+          "cached": 0,
+          "errors": 5,
+          "empty": 1,
           "records": 0,
           "last_error_type": "Hold"
         },
         "peertube": {
-          "calls": 6,
-          "cached": 4,
+          "calls": 5,
+          "cached": 1,
           "errors": 0,
           "empty": 5,
-          "records": 7
+          "records": 1
         },
         "archive": {
-          "calls": 10,
+          "calls": 6,
           "cached": 0,
           "errors": 0,
-          "empty": 4,
-          "records": 9
-        },
-        "nasa": {
-          "calls": 10,
-          "cached": 0,
-          "errors": 0,
-          "empty": 10,
-          "records": 0
+          "empty": 2,
+          "records": 10
         }
       },
       "editorial_rechecks": 1,
       "editorial_reopened": 1
     },
-    "finished_at": "2026-12-26T23:43:27.692492+00:00",
+    "finished_at": "2026-12-27T00:12:43.374738+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -37914,6 +38177,24 @@
       ]
     }
   },
-  "local_query_cursor": 2,
-  "local_source_bank": []
+  "local_query_cursor": 8,
+  "local_source_bank": [
+    {
+      "query": "film interview",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.642356/gov.archives.arc.642356.mp4",
+        "title": "Russian Exile in Rome",
+        "description": "National Archives - Russian Exile in Rome - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This film covers an interview with Russian emigres who transited Italy on their way to Israel or the West. - DVD Copied by IASL Scanner Thomas Gideon. - ARC 642356 / LI 263.315",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.642356",
+        "creator": "National Archives",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 108.65,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf"
+      }
+    }
+  ]
 }
