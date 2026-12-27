@@ -33125,9 +33125,10 @@
       "headline_score": 0,
       "discovered_at": "2026-12-25T08:08:28.222000+00:00",
       "id": "b4571b3083c7fc2e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T08:08:33.369200+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "7889d59c399661aa": {
       "title": "Avengers: Doomsday's End Credit Scene Is Explained By One Must-Read Comic - Comic Book Resources",
@@ -38949,6 +38950,222 @@
       "created_at": "2026-12-27T02:35:02.307872+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9b92bf8a9299b88a": {
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T02:30:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T03:13:55.635158+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9b92bf8a9299b88a",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T03:14:39.324129+00:00",
+      "attempts": 0
+    },
+    "db695cdfd00ad9c7": {
+      "title": "Cuban president says will not surrender in face of US aggression - AFP.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUZrc3NyUzhKZWRWRWlKU25UOWhUbzdtd0Q5a0R3TGZ2ZDd5WGozT213NF93Ym50YVNKVnpKQWp3bEJQUUdUY0t5Uk9faGd5TUtEU3RDVlJHbW9KNVlUTTJ2VVk4ZDFhV2FCRi1oeEYtaDhoMkVzM2JxaENnYjNIYjFMYm9KR0Jk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T02:03:06+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T03:14:31.207776+00:00",
+      "id": "db695cdfd00ad9c7",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T03:14:39.562791+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "65e35c57ca2c3501": {
+      "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T03:13:56.610612+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "65e35c57ca2c3501",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T03:14:39.791320+00:00",
+      "attempts": 0
+    },
+    "4c067c7da53c4a40": {
+      "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGU0bGQ5eEdsQWlIU201dFJKbVQ4SlZmdnFvN3FuNk5jSWlXUWU5eURZRjF0U3ZSZEhka281WDhpNjZQazVRNVpqa01VdzFoUkQxOWsyV2U2VVJ0ak1ES3kxVEpUODZWUXFSR1lTUzYxQUlvNTZOczhmNGM3MFJnbzRPcG9ISFBERG5vbHdYNUdlWm9QbmNoSzBqeFN3dUdSU1dv0gGoAUFVX3lxTE52TU84cDVFVmthRUtoQzJnSVdrWVU5M2JuR09uLW95ek5uMl9yU3NZdEVONWYxcHMySDdGalhqbWF5ZnVjMGhfSm9QNUtMNDBkLVVfSGR3MTA1YmIzcVlTam9rcm5xaVZQMWFFNDQyNmE1aDJnWGc1Ul84b1d1UWUtQkpRRnJfZEM5Qkl2V3h3TU1pZUtvSG9WQmt1anM3V3lKZEdqZjNKZg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T12:27:38+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T03:14:37.032896+00:00",
+      "id": "4c067c7da53c4a40",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T03:14:40.199025+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "77908313d9027771": {
+      "id": "77908313d9027771",
+      "title": "Five people and a dog airlifted from a flooding fishing boat",
+      "category": "local_fallback",
+      "content_type": "verified_action_story",
+      "editorial_category": "world_news",
+      "discovery_query": "",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T03:14:40.722486+00:00",
+      "created_at": "2026-12-27T03:14:40.722496+00:00",
+      "media": {
+        "provider": "DVIDS verified editorial",
+        "format": "action_story",
+        "title": "Five people and a dog airlifted from a flooding fishing boat",
+        "description": "On October 28, 2026, a Coast Guard helicopter crew rescued five people and one dog from a commercial fishing vessel taking on water near Winyah Bay, South Carolina. The footage shows the actual rescue basket being hoisted, including the dog.",
+        "creator": "U.S. Coast Guard Southeast, via DVIDS",
+        "attribution_url": "https://www.dvidshub.net/video/1027964/coast-guard-rescues-five-people-and-dog-fishing-vessel-taking-water-near-winyah-bay",
+        "embed_url": "https://www.dvidshub.net/video/embed/1027964",
+        "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2610/DOD_112107946/DOD_112107946-1920x1080-9000k.mp4",
+        "license": "Public domain (DVIDS item rights notice; editorial review required)",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "rights_checked_on": "2026-12-26",
+        "recorded_on": "2026-10-28",
+        "size_bytes": 108200978,
+        "duration_seconds": 95.966667,
+        "source_sha256": "545c23d33a21ac76c60819c290392120f0c2eeda0fd8345e7bf0c306b44d74a0",
+        "curated_category": "world_news",
+        "source_group": "dvids:coast-guard-southeast",
+        "source_audio_verified": "effectively silent (-91 dB peak); narration adds relevant context",
+        "facts": {
+          "f1": "Five people and one dog were on a fishing vessel taking on water.",
+          "f2": "The rescue occurred near Winyah Bay, South Carolina, October 28, 2026.",
+          "f3": "A Coast Guard helicopter aircrew rescued them. Original footage depicts the basket being hoisted.",
+          "f4": "The dog is visible inside the rescue basket in original source footage around 82 seconds.",
+          "f5": "The official item confirms all five people and one dog were rescued."
+        },
+        "scenes": [
+          {
+            "id": "s01",
+            "narration": "Five people and a dog were aboard a fishing boat taking on water.",
+            "start": 11.0,
+            "end": 17.0,
+            "focus": [
+              0.58,
+              0.48
+            ],
+            "claim_id": "f1",
+            "visual": "Actual stranded fishing vessel seen from rescue helicopter."
+          },
+          {
+            "id": "s02",
+            "narration": "The Coast Guard responded off South Carolina on October twenty-eighth.",
+            "start": 20.0,
+            "end": 26.0,
+            "focus": [
+              0.52,
+              0.56
+            ],
+            "claim_id": "f2",
+            "visual": "First observed retrieval, rescue basket rising above the water."
+          },
+          {
+            "id": "s03",
+            "narration": "From the helicopter, you can see the rescue basket coming up.",
+            "start": 32.0,
+            "end": 38.0,
+            "focus": [
+              0.57,
+              0.54
+            ],
+            "claim_id": "f3",
+            "visual": "Rescue basket rising from the water beside the fishing vessel."
+          },
+          {
+            "id": "s04",
+            "narration": "The crew lifted people away from the vessel.",
+            "start": 42.0,
+            "end": 48.0,
+            "focus": [
+              0.53,
+              0.64
+            ],
+            "claim_id": "f3",
+            "visual": "Close view of the basket and its occupant near the helicopter."
+          },
+          {
+            "id": "s05",
+            "narration": "Even the dog got a ride in the rescue basket.",
+            "start": 80.2,
+            "end": 85.9,
+            "focus": [
+              0.64,
+              0.63
+            ],
+            "claim_id": "f4",
+            "visual": "Dog directly visible as its rescue basket approaches the helicopter."
+          },
+          {
+            "id": "s06",
+            "narration": "All five people and the dog were rescued.",
+            "start": 86.0,
+            "end": 92.0,
+            "focus": [
+              0.53,
+              0.63
+            ],
+            "claim_id": "f5",
+            "visual": "Final source footage of a rescue basket being hoisted."
+          }
+        ],
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 5,
+      "blocker": "Action edit does not fit the requested duration without padding"
+    },
+    "b29369d690e7bbf5": {
+      "id": "b29369d690e7bbf5",
+      "title": "GERMAN NEWSREEL EXCERPTS",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "president",
+      "discovery_query": "presidential speech",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T03:16:29.948815+00:00",
+      "created_at": "2026-12-27T03:16:29.948830+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.43553/gov.archives.arc.43553_512kb.mp4",
+        "title": "GERMAN NEWSREEL EXCERPTS",
+        "description": "National Archives and Records Administration - ARC 43553, LI 242.279 - GERMAN NEWSREEL EXCERPTS - DVD Copied by Nick Stoller.  Series: Motion Picture Films Confiscated From Foreign Countries And Sources, compiled 1940 - 1944.  Reel 1, Part 1, German women ride horses trained in cavalry units. Part 2, Nazi-officered Slovakian cadets hear a presidential speech in Bratislava, Czechoslovakia, and salute with sabers. Part 3, Croatian officers, trained in Germany, detrain in Zagreb, Yugoslavia, review troops, hear a speech, and parade with Chief of State Ante Pavelic. Part 4, bombed-out residents of Lisieux, France, huddle in cellars as rescue workers search through ruins. Part 5, German truck and bicycle patrols in the Cherbourg sector are issued newspapers. Allied planes attack a German motor column; one is shot down. Alone in a ruined church, a German soldier plays an organ. Reel 2, action in the Caen sector, France. German troops in foxholes eat, play with pets, and receive mail. Infantry and tanks, supported by artillery and rockets, destroy Allied armor. A German tank crew is decorated. German infantry, tanks, and armored cars enter a town.",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.43553",
+        "creator": "National Archives and Records Administration",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 425.19,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 5,
+      "asr_language_check": {
+        "version": 2,
+        "language": "pt",
+        "probability": 0.9517
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
@@ -38961,31 +39178,34 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T02:35:02.389066+00:00",
-    "attempted_ids": [],
+    "started_at": "2026-12-27T03:14:40.396985+00:00",
+    "attempted_ids": [
+      "77908313d9027771",
+      "b29369d690e7bbf5"
+    ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
+    "attempted": 2,
     "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 1,
+      "discovered": 2,
+      "eligible": 2,
+      "attempted": 2,
+      "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 29,
-      "search_filtered": 28,
+      "search_records": 37,
+      "search_filtered": 36,
       "providers": {
         "archive": {
-          "calls": 10,
-          "cached": 11,
+          "calls": 8,
+          "cached": 13,
           "errors": 0,
-          "empty": 10,
-          "records": 22,
+          "empty": 8,
+          "records": 27,
           "consecutive_service_failures": 0
         },
         "nasa": {
@@ -38997,25 +39217,28 @@
           "consecutive_service_failures": 0
         },
         "gov_library": {
-          "calls": 4,
+          "calls": 5,
           "cached": 0,
-          "errors": 3,
-          "empty": 1,
+          "errors": 5,
+          "empty": 0,
           "records": 0,
-          "consecutive_service_failures": 2,
           "last_error_type": "Wait",
-          "circuit_skipped": 17
+          "consecutive_service_failures": 2,
+          "circuit_skipped": 16
         },
         "peertube": {
-          "calls": 15,
-          "cached": 6,
+          "calls": 14,
+          "cached": 7,
           "errors": 0,
-          "empty": 15,
-          "records": 7,
+          "empty": 14,
+          "records": 10,
           "consecutive_service_failures": 0
         }
       },
-      "categories_attempted": {},
+      "categories_attempted": {
+        "world_news": 1,
+        "president": 1
+      },
       "categories_searched": {
         "sports": 3,
         "president": 3,
@@ -39033,6 +39256,7 @@
       "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
+    "finished_at": "2026-12-27T03:18:51.361910+00:00",
     "missing_primary_footage": 2,
     "categories_deferred": [
       "culture",
@@ -39040,7 +39264,6 @@
       "world_news",
       "science"
     ],
-    "finished_at": "2026-12-27T02:38:50.722603+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39437,6 +39660,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
