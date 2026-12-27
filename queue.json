@@ -36203,7 +36203,8 @@
         "language": "en",
         "probability": 0.9941
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "0150da482ead76b9": {
       "id": "0150da482ead76b9",
@@ -36473,7 +36474,8 @@
         "language": "en",
         "probability": 0.9949
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "47915e1a8d360897": {
       "title": "Halal butchery in France faces online Islamophobic attacks",
@@ -36651,7 +36653,8 @@
         "language": "en",
         "probability": 0.9971
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "b863cace6048f764": {
       "id": "b863cace6048f764",
@@ -36970,7 +36973,8 @@
         "language": "en",
         "probability": 0.9972
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "26e576b325ca3dc8": {
       "id": "26e576b325ca3dc8",
@@ -36979,8 +36983,8 @@
       "content_type": "clipper",
       "discovery_query": "science museum interview",
       "status": "HOLD",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T22:58:36.481359+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-27T00:51:55.565595+00:00",
       "created_at": "2026-12-26T22:58:36.481376+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -37003,7 +37007,11 @@
         "language": "en",
         "probability": 0.9808
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "editorial_checked_version": 3,
+      "prior_editorial_blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_category": "science",
+      "subtitle_checked_version": 2
     },
     "1c4a629a174dcfa5": {
       "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -37247,7 +37255,8 @@
         "language": "en",
         "probability": 0.9942
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "0ab7bf5354be79ff": {
       "id": "0ab7bf5354be79ff",
@@ -38059,6 +38068,148 @@
       "status": "QUEUED",
       "created_at": "2026-12-27T00:47:24.668518+00:00",
       "attempts": 0
+    },
+    "25d01d6eefc61b52": {
+      "id": "25d01d6eefc61b52",
+      "title": "MarginalizedAadhaar: Nikhil Pahwa",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "culture",
+      "discovery_query": "documentary interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:51:57.504926+00:00",
+      "created_at": "2026-12-27T00:51:57.504939+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/marginalized-aadhaar-nikhil-pahwa/A%20-%20Nikhil%20-%201.ia.mp4",
+        "title": "MarginalizedAadhaar: Nikhil Pahwa",
+        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of Nikhil Pahwa, journalist and founder of Medianama, was conducted by Subhashish Panigrahi in 2019, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Pahwa shares about some of the case studies of frauds in Aadhaar implementation to discuss foundational issues of Aadhaar as an ID programme.</span>",
+        "attribution_url": "https://archive.org/details/marginalized-aadhaar-nikhil-pahwa",
+        "creator": "Subhashish Panigrahi",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 116.29,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:39a9e16d4c5629859e7450fa",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9955
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "4c35ee90a3178761": {
+      "id": "4c35ee90a3178761",
+      "title": "President John Kennedy's Press Conference on South Vietnam",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "president",
+      "discovery_query": "president press conference",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:53:26.609469+00:00",
+      "created_at": "2026-12-27T00:53:26.609487+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.1697857/gov.archives.arc.1697857.mp4",
+        "title": "President John Kennedy's Press Conference on South Vietnam",
+        "description": "National Archives - President John Kennedy's Press Conference on South Vietnam - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This filmed press conference focuses on the Central Intelligence Agency's (CIA's) alleged \"independent activities in Vietnam,\" U.S. Department of State disputes with the CIA, and proposed oversights at the CIA. - DVD Copied by IASL Scanner Justin Grimes. - ARC 1697857 / LI 263.1437",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.1697857",
+        "creator": "National Archives",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 269.8,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9897
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "b602adaccd9bf56e": {
+      "id": "b602adaccd9bf56e",
+      "title": "The Junction: Get ready to meet the 2025 candidates for Ardmore City Commission",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "world_news",
+      "discovery_query": "public affairs interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:54:36.631799+00:00",
+      "created_at": "2026-12-27T00:54:36.631817+00:00",
+      "media": {
+        "provider": "PeerTube",
+        "source_url": "https://videos.ardmoreleader.com/static/streaming-playlists/hls/03a8e338-3d2e-4c48-a0cf-b90b9b0d2e62/07596aab-245d-49df-b465-fd5729182b27-1080-fragmented.mp4",
+        "title": "The Junction: Get ready to meet the 2025 candidates for Ardmore City Commission",
+        "description": "Instead of reading a Q&A or trying to attend a local event, catch up with your candidates for Ardmore's NW ward before April 1, 2025 with our area's first and only local news and public affairs podcasts from Ardmore Leader.",
+        "attribution_url": "https://videos.ardmoreleader.com/videos/watch/03a8e338-3d2e-4c48-a0cf-b90b9b0d2e62",
+        "creator": "Michael D. Smith",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 54,
+        "has_audio": true,
+        "language": {
+          "id": "en",
+          "label": "English"
+        },
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9988
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "fe96939c8925286d": {
+      "id": "fe96939c8925286d",
+      "title": "Interview With Akira Creator Katsuhiro Otomo",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "creators",
+      "discovery_query": "creator interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:55:01.025546+00:00",
+      "created_at": "2026-12-27T00:55:01.025565+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/interview-with-akira-creator-katsuhiro-otomo-14-480x-360-avc-1-mp-4a/Interview%20with%20Akira%20creator%20Katsuhiro%20Otomo%20%2814%29-480x360-avc1-mp4a.mp4",
+        "title": "Interview With Akira Creator Katsuhiro Otomo",
+        "description": "A good video",
+        "attribution_url": "https://archive.org/details/interview-with-akira-creator-katsuhiro-otomo-14-480x-360-avc-1-mp-4a",
+        "creator": "Akira 2019",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 448.33,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:8de5cfaa6b9bf515e4910b12",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "ja",
+        "probability": 0.9801
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
     }
   },
   "budget": {
@@ -38077,41 +38228,81 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T00:47:24.754443+00:00",
+    "started_at": "2026-12-27T00:51:55.366364+00:00",
     "attempted_ids": [
-      "5b2ee5dce6499e99"
+      "26e576b325ca3dc8",
+      "25d01d6eefc61b52",
+      "4c35ee90a3178761",
+      "b602adaccd9bf56e",
+      "fe96939c8925286d"
     ],
-    "completed_ids": [
-      "5b2ee5dce6499e99"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
+    "attempted": 5,
+    "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "review_ready",
+    "local_fallback": "attempt_budget_exhausted",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
+      "queries": 6,
+      "discovered": 5,
+      "eligible": 5,
+      "attempted": 5,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
-      "providers": {},
+      "search_records": 11,
+      "search_filtered": 4,
+      "providers": {
+        "peertube": {
+          "calls": 6,
+          "cached": 0,
+          "errors": 0,
+          "empty": 4,
+          "records": 3
+        },
+        "archive": {
+          "calls": 6,
+          "cached": 0,
+          "errors": 0,
+          "empty": 1,
+          "records": 8
+        },
+        "nasa": {
+          "calls": 6,
+          "cached": 0,
+          "errors": 0,
+          "empty": 6,
+          "records": 0
+        },
+        "gov_library": {
+          "calls": 6,
+          "cached": 0,
+          "errors": 6,
+          "empty": 0,
+          "records": 0,
+          "last_error_type": "Wait"
+        }
+      },
       "categories_attempted": {
+        "science": 1,
+        "culture": 1,
+        "president": 1,
+        "world_news": 1,
         "creators": 1
       },
-      "categories_searched": {},
-      "categories_deferred": [
-        "science"
-      ],
-      "editorial_rechecks": 4,
+      "categories_searched": {
+        "culture": 1,
+        "sports": 1,
+        "president": 1,
+        "music": 1,
+        "world_news": 1,
+        "creators": 1
+      },
+      "categories_deferred": [],
+      "editorial_rechecks": 6,
       "editorial_reopened": 1
     },
-    "local_editorial_category": "creators",
-    "finished_at": "2026-12-27T00:48:29.453304+00:00",
+    "finished_at": "2026-12-27T00:55:07.790299+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -38497,25 +38688,8 @@
       ]
     }
   },
-  "local_query_cursor": 12,
+  "local_query_cursor": 18,
   "local_source_bank": [
-    {
-      "query": "documentary interview",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/marginalized-aadhaar-nikhil-pahwa/A%20-%20Nikhil%20-%201.ia.mp4",
-        "title": "MarginalizedAadhaar: Nikhil Pahwa",
-        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of Nikhil Pahwa, journalist and founder of Medianama, was conducted by Subhashish Panigrahi in 2019, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Pahwa shares about some of the case studies of frauds in Aadhaar implementation to discuss foundational issues of Aadhaar as an ID programme.</span>",
-        "attribution_url": "https://archive.org/details/marginalized-aadhaar-nikhil-pahwa",
-        "creator": "Subhashish Panigrahi",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "license_url": "https://creativecommons.org/licenses/by/4.0/",
-        "duration_seconds": 116.29,
-        "language": "eng",
-        "has_audio": null,
-        "source_group": "archive:39a9e16d4c5629859e7450fa"
-      }
-    },
     {
       "query": "documentary interview",
       "media": {
@@ -38531,6 +38705,74 @@
         "language": "eng",
         "has_audio": null,
         "source_group": "archive:39a9e16d4c5629859e7450fa"
+      }
+    },
+    {
+      "query": "creator interview",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-z3zpMm8FYZw/z3zpMm8FYZw.mp4",
+        "title": "Longines Chronoscope with John M. Butler",
+        "description": "<p>An episode of the Longines Chronoscope, the early-1950s CBS television interview series sponsored by Longines, featuring John M. Butler. Preserved by the U.S. National Archives (ARC catalog number in the description below).</p>\n<p>LONGINES CHRONOSCOPE WITH JOHN M. BUTLER. Uploaded by PublicResourceOrg on 2011-04-05. Duration: 00:14:30. Views: 162.</p>\n<p><strong>Original description:</strong> LONGINES CHRONOSCOPE WITH JOHN M. BUTLER - National Archives and Records Administration   - ARC 95935, LI LW-LW-362 - DVD Copied by J. Williams.  Brought to you by Longines, World's Most Honored Watch.</p>\n<p><strong>Source:</strong> <a href=\"https://www.youtube.com/watch?v=z3zpMm8FYZw\" rel=\"ugc nofollow\">YouTube</a> | <a href=\"https://www.youtube.com/channel/UCO9Q5_D6tItyoilmDogexng\" rel=\"ugc nofollow\">Channel</a>. Preserved for archival and research purposes. Rights remain with the original creator.</p>",
+        "attribution_url": "https://archive.org/details/youtube-z3zpMm8FYZw",
+        "creator": "PublicResourceOrg",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 869.54,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:5899e099a993f1fc4192059a"
+      }
+    },
+    {
+      "query": "president press conference",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.1677198/gov.archives.arc.1677198.mp4",
+        "title": "General Chiang Ching-kuo and President Lyndon Johnson",
+        "description": "National Archives - General Chiang Ching-kuo and President Lyndon Johnson - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This film contains footage of General Chiang Ching-kuo's press conference on September 23, 1965 and meeting with U.S. President Lyndon Johnson. - DVD Copied by IASL Scanner John Williams. - ARC 1677198 / LI 263.1303",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.1677198",
+        "creator": "National Archives",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 404.01,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf"
+      }
+    },
+    {
+      "query": "public affairs interview",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-teMuqVKUoSQ/teMuqVKUoSQ.mp4",
+        "title": "US Ambassador: US reputation destroyed because of support for Israel",
+        "description": "Former top diplomat Ambassador Chas Freeman discusses Israeli massacres of Palestinians in an interview with online host Kim Iverson on June 7, 2024. Ambassador Freeman is a career diplomat (retired) who was Assistant Secretary of Defense for International Security Affairs from 1993-94, earning the highest public service awards of the Department of Defense. (more info at https://chasfreeman.net/ See full interview at https://rumble.com/v50acfl-ambassador-chas-freeman-israel-has-never-put-forward-a-peace-proposal.html",
+        "attribution_url": "https://archive.org/details/youtube-teMuqVKUoSQ",
+        "creator": "If Americans Knew",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 56.63,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:37029c25b58d13bed52f2d9b"
+      }
+    },
+    {
+      "query": "public affairs interview",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/youtube-2aabkC14GXg/2aabkC14GXg.mp4",
+        "title": "Longines Chronoscope with Patrick V. McNamara",
+        "description": "<p>Episode of the Longines Chronoscope, a CBS public affairs interview series of the early 1950s sponsored by Longines-Wittnauer, featuring Patrick V. McNamara, U.S. Senator from Michigan. This National Archives copy was digitized and shared by Public.Resource.Org.</p>\nLONGINES CHRONOSCOPE WITH PATRICK V. MCNAMARA - National Archives and Records Administration   - ARC 95956, LI LW-LW-396 - DVD Copied by Thomas Gideon.  Brought to you by Longines, World's Most Honored Watch.",
+        "attribution_url": "https://archive.org/details/youtube-2aabkC14GXg",
+        "creator": "PublicResourceOrg",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 873.77,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:5899e099a993f1fc4192059a"
       }
     }
   ]
