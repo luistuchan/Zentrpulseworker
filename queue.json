@@ -43076,17 +43076,247 @@
       "created_at": "2026-12-27T16:46:13.180269+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "733aae702fa82376": {
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:40:24+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T17:20:08.127069+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "733aae702fa82376",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:32.708107+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "596690a81541e707": {
+      "title": "Trump warned he faces Cuba nightmare as fears of new war erupt - 'far more complicated' - Daily Express",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY05jT0tPRm0xc1F1aU56S2ZOYkFnOVJGem9IZU85QlZ3R3l2ZGduelkxTEU0MzZhMzE4YkpqNmhrLWZfR2xNM0E1a3hhSkpUellUQm12Z0xwOWE0ZXFtaWRucnNkSmJHeFc1Unl5VllMalcwVG1LeVJjeVAyUkhFVjV4YVjSAYoBQVVfeXFMUERVQXhVSHRpZFE5M3MtamdlcUVkNjhmY2pJX0J6cDVxVHlUdU1wUVlWU3FUMmJFZEl0djUzcVdCekRkbWg5SW8xbnVCcUkzS1FUUGttc0twRWhVRWNwNWo3UU5HUkFrSFhlaVd2U2RWQ2dHWVJkOHBxWFFvcllPT0pzR19DTlFfUWJ3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:42:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:25.030372+00:00",
+      "id": "596690a81541e707",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:33.029885+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9ba0f35d6cd3aeb9": {
+      "title": "Dekker stuns Doets to set up potential Littler tie",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T16:48:58+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:21.704370+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9ba0f35d6cd3aeb9",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:33.216753+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "07e5a997da0ca04d": {
+      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T16:40:12+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:21.515577+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "07e5a997da0ca04d",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:33.403962+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a12d9e2ef3eb77a1": {
+      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:36:01+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T17:20:10.023441+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a12d9e2ef3eb77a1",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:33.605533+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "3e08c62c67e48edb": {
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T16:20:12+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:21.925124+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3e08c62c67e48edb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:33.819692+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "c83f40ffa98a8bb4": {
+      "title": "Louisiana lawmakers among those urging President Trump not to launch military action against Cuba - KALB | News Channel 5",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVZlS28wRzRVLWpQSzB5T3V0UHZIdllJdDJtUjJSMnZPR19KTzRiekFnRXFGOW1fQkhWNjRvbVJWTGtONVlaWGJRbEp0SlUzVkk3aWJiQk1TQ2ZsQXBnNGxMOVFoRTl5NGMwUmFWX2tIdHFRYXpObWthdGpkVV9qUUFJcXk3OUF5V0RRbWJLMU53eG1KeXktNnpnMUZETngzNlB6LUVfV0ZYa2l0WXhoTTQyVHN5Zl9VS1V1M2gwd3JuSk0xNGc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:29:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:24.702757+00:00",
+      "id": "c83f40ffa98a8bb4",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:34.179618+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "13ec39faf63a9d27": {
+      "title": "US exit from NAFTA would not be devastating for Mexico: minister - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWR6eTFGQi1obkRxNVFOaGxHc1FvblprWGZ6b2Rxa1lqRDVLQUhHT0RWQzFnOUJJWkxJZGdmOTBVY1A5eUlteTZQWUp1SUUxbnZRRWxKTGtFVmgyUHZ2cTFnZ09XTXRjTmMwd2QybzBSbDJCR184NXJxb195WDQ3c0NPaUVnUEVTOENTY1B5dWxmTm1BdHQ2a2x0QW9FcUZ2bVBPUg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:42:37+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:25.870586+00:00",
+      "id": "13ec39faf63a9d27",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:34.455269+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d5a2f39d79498e38": {
+      "title": "Which K-pop Idols Went Viral for the Most Unexpected Reasons in 2026? - International Business Times, Singapore Edition",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTE5WDBxOTdFRXphNkNXY0FraUYxcVFVT1loUkdVV2I0dE1adGVLUC1aSXVISWJTZkFTQlNxUzNKcGVuaTlnbGlnUzM1SG1PVl9xVWc2eVVTTkVmRGwzNWpTVG1NYW84RXZkZEQ2bEtXU2xvZkgyUHFfV3Y1MzRFSDhPd0xzWE1NVVR0bkEzb0gxaU96Um9sQUZMMkk2cXpJQnlVazlJMA?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T11:40:40+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:18.852329+00:00",
+      "id": "d5a2f39d79498e38",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:34.818585+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "76fd20a1c2dd0786": {
+      "title": "‘Swagat Nahi Karoge’ To ‘Spnam Bro Its Done’: 5 Salman Khan Memes We Can Never Forget - The Daily Jagran",
+      "category": "creators",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRVJvT3hpNXFBOWhJdHcxVVhQcXlhbUNra3IwVmtPY0I4R2xhOC1xTWpRc2xaUjZWLXdrU0FaaGhUbmdld0ZqSWVtY01BZlNyWWJNOUVrX1k5alNQVm4tS3lYWXFqZXpsemRBSUZHTHo2WlB5NGZUb0dJWndPdGtvMVVpWEpBSzhueEZtSU9yOV92elhMdjZoTTFLd3VQN1JYX1lRaDRMeDE4MjV2RDJ6SV9oaU5SdHZFcVV0Y1pYZGZnckJQVXppTXJqRGk4WS1QLXRVeUJn0gHcAUFVX3lxTE5LMHZLQW1uVnQzdE9lYkFESkFxTmZqbnNTc3FXaFlvWTRnbE5oSDZoT21FQm9qSmxsenZIWG45WnBaU1YwTW5NTDA5TGlZUDZPWGdiNmhzRW1vNmFtT2NkcFNvNGQxZ2RjalNoNzB6dW1QbEpKYlBseWZWcENyZzVBcWFsR1BnS3BfV2RPeDl1Mjg3WUhBY3VfTnlPT25CMlU5VkxPSGwtSWpBenh6M3ZjVzJ6aGdETTlqOWhCdlU0NDBialA4dmtHeWVUZEd6UzJvRnE1VDVzeXBQWnQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T07:38:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:19.184872+00:00",
+      "id": "76fd20a1c2dd0786",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:35.139477+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "84af7f71dba0a65e": {
+      "title": "Rare shark species unexpectedly revealed in YouTube video. - Vietnam.vn",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXV2R3Q2RHZiSUxCYjNjSmJtY3hZcmNnYVB5R2NVZmVYaWRRSGNCbk5FMjZPZDJqV3pOZDZqQVVHU0k2bzJfamhzNEJfX3d2VnlMd3AxbEVZUFJCWmV6QUtaVTAzbTNEMlNNNDRrWkJlMG42Uk9xZW12S2JzUk9JRTZUZ3J6TzNhVDMyM3hB?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-24T06:32:33+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:20.668574+00:00",
+      "id": "84af7f71dba0a65e",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:35.374701+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f3b3a459a20e1516": {
+      "title": "Neanderthal 1: The incredible discovery that rewrote history - BBC",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oWDFkSWVINzY0eDVZVW9Jel9CTV9LQXJGVFhzcUdQaU9jd1FCM1hNRklqSDNlclVjaHdxQ3JYcHI3M3BrVTF3MmV3b05jdTRjTHNIaS1VYUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-23T19:24:00+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:20:20.881720+00:00",
+      "id": "f3b3a459a20e1516",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:35.583431+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d4d41005fd20fbeb": {
+      "title": "Six surprising truths that tell the real story behind the philosopher's stone in Harry Potter - BBC",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzItbkZHVHF0Tjd6Ri1ET0hCNEYwVUVDLVJnWHp3QjZiQTRrVnlfd1B4Wk9jcUROMzM4SWJRVnEwMks0MkNjZ0RxZjZHVkRURDhNdEZyZHV2MUsxX3NObC1iQTQ3NDQtZW1xQUFqZjFLNlZDdTZVMFVDRmM5ZFNMWkFXWXJiRktKVGpuYzhrZDZwUHkwdkMtcE5nRXpwdTlvN2FSRVFmN0xxMExUVmxpejJDMlQ2bDZneHdPbVBPQ2RQbHJ5ZFprYXVoZU9RRzFpOUE?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-23T10:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:20.429842+00:00",
+      "id": "d4d41005fd20fbeb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:35.899842+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "365bf63303199451": {
+      "title": "62 People Share The Most Hilarious And Wholesome Christmas Moments That Might Brighten Your Day - Bored Panda",
+      "category": "culture",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aUzJsUjR6SUlFYjdjUkJGV1pvNmVONjRsVXR2UHhrRnhSaHFRb0FPVVduNjEtT2pwcEhueXRwaHRZWDQ3RGhzNTV1UEdWaXN5bnUyTm9PSXdlVVF5ZVVHNjZvZjZYVWkzWWc?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-21T05:46:55+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:20:19.744202+00:00",
+      "id": "365bf63303199451",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:20:36.236334+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
-    "reset_timezone": "America/Los_Angeles"
+    "reset_timezone": "America/Los_Angeles",
+    "youtube": 4
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 2,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T16:46:13.244617+00:00",
+    "started_at": "2026-12-27T17:20:36.309941+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43095,47 +43325,51 @@
     "completed": 0,
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 24,
+      "queries": 27,
       "discovered": 0,
       "eligible": 0,
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 13,
+      "search_filtered": 13,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "trend_source_not_current": 2,
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 17,
-          "records": 12
+          "records": 13,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 24,
-          "records": 0
+          "empty": 27,
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 24,
-          "records": 0
+          "empty": 27,
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
       "categories_searched": {
+        "creators": 4,
+        "world_news": 4,
+        "president": 4,
         "sports": 3,
-        "president": 3,
         "music": 3,
-        "world_news": 3,
-        "creators": 3,
         "science": 3,
         "movies": 3,
         "culture": 3
@@ -43147,13 +43381,16 @@
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": []
+      "catalog_verification": [],
+      "trend_queries": 3,
+      "trend_records": 2,
+      "trend_eligible": 0
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 14,
     "categories_deferred": [
-      "world_news"
+      "creators"
     ],
-    "finished_at": "2026-12-27T16:46:14.585813+00:00",
+    "finished_at": "2026-12-27T17:22:34.368682+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43605,6 +43842,404 @@
       ]
     }
   },
-  "local_query_cursor": 21,
-  "local_source_bank": []
+  "local_query_cursor": 45,
+  "local_source_bank": [],
+  "viral_radar": {
+    "checked_at": 1798392032.417988,
+    "leads": [
+      {
+        "title": "Clip highlight: This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "Og8z7o76ZAQ",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417689+00:00",
+        "source_published_at": "2026-12-17T21:06:17Z",
+        "views": 17096102,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=Og8z7o76ZAQ",
+          "creator": "LouisAyy",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Ranking the Unexpected Gilla VR Moments 🤣 #gillavr #funny #shorts",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "q9oh4UAfvuY",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417711+00:00",
+        "source_published_at": "2026-12-06T16:33:28Z",
+        "views": 2655581,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=q9oh4UAfvuY",
+          "creator": "Scream It Loud",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 😂🐱 When Cats Meet Dogs! Funniest Animal Reactions Ever 🤣🐶 | Crazy & Unexpected Moments | Must Watch",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "8smY5HMBaCA",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417715+00:00",
+        "source_published_at": "2026-12-26T11:16:05Z",
+        "views": 2885375,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=8smY5HMBaCA",
+          "creator": "Labu creator d1",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 🚨 KASHVI & RNTX MEMBERS GO WILD ON SCOUT OP'S ELIMINATION! 😱🔥 | SHOCKING REACTIONS!",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "2eHHRoSEaF0",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417717+00:00",
+        "source_published_at": "2026-12-20T20:12:30Z",
+        "views": 1375224,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=2eHHRoSEaF0",
+          "creator": "EthaniTic",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Fart Prank While Sleeping 😂💨 | Funniest Unexpected Reactions Ever! Part 7 🤣",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "vKYaESX2U-o",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417723+00:00",
+        "source_published_at": "2026-12-22T10:29:34Z",
+        "views": 726037,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=vKYaESX2U-o",
+          "creator": "FartZilla",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 22KG WEIGHT CHALLENGE! 😱😂 Who Is Strong Enough? Unexpected Funny Reactions 🔥💪 #shorts",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "b2vdTwZMH4k",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417725+00:00",
+        "source_published_at": "2026-12-20T00:00:10Z",
+        "views": 473662,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=b2vdTwZMH4k",
+          "creator": "Name ff",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Eli Didn't See Noah's Reaction Coming! 😭💀 #kalogerasisters #noahrisling #funny",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "hbAYxxV6-qo",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417728+00:00",
+        "source_published_at": "2026-12-24T12:00:28Z",
+        "views": 397298,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=hbAYxxV6-qo",
+          "creator": "KalogeRanks",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Ranking Funniest Gilla VR Moments 😂✌️#gilla",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "F74ch2ySDq8",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417730+00:00",
+        "source_published_at": "2026-12-25T16:00:11Z",
+        "views": 213322,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=F74ch2ySDq8",
+          "creator": "Carty Ranks",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Quick reaction saved me. Funny and unexpected moment that cures unhappy moods.",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "XIAubaqox-I",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417733+00:00",
+        "source_published_at": "2026-12-18T12:00:29Z",
+        "views": 175794,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=XIAubaqox-I",
+          "creator": "Little Dwarfs",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Fart Prank While Sleeping 😂💨 | Funniest Unexpected Reactions Ever! Part 8 🤣",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "2sOo7gZ4lqA",
+        "discovery_query": "funny creator reaction unexpected moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417735+00:00",
+        "source_published_at": "2026-12-23T01:27:04Z",
+        "views": 122663,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=2sOo7gZ4lqA",
+          "creator": "FartZilla",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Ranking the most hilarious fart moments Part 2 💨🤣 #trending #shorts",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "g3DuGDguIIY",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417740+00:00",
+        "source_published_at": "2026-12-21T05:45:31Z",
+        "views": 4842452,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=g3DuGDguIIY",
+          "creator": "The Gag Reel",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Ranking Unexpected Viral Moments 😱 #memes #funny #shorts",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "PeuxR5cbPIs",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417743+00:00",
+        "source_published_at": "2026-12-03T13:08:53Z",
+        "views": 1483202,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=PeuxR5cbPIs",
+          "creator": "ImuTechz",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Is This A Chinese Spy Peagion ?",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "7ERVMEirwuI",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417745+00:00",
+        "source_published_at": "2026-12-27T04:30:21Z",
+        "views": 382705,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=7ERVMEirwuI",
+          "creator": "Snu fakt",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "E1BiR0GNBq8",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417747+00:00",
+        "source_published_at": "2026-12-22T16:00:34Z",
+        "views": 304106,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=E1BiR0GNBq8",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #kungfu #martialarts #action #entertainment #comedy",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "imv8JdYZ6AU",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417750+00:00",
+        "source_published_at": "2026-12-19T12:00:38Z",
+        "views": 154939,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=imv8JdYZ6AU",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "s4HnHIZpwKs",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417752+00:00",
+        "source_published_at": "2026-12-20T10:30:11Z",
+        "views": 128743,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=s4HnHIZpwKs",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "MX_uXwT9LLc",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417755+00:00",
+        "source_published_at": "2026-12-23T10:30:25Z",
+        "views": 107662,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=MX_uXwT9LLc",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "gVgPj4zp5LE",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417757+00:00",
+        "source_published_at": "2026-12-24T12:00:26Z",
+        "views": 120936,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=gVgPj4zp5LE",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Moment and expression 0181 #moments #construction #short #funny",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "k6vQ73ywroA",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417760+00:00",
+        "source_published_at": "2026-12-25T17:00:32Z",
+        "views": 56935,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=k6vQ73ywroA",
+          "creator": "Bangla Daily Report",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #actionman #kungfu #funny",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "vRoG-96IWZo",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417762+00:00",
+        "source_published_at": "2026-12-25T23:30:31Z",
+        "views": 89618,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=vRoG-96IWZo",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #zombie #kungfu #funny #actionman",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "6ZjuYu0FPXM",
+        "discovery_query": "unexpected funny real life moment",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:20:32.417764+00:00",
+        "source_published_at": "2026-12-26T02:30:05Z",
+        "views": 64250,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=6ZjuYu0FPXM",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      }
+    ]
+  },
+  "trend_source_queries": [
+    {
+      "query": "cats meet dogs funniest animal",
+      "category": "creators",
+      "title": "😂🐱 When Cats Meet Dogs! Funniest Animal Reactions Ever 🤣🐶 | Crazy & Unexpected Moments | Must Watch",
+      "published_at": "2026-12-26T11:16:05Z",
+      "research_url": "https://www.youtube.com/watch?v=8smY5HMBaCA",
+      "priority": 1442687,
+      "radar": true
+    },
+    {
+      "query": "show defiance crowds gather hezbollah",
+      "category": "world_news",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "published_at": "2026-12-27T16:40:24+00:00",
+      "research_url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "priority": 0,
+      "radar": false
+    },
+    {
+      "query": "trump warned faces cuba nightmare",
+      "category": "president",
+      "title": "Trump warned he faces Cuba nightmare as fears of new war erupt - 'far more complicated'",
+      "published_at": "2026-12-27T15:42:00+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY05jT0tPRm0xc1F1aU56S2ZOYkFnOVJGem9IZU85QlZ3R3l2ZGduelkxTEU0MzZhMzE4YkpqNmhrLWZfR2xNM0E1a3hhSkpUellUQm12Z0xwOWE0ZXFtaWRucnNkSmJHeFc1Unl5VllMalcwVG1LeVJjeVAyUkhFVjV4YVjSAYoBQVVfeXFMUERVQXhVSHRpZFE5M3MtamdlcUVkNjhmY2pJX0J6cDVxVHlUdU1wUVlWU3FUMmJFZEl0djUzcVdCekRkbWg5SW8xbnVCcUkzS1FUUGttc0twRWhVRWNwNWo3UU5HUkFrSFhlaVd2U2RWQ2dHWVJkOHBxWFFvcllPT0pzR19DTlFfUWJ3?oc=5",
+      "priority": 0,
+      "radar": false
+    },
+    {
+      "query": "dekker stuns doets set potential",
+      "category": "sports",
+      "title": "Dekker stuns Doets to set up potential Littler tie",
+      "published_at": "2026-12-27T16:48:58+00:00",
+      "research_url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "priority": 0,
+      "radar": false
+    },
+    {
+      "query": "rare shark species unexpectedly youtube",
+      "category": "science",
+      "title": "Rare shark species unexpectedly revealed in YouTube video.",
+      "published_at": "2026-12-24T06:32:33+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXV2R3Q2RHZiSUxCYjNjSmJtY3hZcmNnYVB5R2NVZmVYaWRRSGNCbk5FMjZPZDJqV3pOZDZqQVVHU0k2bzJfamhzNEJfX3d2VnlMd3AxbEVZUFJCWmV6QUtaVTAzbTNEMlNNNDRrWkJlMG42Uk9xZW12S2JzUk9JRTZUZ3J6TzNhVDMyM3hB?oc=5",
+      "priority": 0,
+      "radar": false
+    },
+    {
+      "query": "ranking hilarious fart moments part",
+      "category": "culture",
+      "title": "Ranking the most hilarious fart moments Part 2 💨🤣 #trending #shorts",
+      "published_at": "2026-12-21T05:45:31Z",
+      "research_url": "https://www.youtube.com/watch?v=g3DuGDguIIY",
+      "priority": 691778,
+      "radar": true
+    }
+  ],
+  "trend_query_cursor": 3
 }
