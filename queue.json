@@ -39220,6 +39220,262 @@
       "created_at": "2026-12-27T03:24:54.128135+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "35cfe5e0ef4b8e9f": {
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T03:21:40+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T03:43:15.643086+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "35cfe5e0ef4b8e9f",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T03:44:03.139181+00:00",
+      "attempts": 0
+    },
+    "a44799e0c8660068": {
+      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T03:11:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T03:43:15.960894+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a44799e0c8660068",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T03:44:03.450222+00:00",
+      "attempts": 0
+    },
+    "0c306996cf88ea61": {
+      "title": "Zaya Younan, CEO of El Septimo, Sees His Four-Year Scientific Studies Validated by Major International Medical Academies and Universities, Marking a Potentially Historic Breakthrough in the Cigar and Tobacco Industry - Business Insider",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPOU1RTWhlell6UUJ6ODdaa2ZYUVZ4X0tRM0RuVkxkMU1KWG5XX1hNM3BPMXJVdWFRVWNrOTVINHV3X09Xdk9TZTkyLVpfcjBWcm8yU0l2c25EdThfemM4V2hZM3Q1Ny1DR29yMWVMUFoyR25pb01jWnN6NHpqSHlBQVRFN29yU2d6XzJUdW9LbWhyTWVQQ3ZsMFpyUlNZbzBuR3EtNll0MmNuMDBwLUF6b1RZUDhzTDRnd3V0cG1qMG5QQ3lkUnRBUmxuUFA1M29hQk5NOERWTkdZVVE5aWEweTRlOWlhVlZuRFpzUW5CY3dsRUZLWFc0ZzVIRmd1d0lDQ2x2bGN3dUdZbUVZUG1TOFdNQXAxV285MF9yenZ0ZGFad21rZTNVWHo3V2pvbktDcTAyZ2lqZ1h4NnJOOVNnQXp3UXBsZDRQUWdnb0dSeGo4dXBYZTRsbjk0Z2FnWGxHX1I4ejhEbTlxeldVSzZkUG9hc3Q4Zw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T03:43:38.510895+00:00",
+      "id": "0c306996cf88ea61",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T03:44:04.318522+00:00",
+      "attempts": 0
+    },
+    "400d8e9eb04e9477": {
+      "id": "400d8e9eb04e9477",
+      "title": "The moment Artemis II astronauts were welcomed home",
+      "category": "local_fallback",
+      "content_type": "verified_action_story",
+      "editorial_category": "science",
+      "discovery_query": "",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T03:44:04.573096+00:00",
+      "created_at": "2026-12-27T03:44:04.573104+00:00",
+      "media": {
+        "provider": "DVIDS verified editorial",
+        "format": "action_story",
+        "title": "The moment Artemis II astronauts were welcomed home",
+        "description": "On April 10, 2026, the Artemis II crew returned to Earth after ten days around the Moon. This original U.S. Navy camera footage shows the dive medical team opening Orion and greeting the astronauts in the Pacific Ocean off California. The welcome-home audio is from the original recording.",
+        "creator": "U.S. Navy, via DVIDS",
+        "attribution_url": "https://www.dvidshub.net/video/1002697/us-navy-dive-medical-team-open-orion-spacecraft",
+        "embed_url": "https://www.dvidshub.net/video/embed/1002697",
+        "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111630747/DOD_111630747.mp4",
+        "license": "Public domain (DVIDS item rights notice; editorial review required)",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "rights_checked_on": "2026-12-26",
+        "recorded_on": "2026-04-10",
+        "size_bytes": 85012721,
+        "duration_seconds": 69.002267,
+        "duration_window": [
+          16,
+          30
+        ],
+        "source_sha256": "e4f6d17eb58ec53c7a089d5ba5a49899024758fdf0cd1d64215a1b29f2a1d2a0",
+        "curated_category": "science",
+        "source_group": "dvids:navy-artemis-recovery",
+        "source_audio_verified": "original speech in greeting intervals; local word-timed ASR English probability 0.982; selected lines independently retranscribed; narration windows have no intelligible speech detected; raw first-party event footage, no music indicated",
+        "fact_source_url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+        "facts": {
+          "f1": "NASA confirms the four-person crew completed a ten-day mission around the Moon.",
+          "f2": "NASA confirms Orion splashed down off California in the Pacific Ocean on April 10, 2026.",
+          "f3": "The DVIDS original item identifies the U.S. Navy dive medical team making first contact with the Artemis II astronauts.",
+          "f4": "The original source contains a welcome-home greeting as the camera shows an astronaut smiling.",
+          "f5": "The original audio contains a greeting addressing Jeremy and welcoming him home.",
+          "f6": "The original source ends with audible thanks; the two final thank-you phrases were corroborated by both ASR passes."
+        },
+        "scenes": [
+          {
+            "id": "s01",
+            "narration": "These four astronauts had just completed a ten-day journey around the Moon.",
+            "start": 17.25,
+            "end": 23.0,
+            "focus": [
+              0.6,
+              0.49
+            ],
+            "tight": true,
+            "claim_id": "f1",
+            "visual": "The actual medical team opening the hatch of Orion in the Pacific Ocean."
+          },
+          {
+            "id": "s02",
+            "narration": "On April tenth, twenty twenty-six, Orion splashed down off California.",
+            "start": 41.0,
+            "end": 46.8,
+            "focus": [
+              0.54,
+              0.45
+            ],
+            "tight": true,
+            "claim_id": "f2",
+            "visual": "Actual capsule afloat with the hatch open as a diver leans inside."
+          },
+          {
+            "id": "s03",
+            "narration": "This is the Navy team’s first contact with the crew.",
+            "start": 47.0,
+            "end": 52.2,
+            "focus": [
+              0.5,
+              0.52
+            ],
+            "tight": false,
+            "claim_id": "f3",
+            "visual": "Original camera moves through the spacecraft hatch toward the crew."
+          },
+          {
+            "id": "s04",
+            "narration": "",
+            "audio_mode": "original",
+            "start": 53.95,
+            "end": 56.25,
+            "focus": [
+              0.59,
+              0.52
+            ],
+            "tight": true,
+            "claim_id": "f4",
+            "visual": "An astronaut in an orange flight suit smiles while the original speaker greets the crew.",
+            "transcript_method": "Two ASR passes corroborated the welcome-home phrase; ambiguous preceding or trailing words are not captioned.",
+            "caption_words": [
+              {
+                "start": 54.9,
+                "end": 55.16,
+                "word": "Welcome"
+              },
+              {
+                "start": 55.16,
+                "end": 55.48,
+                "word": "home."
+              }
+            ]
+          },
+          {
+            "id": "s05",
+            "narration": "",
+            "audio_mode": "original",
+            "start": 57.2,
+            "end": 60.25,
+            "focus": [
+              0.54,
+              0.56
+            ],
+            "tight": false,
+            "claim_id": "f5",
+            "visual": "Actual body-camera footage turns toward another astronaut inside Orion during the crew greeting.",
+            "transcript_method": "Two ASR passes agreed on the name and welcome-home phrase; uncertain trailing word omitted from captions, source audio retained.",
+            "caption_words": [
+              {
+                "start": 57.6,
+                "end": 58.16,
+                "word": "Jeremy."
+              },
+              {
+                "start": 58.62,
+                "end": 59.0,
+                "word": "Absolutely"
+              },
+              {
+                "start": 59.0,
+                "end": 59.6,
+                "word": "welcome"
+              },
+              {
+                "start": 59.6,
+                "end": 59.9,
+                "word": "home."
+              }
+            ]
+          },
+          {
+            "id": "s06",
+            "narration": "",
+            "audio_mode": "original",
+            "start": 66.7,
+            "end": 68.95,
+            "focus": [
+              0.48,
+              0.48
+            ],
+            "tight": false,
+            "claim_id": "f6",
+            "visual": "Original camera view inside the capsule, with the crew’s audible final thanks.",
+            "transcript_method": "Independent short-interval ASR confirmed both thank-you phrases at high confidence.",
+            "caption_words": [
+              {
+                "start": 67.6,
+                "end": 68.0,
+                "word": "Thank"
+              },
+              {
+                "start": 68.0,
+                "end": 68.2,
+                "word": "you."
+              },
+              {
+                "start": 68.34,
+                "end": 68.48,
+                "word": "Thank"
+              },
+              {
+                "start": 68.48,
+                "end": 68.68,
+                "word": "you."
+              }
+            ]
+          }
+        ],
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 5,
+      "action_timing": {
+        "scene_seconds": [
+          4.08,
+          4.632,
+          3.024,
+          2.3,
+          3.05,
+          2.25
+        ],
+        "natural_narration_seconds": 19.336,
+        "accepted_seconds": [
+          16,
+          30
+        ],
+        "recipe_sha256": "f965b0833912cee4854b196093185d754bd115605e28c152253cdf6aedca596b"
+      },
+      "video_sha256": "fe5e0064e54974ce38b4aabd675f2e7525b9ad42382e23a7c7ccc8765f5eab61",
+      "source_media_sha256": "e4f6d17eb58ec53c7a089d5ba5a49899024758fdf0cd1d64215a1b29f2a1d2a0",
+      "completed_at": "2026-12-27T03:45:33.308924+00:00"
     }
   },
   "budget": {
@@ -39228,90 +39484,56 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 3,
-  "content_batch": null,
+  "content_cycle_index": 4,
+  "content_batch": {
+    "category": "culture",
+    "completed": 1,
+    "story_keys": [
+      "meta resolves outage after instagram facebook and whatsapp go down"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T03:29:29.118224+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
+    "started_at": "2026-12-27T03:44:04.426078+00:00",
+    "attempted_ids": [
+      "400d8e9eb04e9477"
+    ],
+    "completed_ids": [
+      "400d8e9eb04e9477"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
-    "completed": 0,
+    "attempted": 1,
+    "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 24,
+      "queries": 0,
       "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 1,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 30,
-      "search_filtered": 29,
-      "providers": {
-        "archive": {
-          "calls": 13,
-          "cached": 11,
-          "errors": 0,
-          "empty": 13,
-          "records": 22,
-          "consecutive_service_failures": 0
-        },
-        "nasa": {
-          "calls": 24,
-          "cached": 0,
-          "errors": 0,
-          "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
-        },
-        "gov_library": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 3,
-          "empty": 1,
-          "records": 0,
-          "consecutive_service_failures": 2,
-          "last_error_type": "Wait",
-          "circuit_skipped": 20
-        },
-        "peertube": {
-          "calls": 18,
-          "cached": 6,
-          "errors": 0,
-          "empty": 17,
-          "records": 8,
-          "consecutive_service_failures": 0
-        }
+      "search_records": 0,
+      "search_filtered": 0,
+      "providers": {},
+      "categories_attempted": {
+        "science": 1
       },
-      "categories_attempted": {},
-      "categories_searched": {
-        "sports": 3,
-        "president": 3,
-        "music": 3,
-        "world_news": 3,
-        "creators": 3,
-        "science": 3,
-        "movies": 3,
-        "culture": 3
-      },
+      "categories_searched": {},
       "categories_deferred": [],
       "action_timing_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 17,
+      "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "missing_primary_footage": 1,
-    "categories_deferred": [
-      "culture",
-      "president",
-      "world_news",
-      "science"
-    ],
-    "finished_at": "2026-12-27T03:32:37.439344+00:00",
+    "local_editorial_category": "science",
+    "finished_at": "2026-12-27T03:45:33.326014+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39678,6 +39900,17 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "220b32ca67a4b8b33ead5e535d186530df5ac8c9d37eb5d2c0a5b717c9d1890c": {
+      "status": "DELIVERED",
+      "video_sha256": "fe5e0064e54974ce38b4aabd675f2e7525b9ad42382e23a7c7ccc8765f5eab61",
+      "started_at": "2026-12-27T03:45:36.723742+00:00",
+      "message_id": 200,
+      "completed_at": "2026-12-27T03:45:40.640021+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
@@ -39692,17 +39925,6 @@
       "source_urls": [
         "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
-      ]
-    },
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
       ]
     },
     "science": {
