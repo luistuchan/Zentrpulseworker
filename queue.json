@@ -42941,17 +42941,102 @@
       "created_at": "2026-12-27T15:44:46.029687+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4c1b89f5e42fec65": {
+      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:17:30+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T16:34:25.850389+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4c1b89f5e42fec65",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:35:09.457885+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "2a7647b7db40357d": {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:09:39+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T16:34:21.334853+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2a7647b7db40357d",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:35:09.663982+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b6df0f0fd4dbb3f6": {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T11:03:59-05:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T16:34:46.991770+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b6df0f0fd4dbb3f6",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:35:09.899490+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "5a6325b048579092": {
+      "title": "Atkinson keeps England alive in gripping Test",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T15:54:26+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T16:34:52.963901+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5a6325b048579092",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:35:10.062467+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a717194c91841f5a": {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "category": "science",
+      "source_urls": [
+        "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T06:04:16-05:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T16:34:47.747664+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a717194c91841f5a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:35:10.327179+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 3,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T15:44:46.105664+00:00",
+    "started_at": "2026-12-27T16:35:10.405107+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42966,32 +43051,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11
+          "empty": 17,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -43014,11 +43102,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 5,
     "categories_deferred": [
-      "world_news"
+      "science"
     ],
-    "finished_at": "2026-12-27T15:44:47.856849+00:00",
+    "finished_at": "2026-12-27T16:36:31.643397+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43443,19 +43531,6 @@
         "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
       ]
     },
-    "science": {
-      "category": "science",
-      "completed": 2,
-      "story_keys": [
-        "new protein discovery helps solve maternal dna inheritance mystery",
-        "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
-        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
-      ]
-    },
     "movies": {
       "category": "movies",
       "completed": 2,
@@ -43468,8 +43543,21 @@
         "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
+    },
+    "science": {
+      "category": "science",
+      "completed": 2,
+      "story_keys": [
+        "new protein discovery helps solve maternal dna inheritance mystery",
+        "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
+        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
+      ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
