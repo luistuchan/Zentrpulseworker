@@ -39867,6 +39867,38 @@
       "editorial_checked_version": 6,
       "video_sha256": "5d96284b8562e6f1035d471b3b81f89874f9baaaaf085c0904ab5ea02e0bf3e4",
       "completed_at": "2026-12-27T04:14:26.067095+00:00"
+    },
+    "5fca229b06a6e9c8": {
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T04:12:33+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T04:17:15.391578+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5fca229b06a6e9c8",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T04:17:56.082222+00:00",
+      "attempts": 0
+    },
+    "902b42cf4e604da2": {
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T03:55:34+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T04:17:19.651853+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "902b42cf4e604da2",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T04:17:56.273549+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -39875,47 +39907,74 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 4,
-  "content_batch": {
-    "category": "culture",
-    "completed": 1,
-    "story_keys": [
-      "meta resolves outage after instagram facebook and whatsapp go down"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
+  "content_cycle_index": 3,
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T04:14:08.491006+00:00",
-    "attempted_ids": [
-      "41631f7fee516154"
-    ],
-    "completed_ids": [
-      "41631f7fee516154"
-    ],
+    "started_at": "2026-12-27T04:17:56.352466+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
+    "attempted": 0,
+    "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "review_ready",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
+      "queries": 24,
+      "discovered": 0,
+      "eligible": 0,
+      "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
-      "providers": {},
-      "categories_attempted": {
-        "president": 1
+      "search_records": 37,
+      "search_filtered": 37,
+      "providers": {
+        "archive": {
+          "calls": 8,
+          "cached": 13,
+          "errors": 0,
+          "empty": 8,
+          "records": 27,
+          "consecutive_service_failures": 0
+        },
+        "nasa": {
+          "calls": 21,
+          "cached": 0,
+          "errors": 0,
+          "empty": 21,
+          "records": 0,
+          "consecutive_service_failures": 0
+        },
+        "gov_library": {
+          "calls": 10,
+          "cached": 0,
+          "errors": 9,
+          "empty": 1,
+          "records": 0,
+          "last_error_type": "Wait",
+          "consecutive_service_failures": 2,
+          "circuit_skipped": 11
+        },
+        "peertube": {
+          "calls": 14,
+          "cached": 7,
+          "errors": 0,
+          "empty": 14,
+          "records": 10,
+          "consecutive_service_failures": 0
+        }
       },
-      "categories_searched": {},
+      "categories_attempted": {},
+      "categories_searched": {
+        "sports": 3,
+        "president": 3,
+        "music": 3,
+        "world_news": 3,
+        "creators": 3,
+        "movies": 3,
+        "culture": 3
+      },
       "categories_deferred": [
         "science"
       ],
@@ -39925,8 +39984,13 @@
       "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "local_editorial_category": "president",
-    "finished_at": "2026-12-27T04:14:26.079044+00:00",
+    "categories_deferred": [
+      "culture",
+      "president",
+      "world_news",
+      "science"
+    ],
+    "finished_at": "2026-12-27T04:21:44.009691+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -40331,6 +40395,17 @@
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
     },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -40345,6 +40420,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
