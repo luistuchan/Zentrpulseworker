@@ -3636,6 +3636,8 @@ def main():
             # Connect previously dormant Viral Radar to the production entry
             # point. YouTube links are research-only, never enqueued footage.
             viral = refresh_trend_research(state, budget, leads, warnings)
+            import official_media
+            official_media.refresh(state, __import__(__name__), warnings)
             atomic_json(OUTPUT / 'research' / 'leads.json', leads + viral)
             if viral:
                 lines = ['# Viral clip discovery', '',

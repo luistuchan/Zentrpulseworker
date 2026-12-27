@@ -10,6 +10,7 @@ import unittest
 from unittest.mock import patch
 import clipper
 import public_media
+import official_media
 from test_worker import w
 from test_local_fallback import media, state
 
@@ -120,6 +121,7 @@ class LiveRadarTests(unittest.TestCase):
             with patch.object(w, 'ROOT', root), patch.object(w, 'STATE', root/'state'), \
                  patch.object(w, 'OUTPUT', root/'output'), patch.object(w, 'WORK', root/'work'), \
                  patch.object(w, 'discover', return_value=([], [])), \
+                 patch.object(official_media, 'discover', return_value=[]) as official, \
                  patch.object(clipper, 'youtube_trend_leads', return_value=[current]) as radar, \
                  patch.object(w, 'run_production_routes', side_effect=production), \
                  patch.dict(sys.modules, {w.__name__: w}), \
@@ -127,6 +129,8 @@ class LiveRadarTests(unittest.TestCase):
                  patch.object(sys, 'argv', ['worker.py', '--discover']):
                 self.assertEqual(w.main(), 2)
             radar.assert_called_once()
+            official.assert_called_once()
+            self.assertTrue((root/'output'/'research'/'official-media-inventory.json').is_file())
             report = json.loads((root/'output'/'research'/'viral-radar.json').read_text())
             self.assertTrue(report['research_only'])
             self.assertEqual(report['youtube_leads'][0]['media']['source_url'],
