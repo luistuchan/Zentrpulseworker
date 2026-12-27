@@ -43717,7 +43717,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T19:20:09.425301+00:00",
+    "started_at": "2026-12-27T19:23:49.699323+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43732,43 +43732,46 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 27,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
-          "empty": 18,
-          "records": 11
+          "empty": 20,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 27,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
           "empty": 27,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 27,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
           "empty": 27,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
       "categories_searched": {
+        "sports": 4,
+        "world_news": 4,
         "president": 4,
-        "movies": 4,
-        "creators": 4,
-        "sports": 3,
         "music": 3,
-        "world_news": 3,
+        "creators": 3,
         "science": 3,
+        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43783,11 +43786,7 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 3,
-    "categories_deferred": [
-      "sports"
-    ],
-    "finished_at": "2026-12-27T19:20:11.057954+00:00",
+    "finished_at": "2026-12-27T19:23:55.532031+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44239,7 +44238,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44855,6 +44854,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 6,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5
 }
