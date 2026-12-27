@@ -41983,7 +41983,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T08:11:30.946592+00:00",
+    "started_at": "2026-12-27T08:15:29.601088+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -41998,32 +41998,29 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "providers": {
         "peertube": {
-          "calls": 17,
-          "cached": 7,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
-          "consecutive_service_failures": 0
+          "empty": 15,
+          "records": 11
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -42046,7 +42043,7 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T08:12:06.796268+00:00",
+    "finished_at": "2026-12-27T08:15:30.900158+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42498,6 +42495,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
