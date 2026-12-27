@@ -60,6 +60,9 @@ def expected_sections(review):
     if review.get('content_type') == 'clipper':
         intro=review['intro']
         cut=review['source_range']
+        if intro.get('mode') == 'original_source':
+            return [(0.,float(cut['end'])-float(cut['start']),
+                     ' '.join(w['word'] for w in review['transcript_words']),True)]
         return [(0.,float(intro['seconds']),intro['narration'],False),
                 (float(intro['source_audio_starts_at']),float(intro['source_audio_starts_at'])+float(cut['end'])-float(cut['start']),
                  ' '.join(w['word'] for w in review['transcript_words']),True)]

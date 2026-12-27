@@ -46,12 +46,12 @@ DEFAULT_NARRATOR_VOICE = "en-US-AndrewNeural"
 VISUAL_ONLY_SECONDS = 2.0
 EXACT_FOOTAGE_REPLAN_VERSION = 2
 CATEGORIES = {
-    'movies': 'movie scene hidden clue explained',
-    'creators': 'creator economy platform trends independent creator business explained',
-    'culture': 'internet viral phenomenon origin explained',
-    'science': 'science discovery mechanism explained',
-    'sports': 'sports unusual rule technique explained',
-    'music': 'music performance production detail explained',
+    'movies': 'actor cast interview unexpected funny reaction',
+    'creators': 'creator viral funny surprising moment reaction',
+    'culture': 'viral real life unexpected wholesome moment',
+    'science': 'science unexpected real demonstration discovery footage',
+    'sports': 'athlete surprising victory reaction remarkable moment',
+    'music': 'musician funny interview unexpected exchange',
     'world_news': 'world news major developments -opinion -editorial',
     'president': 'US president latest news -polls -campaign -fundraising -opinion',
 }
@@ -2293,6 +2293,11 @@ def report(state, warnings):
     run = state.get('last_run', {})
     lines += ['', 'Gemini request attempts this run: ' + str(run.get('gemini_request_attempts', 0)),
               'Daily request counters: ' + json.dumps(state.get('budget', {}))]
+    if 'viral_radar' in state or 'trend_source_queries' in state:
+        lines.append('Viral Radar: ' + json.dumps({
+            'research_leads': len(state.get('viral_radar', {}).get('leads', [])),
+            'specific_source_queries': len(state.get('trend_source_queries', [])),
+            'research_only': True}))
     if run.get('ai_requests_by_candidate'):
         lines.append('Gemini requests by candidate: ' + json.dumps(run['ai_requests_by_candidate']))
     if run.get('local_fallback'):
@@ -2651,6 +2656,81 @@ LOCAL_FALLBACK_QUERY_GROUPS = {
 LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS.values()) for query in row)
 
 
+# The radar is a separate metadata-only feed, not permission to download a
+# YouTube or social video. Cache three searches + one details call for six hours
+# under the existing daily YouTube allowance; RSS is free even without that key.
+RADAR_QUERIES = {
+    'creators': 'funny creator reaction unexpected moment',
+    'sports': 'athlete unexpected reaction interview',
+    'culture': 'unexpected funny real life moment',
+}
+
+
+def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
+    import clipper
+    import public_media
+    cache = state.get('viral_radar', {})
+    enabled = os.getenv('RUN_VIRAL_RADAR', '1').lower() not in ('0', 'false', 'no')
+    if enabled and (not cache or time.time() - cache.get('checked_at', 0) >= 21600):
+        try:
+            radar = clipper.youtube_trend_leads(budget, api=api if api is not None else __import__(__name__),
+                        queries=list(RADAR_QUERIES.values()), warnings=warnings)
+        except (Hold, Wait, ValueError, TypeError):
+            radar = []
+            warnings.append('Viral Radar unavailable; using current publisher metadata instead')
+        cache = {'checked_at': time.time(), 'leads': radar}
+        state['viral_radar'] = cache
+    radar = cache.get('leads', []) if enabled else []
+    categories = {q: c for c, q in RADAR_QUERIES.items()}
+    # Search for the specific moment, not its general topic. Only exact,
+    # independently licensed matches may become media candidates.
+    candidates = []
+    for lead in radar + list(headlines):
+        if not isinstance(lead, dict):
+            continue
+        age = public_media.date_age(lead.get('source_published_at'))
+        if age is None or age > 7 or not clipper.editorial_allowed(lead):
+            continue
+        is_radar = lead.get('discovery_only') is True and lead.get('source_video_id')
+        family = categories.get(lead.get('discovery_query')) if is_radar else lead.get('category')
+        if family not in LOCAL_FALLBACK_QUERY_GROUPS or family == 'music':
+            continue  # never use song titles to look for recordings
+        title = str(lead.get('title') or '').removeprefix('Clip highlight: ')
+        if not is_radar:
+            title = title.rsplit(' - ', 1)[0]
+        if public_media.known_soundtrack_or_repost(title, '') or re.search(
+                r'(?:music video|official audio|lyrics|concert|song|trailer|full movie|gameplay|highlights compilation)', title, re.I):
+            continue
+        words = list(dict.fromkeys(x.lower() for x in re.findall(r'[A-Za-z0-9]{3,}', title)
+                                  if x.lower() not in SEARCH_STOPWORDS and not x.isdigit()))[:5]
+        if len(words) < 3:
+            continue
+        query = ' '.join(words)
+        views = max(0, int(lead.get('views', 0) or 0)) if is_radar else 0
+        candidates.append({'query': query, 'category': family, 'title': title[:180],
+                           'published_at': lead['source_published_at'],
+                           'research_url': (lead.get('media', {}).get('source_url') if is_radar
+                                            else (lead.get('source_urls') or [''])[0]),
+                           'priority': views // (age + 1), 'radar': bool(is_radar)})
+    # Rotate diversity rather than looking for nothing but creators. These
+    # sources remain research-only, never a direct URL passed to a renderer.
+    latest = recent_editorial_categories(state)
+    candidates.sort(key=lambda x: (x['category'] in latest, not x['radar'], -x['priority']))
+    distinct = []
+    seen_categories, seen_queries = set(), set()
+    for item in candidates:
+        if item['category'] in seen_categories or item['query'] in seen_queries:
+            continue
+        distinct.append(item)
+        seen_categories.add(item['category'])
+        seen_queries.add(item['query'])
+    state['trend_source_queries'] = distinct[:8]
+    atomic_json(OUTPUT / 'research' / 'viral-radar.json', {
+        'enabled': enabled, 'checked_at': cache.get('checked_at'), 'research_only': True,
+        'youtube_leads': radar, 'targeted_queries': distinct[:8]})
+    return radar
+
+
 def local_editorial_category(query='', media=None):
     query = str(query or '').lower().strip()
     actual_title = str((media or {}).get('title', ''))
@@ -2664,6 +2744,9 @@ def local_editorial_category(query='', media=None):
         import public_media
         if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_commons_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
             return media['curated_category']
+    trend_family = (media or {}).get('trend_editorial_category')
+    if trend_family in LOCAL_FALLBACK_QUERY_GROUPS:
+        return trend_family
     for category, queries in LOCAL_FALLBACK_QUERY_GROUPS.items():
         if query in queries:
             return category
@@ -2738,6 +2821,8 @@ def local_fallback_rejection_reason(media, query=''):
     import public_media
     if not public_media.fresh_source(media):
         return 'stale_or_undated'
+    if media.get('trend_editorial_category') and public_media.source_age(media) > public_media.PREFERRED_CONTENT_AGE_DAYS:
+        return 'trend_source_not_current'
     provider = media.get('provider')
     seconds = public_media.media_seconds(media.get('duration_seconds'))
     if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media))
@@ -2804,7 +2889,7 @@ def local_fallback_rejection_reason(media, query=''):
     # preserve their existing verification path. An exact metadata match cannot
     # replace the actual editorial gate.
     query_match = (public_media.editorial_query_relevant(query, title, description)
-                   if query in LOCAL_FALLBACK_QUERIES else (not query or public_media.relevant(query, title + ' ' + description)))
+                   if query in LOCAL_FALLBACK_QUERIES or (query and media.get('trend_editorial_category')) else (not query or public_media.relevant(query, title + ' ' + description)))
     if not title or not query_match:
         return 'query_metadata_mismatch'
     if re.search(r'\b(gaming|gameplay|prank|reaction compilation|reaction video|reupload|true crime)\b', title, re.I):
@@ -3193,12 +3278,32 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     # Advance for every search actually visited: each run gets a new window
     # rather than repeating the same cached 24 results in a different order.
     providers = (public_media.peertube, public_media.archive, public_media.nasa)
-    for query in queries[:24]:
+    targets = []
+    for item in state.get('trend_source_queries', []):
+        if not isinstance(item, dict) or item.get('category') not in LOCAL_FALLBACK_QUERY_GROUPS:
+            continue
+        age = public_media.date_age(item.get('published_at'))
+        if (item['category'] not in excluded_categories and isinstance(item.get('query'), str)
+                and item['query'] and age is not None and age <= 7):
+            targets.append(item)
+    target_offset = int(state.get('trend_query_cursor', 0)) % len(targets) if targets else 0
+    targets = (targets[target_offset:] + targets[:target_offset])[:3]
+    stats['trend_queries'] = 0
+    stats['trend_records'] = 0
+    stats['trend_eligible'] = 0
+    work = [(x['query'], x['category'], True) for x in targets]
+    work += [(q, local_editorial_category(q), False) for q in queries[:24]]
+    generic_visited = 0
+    for query, family, targeted in work:
         if remaining <= 0 or time.monotonic() >= deadline:
             break
         stats['queries'] += 1
-        state['local_query_cursor'] = (offset + stats['queries']) % len(queries)
-        family = local_editorial_category(query)
+        if targeted:
+            stats['trend_queries'] += 1
+            state['trend_query_cursor'] = target_offset + stats['trend_queries']
+        else:
+            generic_visited += 1
+            state['local_query_cursor'] = (offset + generic_visited) % len(queries)
         if family in excluded_categories:
             continue
         stats['categories_searched'][family] = stats['categories_searched'].get(family, 0) + 1
@@ -3210,14 +3315,20 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             leads = list(public_media.discover(query, api, providers=rotated, deadline=deadline,
                                                diagnostics=stats['providers'], recent_only=True))
             stats['search_records'] += len(leads)
+            if targeted:
+                stats['trend_records'] += len(leads)
             existing = {item['media'].get('source_url') for item in bank}
             for media in sorted(leads, key=public_media.source_priority):
+                if targeted:
+                    media = {**media, 'trend_editorial_category': family}
                 reason = ('duplicate_in_bank' if media.get('source_url') in existing else
                           'previously_rejected_or_used' if rejected_item(media) else
                           local_fallback_rejection_reason(media, query))
                 if reason is None:
                     bank.append({'query': query, 'media': media})
                     existing.add(media.get('source_url'))
+                    if targeted:
+                        stats['trend_eligible'] += 1
                 else:
                     stats['search_filtered'] += 1
                     reasons = stats['search_rejection_reasons']
@@ -3476,8 +3587,10 @@ def main():
             except (Hold, Wait) as exc:
                 leads, errors = [], ['publisher feeds: ' + str(exc)]
             warnings += ['Discovery unavailable: ' + x for x in errors]
-            atomic_json(OUTPUT / 'research' / 'leads.json', leads)
-            viral = [x for x in leads if x.get('content_type') == 'clipper']
+            # Connect previously dormant Viral Radar to the production entry
+            # point. YouTube links are research-only, never enqueued footage.
+            viral = refresh_trend_research(state, budget, leads, warnings)
+            atomic_json(OUTPUT / 'research' / 'leads.json', leads + viral)
             if viral:
                 lines = ['# Viral clip discovery', '',
                          'Discovery does not grant reuse rights. Drafts require permission and your review.', '']

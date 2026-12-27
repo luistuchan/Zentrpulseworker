@@ -22,6 +22,28 @@ class EditorialIntroTests(unittest.TestCase):
         self.assertTrue(intro['narration'].startswith('The pressure dropped'))
         self.assertEqual(intro['gate_version'], clipper.EDITORIAL_GATE_VERSION)
 
+    def test_clear_human_opening_does_not_need_duplicate_narration(self):
+        raw = words('The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
+        intro = clipper.editorial_teaser(raw, api)
+        original = clipper.original_opening(raw, 0., intro)
+        self.assertEqual(original['mode'], 'original_source')
+        review = {'intro': original, 'content_type': 'clipper',
+                  'source_range': {'start': 0., 'end': raw[-1]['end']},
+                  'transcript_words': raw}
+        self.assertTrue(clipper.verified_original_opening(review, api))
+        import speech_integrity
+        self.assertEqual(len(speech_integrity.expected_sections(review)), 1)
+        self.assertTrue(speech_integrity.expected_sections(review)[0][-1])
+        review['intro']['evidence'] = 'Fabricated opening'
+        self.assertFalse(clipper.verified_original_opening(review, api))
+
+    def test_original_hook_requires_immediate_audible_event(self):
+        raw = words('The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
+        intro = clipper.editorial_teaser(raw, api)
+        self.assertIsNone(clipper.original_opening(raw, -1., intro))
+        lead = words('Well the story began in our small town. The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
+        self.assertIsNone(clipper.original_opening(lead, 0., clipper.editorial_teaser(lead, api)))
+
     def test_vague_question_not_a_hook(self):
         with self.assertRaises(Hold):
             clipper.editorial_teaser(words('What do we do around here? Well we work with people and share information and then we continue with all of the other things that we do.'), api)

@@ -6,7 +6,7 @@ on:
     - cron: '2,12,22,32,42,52 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'speech_integrity.py', 'exchange_story.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:
@@ -112,6 +112,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           PULSE_NARRATOR_VOICE: ${{ vars.PULSE_NARRATOR_VOICE || 'en-US-AndrewNeural' }}
           PULSE_CLIPPER_GEMINI: ${{ vars.PULSE_CLIPPER_GEMINI || '1' }}
+          RUN_VIRAL_RADAR: ${{ vars.RUN_VIRAL_RADAR || '1' }}
           ZENTR_VISUAL_QUALITY_GATE: '1'
           TARGET_SECONDS: ${{ vars.TARGET_SECONDS || '30' }}
           MAX_JOBS_PER_RUN: '3'

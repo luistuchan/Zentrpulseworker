@@ -235,8 +235,13 @@ def deliver(state):
                 continue
         elif review.get('content_type') == 'clipper':
             intro = review.get('intro', {})
-            if intro.get('status') != 'passed' or not intro.get('narration') or not intro.get('evidence'):
-                problems.append('Creator clip missing verified narrated intro; regenerate before delivery')
+            if intro.get('mode') == 'original_source':
+                import clipper
+                opening_ok = clipper.verified_original_opening(review, w)
+            else:
+                opening_ok = intro.get('status') == 'passed' and bool(intro.get('narration') and intro.get('evidence'))
+            if not opening_ok:
+                problems.append('Creator clip missing verified original or narrated hook; regenerate before delivery')
                 continue
         elif review.get('automated_editorial_check', {}).get('pass') is not True or review.get('automated_editorial_check', {}).get('issues'):
             problems.append('Draft missing successful independent editorial review')

@@ -26,26 +26,21 @@ def editorial_allowed(entry):
     return not GAMEPLAY.search(' '.join(str(v or '') for v in (entry.get('title'), entry.get('discovery_query'), media.get('title'), media.get('description'))))
 
 
-def discover(budget, *, api, topics=(), warnings=None):
-    """Find footage for today's leads, with a separate reuse-filtered YouTube search."""
+def youtube_trend_leads(budget, *, api, queries, warnings=None, include_license_search=False):
+    """Text-only YouTube metadata. Never fetch or authorize source media."""
     warnings = [] if warnings is None else warnings
-    custom = os.getenv('CLIPPER_SEARCH_QUERY', '').strip()
-    queries = [custom] if custom else []
-    queries += ['funny streamer reaction', 'funny podcast moment',
-                'comedy sketch', 'funny pets reaction']
-    queries = list(dict.fromkeys(queries))[:6]
-
     leads = []
     candidates = {}
     key = os.getenv('YOUTUBE_API_KEY', '').strip()
     cap = int(os.getenv('MAX_YOUTUBE_SEARCHES', '18'))
-    searches = [(query, reusable) for query in queries for reusable in (True, False)]
+    searches = [(query, reusable) for query in queries for reusable in ((True, False) if include_license_search else (False,))]
     for query, reusable_only in searches:
         if not key or budget.counts.get('youtube', 0) + 2 > cap or not budget.take('youtube'):
             break
         params = urllib.parse.urlencode({
             'key': key, 'part': 'snippet', 'type': 'video', 'q': query,
-            'maxResults': 12, 'order': 'viewCount', 'videoDuration': 'medium',
+            'maxResults': 12, 'order': 'viewCount',
+            **({'videoDuration': 'medium'} if include_license_search else {}),
             'publishedAfter': (datetime.now(timezone.utc)-timedelta(days=30)).isoformat().replace('+00:00','Z'),
             **({'videoLicense': 'creativeCommon'} if reusable_only else {}),
         })
@@ -82,12 +77,27 @@ def discover(budget, *, api, topics=(), warnings=None):
                               'source_video_id': video_id, 'discovery_query': candidates[video_id],
                               'discovery_only': True,  # YouTube is trend research, never automatic footage.
                               'discovered_at': api.now(),
+                              'source_published_at': snippet.get('publishedAt'),
                               'views': int(video.get('statistics', {}).get('viewCount', 0)),
                               'media': {'source_url': 'https://www.youtube.com/watch?v=' + video_id,
                                         'creator': snippet.get('channelTitle', ''),
                                         'license': 'creativeCommon' if reusable else 'standardYouTube'}})
     if leads:
         warnings.append('YouTube results retained for trend research only; no automatic downloads')
+
+    return [lead for lead in leads if editorial_allowed(lead)]
+
+
+def discover(budget, *, api, topics=(), warnings=None):
+    """Find footage for today's leads, with a separate reuse-filtered YouTube search."""
+    warnings = [] if warnings is None else warnings
+    custom = os.getenv('CLIPPER_SEARCH_QUERY', '').strip()
+    queries = [custom] if custom else []
+    queries += ['funny streamer reaction', 'funny podcast moment',
+                'comedy sketch', 'funny pets reaction']
+    queries = list(dict.fromkeys(queries))[:6]
+    leads = youtube_trend_leads(budget, api=api, queries=queries, warnings=warnings,
+                                include_license_search=True)
 
     seen = set()
     # Additional public video libraries; no new paid key or AI calls.
@@ -1305,6 +1315,35 @@ def editorial_teaser(words, api):
                     'method': 'extractive transcript teaser', 'gate_version': EDITORIAL_GATE_VERSION}
     raise api.Hold('Editorial gate: no specific standalone hook and substantial original payoff; find another excerpt')
 
+def original_opening(words, start, teaser):
+    """Keep the human speaker when the teaser already IS their opening line."""
+    if teaser.get('method') != 'extractive transcript teaser' or not words:
+        return None
+    evidence = str(teaser.get('evidence') or '')
+    prefix = ' '.join(w['word'] for w in words[:len(evidence.split())]).strip()
+    event = _EVENT.search(evidence)
+    if not evidence or not event or prefix.rstrip('.!?') != evidence.rstrip('.!?'):
+        return None
+    event_index = len(evidence[:event.start()].split())
+    if event_index >= len(words):
+        return None
+    if not 0 <= float(words[0]['start'])-start <= .35 or float(words[event_index]['start'])-start > 2.:
+        return None
+    return {'mode': 'original_source', 'status': 'passed', 'evidence': evidence,
+            'method': teaser['method'], 'gate_version': EDITORIAL_GATE_VERSION,
+            'seconds': 0., 'source_audio_starts_at': 0.}
+
+
+def verified_original_opening(review, api):
+    try:
+        words = review['transcript_words']
+        teaser = editorial_teaser(words, api)
+        expected = original_opening(words, float(review['source_range']['start']), teaser)
+        return expected is not None and all(review['intro'].get(k) == v for k, v in expected.items())
+    except (api.Hold, KeyError, TypeError, ValueError, IndexError):
+        return False
+
+
 def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None, disclaimer=''):
     """Narrate over real source imagery, followed by the unmodified excerpt audio."""
     voice, seconds = api.narration({'id': 'clip-intro-v1', 'narration': intro['narration']}, folder, {})
@@ -1462,7 +1501,12 @@ def process(entry, target, *, api, feedback=(), budget=None):
         quality.update(verify_visual_variation(shots, end-start, quality.get('contextual_broll', []), api))
         if quality.get('foreground_coverage', 0) < .45 and not quality.get('contextual_broll'):
             raise api.Hold('Editorial gate: prolonged small foreground and no relevant visual variation')
-        final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer)
+        editorial = original_opening(chosen, start, intro)
+        if editorial is not None and target * .75 <= end-start <= target * 1.25:
+            # No repeated TTS setup: the actual voice already hooks the viewer.
+            final_quality = api.media_quality(output, target)
+        else:
+            final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer)
     except Exception:
         output.unlink(missing_ok=True)
         raise
@@ -1470,7 +1514,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
     quality.update(final_quality)
     quality['requires_human_review'] = review_items
     quality['editorial_gate'] = editorial
-    quality['caption_timing'] = method + '; narrated intro captions estimated'
+    quality['caption_timing'] = method + ('' if editorial.get('mode') == 'original_source' else '; narrated intro captions estimated')
     quality['requires_human_review'] += ['original transcript accuracy', 'excerpt context',
         'face tracking and active speaker (visual heuristic)', 'source attribution and reuse rights']
     attribution_url = metadata.get('attribution_url') or metadata.get('source_url') or entry.get('media', {}).get('source_url', '')

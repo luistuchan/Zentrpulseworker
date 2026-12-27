@@ -43,6 +43,35 @@ class TelegramDeliveryTests(unittest.TestCase):
                     tg.deliver({'jobs': {}})
                 send.assert_not_called()
 
+    def test_original_hook_cannot_bypass_manifest_or_final_speech(self):
+        import clipper
+        from test_editorial_intro import words
+        raw = words('The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
+        intro = clipper.original_opening(raw, 0., clipper.editorial_teaser(raw, tg.w))
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            video = root / 'output' / 'draft' / 'video.mp4'
+            video.parent.mkdir(parents=True)
+            video.write_bytes(b'fixture')
+            review = {'status': 'REVIEW_REQUIRED', 'editorial_gate_version': tg.w.EDITORIAL_GATE_VERSION,
+                      'video_sha256': tg.w.digest(video), 'content_type': 'clipper',
+                      'intro': {**intro, 'evidence': 'Fabricated setup'}, 'transcript_words': raw,
+                      'source_range': {'start': 0., 'end': raw[-1]['end']}}
+            with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
+                 patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
+                 patch.object(tg.w, 'framing_quality'), patch('speech_integrity.verified', return_value=False) as proof, \
+                 patch.object(tg, 'upload') as send:
+                tg.w.atomic_json(video.parent / 'review.json', review)
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver({'jobs': {}})
+                proof.assert_not_called()
+                review['intro'] = intro
+                tg.w.atomic_json(video.parent / 'review.json', review)
+                with self.assertRaises(tg.w.Hold):
+                    tg.deliver({'jobs': {}})
+                proof.assert_called_once()
+                send.assert_not_called()
+
     def test_framing_rejection_prevents_upload(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
