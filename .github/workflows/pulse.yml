@@ -6,7 +6,7 @@ on:
     - cron: '2,12,22,32,42,52 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'action_story.py', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:
@@ -67,13 +67,9 @@ jobs:
         with:
           python-version: '3.11'
       - name: Check FFmpeg and fonts
-        timeout-minutes: 5
-        run: |
-          if ! command -v ffprobe >/dev/null || ! ffmpeg -hide_banner -h filter=subtitles 2>/dev/null | grep -F 'Render text subtitles' >/dev/null || ! fc-list : family | grep -F 'DejaVu Sans' >/dev/null; then
-            sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 update -qq
-            sudo apt-get -o Acquire::Retries=2 -o Acquire::http::Timeout=20 install -y ffmpeg fonts-dejavu-core
-          fi
-          ffprobe -version | sed -n '1p'
+        # Slow package mirrors can take more than five minutes on a cold runner.
+        timeout-minutes: 12
+        run: bash scripts/ensure-media-tools.sh
       - name: Install Python media dependencies
         timeout-minutes: 5
         run: python -m pip install --timeout 20 --retries 2 -r requirements.txt

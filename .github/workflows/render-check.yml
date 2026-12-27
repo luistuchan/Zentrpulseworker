@@ -5,6 +5,7 @@ on:
       - '.github/workflows/render-check.yml'
       - '**.py'
       - 'requirements.txt'
+      - 'scripts/ensure-media-tools.sh'
       - 'queue.json'
       - '.github/workflows/pulse.yml'
       - 'tests/**'
@@ -14,16 +15,15 @@ permissions:
 jobs:
   renderer:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install FFmpeg
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Check FFmpeg and fonts
+        timeout-minutes: 12
+        run: bash scripts/ensure-media-tools.sh
       - name: Install waveform test dependency
         run: python -m pip install --timeout 20 --retries 2 "numpy>=1.26,<3"
       - name: Test worker
