@@ -42393,17 +42393,66 @@
       "created_at": "2026-12-27T12:11:31.024277+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b32ce71f9f22685b": {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:01:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T12:15:53.343152+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b32ce71f9f22685b",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:16:44.940186+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "47ba5c5edf8be25a": {
+      "title": "Fears Trump is about to start another war as he weighs action in Cuba and sides with Putin - The Mirror US - News, Sports, Celebrities and Showbiz",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1NKeHRJU0pDTmM3YkRvTUotRUU3elJEbldOV3p0YkhwMExhM2RleURqXy1WY01fWGk3WW9DcDRpNERmM3N6SExrTDljUzg0b1RvYmxlUi1maWw2UlNRU0s5clFXZUJNazY5U1BSWDdBYUxKaEZVZEhRUHlCVmRYTVFHUVNMd9IBiwFBVV95cUxOVS1PVWthRzlmSVRNUG1BQ1BkOF9nVXV2X1l0NGlQc2hyVUx0TnlvMnZjdXE3dUNSakdkck5LbVNjc3Rwd2ZYSVNjaEFXbkEySXJIa2k0VjhNcjZUMUlreHo3WGF6bUNfRjdPVjF6dEsyZlpHaDExUFBQNGx0MXFKYmNjRVYyXzFEa0JZ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T22:11:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T12:16:43.053314+00:00",
+      "id": "47ba5c5edf8be25a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:16:45.386141+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "712045dff856df96": {
+      "title": "Is THIS Trump’s next target? Signs president will strike 90 miles from Florida - www.the-sun.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fLV9ETzZVdFNvbGlTbVlpMzVHTlVVTGJIVTZTa1d4amVqMUI0c2V5Yml3QWhwemJValBXSm1hd1pWVVUxNTdBaURkTk1kLUlGcWlLMzRUWTlFZTlaMkJXNXlCTmFRLWhPUDc0YlhEX2tKQTJOeVgyNg?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T14:50:30+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T12:16:43.960982+00:00",
+      "id": "712045dff856df96",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:16:45.688270+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T12:11:31.109330+00:00",
+    "started_at": "2026-12-27T12:16:45.762914+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42418,18 +42467,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42469,11 +42518,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 4,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "sports"
+      "president"
     ],
-    "finished_at": "2026-12-27T12:12:35.692666+00:00",
+    "finished_at": "2026-12-27T12:18:31.967504+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42925,6 +42974,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
