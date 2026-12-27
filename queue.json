@@ -32386,9 +32386,9 @@
       "title": "Nereus - NOAA Ocean Exploration",
       "category": "local_fallback",
       "content_type": "clipper",
-      "status": "HOLD",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-24T22:43:47.310861+00:00",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-27T00:36:22.247713+00:00",
       "created_at": "2026-12-24T22:43:47.310878+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -32405,7 +32405,14 @@
         "rights_confirmed": true,
         "rights_note": "Provider item-level reuse license; human review required"
       },
-      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+      "editorial_checked_version": 3,
+      "subtitle_checked_version": 2,
+      "prior_editorial_blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "discovery_query": "",
+      "framing_checked_version": 2,
+      "video_sha256": "d609c7fcb7546546730bed4f7971ac6f4b50156717cc541c7f3921a341171cb4",
+      "source_media_sha256": "1e927e0f36120658925dd8f97192aaea1961988d22282da278cb6db73bd1d472",
+      "completed_at": "2026-12-27T00:37:06.550653+00:00"
     },
     "626d52750e7ee287": {
       "id": "626d52750e7ee287",
@@ -32831,9 +32838,10 @@
       "discovered_at": "2026-12-25T01:20:18.542855+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "04ed05fcc9e14a3e",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:52.890898+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "c4ef0aa7b896009d": {
       "title": "White House press secretary Katie Zacharia says she did not pass bar exam - ABC News - Breaking News, Latest News and Videos",
@@ -36607,7 +36615,8 @@
         "language": "en",
         "probability": 0.999
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "cd21408feb091893": {
       "id": "cd21408feb091893",
@@ -37836,6 +37845,84 @@
       "status": "QUEUED",
       "created_at": "2026-12-27T00:32:06.519086+00:00",
       "attempts": 0
+    },
+    "5e722a41cffb5cf1": {
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T23:53:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:35:35.217817+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5e722a41cffb5cf1",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:36:16.250186+00:00",
+      "attempts": 0
+    },
+    "129822f8977206b4": {
+      "title": "President Trump issues stern warning to Iran - LiveNOW from FOX",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiNDJHckhMTUNkVHJIWEprU0R0ZjBtTy1TVDB3dWo5d25vNW1zalpIUERTclRyY3hibVlNYUh3bUR1WWRrQWVJMzFaSHVOWEZIckZ3cEtfUUFfLTdxRXJXdUF2c9IBaEFVX3lxTE02Sk5YNVlrLTVTUnpjdUhhajFRZ1VoNXdkZXlxQndoTWhsY2JCeWZaal81Rkd5ZHdrYm8tczJ5ZzlxcXBSVGxEbFVWY2taengzaDduelZyZlYwRlVubEk5QWdENEhmM1Vv?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:42:04+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:36:09.516644+00:00",
+      "id": "129822f8977206b4",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:36:16.448299+00:00",
+      "attempts": 0
+    },
+    "3d02e459384e4d3a": {
+      "title": "The one thing Trump fears: Türkiye attacking Israel - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2c2UFlCS19sbEdnOVZKWGFwZjdyd2NBMmVRaEhKZ1NaSUFadXVtVWM3SnBzLXJqMkk2RGFMdDJqOU9ST1V6STNOUGpTQS16OEp2TlZ3Y0NSTFFGbENMeWJLVXJvS2t6NF9PTHVrTVR6N1NrZzlFM0lieEdyMWc2Vl9QTEpZRVRwSmI2UHdQbjdZcC1YUG15Q284dDZEWVY4UVMxUDhvQWxDdkk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T19:33:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:36:14.967470+00:00",
+      "id": "3d02e459384e4d3a",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:36:16.673359+00:00",
+      "attempts": 0
+    },
+    "29bf8434d6f55cce": {
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T19:26:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:35:31.723524+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "29bf8434d6f55cce",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:36:16.887052+00:00",
+      "attempts": 0
+    },
+    "1c7905d904ca7f26": {
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T17:42:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:35:31.935123+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1c7905d904ca7f26",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:36:17.094684+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -37854,12 +37941,12 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T00:32:06.605456+00:00",
+    "started_at": "2026-12-27T00:36:17.283668+00:00",
     "attempted_ids": [
-      "0924bb53a304e5df"
+      "10baf6f79c2edaaa"
     ],
     "completed_ids": [
-      "0924bb53a304e5df"
+      "10baf6f79c2edaaa"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
@@ -37877,10 +37964,10 @@
       "search_records": 0,
       "search_filtered": 0,
       "providers": {},
-      "editorial_rechecks": 1,
+      "editorial_rechecks": 2,
       "editorial_reopened": 1
     },
-    "finished_at": "2026-12-27T00:32:58.016219+00:00",
+    "finished_at": "2026-12-27T00:37:06.555450+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -38210,6 +38297,17 @@
       "started_at": "2026-12-27T00:33:00.447610+00:00",
       "message_id": 187,
       "completed_at": "2026-12-27T00:33:04.133698+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
+    },
+    "3ec278827f57de04579761f0b8ad47487d830ba8f72e90fe6fd0c2063ad4a82e": {
+      "status": "DELIVERED",
+      "video_sha256": "d609c7fcb7546546730bed4f7971ac6f4b50156717cc541c7f3921a341171cb4",
+      "started_at": "2026-12-27T00:37:08.649921+00:00",
+      "message_id": 188,
+      "completed_at": "2026-12-27T00:37:10.686521+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
