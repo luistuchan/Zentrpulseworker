@@ -43338,18 +43338,35 @@
       "created_at": "2026-12-27T17:26:17.849988+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8e0e26b7ce5ce4af": {
+      "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T17:16:53+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T17:37:54.748325+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8e0e26b7ce5ce4af",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:38:09.196418+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 4
+    "youtube": 8
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T17:26:17.928718+00:00",
+    "started_at": "2026-12-27T17:38:09.265230+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43364,18 +43381,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 17,
+          "cached": 10,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
+          "empty": 18,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -43398,13 +43415,13 @@
       "categories_attempted": {},
       "categories_searched": {
         "creators": 4,
+        "sports": 4,
         "world_news": 4,
-        "culture": 4,
-        "sports": 3,
         "president": 3,
         "music": 3,
         "science": 3,
-        "movies": 3
+        "movies": 3,
+        "culture": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -43418,11 +43435,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 2,
+    "missing_primary_footage": 1,
     "categories_deferred": [
-      "culture"
+      "sports"
     ],
-    "finished_at": "2026-12-27T17:27:37.696373+00:00",
+    "finished_at": "2026-12-27T17:39:07.155795+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43874,217 +43891,377 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
-    "checked_at": 1798392032.417988,
+    "checked_at": 1798393089.0147457,
     "leads": [
       {
-        "title": "Clip highlight: This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny",
+        "title": "Clip highlight: IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "Og8z7o76ZAQ",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "YQSRRqK-Uco",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417689+00:00",
-        "source_published_at": "2026-12-17T21:06:17Z",
-        "views": 17096102,
+        "discovered_at": "2026-12-27T17:38:09.014358+00:00",
+        "source_published_at": "2026-12-10T09:35:24Z",
+        "views": 33707812,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=Og8z7o76ZAQ",
-          "creator": "LouisAyy",
+          "source_url": "https://www.youtube.com/watch?v=YQSRRqK-Uco",
+          "creator": "Speedyshorts",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Ranking the Unexpected Gilla VR Moments 🤣 #gillavr #funny #shorts",
+        "title": "Clip highlight: Ranking IShowSpeed FUNNY MOMENTS! 😂 #ishowspeed #viral #funny",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "q9oh4UAfvuY",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "hRy3DzMOBU0",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417711+00:00",
-        "source_published_at": "2026-12-06T16:33:28Z",
-        "views": 2655581,
+        "discovered_at": "2026-12-27T17:38:09.014363+00:00",
+        "source_published_at": "2026-12-04T15:27:13Z",
+        "views": 10883910,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=q9oh4UAfvuY",
-          "creator": "Scream It Loud",
+          "source_url": "https://www.youtube.com/watch?v=hRy3DzMOBU0",
+          "creator": "StrX",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: 😂🐱 When Cats Meet Dogs! Funniest Animal Reactions Ever 🤣🐶 | Crazy & Unexpected Moments | Must Watch",
+        "title": "Clip highlight: IShowSpeed Accidentally Got Married in China 💍😭",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "8smY5HMBaCA",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "Q2Cd-i6GThg",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417715+00:00",
-        "source_published_at": "2026-12-26T11:16:05Z",
-        "views": 2885375,
+        "discovered_at": "2026-12-27T17:38:09.014366+00:00",
+        "source_published_at": "2026-12-18T21:27:42Z",
+        "views": 11450214,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=8smY5HMBaCA",
-          "creator": "Labu creator d1",
+          "source_url": "https://www.youtube.com/watch?v=Q2Cd-i6GThg",
+          "creator": "Velo Verse ",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: 🚨 KASHVI & RNTX MEMBERS GO WILD ON SCOUT OP'S ELIMINATION! 😱🔥 | SHOCKING REACTIONS!",
+        "title": "Clip highlight: Bro Learned His Lesson VERY Well 😂#ishowspeed #edit",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "2eHHRoSEaF0",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "oT2x4YPAhto",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417717+00:00",
-        "source_published_at": "2026-12-20T20:12:30Z",
-        "views": 1375224,
+        "discovered_at": "2026-12-27T17:38:09.014368+00:00",
+        "source_published_at": "2026-12-22T11:00:19Z",
+        "views": 9347341,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=2eHHRoSEaF0",
-          "creator": "EthaniTic",
+          "source_url": "https://www.youtube.com/watch?v=oT2x4YPAhto",
+          "creator": "speed zone 313",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Fart Prank While Sleeping 😂💨 | Funniest Unexpected Reactions Ever! Part 7 🤣",
+        "title": "Clip highlight: irl stream in China 🇨🇳 SHENZHEN (English Subtitles)",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "vKYaESX2U-o",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "iqaqNA77Vj0",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417723+00:00",
-        "source_published_at": "2026-12-22T10:29:34Z",
-        "views": 726037,
+        "discovered_at": "2026-12-27T17:38:09.014372+00:00",
+        "source_published_at": "2026-12-10T11:00:14Z",
+        "views": 8600968,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=vKYaESX2U-o",
-          "creator": "FartZilla",
+          "source_url": "https://www.youtube.com/watch?v=iqaqNA77Vj0",
+          "creator": "IShowSpeed",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: 22KG WEIGHT CHALLENGE! 😱😂 Who Is Strong Enough? Unexpected Funny Reactions 🔥💪 #shorts",
+        "title": "Clip highlight: IShowSpeed Dances with His Chinese Fan Boy 🇨🇳😂 | Epic Dance Moments!",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "b2vdTwZMH4k",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "Jv6IEcXxXcg",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417725+00:00",
-        "source_published_at": "2026-12-20T00:00:10Z",
-        "views": 473662,
+        "discovered_at": "2026-12-27T17:38:09.014376+00:00",
+        "source_published_at": "2026-12-21T10:29:35Z",
+        "views": 7234440,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=b2vdTwZMH4k",
-          "creator": "Name ff",
+          "source_url": "https://www.youtube.com/watch?v=Jv6IEcXxXcg",
+          "creator": "SHANTGYT",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Eli Didn't See Noah's Reaction Coming! 😭💀 #kalogerasisters #noahrisling #funny",
+        "title": "Clip highlight: Mateo Deserved So Much Better 💔 #ishowspeed #caseoh #jupiter #edit",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "hbAYxxV6-qo",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "E-2ziwe0cKY",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417728+00:00",
-        "source_published_at": "2026-12-24T12:00:28Z",
-        "views": 397298,
+        "discovered_at": "2026-12-27T17:38:09.014379+00:00",
+        "source_published_at": "2026-11-28T19:30:51Z",
+        "views": 5658420,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=hbAYxxV6-qo",
-          "creator": "KalogeRanks",
+          "source_url": "https://www.youtube.com/watch?v=E-2ziwe0cKY",
+          "creator": "Ironaldox",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Ranking Funniest Gilla VR Moments 😂✌️#gilla",
+        "title": "Clip highlight: IShowSpeed Ki China Mein Ho Gayi Shaadi 😱💍 | Speed China Viral Moment",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "F74ch2ySDq8",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "9JO1cPZkBbI",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417730+00:00",
-        "source_published_at": "2026-12-25T16:00:11Z",
-        "views": 213322,
+        "discovered_at": "2026-12-27T17:38:09.014382+00:00",
+        "source_published_at": "2026-12-10T16:09:49Z",
+        "views": 5021144,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=F74ch2ySDq8",
-          "creator": "Carty Ranks",
+          "source_url": "https://www.youtube.com/watch?v=9JO1cPZkBbI",
+          "creator": "Adv. Kunal Mangwani",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Quick reaction saved me. Funny and unexpected moment that cures unhappy moods.",
+        "title": "Clip highlight: IShowSpeed Tried a Honey Pack… Then Things Got Wild With Kai 😭 #usa",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "XIAubaqox-I",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "nPa9hWr3fkI",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417733+00:00",
-        "source_published_at": "2026-12-18T12:00:29Z",
-        "views": 175794,
+        "discovered_at": "2026-12-27T17:38:09.014385+00:00",
+        "source_published_at": "2026-12-11T15:37:12Z",
+        "views": 5440160,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=XIAubaqox-I",
-          "creator": "Little Dwarfs",
+          "source_url": "https://www.youtube.com/watch?v=nPa9hWr3fkI",
+          "creator": "Revz Edits",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Fart Prank While Sleeping 😂💨 | Funniest Unexpected Reactions Ever! Part 8 🤣",
+        "title": "Clip highlight: ranking funny ishowspeed and jamal moments 😭 #speed #ishowspeed #funny",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "2sOo7gZ4lqA",
-        "discovery_query": "funny creator reaction unexpected moment",
+        "source_video_id": "hl2cWca2kMM",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417735+00:00",
-        "source_published_at": "2026-12-23T01:27:04Z",
-        "views": 122663,
+        "discovered_at": "2026-12-27T17:38:09.014387+00:00",
+        "source_published_at": "2026-11-29T17:50:31Z",
+        "views": 3647271,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=2sOo7gZ4lqA",
-          "creator": "FartZilla",
+          "source_url": "https://www.youtube.com/watch?v=hl2cWca2kMM",
+          "creator": "TopRankingMoments",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Ranking the most hilarious fart moments Part 2 💨🤣 #trending #shorts",
+        "title": "Clip highlight: Speed Tried Mewing for the First Time 💀#ishowspeed #edit",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "g3DuGDguIIY",
-        "discovery_query": "unexpected funny real life moment",
+        "source_video_id": "Ctap9GqNp0c",
+        "discovery_query": "IShowSpeed funny moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417740+00:00",
-        "source_published_at": "2026-12-21T05:45:31Z",
-        "views": 4842452,
+        "discovered_at": "2026-12-27T17:38:09.014389+00:00",
+        "source_published_at": "2026-12-18T11:00:32Z",
+        "views": 4620000,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=g3DuGDguIIY",
-          "creator": "The Gag Reel",
+          "source_url": "https://www.youtube.com/watch?v=Ctap9GqNp0c",
+          "creator": "speed zone 313",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Ranking Unexpected Viral Moments 😱 #memes #funny #shorts",
+        "title": "Clip highlight: Is this the highest IQ play in NBA history? #basketball #stephencurry 🎯",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "PeuxR5cbPIs",
-        "discovery_query": "unexpected funny real life moment",
+        "source_video_id": "3orndjLxtMY",
+        "discovery_query": "funny postgame interview",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417743+00:00",
-        "source_published_at": "2026-12-03T13:08:53Z",
-        "views": 1483202,
+        "discovered_at": "2026-12-27T17:38:09.014392+00:00",
+        "source_published_at": "2026-12-17T20:30:08Z",
+        "views": 1008751,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=PeuxR5cbPIs",
-          "creator": "ImuTechz",
+          "source_url": "https://www.youtube.com/watch?v=3orndjLxtMY",
+          "creator": "The Outlier ",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Is This A Chinese Spy Peagion ?",
+        "title": "Clip highlight: “Refs tried their best” - Patrick Mahomes Postgame Interview - Patriots vs Chiefs",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "7ERVMEirwuI",
-        "discovery_query": "unexpected funny real life moment",
+        "source_video_id": "C2ksGns8rc8",
+        "discovery_query": "funny postgame interview",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417745+00:00",
-        "source_published_at": "2026-12-27T04:30:21Z",
-        "views": 382705,
+        "discovered_at": "2026-12-27T17:38:09.014394+00:00",
+        "source_published_at": "2026-12-22T05:04:24Z",
+        "views": 924769,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=7ERVMEirwuI",
-          "creator": "Snu fakt",
+          "source_url": "https://www.youtube.com/watch?v=C2ksGns8rc8",
+          "creator": "DangerousAI",
           "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 🗣️ “I’ve never had more fun coaching a football team” #giants #nfl #newyorkgiants #johnharbaugh",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "R6N737h5hMw",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014397+00:00",
+        "source_published_at": "2026-11-30T00:43:14Z",
+        "views": 384563,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=R6N737h5hMw",
+          "creator": "New York Giants",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Kirby talkin' that talk 😤 #cfb #georgia",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "l9P-fa1aKNI",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014399+00:00",
+        "source_published_at": "2026-12-06T02:03:58Z",
+        "views": 332557,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=l9P-fa1aKNI",
+          "creator": "CBS Sports College Football",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Pelicans teammates crash MPJ’s post game interview 😂",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "MVsP9cdO7os",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014402+00:00",
+        "source_published_at": "2026-12-14T04:49:18Z",
+        "views": 121069,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=MVsP9cdO7os",
+          "creator": "NBA",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Luka Dončić: FUNNY EDITION #nba #basketball #lakers #lukadoncic #losangeles #funny #timberwolves",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "bUUEED7Hjr8",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014404+00:00",
+        "source_published_at": "2026-12-18T19:35:26Z",
+        "views": 83357,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=bUUEED7Hjr8",
+          "creator": "Bleacher Talk with Emma Gerges",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Harper Murray Opens Nebraska Volleyball Trading Cards and Shares Fun Facts on Teammates 👀 #Huskers",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "4xtX6Rpu14Y",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014407+00:00",
+        "source_published_at": "2026-12-11T23:48:47Z",
+        "views": 52428,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=4xtX6Rpu14Y",
+          "creator": "Hail Varsity",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 😂 Joyce Edwards NOT HAPPY Tessa Johnson used middle name | South Carolina women's college basketball",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "XWuF1tT3m8Y",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014409+00:00",
+        "source_published_at": "2026-12-21T16:00:21Z",
+        "views": 104168,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=XWuF1tT3m8Y",
+          "creator": "Women Hooping",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Mike McCarthy having a little fun after his mixup on Monday (via X/Marcus_Mosher & AshleyWenskTV)",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "WpxGFy0E6jI",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014412+00:00",
+        "source_published_at": "2026-12-24T01:18:33Z",
+        "views": 94397,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=WpxGFy0E6jI",
+          "creator": "NFL on FOX",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: MSU is smarter than UofM??? #funny #michigan #msu #interview # #college",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "lSxlke6vzv4",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014414+00:00",
+        "source_published_at": "2026-12-02T18:55:26Z",
+        "views": 35480,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=lSxlke6vzv4",
+          "creator": "Ben Silvestro",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: An entertaining postgame interview (via X/CHGO_Bears and CBS) #nfl #football #funny #bears",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "HTfB-yVt9m8",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014416+00:00",
+        "source_published_at": "2026-12-14T22:51:45Z",
+        "views": 29659,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=HTfB-yVt9m8",
+          "creator": "NFL on FOX",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Jayson Tatum Tells HILARIOUS Mike Conley Story 😂 | Celtics vs Wizards Postgame",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "HTfUIEkHCqI",
+        "discovery_query": "funny postgame interview",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014419+00:00",
+        "source_published_at": "2026-12-17T04:29:35Z",
+        "views": 24652,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=HTfUIEkHCqI",
+          "creator": "Celtics Press Conferences on CLNS",
+          "license": "creativeCommon"
         }
       },
       {
@@ -44092,45 +44269,13 @@
         "category": "clipper",
         "content_type": "clipper",
         "source_video_id": "E1BiR0GNBq8",
-        "discovery_query": "unexpected funny real life moment",
+        "discovery_query": "unexpected real life event",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417747+00:00",
+        "discovered_at": "2026-12-27T17:38:09.014421+00:00",
         "source_published_at": "2026-12-22T16:00:34Z",
-        "views": 304106,
+        "views": 304941,
         "media": {
           "source_url": "https://www.youtube.com/watch?v=E1BiR0GNBq8",
-          "creator": "ACTION MAN",
-          "license": "standardYouTube"
-        }
-      },
-      {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #kungfu #martialarts #action #entertainment #comedy",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "imv8JdYZ6AU",
-        "discovery_query": "unexpected funny real life moment",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417750+00:00",
-        "source_published_at": "2026-12-19T12:00:38Z",
-        "views": 154939,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=imv8JdYZ6AU",
-          "creator": "ACTION MAN",
-          "license": "standardYouTube"
-        }
-      },
-      {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "s4HnHIZpwKs",
-        "discovery_query": "unexpected funny real life moment",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417752+00:00",
-        "source_published_at": "2026-12-20T10:30:11Z",
-        "views": 128743,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=s4HnHIZpwKs",
           "creator": "ACTION MAN",
           "license": "standardYouTube"
         }
@@ -44140,46 +44285,14 @@
         "category": "clipper",
         "content_type": "clipper",
         "source_video_id": "MX_uXwT9LLc",
-        "discovery_query": "unexpected funny real life moment",
+        "discovery_query": "unexpected real life event",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417755+00:00",
+        "discovered_at": "2026-12-27T17:38:09.014424+00:00",
         "source_published_at": "2026-12-23T10:30:25Z",
-        "views": 107662,
+        "views": 107852,
         "media": {
           "source_url": "https://www.youtube.com/watch?v=MX_uXwT9LLc",
           "creator": "ACTION MAN",
-          "license": "standardYouTube"
-        }
-      },
-      {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "gVgPj4zp5LE",
-        "discovery_query": "unexpected funny real life moment",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417757+00:00",
-        "source_published_at": "2026-12-24T12:00:26Z",
-        "views": 120936,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=gVgPj4zp5LE",
-          "creator": "ACTION MAN",
-          "license": "standardYouTube"
-        }
-      },
-      {
-        "title": "Clip highlight: Moment and expression 0181 #moments #construction #short #funny",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "k6vQ73ywroA",
-        "discovery_query": "unexpected funny real life moment",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417760+00:00",
-        "source_published_at": "2026-12-25T17:00:32Z",
-        "views": 56935,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=k6vQ73ywroA",
-          "creator": "Bangla Daily Report",
           "license": "standardYouTube"
         }
       },
@@ -44188,11 +44301,11 @@
         "category": "clipper",
         "content_type": "clipper",
         "source_video_id": "vRoG-96IWZo",
-        "discovery_query": "unexpected funny real life moment",
+        "discovery_query": "unexpected real life event",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417762+00:00",
+        "discovered_at": "2026-12-27T17:38:09.014426+00:00",
         "source_published_at": "2026-12-25T23:30:31Z",
-        "views": 89618,
+        "views": 89709,
         "media": {
           "source_url": "https://www.youtube.com/watch?v=vRoG-96IWZo",
           "creator": "ACTION MAN",
@@ -44200,31 +44313,170 @@
         }
       },
       {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #zombie #kungfu #funny #actionman",
+        "title": "Clip highlight: Exciting days for the Kamar family; a major renovation and unexpected events!",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "6ZjuYu0FPXM",
-        "discovery_query": "unexpected funny real life moment",
+        "source_video_id": "WHMc6viV9EY",
+        "discovery_query": "unexpected real life event",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:20:32.417764+00:00",
-        "source_published_at": "2026-12-26T02:30:05Z",
-        "views": 64250,
+        "discovered_at": "2026-12-27T17:38:09.014428+00:00",
+        "source_published_at": "2026-12-11T13:30:20Z",
+        "views": 41933,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=6ZjuYu0FPXM",
+          "source_url": "https://www.youtube.com/watch?v=WHMc6viV9EY",
+          "creator": "kamar original",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: From heavy rain to a big surprise! Unexpected events with the arrival of a new member,",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "7JdBYNdSB2I",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014431+00:00",
+        "source_published_at": "2026-12-19T13:30:22Z",
+        "views": 38677,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=7JdBYNdSB2I",
+          "creator": "kamar original",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #actionman #kungfu #cool",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "iZHHpSjbkfY",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014433+00:00",
+        "source_published_at": "2026-12-27T02:30:24Z",
+        "views": 39695,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=iZHHpSjbkfY",
           "creator": "ACTION MAN",
           "license": "standardYouTube"
         }
+      },
+      {
+        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #Shorts",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "sZ7291uaNXA",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014436+00:00",
+        "source_published_at": "2026-12-27T12:00:24Z",
+        "views": 7687,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=sZ7291uaNXA",
+          "creator": "ACTION MAN",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: Humne Ye Nahi Socha Tha Ki Event Aisa Hoga! 😱 | Unexpected Twist | #familyvlog",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "XAhbDJU5KTI",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014438+00:00",
+        "source_published_at": "2026-12-11T12:23:02Z",
+        "views": 1576,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=XAhbDJU5KTI",
+          "creator": "Travel With Gurjit Vlogs",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: یه اتفاق غیرمنتظره در راهته! سرنوشتت قراره عوض بشه",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "wW2Al4R4pNU",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014440+00:00",
+        "source_published_at": "2026-12-03T08:41:08Z",
+        "views": 2314,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=wW2Al4R4pNU",
+          "creator": "فال قهوه وتاروت باشیوا",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: КАКИЕ НЕОЖИДАННЫЕ СОБЫТИЯ ВОРВУТСЯВ ВАШУ ЖИЗНЬ?",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "5yC-I65TT-c",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014443+00:00",
+        "source_published_at": "2026-12-19T14:14:05Z",
+        "views": 2181,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=5yC-I65TT-c",
+          "creator": "НАТАША🌞ТАРО",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: How To Face Unexpected Events In Life #shorts #unexpectedmoments #waytoenlightenment",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "wzOnWQsa34s",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014445+00:00",
+        "source_published_at": "2026-12-06T20:00:12Z",
+        "views": 2847,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=wzOnWQsa34s",
+          "creator": "Way To Enlightenment",
+          "license": "standardYouTube"
+        }
+      },
+      {
+        "title": "Clip highlight: 🧠 3 unexpected life events associated with mania in bipolar disorder. Getting promoted.",
+        "category": "clipper",
+        "content_type": "clipper",
+        "source_video_id": "d4ApKpuuPA0",
+        "discovery_query": "unexpected real life event",
+        "discovery_only": true,
+        "discovered_at": "2026-12-27T17:38:09.014447+00:00",
+        "source_published_at": "2026-12-13T12:44:20Z",
+        "views": 1243,
+        "media": {
+          "source_url": "https://www.youtube.com/watch?v=d4ApKpuuPA0",
+          "creator": "Winnie the Mastiff Pooh ",
+          "license": "standardYouTube"
+        }
       }
-    ]
+    ],
+    "query_version": 2,
+    "round": 0
   },
   "trend_source_queries": [
     {
-      "query": "cats meet dogs funniest animal",
+      "query": "bro learned his lesson very",
       "category": "creators",
-      "title": "😂🐱 When Cats Meet Dogs! Funniest Animal Reactions Ever 🤣🐶 | Crazy & Unexpected Moments | Must Watch",
-      "published_at": "2026-12-26T11:16:05Z",
-      "research_url": "https://www.youtube.com/watch?v=8smY5HMBaCA",
-      "priority": 1442687,
+      "title": "Bro Learned His Lesson VERY Well 😂#ishowspeed #edit",
+      "published_at": "2026-12-22T11:00:19Z",
+      "research_url": "https://www.youtube.com/watch?v=oT2x4YPAhto",
+      "priority": 1557890,
+      "radar": true
+    },
+    {
+      "query": "refs tried their best patrick",
+      "category": "sports",
+      "title": "“Refs tried their best” - Patrick Mahomes Postgame Interview - Patriots vs Chiefs",
+      "published_at": "2026-12-22T05:04:24Z",
+      "research_url": "https://www.youtube.com/watch?v=C2ksGns8rc8",
+      "priority": 154128,
       "radar": true
     },
     {
@@ -44235,16 +44487,8 @@
       "research_url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
       "priority": 0,
       "radar": false
-    },
-    {
-      "query": "ranking hilarious fart moments part",
-      "category": "culture",
-      "title": "Ranking the most hilarious fart moments Part 2 💨🤣 #trending #shorts",
-      "published_at": "2026-12-21T05:45:31Z",
-      "research_url": "https://www.youtube.com/watch?v=g3DuGDguIIY",
-      "priority": 691778,
-      "radar": true
     }
   ],
-  "trend_query_cursor": 3
+  "trend_query_cursor": 3,
+  "radar_generic_rejections": 5
 }
