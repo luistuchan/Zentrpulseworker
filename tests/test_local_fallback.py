@@ -355,6 +355,17 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertEqual(s['last_run']['local_fallback_diagnostics']['categories_deferred'], ['science'])
         self.assertEqual(w.local_editorial_category('museum curator interview', {'title':'NOAA Ocean Exploration eDNA'}), 'science')
 
+    def test_old_science_animation_cannot_bypass_category_cooldown(self):
+        self.assertEqual(w.local_editorial_category('', {'title':'El Nino and La Nina', 'description':'An animation for earth science concepts.'}), 'science')
+        self.assertEqual(w.local_editorial_category('cultural interview', {'title':'El Niño', 'description':'Climate animation'}), 'science')
+
+    def test_mismatched_queries_and_dubbed_feature_never_enter_local_attempts(self):
+        self.assertFalse(w.local_fallback_eligible(media(title='Drunken Master [1978 Uncut Cantonese subtitled and dubbed in English]',
+            description='Music producer interview'), 'music producer interview'))
+        self.assertFalse(w.local_fallback_eligible(media(title='The Last Word', description='A conversation. ' + 'unrelated details '*40 + 'Comedy.'), 'comedy conversation'))
+        self.assertFalse(w.local_fallback_eligible(media(title='An arts event', description='Published by a press. ' + 'unrelated details '*40 + 'International conference.'), 'international press conference'))
+        self.assertTrue(w.local_fallback_eligible(media(title='Sports coach explains a comeback', description='An interview with a sports coach.'), 'coach interview'))
+
     def test_multiple_candidates_in_one_category_do_not_starve_other_categories(self):
         s = state()
         def discover(query, *args, **kwargs):

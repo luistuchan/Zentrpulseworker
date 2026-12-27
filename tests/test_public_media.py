@@ -23,6 +23,33 @@ class PublicMediaTests(unittest.TestCase):
         self.assertFalse(p.permitted_license('https://creativecommons.org/licenses/by-nc/4.0/'))
         self.assertFalse(p.permitted_license('https://creativecommons.org/licenses/by-nd/4.0/'))
 
+    def test_editorial_query_requires_coherent_metadata(self):
+        self.assertTrue(p.editorial_query_relevant('music producer interview', 'Meet a music producer', 'An interview about creating a record.'))
+        self.assertFalse(p.editorial_query_relevant('music producer interview', 'Unrelated film',
+            'The music was composed by someone. ' + 'unrelated details '*40 + 'An interview with the producer.'))
+        self.assertFalse(p.editorial_query_relevant('international press conference', 'An architecture event',
+            'Published by Mattering Press. ' + 'unrelated details '*40 + 'International conference.'))
+        self.assertFalse(p.editorial_query_relevant('sports interview', 'Sports team', '<a href="https://example.org/interview/">website</a>'))
+
+    def test_service_failure_circuit_skips_only_repeated_outage(self):
+        api = API()
+        calls = []
+        def failing(query, api):
+            calls.append(query)
+            raise api.Hold('Service HTTP 403; no paid fallback attempted')
+        def healthy(query, api):
+            return iter([{'source_url': 'https://example.org/video.mp4'}])
+        with tempfile.TemporaryDirectory() as tmp:
+            api.WORK = Path(tmp)
+            report = {}
+            for q in ('one', 'two', 'three', 'four'):
+                self.assertEqual(len(list(p.discover(q, api, providers=[failing, healthy], diagnostics=report))), 1)
+            self.assertEqual(calls, ['one', 'two'])
+            self.assertEqual(report['failing']['circuit_skipped'], 2)
+            self.assertEqual(report['healthy']['calls'], 4)
+            list(p.discover('next run', api, providers=[failing], diagnostics={}))
+            self.assertEqual(calls[-1], 'next run')
+
     def test_provider_fallback(self):
         api = API()
         with tempfile.TemporaryDirectory() as tmp:

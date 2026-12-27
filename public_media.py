@@ -25,6 +25,7 @@ def archive_unverified_copy(title, attribution_url):
     except ValueError:
         return True
     return (ident.startswith('youtube-')
+            or bool(re.search(r'\b(?:full movie|full-length feature film|uncut.+(?:dubbed|subtitled)|(?:dubbed|subtitled).+uncut)\b', str(title or ''), re.I))
             or bool(re.search(r'\b(?:rolling\s*stone|rollingstone|china tv news|swiss radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b',
                               str(title or ''), re.I)))
 
@@ -97,6 +98,20 @@ def searchable_text(value):
 def relevant(query, description):
     wanted = terms(query)
     return bool(wanted) and len(wanted & terms(searchable_text(description))) >= min(2, len(wanted))
+
+
+def editorial_query_relevant(query, title, description):
+    """A local search lead must describe the requested subject and format together.
+
+    Search indexes often match unrelated terms spread across long copied articles.
+    Require the query terms within one short metadata passage, never HTML links.
+    This is only preflight; actual language, footage, and editorial gates still apply.
+    """
+    wanted = terms(query)
+    if not wanted:
+        return False
+    words = re.findall(r'[a-z0-9]{3,}', searchable_text(str(title or '') + ' ' + str(description or '')).lower())
+    return any(wanted <= set(words[i:i+24]) for i, word in enumerate(words) if word in wanted)
 
 
 def commons(query, api):
@@ -389,6 +404,9 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
             yield from old.get('items',[])
             continue
         if report is not None:
+            if report.get('consecutive_service_failures', 0) >= 2:
+                report['circuit_skipped'] = report.get('circuit_skipped', 0) + 1
+                continue
             report['calls'] += 1
         try:
             items = list(islice(provider(query, api), 8))
@@ -397,8 +415,16 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
                 report['errors'] += 1
                 # Do not persist remote error URLs, credentials or response bodies.
                 report['last_error_type'] = type(exc).__name__
+                # A repeatedly unavailable service should not consume the entire
+                # discovery window. No error details are persisted. The next run
+                # probes afresh, and cached successful queries remain usable.
+                if isinstance(exc, api.Wait) or re.match(r'Service HTTP (?:403|429|5\d\d)\b', str(exc)):
+                    report['consecutive_service_failures'] = report.get('consecutive_service_failures', 0) + 1
+                else:
+                    report['consecutive_service_failures'] = 0
             continue
         if report is not None:
+            report['consecutive_service_failures'] = 0
             report['empty'] += int(not items)
             report['records'] += len(items)
         api.atomic_json(cache,{'time':time.time(),'items':items})

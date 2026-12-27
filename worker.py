@@ -2621,10 +2621,11 @@ LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS
 def local_editorial_category(query='', media=None):
     query = str(query or '').lower().strip()
     actual_title = str((media or {}).get('title', ''))
+    actual_description = str((media or {}).get('description', ''))[:500]
     # An explicitly biology/science-led result from a different search still
     # counts as science. A query label cannot evade the cooldown.
-    if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment)\b',
-                 actual_title, re.I):
+    if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
+                 actual_title, re.I) or re.search(r'\b(?:earth science concepts|biology lesson|physics lesson|chemistry lesson|science education animation)\b', actual_description, re.I):
         return 'science'
     for category, queries in LOCAL_FALLBACK_QUERY_GROUPS.items():
         if query in queries:
@@ -2714,7 +2715,12 @@ def local_fallback_eligible(media, query=''):
     # A stock reel without evidence of audio is not a speech-led highlight.
     if media.get('has_audio') is not True and re.search(r'\b(?:stock footage|silent film|silent footage|b-roll)\b', title, re.I):
         return False
-    return bool(title and (not query or public_media.relevant(query, title + ' ' + description))
+    # Apply stricter proximity to current search families; older cached sources
+    # preserve their existing verification path. An exact metadata match cannot
+    # replace the actual editorial gate.
+    query_match = (public_media.editorial_query_relevant(query, title, description)
+                   if query in LOCAL_FALLBACK_QUERIES else (not query or public_media.relevant(query, title + ' ' + description)))
+    return bool(title and query_match
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
 
 
