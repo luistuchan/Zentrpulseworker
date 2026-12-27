@@ -42092,17 +42092,100 @@
       "created_at": "2026-12-27T09:19:40.668170+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "24f7b11336e87a0d": {
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T09:41:08+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T10:08:56.046680+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "24f7b11336e87a0d",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T10:09:29.264161+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "e962a859acbd17e3": {
+      "title": "The president is now in charge of picking the head of the Copyright Office - WXXI News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlhocXVLLWNjNmI0M01WT3QzdUpsaVBpVjAyd2ZyU1psZFFBZkE5LUZZNWlMSlN4QTNQSGhTbWgwTFVmMGRlVHZ4MFRWZGM0WjJoSnJ6Nld5VTh1dFpmc0hVNUhCM09NakJWQURqdnU5b0lRS09QM2FpU2Zjal9YanEyY1BZSW1LSU5RWkpFY3ZUSjRHTEE4SzNpSHhJNWw2Y1A4UWFvWDlGX1EzYzVFM3BQMURxMHR5Q1M0?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T10:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T10:09:23.398255+00:00",
+      "id": "e962a859acbd17e3",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T10:09:29.465465+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d0146402ae14477c": {
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T09:15:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T10:08:56.222340+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d0146402ae14477c",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T10:09:29.636366+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "01a8d7f5c26b0d15": {
+      "title": "US Warship Near Cuba Fuels Fears of Military Action as Lawmakers Clash: Greene Says ‘Attacking Cuba Makes No Sense’ - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVUh6cFJITEpreUt5RkpmcnE0QTZLX0Q5dWZKSHJYczJqSnhsSDQtMHFWWTNZMW84QzVNZ25keURPVi1WaWRtci0tUV9QbjVTWW1ucEJtTko2RDdTeFF0S1kxTWlhb0Z2c2YtY3cwREZobWVWeHlENW9DalZwT3BCeXhKXzNCZHN5QXNIQVlZWFJZTmljTHp2aUU0UTRhZkltckFPYS0tNm9YemYzQlkzUnRpRnlzcmlKZkt4aTJJNGFHblV6MUdySUQweUYzdTQ0WURidkU5UkVTMy1hSmV6dU9fNk4xNVU3RURRTzZrWG9BYVRnX3d4UlNQZHE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T02:28:38+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T10:09:27.674442+00:00",
+      "id": "01a8d7f5c26b0d15",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T10:09:29.953210+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "582925c72a2ff595": {
+      "title": "Commanders keep play-off hopes alive as Bengals win",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-26T10:13:49+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T10:09:16.893815+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "582925c72a2ff595",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T10:09:30.081351+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T09:19:40.731279+00:00",
+    "started_at": "2026-12-27T10:09:30.145650+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42117,32 +42200,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11
+          "empty": 17,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42165,11 +42251,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 2,
+    "missing_primary_footage": 5,
     "categories_deferred": [
-      "world_news"
+      "sports"
     ],
-    "finished_at": "2026-12-27T09:19:42.152716+00:00",
+    "finished_at": "2026-12-27T10:10:44.358249+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42621,6 +42707,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
