@@ -43305,6 +43305,39 @@
       "created_at": "2026-12-27T17:20:36.236334+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f40b04e3f4883af9": {
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T17:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T17:25:42.382595+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f40b04e3f4883af9",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:26:17.262353+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "727368137e4cf14f": {
+      "title": "#memes #nature #newsbreak #jokes #lifestyle #laugh #trending ding #unpopularopinion #explore #goviral #shorts #fypシ゚viral #publicfreakout #bodycam #fightcami #memes #nature #newsbreak #jokes. - NewsBreak: Local News & Alerts",
+      "category": "culture",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWEpmX3NqOVpHemhRT0xWeDBrMEQ5MGx6WndFZ1dmTEhMWXRhSk1DOGJzOG5zdkFOZ2JNOWZkaEhTMUVVT0xSa0xBOUdhNkJaemFUa3R0QVBKOFB5aEFJVnFack16dVNEd2VZd3VRdFZsLWM1amRlSFhlT2Y0aHVTeXh2NjRjTmVldExFMENRZjBCamNLQkU0RmljUHlpMEF0ZjJtT2FQdU4taDMwbllRT09qa19sNUU5cE1FeTg1clh6QnVBSUoydWdXbTZZdDlVOVZoM3F2NUR2YWFOWW45U2VMQ1dhYjJad3dZVHBuM2dmU1d0ZGI4QkxDTnJNRjFVVXFPdzcyN2JqOVNHRF9ZSHBFZ3dhbzBmZWFhU2gtU3ZaSlA4UUJJOXJwd0hBa213a3V2REM5bEhqZXdsS08wNUZkekt2eEhNQjdIM25Fc1drM2Mw?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-22T05:23:54+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T17:25:54.999281+00:00",
+      "id": "727368137e4cf14f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T17:26:17.849988+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43312,11 +43345,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 4
   },
-  "content_cycle_index": 2,
+  "content_cycle_index": 5,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T17:20:36.309941+00:00",
+    "started_at": "2026-12-27T17:26:17.928718+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43331,32 +43364,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 13,
-      "search_filtered": 13,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "trend_source_not_current": 2,
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 26,
+          "cached": 1,
           "errors": 0,
-          "empty": 17,
-          "records": 13,
+          "empty": 20,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 26,
+          "cached": 1,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 26,
+          "cached": 1,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -43367,12 +43399,12 @@
       "categories_searched": {
         "creators": 4,
         "world_news": 4,
-        "president": 4,
+        "culture": 4,
         "sports": 3,
+        "president": 3,
         "music": 3,
         "science": 3,
-        "movies": 3,
-        "culture": 3
+        "movies": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -43383,14 +43415,14 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 2,
+      "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 14,
+    "missing_primary_footage": 2,
     "categories_deferred": [
-      "creators"
+      "culture"
     ],
-    "finished_at": "2026-12-27T17:22:34.368682+00:00",
+    "finished_at": "2026-12-27T17:27:37.696373+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43804,17 +43836,6 @@
     }
   },
   "deferred_content_batches": {
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
     "movies": {
       "category": "movies",
       "completed": 2,
@@ -43840,9 +43861,20 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798392032.417988,
@@ -44196,38 +44228,11 @@
       "radar": true
     },
     {
-      "query": "show defiance crowds gather hezbollah",
+      "query": "estonian tsahkna putin boiling europe",
       "category": "world_news",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "published_at": "2026-12-27T16:40:24+00:00",
-      "research_url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "trump warned faces cuba nightmare",
-      "category": "president",
-      "title": "Trump warned he faces Cuba nightmare as fears of new war erupt - 'far more complicated'",
-      "published_at": "2026-12-27T15:42:00+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY05jT0tPRm0xc1F1aU56S2ZOYkFnOVJGem9IZU85QlZ3R3l2ZGduelkxTEU0MzZhMzE4YkpqNmhrLWZfR2xNM0E1a3hhSkpUellUQm12Z0xwOWE0ZXFtaWRucnNkSmJHeFc1Unl5VllMalcwVG1LeVJjeVAyUkhFVjV4YVjSAYoBQVVfeXFMUERVQXhVSHRpZFE5M3MtamdlcUVkNjhmY2pJX0J6cDVxVHlUdU1wUVlWU3FUMmJFZEl0djUzcVdCekRkbWg5SW8xbnVCcUkzS1FUUGttc0twRWhVRWNwNWo3UU5HUkFrSFhlaVd2U2RWQ2dHWVJkOHBxWFFvcllPT0pzR19DTlFfUWJ3?oc=5",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "dekker stuns doets set potential",
-      "category": "sports",
-      "title": "Dekker stuns Doets to set up potential Littler tie",
-      "published_at": "2026-12-27T16:48:58+00:00",
-      "research_url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "rare shark species unexpectedly youtube",
-      "category": "science",
-      "title": "Rare shark species unexpectedly revealed in YouTube video.",
-      "published_at": "2026-12-24T06:32:33+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXV2R3Q2RHZiSUxCYjNjSmJtY3hZcmNnYVB5R2NVZmVYaWRRSGNCbk5FMjZPZDJqV3pOZDZqQVVHU0k2bzJfamhzNEJfX3d2VnlMd3AxbEVZUFJCWmV6QUtaVTAzbTNEMlNNNDRrWkJlMG42Uk9xZW12S2JzUk9JRTZUZ3J6TzNhVDMyM3hB?oc=5",
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "research_url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
