@@ -224,6 +224,11 @@ def deliver(state):
             if not action_story.verify_delivery_manifest(review, w):
                 problems.append('Action draft is missing the exact independently checked source recipe or visual quality evidence')
                 continue
+        elif review.get('content_type') == 'verified_exchange':
+            import exchange_story
+            if not exchange_story.verify_delivery_manifest(review,w):
+                problems.append('Exchange draft is missing exact source, continuous speech, and reviewed reaction proof')
+                continue
         elif review.get('content_type') == 'clipper':
             intro = review.get('intro', {})
             if intro.get('status') != 'passed' or not intro.get('narration') or not intro.get('evidence'):

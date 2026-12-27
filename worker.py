@@ -2705,6 +2705,9 @@ def local_fallback_eligible(media, query=''):
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
             return False
+    elif provider == public_media.COMMONS_EXCHANGE_PROVIDER:
+        if not public_media.verified_commons_exchange(media):
+            return False
     elif provider == public_media.DVIDS_PROVIDER:
         if not public_media.verified_dvids_source(media):
             return False
@@ -3012,8 +3015,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             except (ValueError, TypeError):
                 pass
         action = media.get('format') == 'action_story' and public_media.verified_dvids_source(media)
+        exchange = public_media.verified_commons_exchange(media)
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
-               'content_type': 'verified_action_story' if action else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
+               'content_type': 'verified_action_story' if action else 'verified_exchange' if exchange else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
                'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
                'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
@@ -3035,6 +3039,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             if action:
                 import action_story
                 action_story.render(job, target, api=api)
+            elif exchange:
+                import exchange_story
+                exchange_story.render(job, target, api=api)
             else:
                 clipper.process(job, target, api=api, budget=budget)
             folder = OUTPUT / job_id

@@ -53,6 +53,10 @@ def compare(expected, heard, *, partial=False):
 
 def expected_sections(review):
     q=review.get('quality',{})
+    if review.get('content_type') == 'verified_exchange':
+        cut=review['source_range']
+        return [(0.,float(cut['end'])-float(cut['start']),
+                 ' '.join(w['word'] for w in review['transcript_words']),True)]
     if review.get('content_type') == 'clipper':
         intro=review['intro']
         cut=review['source_range']

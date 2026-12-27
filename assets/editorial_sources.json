@@ -315,6 +315,329 @@
         }
       ],
       "editorial_veto": "Dec 26 actual output review: opening spends most of the setup on the hatch/diver; limited development; routine greeting and thanks are not a strong standalone resolution. Do not reuse this edit."
+    },
+    {
+      "provider": "White House verified Commons editorial",
+      "format": "speech_exchange",
+      "title": "President Trump asks a Santa caller if they know the First Lady",
+      "description": "During the official NORAD Santa calls on Christmas Eve, December 24, 2026, President Trump introduced the First Lady. The child answered no, prompting a surprised reaction and laughter. Original continuous exchange, not a reconstructed or AI-dubbed statement.",
+      "creator": "The White House, via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Participate_in_NORAD_Santa_Calls.webm",
+      "official_url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-norad-santa-calls/",
+      "official_video_id": "VIfOEl5xCKo",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/President_Trump_and_the_First_Lady_Participate_in_NORAD_Santa_Calls.webm",
+      "license": "Public domain (official U.S. Executive Office of the President footage; independently checked provenance)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_checked_on": "2026-12-26",
+      "recorded_on": "2026-12-24",
+      "size_bytes": 180956823,
+      "duration_seconds": 1028.788,
+      "source_sha256": "fa1c2b4b492df9ba6c523a96172066c1b1f73fafae426365dc13335a5d1ad615",
+      "curated_category": "president",
+      "source_group": "white-house:original",
+      "has_audio": true,
+      "language": "en",
+      "source_range": {
+        "start": 650.1,
+        "end": 667.65
+      },
+      "context": "CHRISTMAS EVE SANTA CALL",
+      "facts_source": "https://trump-archive.com/item/9cdefdd1-333a-4784-a3cd-5d0a972cb980",
+      "story_arc": {
+        "setup": "Trump asks who is present and introduces the First Lady.",
+        "development": "He asks the child if they have heard of Melania; the child says no.",
+        "resolution": "Trump reacts with surprise; both smile and he acknowledges that the child is eight."
+      },
+      "transcript_words": [
+        {
+          "start": 650.3,
+          "end": 650.4,
+          "word": "You"
+        },
+        {
+          "start": 650.4,
+          "end": 650.5,
+          "word": "know"
+        },
+        {
+          "start": 650.5,
+          "end": 650.76,
+          "word": "who's"
+        },
+        {
+          "start": 650.76,
+          "end": 650.94,
+          "word": "here?"
+        },
+        {
+          "start": 651.58,
+          "end": 651.7,
+          "word": "A"
+        },
+        {
+          "start": 651.7,
+          "end": 651.92,
+          "word": "very"
+        },
+        {
+          "start": 651.92,
+          "end": 652.3,
+          "word": "special"
+        },
+        {
+          "start": 652.3,
+          "end": 652.64,
+          "word": "woman"
+        },
+        {
+          "start": 652.64,
+          "end": 652.88,
+          "word": "is"
+        },
+        {
+          "start": 652.88,
+          "end": 652.98,
+          "word": "here."
+        },
+        {
+          "start": 653.14,
+          "end": 653.16,
+          "word": "The"
+        },
+        {
+          "start": 653.16,
+          "end": 653.36,
+          "word": "first"
+        },
+        {
+          "start": 653.36,
+          "end": 653.72,
+          "word": "lady"
+        },
+        {
+          "start": 653.72,
+          "end": 653.88,
+          "word": "of"
+        },
+        {
+          "start": 653.88,
+          "end": 653.98,
+          "word": "the"
+        },
+        {
+          "start": 653.98,
+          "end": 654.22,
+          "word": "United"
+        },
+        {
+          "start": 654.22,
+          "end": 654.86,
+          "word": "States."
+        },
+        {
+          "start": 654.86,
+          "end": 655.5,
+          "word": "Did"
+        },
+        {
+          "start": 655.5,
+          "end": 655.68,
+          "word": "you"
+        },
+        {
+          "start": 655.68,
+          "end": 655.8,
+          "word": "ever"
+        },
+        {
+          "start": 655.8,
+          "end": 655.96,
+          "word": "hear"
+        },
+        {
+          "start": 655.96,
+          "end": 656.05,
+          "word": "of"
+        },
+        {
+          "start": 656.05,
+          "end": 656.54,
+          "word": "Melania,"
+        },
+        {
+          "start": 656.54,
+          "end": 656.84,
+          "word": "first"
+        },
+        {
+          "start": 656.84,
+          "end": 657.24,
+          "word": "lady?"
+        },
+        {
+          "start": 659.06,
+          "end": 659.58,
+          "word": "No."
+        },
+        {
+          "start": 659.94,
+          "end": 660.24,
+          "word": "Oh,"
+        },
+        {
+          "start": 660.46,
+          "end": 660.56,
+          "word": "no,"
+        },
+        {
+          "start": 660.68,
+          "end": 660.92,
+          "word": "that's"
+        },
+        {
+          "start": 660.92,
+          "end": 661.3,
+          "word": "terrible."
+        },
+        {
+          "start": 662.36,
+          "end": 662.56,
+          "word": "No."
+        },
+        {
+          "start": 664.42,
+          "end": 664.6,
+          "word": "Well,"
+        },
+        {
+          "start": 665.02,
+          "end": 665.24,
+          "word": "I"
+        },
+        {
+          "start": 665.24,
+          "end": 665.38,
+          "word": "guess"
+        },
+        {
+          "start": 665.38,
+          "end": 665.7,
+          "word": "somebody"
+        },
+        {
+          "start": 665.7,
+          "end": 665.92,
+          "word": "could"
+        },
+        {
+          "start": 665.92,
+          "end": 666.14,
+          "word": "say"
+        },
+        {
+          "start": 666.14,
+          "end": 666.4,
+          "word": "that"
+        },
+        {
+          "start": 666.4,
+          "end": 666.66,
+          "word": "they're"
+        },
+        {
+          "start": 666.66,
+          "end": 666.82,
+          "word": "eight"
+        },
+        {
+          "start": 666.82,
+          "end": 667.06,
+          "word": "years"
+        },
+        {
+          "start": 667.06,
+          "end": 667.36,
+          "word": "old."
+        }
+      ],
+      "transcript_method": "Actual local ASR word times and dated verbatim transcript corroborate the key question, no reply, reaction and complete last sentence; one ambiguous brief aside not captioned. Original audio preserved continuously and independently waveform matched.",
+      "shots": [
+        {
+          "start": 650.1,
+          "end": 654.9,
+          "subject": "Trump introducing the First Lady",
+          "crop": [
+            1120,
+            880,
+            0,
+            0
+          ],
+          "focus": [
+            0.39,
+            0.5
+          ]
+        },
+        {
+          "start": 654.9,
+          "end": 659.82,
+          "subject": "Melania listens to the question and reply",
+          "crop": [
+            1120,
+            880,
+            800,
+            0
+          ],
+          "focus": [
+            0.65,
+            0.5
+          ]
+        },
+        {
+          "start": 659.82,
+          "end": 662.2,
+          "subject": "Trump visibly surprised and laughing",
+          "crop": [
+            1120,
+            880,
+            0,
+            0
+          ],
+          "focus": [
+            0.39,
+            0.5
+          ]
+        },
+        {
+          "start": 662.2,
+          "end": 664.32,
+          "subject": "Melania smiling at the reaction",
+          "crop": [
+            1120,
+            880,
+            800,
+            0
+          ],
+          "focus": [
+            0.65,
+            0.5
+          ]
+        },
+        {
+          "start": 664.32,
+          "end": 667.65,
+          "subject": "Trump closes the joke by acknowledging the child is eight",
+          "crop": [
+            1120,
+            880,
+            0,
+            0
+          ],
+          "focus": [
+            0.39,
+            0.5
+          ]
+        }
+      ]
     }
   ]
 }

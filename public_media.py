@@ -167,11 +167,57 @@ def verified_dvids_source(media):
         return False
 
 
+COMMONS_EXCHANGE_PROVIDER = 'White House verified Commons editorial'
+
+
+def verified_commons_exchange(media):
+    """Do not treat arbitrary Commons uploads as official government footage."""
+    if not isinstance(media,dict) or media.get('provider')!=COMMONS_EXCHANGE_PROVIDER or media.get('format')!='speech_exchange':
+        return False
+    if not any(all(media.get(k)==v for k,v in r.items()) for r in dvids_catalog() if isinstance(r,dict)):
+        return False
+    try:
+        page=u.urlsplit(media['attribution_url']); official=u.urlsplit(media['official_url']); src=u.urlsplit(media['source_url'])
+        age=(datetime.now(timezone.utc).date()-date.fromisoformat(media['rights_checked_on'])).days
+        return bool(page.scheme==official.scheme==src.scheme=='https' and page.netloc=='commons.wikimedia.org'
+                    and page.path.startswith('/wiki/File:') and official.netloc=='www.whitehouse.gov'
+                    and official.path.startswith('/videos/') and src.netloc=='upload.wikimedia.org'
+                    and re.fullmatch(r'/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+\.webm',src.path)
+                    and page.path.removeprefix('/wiki/File:')==src.path.rsplit('/',1)[-1]
+                    and not any(x.query or x.fragment for x in (page,official,src))
+                    and re.fullmatch(r'[A-Za-z0-9_-]{11}',media['official_video_id'])
+                    and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                    and media['license'].startswith('Public domain (official U.S. Executive Office of the President footage')
+                    and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
+                    and 0<=age<=14 and 0<media['size_bytes']<=250_000_000 and 20<=media['duration_seconds']<=1200)
+    except (KeyError,TypeError,ValueError):
+        return False
+
+
+def reverify_commons_exchange(media,api):
+    if not verified_commons_exchange(media):
+        return False
+    page,final,_=api.http(media['attribution_url'],limit=1_000_000,retries=0)
+    official,actual,_=api.http(media['official_url'],limit=1_000_000,retries=0)
+    text=html.unescape(page.decode(errors='replace'))
+    return (final==media['attribution_url'] and actual==media['official_url']
+            and media['source_url'] in text and media['official_video_id'] in text
+            and media['official_video_id'] in official.decode(errors='replace')
+            and ('PD-USGov' in text or 'Executive Office of the President' in text)
+            and 'public domain' in text.lower())
+
+
 def verified_dvids_candidates(api, *, excluded_urls=()):
     for media in dvids_catalog()[:12]:
-        if media.get('editorial_veto') or not verified_dvids_source(media) or media['source_url'] in excluded_urls:
+        if media.get('editorial_veto') or media.get('source_url') in excluded_urls:
             continue
         try:
+            if verified_commons_exchange(media):
+                if reverify_commons_exchange(media,api):
+                    yield dict(media)
+                continue
+            if not verified_dvids_source(media):
+                continue
             raw, final, _ = api.http(media['embed_url'], limit=500_000, retries=0)
             if final != media['embed_url']:
                 continue
