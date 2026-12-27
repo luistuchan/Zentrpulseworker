@@ -42175,17 +42175,85 @@
       "created_at": "2026-12-27T10:09:30.081351+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9d97043aa2fdcd18": {
+      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T10:33:45+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T11:09:36.657023+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9d97043aa2fdcd18",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:10:32.195719+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "0814cd6075e179c5": {
+      "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T10:42:51+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T11:10:13.405354+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0814cd6075e179c5",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:10:32.447287+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "40672f8edaa0ffd1": {
+      "title": "Cuba approves homegrown Alzheimer’s drug",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T10:14:17+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T11:09:36.844950+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "40672f8edaa0ffd1",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:10:32.631959+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "0e125698fe9463bd": {
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-26T21:33:58+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T11:10:14.029715+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "0e125698fe9463bd",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:10:32.919016+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T10:21:02.198643+00:00",
+    "started_at": "2026-12-27T11:10:33.000101+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42200,32 +42268,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12
+          "empty": 15,
+          "records": 11,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42248,7 +42319,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T10:21:03.915734+00:00",
+    "missing_primary_footage": 4,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-27T11:11:31.856432+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42700,6 +42775,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
