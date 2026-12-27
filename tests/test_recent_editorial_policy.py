@@ -71,6 +71,29 @@ class RecentEditorialPolicyTests(unittest.TestCase):
         self.assertIn('/real/',records[0]['source_url'])
         self.assertTrue(p.fresh_source(records[0]))
 
+    def test_peertube_recent_constraints_before_cap_with_independent_detail_check(self):
+        uid='12345678-1234-1234-1234-123456789abc'
+        valid={'url':'https://video.example/w/abc','uuid':uid,'duration':60,
+            'name':'Creator reaction interview','language':'en','originallyPublishedAt':day(3),
+            'licence':{'id':1}}
+        risky={**valid,'name':'Kids Funny Cartoon Songs and Nursery Rhymes'}
+        detail={'name':valid['name'],'originallyPublishedAt':day(3),'language':'en','licence':{'id':1},
+            'downloadEnabled':True,'files':[{'fileUrl':'https://video.example/clip.mp4','size':2000}]}
+        with patch.object(w,'json_http',side_effect=[{'data':[risky,valid]},detail]) as request:
+            records=list(p.peertube('creator reaction',w,recent_only=True))
+        params=urllib.parse.parse_qs(urllib.parse.urlsplit(request.call_args_list[0].args[0]).query)
+        self.assertIn('originallyPublishedStartDate',params)
+        self.assertIn('startDate',params)
+        self.assertEqual(params['licenceOneOf'],['1'])
+        self.assertEqual(len(records),1)
+        self.assertEqual(request.call_count,2) # no detail fetch for music/repost
+        for rejected in ({**detail,'originallyPublishedAt':'1920-01-01'},
+                         {**detail,'description':'Music by a commercial artist'},
+                         {**detail,'licence':{'id':3}}):
+            with patch.object(w,'json_http',side_effect=[{'data':[valid]},rejected]):
+                self.assertEqual(list(p.peertube('creator reaction',w,recent_only=True)),[])
+        self.assertFalse(p.known_soundtrack_or_repost('Musician interview about writing songs'))
+
     def test_auto_stock_only_and_undated_story_rejected_before_planning(self):
         current={'id':'x','title':'New science discovery','category':'science',
                  'content_type':'explainer','discovered_at':w.now(),'source_published_at':w.now()}

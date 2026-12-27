@@ -2786,7 +2786,7 @@ def local_fallback_eligible(media, query=''):
         return False
     if public_media.unknown_language_risk(title, description, media.get('language')):
         return False
-    if re.search(r'\b(?:music video|official audio|live concert|song performance|instrumental track|music system)\b', title, re.I):
+    if public_media.known_soundtrack_or_repost(title,description) or re.search(r'\bmusic system\b', title, re.I):
         return False
     # Adult-content interviews can be falsely returned for broad sports or
     # creator searches. Keep explicit material out of unattended production.

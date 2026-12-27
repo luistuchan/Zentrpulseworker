@@ -128,6 +128,19 @@ def fresh_source(media, *, today=None):
             and not _ARCHIVAL_TITLE.search(str(media.get('title') or '')))
 
 
+def known_soundtrack_or_repost(title, description=''):
+    """Metadata signals of actual music or third-party edits, not interviews about music."""
+    title=str(title or '')
+    description=str(description or '')
+    return bool(re.search(
+        r"\b(?:music added|music video|official audio|karaoke|nursery rhymes?|kids songs?|"
+        r"piano cover|guitar cover|song cover|cover music|livestream music|live concert|"
+        r"instrumental track|song performance|reaction compilation|reupload|re-upload)\b|#stitch\b",
+        title,re.I) or re.search(
+        r"\b(?:music by|music provided by|soundtrack by|background music by|"
+        r"contains copyrighted music|music licensed from)\b",description,re.I))
+
+
 def source_priority(media):
     """Prefer known English speech-oriented sources and short, manageable files."""
     language = language_state(media.get('language'))
@@ -675,9 +688,28 @@ def pixabay_video(query, api):
 
 def peertube(query, api, *, recent_only=False):
     """Federated video search; only public, explicitly reusable downloadable files."""
-    params = u.urlencode({'search': query, 'count': 24, 'nsfw': 'false'})
+    filters={'search': query, 'count': 24, 'nsfw':'false'}
+    if recent_only:
+        # SepiaSearch supports PeerTube's publication filters. Search the new
+        # material BEFORE the top-24 cap, rather than rejecting a page of old
+        # uploads. Original publication date is independently rechecked below.
+        since=(datetime.now(timezone.utc)-timedelta(days=MAX_CONTENT_AGE_DAYS)).isoformat().replace('+00:00','Z')
+        filters.update(startDate=since, originallyPublishedStartDate=since, licenceOneOf=1, sort='-match')
+    params=u.urlencode(filters)
     data = api.json_http('https://sepiasearch.org/api/v1/search/videos?' + params, retries=0)
-    for item in sorted(data.get('data', []), key=lambda x: language_state(x.get('language')) != 'english')[:14]:
+    items=data.get('data', [])
+    if recent_only:
+        items=[item for item in items if isinstance(item,dict) and not
+               known_soundtrack_or_repost(item.get('name'),item.get('description'))]
+        def result_rank(item):
+            return source_priority({'provider':'PeerTube','title':item.get('name'),
+                'description':item.get('description'),'language':item.get('language'),
+                'duration_seconds':item.get('duration'),'source_content_date':item.get('originallyPublishedAt'),
+                'source_date_basis':'originally_published'})
+        items=sorted(items,key=result_rank)
+    else:
+        items=sorted(items,key=lambda x:language_state(x.get('language'))!='english')
+    for item in items[:14]:
         url = item.get('url', '')
         p = u.urlsplit(url)
         uuid = item.get('uuid', '')
@@ -694,7 +726,7 @@ def peertube(query, api, *, recent_only=False):
         title = detail.get('name') or item.get('name') or ''
         description = detail.get('description') or item.get('description') or ''
         original_date = detail.get('originallyPublishedAt')
-        if recent_only and not fresh_source({'provider':'PeerTube','title':title,'source_content_date':original_date,'source_date_basis':'originally_published'}):
+        if recent_only and (known_soundtrack_or_repost(title, description) or not fresh_source({'provider':'PeerTube','title':title,'source_content_date':original_date,'source_date_basis':'originally_published'})):
             continue
         if (language_state(language) == 'other' or unknown_language_risk(title, description, language)
                 or archive_unverified_copy(title, url)):
@@ -734,7 +766,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None, rec
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = ('public-media-recent-v1' if recent_only else ('public-media-v13' if provider.__name__ == 'archive' else 'public-media-v7'))
+        cache_version = (('public-media-recent-v2' if provider.__name__=='peertube' else 'public-media-recent-v1') if recent_only else ('public-media-v13' if provider.__name__ == 'archive' else 'public-media-v7'))
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)
