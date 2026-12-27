@@ -44273,6 +44273,88 @@
       "created_at": "2026-12-27T22:25:42.325252+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a206fc278f5d8463": {
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T22:41:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T23:01:53.742294+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a206fc278f5d8463",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:02:33.666062+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d04d348d65335fd3": {
+      "title": "Trump says he asked Eisenkot to normalize ties with Syria, backs Hezbollah strike - Ynetnews",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yejFHem1jX2h2ZXdWZjVfbGFMa1piU3p1dzVkUHZacG5hUlJpdVo0SWlpeGc1QXR3SVlvYS1hNVJFdC13RjRaZVQ3MUxqZjV1RFV1UHZB?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T21:21:40+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T23:02:27.959459+00:00",
+      "id": "d04d348d65335fd3",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:02:33.991573+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "2481c295ce70ce76": {
+      "title": "Arteta unhappy with 'messy' Arsenal performance",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T21:50:09+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T23:02:23.476791+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2481c295ce70ce76",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:02:34.164741+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a67b11a2da573303": {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T21:12:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T23:02:24.843986+00:00",
+      "id": "a67b11a2da573303",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:02:34.414411+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "31923e38d8cb89f2": {
+      "title": "Lauren Boebert slams ‘well-behaved women’ on Fox News as she reveals why she quit Congress - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZ0pDLWR3bzZZbjZaenY2LUNld0t0c2puVEpHUEVhT2FMM1pNNU9kUUFHT2NjRk5TcldBR1Qtdl9tYy1UQktxQlVObG9TTDBQUkJTZzQxUUI2bVpaYmpxdzViVW4zdlV1cWNQUHRuNjdIS1Y2Q0ZTZjZzamxNUDU5c01UakU5Q2I3QmlrVDFEalE0UVBKQkQzUnNIVUlDX244dUpVUTFpSEd3VzFOaDgwd1N4bkhGUDRXeTZnVnYtWG9veVBCMmw5NFJRcGtBSHU4YTNhNVZUM3h0ME9KZ3dvZ1psWW0?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T19:57:49+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T23:02:31.056554+00:00",
+      "id": "31923e38d8cb89f2",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:02:34.804969+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -44280,11 +44362,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T22:25:42.407667+00:00",
+    "started_at": "2026-12-27T23:02:34.878000+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -44299,31 +44381,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 18,
-          "records": 11,
+          "empty": 20,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -44332,14 +44414,14 @@
       },
       "categories_attempted": {},
       "categories_searched": {
-        "sports": 4,
-        "president": 4,
-        "world_news": 4,
+        "culture": 4,
+        "movies": 4,
+        "creators": 4,
+        "sports": 3,
+        "president": 3,
         "music": 3,
-        "creators": 3,
-        "science": 3,
-        "movies": 3,
-        "culture": 3
+        "world_news": 3,
+        "science": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -44353,11 +44435,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 2,
+    "missing_primary_footage": 5,
     "categories_deferred": [
-      "sports"
+      "president"
     ],
-    "finished_at": "2026-12-27T22:25:45.985151+00:00",
+    "finished_at": "2026-12-27T23:04:01.201575+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44809,7 +44891,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -45398,20 +45480,20 @@
       "radar": true
     },
     {
-      "query": "lawmakers warn trump against unauthorized",
-      "category": "president",
-      "title": "US lawmakers warn Trump against 'unauthorized military action' in Cuba",
-      "published_at": "2026-12-27T18:38:37+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWgtZ3pEOEFHV0ZDU01lWF8zdVJWNGI5RU16MnFLanNxbkQ5SjVUTXZDUHV5ZmI3R1IxZ3pNaTJZeUVJbWV2dTI0MTV0OWpGUlpDQ0hNUThweWZ3LXB1eHRheHF3ZjFkUjEyeWUzb0xScE55S3o4di1nS3hvd0wxNndPU2RjQXpBWExJZGVFUGEyMDRYMjFjRW5aeVhZa2s3TW55V3VoSnNYQQ?oc=5",
+      "query": "gaza doctor hussam abu safia",
+      "category": "world_news",
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "published_at": "2026-12-27T22:41:07+00:00",
+      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "houthis launch ballistic missiles drones",
-      "category": "world_news",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "published_at": "2026-12-27T20:37:26+00:00",
-      "research_url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "query": "trump says asked eisenkot normalize",
+      "category": "president",
+      "title": "Trump says he asked Eisenkot to normalize ties with Syria, backs Hezbollah strike",
+      "published_at": "2026-12-27T21:21:40+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yejFHem1jX2h2ZXdWZjVfbGFMa1piU3p1dzVkUHZacG5hUlJpdVo0SWlpeGc1QXR3SVlvYS1hNVJFdC13RjRaZVQ3MUxqZjV1RFV1UHZB?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -45434,6 +45516,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 4,
+  "trend_query_cursor": 7,
   "radar_generic_rejections": 5
 }
