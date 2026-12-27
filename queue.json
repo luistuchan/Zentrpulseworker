@@ -42058,17 +42058,51 @@
       "created_at": "2026-12-27T09:09:30.165850+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "e6fda456d70cec3f": {
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T09:18:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T09:18:56.995894+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e6fda456d70cec3f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:19:40.454456+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8303dbcddd6d68cb": {
+      "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T09:00:30+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T09:19:01.918686+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8303dbcddd6d68cb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:19:40.668170+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T09:14:28.875261+00:00",
+    "started_at": "2026-12-27T09:19:40.731279+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42083,35 +42117,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
-          "consecutive_service_failures": 0
+          "empty": 15,
+          "records": 11
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -42134,7 +42165,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T09:15:27.688646+00:00",
+    "missing_primary_footage": 2,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-27T09:19:42.152716+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42586,6 +42621,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
