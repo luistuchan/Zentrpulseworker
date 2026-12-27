@@ -43455,6 +43455,123 @@
       "created_at": "2026-12-27T18:08:28.991590+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "15fa71371c2babe2": {
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T18:04:36+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T18:12:58.726743+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "15fa71371c2babe2",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:34.347919+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "aa88425a5e318aac": {
+      "title": "The United States is already taking positions regarding Cuba: the Pentagon mobilizes some twenty military aircraft - MARCA",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHVMd3M3R1NSZy1TdEQzV3BUQWs2MTZvYnRkY0x1OEtIMUp2WExZY0pBekF6ZGt1OW5CYWRDa1JTM0Q5Rm00UjJxaGF2aDBjMVVEdDNLQlozYnNlUXVIY2U0SXM5MElncEpmZml1aU5POF9qbF85QXlYNWpnalYtZjIwNHZxWkVZaFF1X0F0MnRFcERpM25DcHZuV09DcjdMLVhTYkpueVYyOGJlMGJXdnpCRnZaaDJ6LXViUm5CWjR1NHlDcHkwT2cxTERlOEJ0Z1phWWRVQTlHQzM1MG1FMGxmSHZNY0VwNkp2Mzk4dEptb2cyUnV0eHJIMVJWTHVWcGfSAYICQVVfeXFMTmRlc1VNdmpTTkZ4eUlZdHhsNGN6OUU2TEJkUWlWMUxpMGNoazI2Y09tWlpCRUJDYVMzVHkwNlRDbjlmT0FyLXkzbmtSNlUwUG1mV2JRUjB3ZmRjc0hvODRJM0otNXZnOUxVSkM2ZlZLZEpWUERiN0ZLZXNtN3hmeTJTLThySkFfQUJPdU12RzgxWjVIZEZWcUJOOVp3SDA1TVNMdWMzSE1HZkpxOGpEWXp6XzFfcS1BZ1AwQ3k0SnlkclJiazRVWFB3NlFldGVaNnFsT29OTFM0Y2tyckVDbjR5TmVndmdmNzNNSk9rN1R1eDBoUWNFYXNYYWdON1dqM1F3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:45:47+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T18:13:33.540561+00:00",
+      "id": "aa88425a5e318aac",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:34.690964+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4e27e5b6ff8b537f": {
+      "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+      "category": "movies",
+      "source_urls": [
+        "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T18:09:12+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T18:13:03.655844+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4e27e5b6ff8b537f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:34.978008+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8b7fbf75371c9546": {
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T18:07:23+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T18:13:21.497133+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8b7fbf75371c9546",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:35.205533+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "7627142462e86e75": {
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T18:01:45+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T18:12:58.859504+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7627142462e86e75",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:35.339455+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8da702cb13083761": {
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T17:59:10+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T18:12:59.019744+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8da702cb13083761",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:35.501527+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "392386e3f8a568f6": {
+      "title": "Iran seeks equal-footing talks with US - New Age BD",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02UFIwUENERjZwTVd6OU1abTlMVVFtVnB2Z00zcmJHbVVrY2o5bEIyOEVhLW9qNXNjaE9EVmo5cUdKbGJzRGFSUUtJMEhoX3Q3Wk4xQWRITTNEcE1vN0dCbzRQaGpwUQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T07:24:01+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T18:13:32.198892+00:00",
+      "id": "392386e3f8a568f6",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T18:13:35.669940+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43462,11 +43579,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T18:08:29.084435+00:00",
+    "started_at": "2026-12-27T18:13:35.747410+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43484,14 +43601,15 @@
       "search_records": 12,
       "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "trend_source_not_current": 1,
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 27,
           "cached": 0,
           "errors": 0,
-          "empty": 20,
+          "empty": 17,
           "records": 12,
           "consecutive_service_failures": 0
         },
@@ -43514,13 +43632,13 @@
       },
       "categories_attempted": {},
       "categories_searched": {
+        "sports": 4,
+        "world_news": 4,
         "president": 4,
-        "movies": 4,
-        "creators": 4,
-        "sports": 3,
         "music": 3,
-        "world_news": 3,
+        "creators": 3,
         "science": 3,
+        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43532,14 +43650,14 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 0,
+      "trend_records": 1,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 6,
+    "missing_primary_footage": 7,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T18:09:46.267582+00:00",
+    "finished_at": "2026-12-27T18:15:33.796926+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43991,7 +44109,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44580,33 +44698,33 @@
       "radar": true
     },
     {
-      "query": "funeral held hezbollah commander killed",
+      "query": "ethiopia insists rsf didn launch",
       "category": "world_news",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "published_at": "2026-12-27T17:51:10+00:00",
-      "research_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "published_at": "2026-12-27T18:04:36+00:00",
+      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "iran nuclear activities are stronger",
+      "query": "united states already taking positions",
       "category": "president",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "published_at": "2026-12-27T13:42:06+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
+      "title": "The United States is already taking positions regarding Cuba: the Pentagon mobilizes some twenty military aircraft",
+      "published_at": "2026-12-27T15:45:47+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHVMd3M3R1NSZy1TdEQzV3BUQWs2MTZvYnRkY0x1OEtIMUp2WExZY0pBekF6ZGt1OW5CYWRDa1JTM0Q5Rm00UjJxaGF2aDBjMVVEdDNLQlozYnNlUXVIY2U0SXM5MElncEpmZml1aU5POF9qbF85QXlYNWpnalYtZjIwNHZxWkVZaFF1X0F0MnRFcERpM25DcHZuV09DcjdMLVhTYkpueVYyOGJlMGJXdnpCRnZaaDJ6LXViUm5CWjR1NHlDcHkwT2cxTERlOEJ0Z1phWWRVQTlHQzM1MG1FMGxmSHZNY0VwNkp2Mzk4dEptb2cyUnV0eHJIMVJWTHVWcGfSAYICQVVfeXFMTmRlc1VNdmpTTkZ4eUlZdHhsNGN6OUU2TEJkUWlWMUxpMGNoazI2Y09tWlpCRUJDYVMzVHkwNlRDbjlmT0FyLXkzbmtSNlUwUG1mV2JRUjB3ZmRjc0hvODRJM0otNXZnOUxVSkM2ZlZLZEpWUERiN0ZLZXNtN3hmeTJTLThySkFfQUJPdU12RzgxWjVIZEZWcUJOOVp3SDA1TVNMdWMzSE1HZkpxOGpEWXp6XzFfcS1BZ1AwQ3k0SnlkclJiazRVWFB3NlFldGVaNnFsT29OTFM0Y2tyckVDbjR5TmVndmdmNzNNSk9rN1R1eDBoUWNFYXNYYWdON1dqM1F3?oc=5",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "box office werwulf earns impressive",
+      "query": "box office artificial generates third",
       "category": "movies",
-      "title": "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
-      "published_at": "2026-12-27T17:44:13+00:00",
-      "research_url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+      "published_at": "2026-12-27T18:09:12+00:00",
+      "research_url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
       "priority": 0,
       "radar": false
     }
   ],
-  "trend_query_cursor": 6,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5
 }
