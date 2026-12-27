@@ -43638,6 +43638,23 @@
       "created_at": "2026-12-27T19:09:12.231497+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d763b15af017cfa3": {
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T18:46:51+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T19:13:52.290890+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "d763b15af017cfa3",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:14:26.611898+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43645,11 +43662,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T19:09:12.316878+00:00",
+    "started_at": "2026-12-27T19:14:26.679995+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43664,18 +43681,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
           "calls": 27,
           "cached": 0,
           "errors": 0,
-          "empty": 18,
-          "records": 11,
+          "empty": 20,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -43697,13 +43714,13 @@
       },
       "categories_attempted": {},
       "categories_searched": {
-        "president": 4,
+        "creators": 4,
+        "sports": 4,
         "world_news": 4,
-        "movies": 4,
-        "sports": 3,
+        "president": 3,
         "music": 3,
-        "creators": 3,
         "science": 3,
+        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43718,11 +43735,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 1,
     "categories_deferred": [
-      "sports"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T19:11:10.555456+00:00",
+    "finished_at": "2026-12-27T19:15:37.481430+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44174,7 +44191,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44763,20 +44780,20 @@
       "radar": true
     },
     {
+      "query": "rival protests erupt bangladesh over",
+      "category": "world_news",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "published_at": "2026-12-27T18:46:51+00:00",
+      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "priority": 0,
+      "radar": false
+    },
+    {
       "query": "top house democrat warns against",
       "category": "president",
       "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
       "published_at": "2026-12-27T18:32:51+00:00",
       "research_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHpTNklqd2lDWWduTGRkdkcwWmE1Ukc3c3JNRVFyaEhpNDBrVDQtSDRFYldRUzJuZmtfMG1BZlJjR2pBOHJvN0tIazU2Y1lubGtmOHJFV01kaHplZG5abEMwZjQxS2dveEJVWldDRmFkdFc1bF8yam9melBsU0dwX3pXZGdyNm10RkY5R0k4Ym9IWVk3eXNGUzJmVlhTTmFZZ0lHdHpQRzUwdzRMdFNhU0NGWjlOaFNjY0E?oc=5",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "wartime budget leaves iranian workers",
-      "category": "world_news",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "published_at": "2026-12-27T17:54:48+00:00",
-      "research_url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
@@ -44790,6 +44807,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 5,
+  "trend_query_cursor": 3,
   "radar_generic_rejections": 5
 }
