@@ -26,6 +26,12 @@ class VerifiedActionStoryTests(unittest.TestCase):
         wrong=copy.deepcopy(self.record);wrong['scenes'][2]['narration']='made-up story'
         with self.assertRaises(w.Hold): action.validate_recipe(wrong,w)
 
+    def test_veto_or_missing_story_arc_is_rejected(self):
+        for change in ({'editorial_veto':'review rejected actual edit'},{'story_arc':{}}):
+            bad={**self.record,**change}
+            with patch.object(p,'dvids_catalog',return_value=[bad]):
+                with self.assertRaises(w.Hold): action.validate_recipe(bad,w)
+
     def test_no_repeated_visuals_or_fake_transitions(self):
         with self.assertRaises(w.Hold):action.variation([b'\x01'*32]*6,w)
         self.assertEqual(len(action.variation([bytes([i*30])*32 for i in range(6)],w)),5)
@@ -75,6 +81,8 @@ class VerifiedActionStoryTests(unittest.TestCase):
         import json
         records=json.loads((Path(p.__file__).parent/'assets'/'editorial_sources.json').read_text())['sources']
         mixed=copy.deepcopy(next(r for r in records if 'original speech' in r.get('source_audio_verified','')))
+        mixed.pop('editorial_veto',None)
+        mixed['story_arc']=copy.deepcopy(self.record['story_arc'])
         mixed['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
         with patch.object(p,'dvids_catalog',return_value=[mixed]):
             self.assertEqual(action.validate_recipe(mixed,w),mixed)
@@ -89,6 +97,8 @@ class VerifiedActionStoryTests(unittest.TestCase):
         import json
         records=json.loads((Path(p.__file__).parent/'assets'/'editorial_sources.json').read_text())['sources']
         record=copy.deepcopy(next(r for r in records if 'original speech' in r.get('source_audio_verified','')))
+        record.pop('editorial_veto',None)
+        record['story_arc']=copy.deepcopy(self.record['story_arc'])
         record['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
         modes=[s.get('audio_mode','narration') for s in record['scenes']]
         durations=[s['end']-s['start'] if mode=='original' else 4 for s,mode in zip(record['scenes'],modes)]

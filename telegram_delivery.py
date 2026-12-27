@@ -235,6 +235,10 @@ def deliver(state):
         # Recheck real pixels and playback geometry immediately before upload,
         # including previously generated drafts submitted via manual delivery.
         w.framing_quality(video)
+        import speech_integrity
+        if not speech_integrity.verified(review):
+            problems.append('Final rendered speech integrity missing or failed; regenerate before delivery')
+            continue
         caption, replies = post_caption(review, review_path.parent / 'caption.txt')
         music_note = soundtrack.review_note(review.get('soundtrack'))
         if music_note:

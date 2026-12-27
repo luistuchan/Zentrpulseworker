@@ -35,7 +35,16 @@ def validate_recipe(media, api):
     record = catalog_record(media)
     if not record:
         raise api.Hold('Action story requires an exact, currently checked first-party recipe')
+    if record.get('editorial_veto'):
+        raise api.Hold('Action story rejected in actual finished-video editorial review')
     scenes = record.get('scenes', [])
+    arc=record.get('story_arc',{})
+    phases=[arc.get(k) for k in ('setup','development','resolution')]
+    if (not all(isinstance(part,list) and part for part in phases)
+            or [sid for part in phases for sid in part]!=[scene.get('id') for scene in scenes]
+            or not all(isinstance(arc.get(k),str) and len(arc[k].split())>=5
+                       for k in ('visible_setup','visible_development','visible_resolution'))):
+        raise api.Hold('Action story requires explicitly reviewed visible setup, developing action and resolution')
     facts = record.get('facts', {})
     window = record.get('duration_window')
     if (not isinstance(window,list) or len(window)!=2 or not all(type(x) in (int,float) for x in window)
@@ -191,6 +200,10 @@ def render_verified(entry, record, source, folder, target, *, api):
     entry['action_timing']={'scene_seconds':[round(n,3) for _,n in timings],
                             'natural_narration_seconds':round(target_duration,3),
                             'accepted_seconds':[lower,upper],'recipe_sha256':recipe_hash(record)}
+    phase_lengths=[sum(n for scene,(_,n) in zip(scenes,timings) if scene['id'] in record['story_arc'][phase])
+                   for phase in ('setup','development','resolution')]
+    if phase_lengths[0] > target_duration*.40 or phase_lengths[1] < target_duration*.25 or phase_lengths[2] < target_duration*.20:
+        raise api.Hold('Action story pacing lacks visible development or resolution; no extended setup or filler')
     if not lower <= target_duration <= upper:
         raise api.Hold(TIMING_HOLD)
     pixel_differences=variation([signature(source,s['start']+n/2,api) for s,(_,n) in zip(scenes,timings)],api)
@@ -250,6 +263,8 @@ def render_verified(entry, record, source, folder, target, *, api):
     if not verify_delivery_manifest(review,api):
         out.unlink(missing_ok=True)
         raise api.Hold('Action delivery contract did not validate after render')
+    import speech_integrity
+    speech_integrity.ensure(review,out,api)
     api.atomic_json(out.parent/'review.json',review)
     corroboration='\nFacts: '+record['fact_source_url'] if record.get('fact_source_url') else ''
     (out.parent/'caption.txt').write_text(record['title']+'\n\n'+record['description']+corroboration+'\n\nCredit: '+record['creator']+'\nOriginal video: '+record['attribution_url']+'\nLicense: '+record['license_url']+'\n'+public_media.DVIDS_DISCLAIMER+'\n')

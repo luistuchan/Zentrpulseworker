@@ -169,7 +169,7 @@ def verified_dvids_source(media):
 
 def verified_dvids_candidates(api, *, excluded_urls=()):
     for media in dvids_catalog()[:12]:
-        if not verified_dvids_source(media) or media['source_url'] in excluded_urls:
+        if media.get('editorial_veto') or not verified_dvids_source(media) or media['source_url'] in excluded_urls:
             continue
         try:
             raw, final, _ = api.http(media['embed_url'], limit=500_000, retries=0)

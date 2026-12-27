@@ -121,7 +121,24 @@
       "duration_window": [
         16,
         30
-      ]
+      ],
+      "story_arc": {
+        "setup": [
+          "s01"
+        ],
+        "development": [
+          "s02",
+          "s03",
+          "s04"
+        ],
+        "resolution": [
+          "s05",
+          "s06"
+        ],
+        "visible_setup": "Stranded vessel below the rescue aircraft.",
+        "visible_development": "Basket is retrieved upward from the flooding vessel and brought toward the helicopter.",
+        "visible_resolution": "The dog is physically visible being hoisted in the rescue basket; retrieval is shown, not just described."
+      }
     },
     {
       "provider": "DVIDS verified editorial",
@@ -296,7 +313,8 @@
             }
           ]
         }
-      ]
+      ],
+      "editorial_veto": "Dec 26 actual output review: opening spends most of the setup on the hatch/diver; limited development; routine greeting and thanks are not a strong standalone resolution. Do not reuse this edit."
     }
   ]
 }

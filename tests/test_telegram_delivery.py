@@ -23,7 +23,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             state = {'jobs': {}}
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
-                 patch.object(tg.w, 'framing_quality', return_value={'matte_check': 'passed'}), \
+                 patch.object(tg.w, 'framing_quality', return_value={'matte_check': 'passed'}), patch('speech_integrity.verified', return_value=True), \
                  patch.object(tg, 'upload', return_value={'ok': True, 'result': {'message_id': 7, 'video': {'file_id': 'test'}}}) as send:
                 self.assertEqual(tg.deliver(state), 1)
                 self.assertEqual(tg.deliver(state), 0)
@@ -72,7 +72,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             state = {'jobs': {}}
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
-                 patch.object(tg.w, 'framing_quality'), \
+                 patch.object(tg.w, 'framing_quality'), patch('speech_integrity.verified', return_value=True), \
                  patch.object(tg, 'upload', side_effect=[tg.w.Hold('Unconfirmed'),
                     {'ok': True, 'result': {'message_id': 8, 'video': {'width': 1080, 'height': 1920}}}]) as send:
                 with self.assertRaises(tg.w.Hold):
@@ -112,7 +112,7 @@ class TelegramDeliveryTests(unittest.TestCase):
             video_receipt = {'ok': True, 'result': {'message_id': 7, 'video': {'width': 1080, 'height': 1920}}}
             with patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': '1:test', 'TELEGRAM_CHAT_ID': '2'}), \
                  patch.object(tg.w, 'OUTPUT', root / 'output'), patch.object(tg.w, 'STATE', root / 'state'), \
-                 patch.object(tg.w, 'framing_quality'), patch.object(tg, 'upload', return_value=video_receipt) as send, \
+                 patch.object(tg.w, 'framing_quality'), patch('speech_integrity.verified', return_value=True), patch.object(tg, 'upload', return_value=video_receipt) as send, \
                  patch.object(tg, 'send_caption_reply', side_effect=[{'ok': False, 'error_code': 429},
                      {'ok': True, 'result': {'message_id': 8}}]) as reply:
                 with self.assertRaises(tg.w.Hold):
