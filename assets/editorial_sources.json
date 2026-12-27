@@ -855,7 +855,7 @@
             0.55,
             0.6
           ],
-          "narration": "Their act ended with something much stranger than a normal flip.",
+          "narration": "The final trick was much stranger than a normal flip.",
           "claim_id": "f2",
           "visual": "One tumbles between two acrobats performing handstands."
         },
@@ -867,7 +867,7 @@
             0.78,
             0.48
           ],
-          "narration": "One acrobat sat above four stacked tables.",
+          "narration": "He sat in a chair above four tables.",
           "claim_id": "f3",
           "visual": "Original camera cut reveals performer seated in a chair atop the stacked tables."
         },
@@ -929,7 +929,17 @@
       "archive_mirror_legacy_item": "http://memory.loc.gov/cgi-bin/query/r?ammem/varstg:@field(NUMBER(4005))",
       "archive_mirror_publication": "11 March 1920",
       "archive_mirror_collection": "AFI/Peters (S.E.) Collection of the Library of Congress",
-      "archive_mirror_creator": "Commonwealth Pictures Corp.; Spanuth, Hans A. (producer)"
+      "archive_mirror_creator": "Commonwealth Pictures Corp.; Spanuth, Hans A. (producer)",
+      "speech_revision": {
+        "previous_recipe_sha256": "cafbb6edbe050641791c489f0db0300925217e4c2c36401e02fa94bc7c000337",
+        "blocker": "Final speech integrity: missing or mismatched words at 3.36s; reject draft rather than deliver",
+        "corrected_scene_ids": [
+          "s02",
+          "s03"
+        ],
+        "failed_output_sha256": "332c130d830b07475fd64d7032758565e38ccf6f4d90894f8d9c4806e9126160",
+        "reason": "Actual production #400 final speech audit: Their/They're and stacked/stack mismatches. Use unambiguous factual phrasing; preserve actual footage and exact final word gate."
+      }
     }
   ]
 }

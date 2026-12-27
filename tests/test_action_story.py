@@ -117,3 +117,59 @@ class VerifiedActionStoryTests(unittest.TestCase):
             self.assertTrue(action.verify_delivery_manifest(review,w))
             review['quality']['audio_modes']=['narration']*n
             self.assertFalse(action.verify_delivery_manifest(review,w))
+
+    def test_reopen_only_exact_reviewed_speech_revision_once(self):
+        prior=copy.deepcopy(self.record)
+        revised=copy.deepcopy(prior)
+        revised['scenes'][1]['narration']='The rescue helicopter lifted the basket away from the water.'
+        blocker='Final speech integrity: missing or mismatched words at 3.36s; reject draft rather than deliver'
+        revised['speech_revision']={'previous_recipe_sha256':action.recipe_hash(prior),
+            'blocker':blocker,'corrected_scene_ids':[prior['scenes'][1]['id']],
+            'failed_output_sha256':'a'*64,'reason':'Unambiguous factual wording after reviewed speech mismatch.'}
+        job={'id':'speech-held','category':'local_fallback','content_type':action.CONTENT_TYPE,
+             'status':'HOLD','blocker':blocker,'attempts':1,'media':prior,
+             'action_timing':{'recipe_sha256':action.recipe_hash(prior)}}
+        with patch.object(p,'dvids_catalog',return_value=[revised]):
+            q={'jobs':{job['id']:job}}
+            self.assertEqual(action.requeue_corrected_speech(q,w),1)
+            self.assertTrue(job['action_speech_reopened'])
+            self.assertTrue(job['editorial_recheck_pending'])
+            self.assertEqual(job['status'],'WAITING')
+            self.assertEqual(job['attempts'],1)
+            self.assertEqual(job['media']['scenes'],revised['scenes'])
+            job.update(status='HOLD',blocker=blocker)
+            self.assertEqual(action.requeue_corrected_speech(q,w),0)
+            # No retry for already delivered, exhausted, unrelated, or
+            # hash-mismatched material even if a new recipe exists.
+            base={**job,'media':prior,'action_speech_reopened':False}
+            for field,value in [('completed_at','2026-12-27'),('video_sha256','delivered'),
+                               ('attempts',5),('blocker',action.TIMING_HOLD),
+                               ('action_timing',{'recipe_sha256':'bad'})]:
+                self.assertEqual(action.requeue_corrected_speech({'jobs':{'bad':{**base,field:value}}},w),0)
+        for change in ('facts','range','original'):
+            bad=copy.deepcopy(revised)
+            if change=='facts':bad['facts']['f1']='invented'
+            if change=='range':bad['scenes'][1]['start']+=.25
+            if change=='original':bad['scenes'][1]['audio_mode']='original'
+            with patch.object(p,'dvids_catalog',return_value=[bad]):
+                self.assertEqual(action.requeue_corrected_speech({'jobs':{'bad':{**base}}},w),0)
+
+    def test_speech_repair_uses_existing_bounded_production_route(self):
+        prior=copy.deepcopy(self.record);revised=copy.deepcopy(prior)
+        revised['scenes'][1]['narration']='The rescue helicopter lifted the basket away from the water.'
+        blocker='Final speech integrity: missing or mismatched words at 3.36s; reject draft rather than deliver'
+        revised['speech_revision']={'previous_recipe_sha256':action.recipe_hash(prior),
+            'blocker':blocker,'corrected_scene_ids':[prior['scenes'][1]['id']],
+            'failed_output_sha256':'b'*64,'reason':'Verified actual speech mismatch.'}
+        import hashlib
+        ident=hashlib.sha256(('local-fallback:'+prior['source_url']).encode()).hexdigest()[:16]
+        s=state()
+        s['jobs'][ident]={'id':ident,'category':'local_fallback','content_type':action.CONTENT_TYPE,'status':'HOLD',
+                         'blocker':blocker,'attempts':1,'media':prior,
+                         'action_timing':{'recipe_sha256':action.recipe_hash(prior)}}
+        with tempfile.TemporaryDirectory() as tmp,patch.object(w,'STATE',Path(tmp)),patch.object(p,'dvids_catalog',return_value=[revised]),patch.object(p,'verified_dvids_candidates',return_value=iter([])),patch.object(p,'discover',return_value=iter([])),patch.object(action,'render',side_effect=w.Hold('fixture')) as render:
+            w.produce_local_fallback(s,30,time.monotonic()+60,api=w,max_attempts=1)
+            self.assertEqual(s['last_run']['attempted_ids'],[ident])
+            self.assertEqual(s['jobs'][ident]['attempts'],2)
+            self.assertEqual(render.call_count,1)
+            self.assertEqual(s['jobs'][ident]['media']['scenes'],revised['scenes'])

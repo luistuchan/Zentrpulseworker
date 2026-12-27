@@ -146,6 +146,64 @@ def requeue_corrected_timing(state, api):
     return count
 
 
+def requeue_corrected_speech(state, api):
+    """Reopen a specific, independently reviewed speech-held recipe once.
+
+    The original evidence, visual timing ranges and all other source metadata
+    must be identical. Only explicitly identified misrecognized narration lines
+    can change. This does not alter the final speech-check threshold or retry
+    an ordinary failed/previously delivered source.
+    """
+    count=0
+    for job in state.get('jobs',{}).values():
+        if (job.get('category')!='local_fallback' or job.get('content_type')!=CONTENT_TYPE
+                or job.get('status')!='HOLD' or not str(job.get('blocker','')).startswith('Final speech integrity:')
+                or job.get('attempts',0)>=5 or job.get('completed_at') or job.get('video_sha256')
+                or job.get('action_speech_reopened')):
+            continue
+        old=job.get('media',{})
+        for record in public_media.dvids_catalog():
+            revision=record.get('speech_revision')
+            if not isinstance(revision,dict) or record.get('format')!='action_story':
+                continue
+            if (old.get('source_url')!=record.get('source_url')
+                    or old.get('source_sha256')!=record.get('source_sha256')
+                    or revision.get('blocker')!=job.get('blocker')
+                    or revision.get('previous_recipe_sha256')!=job.get('action_timing',{}).get('recipe_sha256')
+                    or any(old.get(k)!=v for k,v in record.items() if k not in ('scenes','speech_revision'))):
+                continue
+            # Bind the old exact catalog hash, rather than relying on matching
+            # names alone. Source bounds, visual descriptions and facts cannot change.
+            old_scenes=old.get('scenes',[]);new_scenes=record.get('scenes',[])
+            if len(old_scenes)!=len(new_scenes):
+                continue
+            changed=[]
+            valid=True
+            for before,after in zip(old_scenes,new_scenes):
+                if ({k:v for k,v in before.items() if k!='narration'}!={k:v for k,v in after.items() if k!='narration'}):
+                    valid=False;break
+                if before.get('narration')!=after.get('narration'):
+                    if after.get('audio_mode','narration')!='narration' or not before.get('narration') or not after.get('narration'):
+                        valid=False;break
+                    changed.append(after['id'])
+            if not valid or not changed or changed!=revision.get('corrected_scene_ids'):
+                continue
+            # Preserve the catalog's canonical numeric types. Queue transport
+            # may serialize 168.0 as 168 while leaving its value unchanged.
+            old_recipe={k:v for k,v in record.items() if k!='speech_revision'}
+            old_recipe['scenes']=[{**after,'narration':before.get('narration')} for before,after in zip(old_scenes,new_scenes)]
+            if recipe_hash(old_recipe)!=revision.get('previous_recipe_sha256'):
+                continue
+            try: validate_recipe(record,api)
+            except api.Hold: continue
+            job.update(media={**record,'rights_confirmed':True,'rights_note':old.get('rights_note','Verified item; review before posting')},
+                       status='WAITING',blocker='Corrected the exact speech-held narration lines; final MP4 speech must verify',
+                       action_speech_reopened=True,editorial_recheck_pending=True)
+            count+=1
+            break
+    return count
+
+
 def signature(source, at, api, fixed_roi=None, archive_filter=''):
     # Compare actual source pixels, not filenames, subtitle changes or shot IDs.
     data = api.run(['ffmpeg','-v','error','-ss',f'{at:.3f}','-i',str(source),
