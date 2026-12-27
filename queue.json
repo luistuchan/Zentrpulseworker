@@ -42185,7 +42185,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T10:09:30.145650+00:00",
+    "started_at": "2026-12-27T10:15:05.761351+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42200,18 +42200,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42251,11 +42251,7 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 5,
-    "categories_deferred": [
-      "sports"
-    ],
-    "finished_at": "2026-12-27T10:10:44.358249+00:00",
+    "finished_at": "2026-12-27T10:16:55.870514+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42707,6 +42703,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
