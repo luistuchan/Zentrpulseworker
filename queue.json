@@ -44355,6 +44355,88 @@
       "created_at": "2026-12-27T23:02:34.804969+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "654ed3f6d8a40285": {
+      "title": "Trump says he won’t sign AI chips export control bill but it can become law without him - PBS",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T22:11:32+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T23:07:27.856756+00:00",
+      "id": "654ed3f6d8a40285",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:07:34.041261+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "e50f02a7e92bd371": {
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T23:01:46+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T23:07:21.232760+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "e50f02a7e92bd371",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:07:34.249409+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "aae54fa030b18175": {
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T23:01:18+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T23:07:20.858404+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "aae54fa030b18175",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:07:34.434126+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "cc25fa86ea1d9837": {
+      "title": "Trump claims Cuba is expanding its drone, missile arsenal - Anadolu Ajansı",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQTVHSFdpUU1raThoNVdZdG05SWQ2RnVaTGMzVENXNDFUNmMxZ1JQMFk4dG1jVUlhYWJJdFZPeFNQMGhyWTdMcnlFSVdiTlgtdHlORm9aSU1NbUllNTlBUFc3cnBMcnZzd1dVSUp1azNqNUwzcFdFcm81dkt3Vi1BUzdYaGhaa1JGUjB3ZlBuOExCbkNPUVh6UHRR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:57:56+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T23:07:29.983042+00:00",
+      "id": "cc25fa86ea1d9837",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:07:34.667263+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "29bee9463c905a21": {
+      "title": "Latest on US-Cuba tensions: Warship sighting, calls for 'restraint' - USA Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T19:19:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T23:07:30.775516+00:00",
+      "id": "29bee9463c905a21",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T23:07:34.898287+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -44362,11 +44444,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T23:02:34.878000+00:00",
+    "started_at": "2026-12-27T23:07:34.969256+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -44381,18 +44463,19 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 14,
+      "search_filtered": 14,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "trend_source_not_current": 3,
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 27,
           "cached": 0,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
+          "empty": 16,
+          "records": 14,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -44414,14 +44497,14 @@
       },
       "categories_attempted": {},
       "categories_searched": {
-        "culture": 4,
-        "movies": 4,
-        "creators": 4,
-        "sports": 3,
-        "president": 3,
+        "sports": 4,
+        "president": 4,
+        "world_news": 4,
         "music": 3,
-        "world_news": 3,
-        "science": 3
+        "creators": 3,
+        "science": 3,
+        "movies": 3,
+        "culture": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -44432,14 +44515,14 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 0,
+      "trend_records": 3,
       "trend_eligible": 0
     },
     "missing_primary_footage": 5,
     "categories_deferred": [
-      "president"
+      "sports"
     ],
-    "finished_at": "2026-12-27T23:04:01.201575+00:00",
+    "finished_at": "2026-12-27T23:08:59.667441+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44891,7 +44974,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -45480,20 +45563,20 @@
       "radar": true
     },
     {
+      "query": "trump says won sign chips",
+      "category": "president",
+      "title": "Trump says he won’t sign AI chips export control bill but it can become law without him",
+      "published_at": "2026-12-27T22:11:32+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+      "priority": 0,
+      "radar": false
+    },
+    {
       "query": "gaza doctor hussam abu safia",
       "category": "world_news",
       "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
       "published_at": "2026-12-27T22:41:07+00:00",
       "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "trump says asked eisenkot normalize",
-      "category": "president",
-      "title": "Trump says he asked Eisenkot to normalize ties with Syria, backs Hezbollah strike",
-      "published_at": "2026-12-27T21:21:40+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yejFHem1jX2h2ZXdWZjVfbGFMa1piU3p1dzVkUHZacG5hUlJpdVo0SWlpeGc1QXR3SVlvYS1hNVJFdC13RjRaZVQ3MUxqZjV1RFV1UHZB?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -45516,6 +45599,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 7,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5
 }
