@@ -42607,17 +42607,84 @@
       "created_at": "2026-12-27T13:22:40.572862+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b078e03a8c4445ae": {
+      "title": "Tracking the US warship spotted off Cuba",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T14:02:39+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T14:12:22.712617+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b078e03a8c4445ae",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:13:06.733650+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "53afcfcc5f7bd8c4": {
+      "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender - France 24",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnB5WFpBVG1hc1ZXUHpLWnBSejVNWUt4Q0NJRVN6Qk1WVnoySVRrYmNxbUxMM1RYc1FaMnBycHNhNUt6NnhvWXhfekFlWVp6ZGxGcFJ5X01oanc1dTh4ZjFOY0ZSRXpFamhabTluM0pQckU2cThqZ2lVY2NSaTMwVXNyN1YyNTRud3dHOGprYVF0Nkl0N0FoXzczU2NRdEhlblBPRA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:07:22+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T14:12:58.620333+00:00",
+      "id": "53afcfcc5f7bd8c4",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:13:07.011893+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "877563696dd900b5": {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:34:38+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T14:12:17.999150+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "877563696dd900b5",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:13:07.215072+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "3d6731d68d2ed630": {
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:09:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T14:12:22.908820+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3d6731d68d2ed630",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:13:07.411810+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T13:22:40.624776+00:00",
+    "started_at": "2026-12-27T14:13:07.477619+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42632,32 +42699,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11
+          "empty": 17,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42680,11 +42750,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 4,
     "categories_deferred": [
-      "world_news"
+      "president"
     ],
-    "finished_at": "2026-12-27T13:22:41.809324+00:00",
+    "finished_at": "2026-12-27T14:14:16.212521+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43136,6 +43206,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
