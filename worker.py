@@ -39,7 +39,7 @@ SOURCE_PIPELINE_VERSION = 6
 STOCK_PIPELINE_VERSION = 6
 SCRIPT_PIPELINE_VERSION = 4
 NARRATION_STYLE_VERSION = 4
-EDITORIAL_GATE_VERSION = 3
+EDITORIAL_GATE_VERSION = 4
 MAX_SHOT_SECONDS = 5.5
 NARRATION_TARGET_SECONDS = 5.35
 DEFAULT_NARRATOR_VOICE = "en-US-AndrewNeural"
@@ -2646,8 +2646,12 @@ def local_editorial_category(query='', media=None):
 
 
 def recent_editorial_categories(state, count=2):
-    finished = [j for j in state['jobs'].values() if j.get('completed_at')
-                and j.get('status') in ('REVIEW_REQUIRED', 'APPROVED', 'PUBLISHED')]
+    delivered_hashes = {r.get('video_sha256') for r in state.get('telegram_deliveries', {}).values()
+                        if r.get('status') == 'DELIVERED' and r.get('message_id') and r.get('video_sha256')}
+    # A stale or undelivered draft is not a category the audience actually saw.
+    finished = [j for j in state['jobs'].values() if j.get('completed_at') and
+                (j.get('status') in ('APPROVED', 'PUBLISHED') or
+                 (j.get('status') == 'REVIEW_REQUIRED' and j.get('video_sha256') in delivered_hashes))]
     finished.sort(key=lambda j: j['completed_at'], reverse=True)
     result = []
     for job in finished:
@@ -2678,6 +2682,8 @@ def local_fallback_eligible(media, query=''):
         return False
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
+            return False
+        if provider == 'Internet Archive' and public_media.archive_unverified_copy(media.get('title'), media.get('attribution_url')):
             return False
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
@@ -2710,6 +2716,62 @@ def local_fallback_eligible(media, query=''):
         return False
     return bool(title and (not query or public_media.relevant(query, title + ' ' + description))
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
+
+
+def recheck_undelivered_local_drafts(state, target, deadline, *, api, excluded_categories=()):
+    """Do not resend a stale draft; rerender only a currently eligible cached source.
+
+    Receipt-less prior attempts are not audience deliveries. Never retry an
+    uncertain Telegram receipt, an approved/published draft, or an old
+    artifact without current source and editorial evidence.
+    """
+    import clipper
+    receipt_hashes = {r.get('video_sha256') for r in state.get('telegram_deliveries', {}).values()
+                      if r.get('status') in ('DELIVERED', 'UNCONFIRMED')}
+    candidates = [j for j in state['jobs'].values() if j.get('category') == 'local_fallback'
+                  and j.get('status') == 'REVIEW_REQUIRED' and j.get('video_sha256')
+                  and j['video_sha256'] not in receipt_hashes and j.get('completed_at')
+                  and j.get('undelivered_recheck_version',0) < clipper.EDITORIAL_GATE_VERSION
+                  and j.get('attempts',0) < 5]
+    checked = 0
+    for job in sorted(candidates,key=lambda j:j['completed_at'],reverse=True):
+        if checked >= 3 or time.monotonic() >= deadline:
+            break
+        try:
+            if datetime.fromisoformat(job['completed_at']) < datetime.now(timezone.utc)-timedelta(hours=2):
+                continue
+        except (TypeError, ValueError):
+            continue
+        media = job.get('media', {})
+        if local_editorial_category(job.get('discovery_query'),media) in excluded_categories:
+            continue
+        checked += 1
+        job['undelivered_recheck_version'] = clipper.EDITORIAL_GATE_VERSION
+        job['prior_undelivered_draft'] = {'video_sha256': job['video_sha256'], 'completed_at':job['completed_at']}
+        folder = api.WORK / job['id']
+        try:
+            if not local_fallback_eligible(media,job.get('discovery_query','')) or not clipper.editorial_allowed(job):
+                raise Hold('Undelivered draft fails current source eligibility')
+            metadata = api.load(folder/'source.json',{})
+            transcript = api.load(folder/'transcript.json',{})
+            sha = metadata.get('sha256')
+            path = folder / str(metadata.get('filename','source.mp4'))
+            if (not sha or metadata.get('source_url') != media.get('source_url') or
+                    not path.is_file() or not path.resolve().is_relative_to(folder.resolve()) or
+                    transcript.get('source_sha256') != sha or transcript.get('language_verified') != 'en' or api.digest(path) != sha):
+                raise Hold('Undelivered draft lacks verified cached source for current revision')
+            words = clipper.normalize_asr_words(transcript.get('words',[]),api.duration(path),api)
+            words,_ = clipper.official_reference_captions(job,sha,words,folder,api)
+            clipper.editorial_highlight(words,max(12,target-4),api,(),None,folder,sha)
+        except (Hold,ValueError,TypeError,OSError) as exc:
+            job.update(status='HOLD', blocker=str(exc) if isinstance(exc,Hold) else 'Undelivered draft could not pass current cached source check')
+            continue
+        job.update(status='WAITING', blocker='Undelivered source passed current editorial recheck; rerender required',
+                   editorial_recheck_pending=True)
+        job.pop('completed_at',None)
+        job.pop('video_sha256',None)
+        return checked,1
+    return checked,0
 
 
 def recheck_cached_editorial_hold(state, target, deadline, *, api, excluded_categories=()):
@@ -2775,6 +2837,7 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api, excluded_cate
                     or not path.is_file() or not path.resolve().is_relative_to(folder.resolve())):
                 continue
             words = clipper.normalize_asr_words(transcript.get('words', []), api.duration(path), api)
+            words,_ = clipper.official_reference_captions(job,sha,words,folder,api)
             start, end, chosen, _ = clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
             if api.digest(path) != sha:
                 continue
@@ -2836,8 +2899,13 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     stats['categories_attempted'] = {}
     stats['categories_searched'] = {}
     stats['categories_deferred'] = sorted(excluded_categories)
-    stats['editorial_rechecks'], stats['editorial_reopened'] = recheck_cached_editorial_hold(
+    stats['undelivered_rechecks'], stats['undelivered_reopened'] = recheck_undelivered_local_drafts(
         state, target, deadline, api=api, excluded_categories=excluded_categories)
+    if stats['undelivered_reopened']:
+        stats['editorial_rechecks'],stats['editorial_reopened']=0,0
+    else:
+        stats['editorial_rechecks'], stats['editorial_reopened'] = recheck_cached_editorial_hold(
+            state, target, deadline, api=api, excluded_categories=excluded_categories)
     # Resume a temporary failure or specifically revalidated prior excerpt
     # before requesting new media. Do not recycle arbitrary held candidates.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()

@@ -342,7 +342,8 @@ class LocalFallbackTests(unittest.TestCase):
     def test_recent_science_output_blocks_repeat_science_even_under_other_query(self):
         s = state()
         s['jobs']['recent'] = {'category':'local_fallback','status':'REVIEW_REQUIRED',
-                               'editorial_category':'science','completed_at':'2026-12-26T22:00:00Z'}
+                               'editorial_category':'science','completed_at':'2026-12-26T22:00:00Z','video_sha256':'receipt-hash'}
+        s['telegram_deliveries'] = {'receipt':{'status':'DELIVERED','message_id':187,'video_sha256':'receipt-hash'}}
         s['local_source_bank'] = [{'query':'museum curator interview', 'media': media('science',
             title='NOAA Ocean Exploration eDNA', description='Museum curator interview about eDNA')},
             {'query':'sports interview','media':media('sports', title='Athlete sports interview',description='Sports interview')}]
@@ -372,3 +373,40 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertFalse(w.local_fallback_eligible(media(title='Discussion about adult film scenes')))
         self.assertFalse(w.local_fallback_eligible(media(title='Official music video')))
         self.assertTrue(w.local_fallback_eligible(media(title='Musician interview', description='Music producer interview')))
+
+    def test_undelivered_review_drafts_cannot_reset_category_cooldown(self):
+        s = state()
+        s['jobs'] = {'science':{'category':'local_fallback','editorial_category':'science','status':'REVIEW_REQUIRED',
+                               'completed_at':'2026-12-26T22:00:00Z','video_sha256':'delivered'},
+                     'culture':{'category':'local_fallback','editorial_category':'culture','status':'REVIEW_REQUIRED',
+                               'completed_at':'2026-12-26T22:10:00Z','video_sha256':'stale1'},
+                     'creator':{'category':'local_fallback','editorial_category':'creators','status':'REVIEW_REQUIRED',
+                               'completed_at':'2026-12-26T22:20:00Z','video_sha256':'stale2'}}
+        s['telegram_deliveries']={'receipt':{'status':'DELIVERED','message_id':1,'video_sha256':'delivered'}}
+        self.assertEqual(w.recent_editorial_categories(s),['science'])
+
+    def test_undelivered_draft_revalidates_source_and_never_retries_uncertain_receipt(self):
+        from datetime import datetime,timezone
+        s=state()
+        candidate=media('legitimate')
+        bad=media('bad',title='Madonna Rollingstone Interview',license_url='https://creativecommons.org/publicdomain/zero/1.0/')
+        for jid,src,h in (('good',candidate,'old-good'),('bad',bad,'old-bad'),('uncertain',media('uncertain'),'old-uncertain')):
+            s['jobs'][jid]={'id':jid,'category':'local_fallback','content_type':'clipper','status':'REVIEW_REQUIRED',
+                'title':src['title'],'media':src,'video_sha256':h,'attempts':1,'completed_at':datetime.now(timezone.utc).isoformat()}
+        s['telegram_deliveries']={'uncertain':{'status':'UNCONFIRMED','video_sha256':'old-uncertain'}}
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            folder=root/'good';folder.mkdir()
+            source=folder/'source.mp4';source.write_bytes(b'fixture')
+            sha=w.digest(source)
+            w.atomic_json(folder/'source.json',{'source_url':candidate['source_url'],'filename':'source.mp4','sha256':sha})
+            words=[{'word':'word','start':i*.5,'end':(i+1)*.5} for i in range(30)]
+            w.atomic_json(folder/'transcript.json',{'source_sha256':sha,'language_verified':'en','words':words})
+            with patch.object(w,'WORK',root),patch.object(w,'duration',return_value=60), \
+                 patch.object(clipper,'editorial_highlight',return_value=(1,27,words,'fixture')):
+                checked,reopened=w.recheck_undelivered_local_drafts(s,30,time.monotonic()+60,api=w)
+        self.assertEqual(reopened,1)
+        self.assertEqual(s['jobs']['bad']['status'],'HOLD')
+        self.assertEqual(s['jobs']['good']['status'],'WAITING')
+        self.assertEqual(s['jobs']['good']['prior_undelivered_draft']['video_sha256'],'old-good')
+        self.assertEqual(s['jobs']['uncertain']['status'],'REVIEW_REQUIRED')

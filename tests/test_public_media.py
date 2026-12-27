@@ -158,3 +158,8 @@ class PublicMediaTests(unittest.TestCase):
         self.assertFalse(p.archive_mark_supported('Private documentary producer', 'Public domain'))
         self.assertFalse(p.archive_mark_supported('NOAA Ocean Exploration', 'Public domain https://noaa.gov.example.com/video'))
         self.assertFalse(p.archive_mark_supported('NOAA Ocean Exploration', 'Source https://oceanexplorer.noaa.gov/video'))
+
+    def test_archive_mirrored_commercial_interview_not_automatically_ingested(self):
+        self.assertTrue(p.archive_unverified_copy('Madonna & Maluma Rollingstone Interview','https://archive.org/details/example'))
+        self.assertTrue(p.archive_unverified_copy('Creator interview','https://archive.org/details/youtube-example'))
+        self.assertFalse(p.archive_unverified_copy('Original creator interview','https://archive.org/details/creator-original'))

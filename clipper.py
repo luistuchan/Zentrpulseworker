@@ -14,6 +14,7 @@ import re
 import sys
 import subprocess
 from statistics import median
+from difflib import SequenceMatcher
 import urllib.parse
 
 
@@ -453,6 +454,109 @@ def normalize_asr_words(words, seconds, api):
     return validate_words(clean, seconds, api)
 
 
+REFERENCE_CAPTION_VERSION = 1
+
+
+def _caption_seconds(value):
+    parts = value.split(':')
+    return sum(float(part)*60**i for i,part in enumerate(reversed(parts)))
+
+
+def correct_official_cue_words(words, vtt):
+    """Correct isolated ASR spellings from overlapping official caption cues.
+
+    Preserve ASR timing and punctuation. Do not substitute full sentences or
+    use a reference as authority when the surrounding spoken words disagree.
+    """
+    if not isinstance(vtt, str) or not vtt.lstrip('﻿').startswith('WEBVTT'):
+        return words, 0
+    if not re.search(r'^Language:\s*en(?:[-_][A-Za-z]+)?\s*$', vtt, re.M | re.I):
+        return words, 0
+    corrected = [dict(w) for w in words]
+    changes = 0
+    def norm(value):
+        return re.sub(r'[^\w]', '', value.lower())
+    for block in re.split(r'\n\s*\n', vtt.replace('\r','')):
+        lines = block.splitlines()
+        cue = next((i for i,line in enumerate(lines) if '-->' in line), None)
+        if cue is None:
+            continue
+        try:
+            lo, hi = [_caption_seconds(part.strip().split()[0]) for part in lines[cue].split('-->', 1)]
+        except (ValueError, IndexError):
+            continue
+        reference = html.unescape(re.sub(r'<[^>]*>', ' ', ' '.join(lines[cue+1:])))
+        tokens = reference.split()
+        indices = [i for i,w in enumerate(words) if lo <= (w['start']+w['end'])/2 < hi]
+        if len(tokens) < 4 or len(indices) < 4:
+            continue
+        actual = [norm(words[i]['word']) for i in indices]
+        expected = [norm(token) for token in tokens]
+        matcher = SequenceMatcher(None, actual, expected, autojunk=False)
+        if matcher.ratio() < .70:
+            continue
+        operations = matcher.get_opcodes()
+        for n,(tag,a,b,c,d) in enumerate(operations):
+            if tag != 'replace' or not 1 <= b-a <= 2 or b-a != d-c:
+                continue
+            before = operations[n-1] if n else None
+            after = operations[n+1] if n+1 < len(operations) else None
+            if not any(op and op[0] == 'equal' and op[2]-op[1] >= 2 for op in (before,after)):
+                continue
+            for pos, ref in zip(indices[a:b], tokens[c:d]):
+                # Orthographic corrections, not replacement of materially
+                # different facts. Numeric values must never be altered.
+                old = corrected[pos]['word']
+                old_base, ref_base = norm(old), norm(ref)
+                if not old_base or not ref_base or any(ch.isdigit() for ch in old_base+ref_base):
+                    continue
+                if SequenceMatcher(None, old_base, ref_base).ratio() < .45:
+                    continue
+                match = re.match(r'^(\W*)(.*?)(\W*)$', old)
+                replacement = match.group(1) + ref.strip('.,!?;:"') + match.group(3)
+                if replacement != old:
+                    corrected[pos]['word'] = replacement
+                    changes += 1
+    return corrected, changes
+
+
+def official_reference_captions(entry, source_hash, words, folder, api):
+    # NOAA's explicitly public-domain source pages contain the exact media
+    # file and English VTT. Do not fetch external music or unrelated transcripts.
+    media = entry.get('media', {})
+    description = str(media.get('description') or '')
+    if not re.search(r'NOAA|National Oceanic and Atmospheric Administration', str(media.get('creator') or ''), re.I):
+        return words, None
+    page = re.search(r'Item page:\s*(https://oceanexplorer\.noaa\.gov/multimedia/[A-Za-z0-9_-]+/)', description)
+    if not page or not re.search(r'public domain', description, re.I):
+        return words, None
+    cached = api.load(folder / 'official-caption-v1.json', {})
+    if cached.get('source_sha256') == source_hash and cached.get('version') == REFERENCE_CAPTION_VERSION:
+        return cached.get('words', words), cached.get('reference_url')
+    try:
+        raw, final, _ = api.http(page.group(1), limit=2_000_000, retries=0)
+        if urllib.parse.urlsplit(final).hostname != 'oceanexplorer.noaa.gov':
+            return words, None
+        links = {html.unescape(link) for link in re.findall(r'https://oceanexplorer\.noaa\.gov/[^"\s<>]+', raw.decode(errors='replace'))}
+        source_name = urllib.parse.unquote(urllib.parse.urlsplit(str(media.get('source_url',''))).path.rsplit('/',1)[-1]).lower()
+        if not source_name or not any(urllib.parse.urlsplit(link).path.rsplit('/',1)[-1].lower() == source_name for link in links):
+            return words, None
+        captions = sorted(link for link in links if urllib.parse.urlsplit(link).path.lower().endswith('.vtt'))
+        if len(captions) != 1:
+            return words, None
+        data, actual_url, _ = api.http(captions[0], limit=500_000, retries=0)
+        if urllib.parse.urlsplit(actual_url).hostname != 'oceanexplorer.noaa.gov':
+            return words, None
+        revised, count = correct_official_cue_words(words, data.decode('utf-8', errors='replace'))
+        if count:
+            api.atomic_json(folder / 'official-caption-v1.json', {'version':REFERENCE_CAPTION_VERSION,
+                            'source_sha256':source_hash,'words':revised,'reference_url':actual_url,'corrections':count})
+            return revised, actual_url
+    except (api.Hold, api.Wait, OSError, ValueError, TypeError):
+        pass
+    return words, None
+
+
 def transcript(entry, source, folder, seconds, source_hash, api):
     supplied = entry.get('transcript_words')
     if supplied is None and entry.get('transcript_path'):
@@ -466,7 +570,11 @@ def transcript(entry, source, folder, seconds, source_hash, api):
     if cached.get('source_sha256') == source_hash and cached.get('language_verified') == 'en':
         if isinstance(cached.get('words'), list):
             try:
-                return normalize_asr_words(cached['words'], seconds, api), cached.get('method', 'local ASR')
+                words = normalize_asr_words(cached['words'], seconds, api)
+                words, reference = official_reference_captions(entry, source_hash, words, folder, api)
+                if reference:
+                    entry['reference_caption_url'] = reference
+                return words, cached.get('method', 'local ASR') + ('; official source caption spelling' if reference else '')
             except api.Hold:
                 pass
     try:
@@ -492,7 +600,10 @@ def transcript(entry, source, folder, seconds, source_hash, api):
     words = normalize_asr_words(words, seconds, api)
     api.atomic_json(folder / 'transcript.json', {'source_sha256': source_hash, 'words': words,
                                               'language_verified': 'en', 'method': 'faster-whisper multilingual base CPU; English verified'})
-    return words, 'faster-whisper multilingual base CPU; English verified'
+    words, reference = official_reference_captions(entry, source_hash, words, folder, api)
+    if reference:
+        entry['reference_caption_url'] = reference
+    return words, 'faster-whisper multilingual base CPU; English verified' + ('; official source caption spelling' if reference else '')
 
 
 def sentences(words):
@@ -1078,9 +1189,9 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
 
 # Versioned editorial contract: a concrete, source-grounded teaser plus a
 # substantive original excerpt. The free route is intentionally conservative.
-EDITORIAL_GATE_VERSION = 3
+EDITORIAL_GATE_VERSION = 4
 _ADMIN = re.compile(r'\b(best practices|core part of our mission|our mission|advocate for federal policy|organizations serving youth|strategic priorities|welcome back|subscribe|sponsor)\b', re.I)
-_EVENT = re.compile(r'\b(discovered|found|realized|revealed|unexpected|surprised|failed|collapsed|exploded|escaped|survived|invented|changed|dropped|rose|doubled|tripled|lost|won|caught|refused|proved|tested|saved|mistake|danger|risk|broke|crashed|impossible|never|first time|because|instead|turns out)\b|\b\d+(?:\.\d+)?\s*(?:percent|seconds?|minutes?|hours?|days?|years?|dollars?|miles?|degrees?)\b', re.I)
+_EVENT = re.compile(r'\b(discovered|found|realized|revealed|unexpected|surprised|failed|collapsed|exploded|escaped|survived|invented|changed|dropped|rose|doubled|tripled|lost|won the|won a|won an|caught|refused|proved|tested|saved|mistake|danger|risk|broke|crashed|impossible|never|first time|because|instead|turns out)\b|\b\d+(?:\.\d+)?\s*(?:percent|seconds?|minutes?|hours?|days?|years?|dollars?|miles?|degrees?)\b', re.I)
 
 # A precise concrete measurement can be a standalone factual hook even
 # when a scientist uses no dramatic event verbs. Keep this narrow: a large
@@ -1116,14 +1227,14 @@ def editorial_teaser(words, api):
             tokens = clause.split()
             if not 5 <= len(tokens) <= 12 or not _EVENT.search(clause):
                 continue
-            if re.match(r'^(?:it|this|that|they|he|she|and|but|so|because|what|we|i|you|then|there|when|while|which|although)\b', clause, re.I):
+            if re.match(r'^(?:\d|(?:it|this|that|they|he|she|and|but|so|because|what|we|i|you|then|there|when|while|which|although|like|well|um|uh|as|for|from|with|without|after|before)\b)', clause, re.I):
                 continue
             remaining = len(words) - len(group)
             if remaining < 12:
                 continue
             # No invented quotes, names or outcomes. The spoken setup is
             # clearly attributed and the original speaker follows immediately.
-            return {'narration': 'Listen to this: ' + clause + '.', 'evidence': clause,
+            return {'narration': clause[0].upper() + clause[1:] + '.', 'evidence': clause,
                     'method': 'extractive transcript teaser', 'gate_version': EDITORIAL_GATE_VERSION}
     raise api.Hold('Editorial gate: no specific standalone hook and substantial original payoff; find another excerpt')
 
@@ -1283,6 +1394,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
         'soundtrack': music, 'status': 'REVIEW_REQUIRED', 'generated_at': api.now(), 'video_sha256': api.digest(output),
         'source_media_sha256': source_hash, 'source_range': {'start': start, 'end': end},
         'attribution': attribution, 'transcript_method': method, 'transcript_words': chosen,
+        'reference_caption_url': entry.get('reference_caption_url'),
         'shots': shots, 'quality': quality, 'editorial_gate_version': EDITORIAL_GATE_VERSION,
         'intro': editorial, 'selection': selection + '; no virality claim',
         'applied_review_guidance': list(feedback),

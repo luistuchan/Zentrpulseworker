@@ -16,6 +16,19 @@ def permitted_license(value):
                 or re.fullmatch(r'cc by [1-4]\.0|cc0(?: 1\.0)?|public domain', value))
 
 
+def archive_unverified_copy(title, attribution_url):
+    # Archived copies of commercial interviews/news broadcasts or social
+    # videos cannot rely solely on the archive uploader's license label.
+    # Originals supplied by their rights holder remain eligible.
+    try:
+        ident = u.urlsplit(str(attribution_url or '')).path.rsplit('/', 1)[-1].lower()
+    except ValueError:
+        return True
+    return (ident.startswith('youtube-')
+            or bool(re.search(r'\b(?:rolling\s*stone|rollingstone|china tv news|swiss radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b',
+                              str(title or ''), re.I)))
+
+
 def archive_mark_supported(creator, description):
     # The Public Domain Mark is a label, not a grant of rights. A modern
     # documentary uploaded by someone other than its author cannot be
@@ -145,6 +158,8 @@ def archive(query, api):
     for doc in sorted(data.get('response',{}).get('docs',[]),
                       key=lambda d: (language_state(d.get('language')) != 'english', not permitted_license(d.get('licenseurl'))))[:12]:
         ident = doc.get('identifier','')
+        if archive_unverified_copy(doc.get('title'), 'https://archive.org/details/'+str(ident)):
+            continue
         if not re.fullmatch(r'[A-Za-z0-9_.-]+',ident) or not relevant(query,str(doc.get('title',''))+' '+str(doc.get('description',''))):
             continue
         if language_state(doc.get('language')) == 'other':
@@ -156,6 +171,8 @@ def archive(query, api):
         except (api.Hold, api.Wait, ValueError, TypeError):
             continue
         meta = item.get('metadata',{})
+        if archive_unverified_copy(meta.get('title'), 'https://archive.org/details/'+ident):
+            continue
         # altCensored is a third-party mirror of removed YouTube content;
         # an archive item license alone does not establish the uploader's rights.
         collections = meta.get('collection') or []
@@ -359,7 +376,7 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None):
         if deadline is not None and time.monotonic() >= deadline:
             break
         # Invalidate only the archive results affected by the diversity fix.
-        cache_version = 'public-media-v12' if provider.__name__ == 'archive' else 'public-media-v7'
+        cache_version = 'public-media-v13' if provider.__name__ == 'archive' else 'public-media-v7'
         cache = api.WORK / cache_version / (hashlib.sha256((provider.__name__+'|'+query).encode()).hexdigest()+'.json')
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)

@@ -19,7 +19,7 @@ class EditorialIntroTests(unittest.TestCase):
         raw = words('The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
         intro = clipper.editorial_teaser(raw, api)
         self.assertIn(intro['evidence'], ' '.join(w['word'] for w in raw))
-        self.assertTrue(intro['narration'].startswith('Listen to this:'))
+        self.assertTrue(intro['narration'].startswith('The pressure dropped'))
         self.assertEqual(intro['gate_version'], clipper.EDITORIAL_GATE_VERSION)
 
     def test_vague_question_not_a_hook(self):
@@ -46,3 +46,9 @@ class EditorialIntroTests(unittest.TestCase):
             candidate_filter=lambda chunk: 'pressure dropped' in ' '.join(w['word'] for w in chunk))
         self.assertTrue(ranked)
         self.assertTrue(all('pressure dropped' in ' '.join(w['word'] for w in r[3]) for r in ranked))
+
+    def test_disfluency_and_tenure_number_are_not_a_viral_hook(self):
+        for text in ('Like I had the chance to write my new public won show. The people were talking together and were sharing many details all about the new show.',
+                     '38 years I taught at Jawaharlal Naira University. The room was full of many people from different parts of the region who were studying.'):
+            with self.assertRaises(Hold):
+                clipper.editorial_teaser(words(text), api)
