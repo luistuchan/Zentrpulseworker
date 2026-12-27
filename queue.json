@@ -41973,6 +41973,23 @@
       "created_at": "2026-12-27T08:06:44.262492+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "6ed2a93a26256f51": {
+      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T08:37:19.596527+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6ed2a93a26256f51",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T08:38:08.323296+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -41983,7 +42000,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T08:15:29.601088+00:00",
+    "started_at": "2026-12-27T08:38:08.405562+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -41998,29 +42015,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
+      "search_rejection_reasons": {
+        "query_metadata_mismatch": 12
+      },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11
+          "empty": 17,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42043,7 +42066,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T08:15:30.900158+00:00",
+    "missing_primary_footage": 1,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-27T08:39:06.727525+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42495,6 +42522,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
