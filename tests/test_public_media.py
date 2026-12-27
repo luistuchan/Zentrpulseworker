@@ -50,6 +50,23 @@ class PublicMediaTests(unittest.TestCase):
             list(p.discover('next run', api, providers=[failing], diagnostics={}))
             self.assertEqual(calls[-1], 'next run')
 
+    def test_dvids_catalog_only_accepts_verified_item_and_exact_public_embed(self):
+        from datetime import datetime, timezone
+        record = dict(p.dvids_catalog()[0])
+        record['rights_checked_on'] = datetime.now(timezone.utc).date().isoformat()
+        api = API()
+        with patch.object(p, 'dvids_catalog', return_value=[record]):
+            self.assertTrue(p.verified_dvids_source(record))
+            self.assertFalse(p.verified_dvids_source({**record,'source_url':'https://example.org/clip.mp4'}))
+            self.assertFalse(p.verified_dvids_source({**record,'license':'Public domain'}))
+            with patch.object(api,'http',create=True,return_value=(record['source_url'].encode(),record['embed_url'],'text/html')):
+                self.assertEqual(list(p.verified_dvids_candidates(api)),[record])
+                self.assertEqual(list(p.verified_dvids_candidates(api,excluded_urls={record['source_url']})),[])
+            with patch.object(api,'http',create=True,return_value=(b'login required',record['embed_url'],'text/html')):
+                self.assertEqual(list(p.verified_dvids_candidates(api)),[])
+        with patch.object(p,'dvids_catalog',return_value=[{**record,'rights_checked_on':'2020-01-01'}]):
+            self.assertFalse(p.verified_dvids_source({**record,'rights_checked_on':'2020-01-01'}))
+
     def test_provider_fallback(self):
         api = API()
         with tempfile.TemporaryDirectory() as tmp:

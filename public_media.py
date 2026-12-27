@@ -2,6 +2,9 @@
 Provider metadata is not proof of ownership; all output is review-only.
 """
 import hashlib
+import json
+from pathlib import Path
+from datetime import date, datetime, timezone
 import html
 from itertools import islice
 from html.parser import HTMLParser
@@ -26,7 +29,7 @@ def archive_unverified_copy(title, attribution_url):
         return True
     return (ident.startswith('youtube-')
             or bool(re.search(r'\b(?:full movie|full-length feature film|uncut.+(?:dubbed|subtitled)|(?:dubbed|subtitled).+uncut)\b', str(title or ''), re.I))
-            or bool(re.search(r'\b(?:rolling\s*stone|rollingstone|china tv news|swiss radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b',
+            or bool(re.search(r'\b(?:rolling\s*stone|rollingstone|60\s*minutes|china tv news|swiss radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b',
                               str(title or ''), re.I)))
 
 
@@ -55,6 +58,17 @@ def archive_mark_supported(creator, description):
         if re.search(agency, str(creator or ''), re.I) and any(host == domain or host.endswith('.' + domain) for host in hosts):
             return True
     return False
+
+
+def unknown_language_risk(title, description, language):
+    # The metadata language can be unknown despite an explicitly non-English
+    # interview. Strong Arabic script evidence in both the title and opening
+    # description is useful preflight, not a substitute for speech ASR.
+    if language_state(language) != 'unknown':
+        return False
+    arabic_words = r'[\u0621-\u064a\u066e-\u06d3]{2,}'
+    return (len(re.findall(arabic_words, str(title or ''))) >= 3 and
+            len(re.findall(arabic_words, searchable_text(description)[:180])) >= 4)
 
 
 def language_state(value):
@@ -112,6 +126,63 @@ def editorial_query_relevant(query, title, description):
         return False
     words = re.findall(r'[a-z0-9]{3,}', searchable_text(str(title or '') + ' ' + str(description or '')).lower())
     return any(wanted <= set(words[i:i+24]) for i, word in enumerate(words) if word in wanted)
+
+
+DVIDS_DISCLAIMER = 'The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.'
+DVIDS_PROVIDER = 'DVIDS verified editorial'
+
+
+def dvids_catalog():
+    """Small, manually substantiated first-party catalog, not a scraper or rights override."""
+    try:
+        document = json.loads((Path(__file__).resolve().parent / 'assets' / 'editorial_sources.json').read_text())
+        return document['sources'] if document.get('schema_version') == 1 and isinstance(document.get('sources'), list) else []
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
+def verified_dvids_source(media):
+    if not isinstance(media, dict) or media.get('provider') != DVIDS_PROVIDER:
+        return False
+    # Only exact cataloged records, with dated item-level provenance. A random
+    # CloudFront URL, asserted license or title cannot grant this privilege.
+    if not any(isinstance(r, dict) and all(media.get(k) == v for k,v in r.items()) for r in dvids_catalog()):
+        return False
+    try:
+        page = u.urlsplit(media['attribution_url']); embed = u.urlsplit(media['embed_url']); src = u.urlsplit(media['source_url'])
+        identity = re.fullmatch(r'/video/(\d+)/[a-z0-9-]+', page.path)
+        checked = date.fromisoformat(media['rights_checked_on'])
+        age = (datetime.now(timezone.utc).date() - checked).days
+        return bool(identity and page.scheme == embed.scheme == src.scheme == 'https'
+                    and page.netloc == embed.netloc == 'www.dvidshub.net'
+                    and embed.path == '/video/embed/' + identity[1]
+                    and src.netloc == 'd34w7g4gy10iej.cloudfront.net'
+                    and re.fullmatch(r'/video/\d{4}/(DOD_\d+)/\1\.mp4', src.path)
+                    and not any(x.query or x.fragment for x in (page,embed,src))
+                    and media['license_url'] == 'https://www.dvidshub.net/about/copyright'
+                    and media['license'].startswith('Public domain (DVIDS item rights notice')
+                    and 0 <= age <= 14 and 0 < media['size_bytes'] <= 250_000_000
+                    and 20 <= media['duration_seconds'] <= 1200)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def verified_dvids_candidates(api, *, excluded_urls=()):
+    for media in dvids_catalog()[:12]:
+        if not verified_dvids_source(media) or media['source_url'] in excluded_urls:
+            continue
+        try:
+            raw, final, _ = api.http(media['embed_url'], limit=500_000, retries=0)
+            if final != media['embed_url']:
+                continue
+            # The publicly accessible official embed must attest the precise
+            # media URL; never use download-only or authentication endpoints.
+            links = {html.unescape(x) for x in re.findall(r'https://[^\s"\'<>]+\.mp4', raw.decode(errors='replace'))}
+            if media['source_url'] not in links:
+                continue
+            yield dict(media)
+        except (api.Hold, api.Wait, ValueError, TypeError, OSError):
+            continue
 
 
 def commons(query, api):
@@ -355,7 +426,10 @@ def peertube(query, api):
         except (api.Hold, api.Wait, ValueError, TypeError):
             continue
         language = detail.get('language') or item.get('language')
-        if language_state(language) == 'other':
+        title = detail.get('name') or item.get('name') or ''
+        description = detail.get('description') or item.get('description') or ''
+        if (language_state(language) == 'other' or unknown_language_risk(title, description, language)
+                or archive_unverified_copy(title, url)):
             continue
         licence = detail.get('licence') or {}
         licence_id = licence.get('id')

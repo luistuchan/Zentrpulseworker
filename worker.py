@@ -2627,6 +2627,10 @@ def local_editorial_category(query='', media=None):
     if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
                  actual_title, re.I) or re.search(r'\b(?:earth science concepts|biology lesson|physics lesson|chemistry lesson|science education animation)\b', actual_description, re.I):
         return 'science'
+    if (media or {}).get('provider') == 'DVIDS verified editorial':
+        import public_media
+        if public_media.verified_dvids_source(media) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
+            return media['curated_category']
     for category, queries in LOCAL_FALLBACK_QUERY_GROUPS.items():
         if query in queries:
             return category
@@ -2684,10 +2688,13 @@ def local_fallback_eligible(media, query=''):
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
             return False
-        if provider == 'Internet Archive' and public_media.archive_unverified_copy(media.get('title'), media.get('attribution_url')):
+        if public_media.archive_unverified_copy(media.get('title'), media.get('attribution_url')):
             return False
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
+            return False
+    elif provider == public_media.DVIDS_PROVIDER:
+        if not public_media.verified_dvids_source(media):
             return False
     elif provider == 'NASA':
         if (parsed.hostname not in ('images-assets.nasa.gov', 'images.nasa.gov')
@@ -2701,6 +2708,8 @@ def local_fallback_eligible(media, query=''):
         return False
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
+    if public_media.unknown_language_risk(title, description, media.get('language')):
+        return False
     if re.search(r'\b(?:music video|official audio|live concert|song performance|instrumental track|music system)\b', title, re.I):
         return False
     # Adult-content interviews can be falsely returned for broad sports or
@@ -3032,6 +3041,18 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             info['finished_at'] = now()
             atomic_json(STATE / 'queue.json', state)
         return False
+
+    # One new independently checked original source may enter the same bounded
+    # local route before broad search. Completed/attempted catalog items do not
+    # repeat. This never changes candidate, render, or Telegram quality gates.
+    catalog_seen = {j.get('media', {}).get('source_url') for j in state['jobs'].values()}
+    for verified in public_media.verified_dvids_candidates(api, excluded_urls=catalog_seen):
+        if remaining <= 0 or time.monotonic() >= deadline:
+            break
+        if local_editorial_category('', verified) not in excluded_categories:
+            if try_media(verified):
+                return
+            break  # no more than one curated attempt per production run
 
     pending = sorted(state['jobs'].values(), key=lambda j: not j.get('editorial_recheck_pending'))
     for job in pending:

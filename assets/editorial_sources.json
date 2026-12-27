@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "provider": "DVIDS verified editorial",
+      "title": "Rocky the Bulldog: how a drawing became a real-life mascot",
+      "description": "Original interview with Command Sgt. Maj. Donald Durgin about the history of the 3rd Infantry Division mascot Rocky the Bulldog, including the first live mascot in May 2025.",
+      "creator": "Staff Sgt. Anthony Herrera, U.S. Army, via DVIDS",
+      "attribution_url": "https://www.dvidshub.net/video/1032248/rocky-bulldog-told-csm-donald-durgin-roll",
+      "embed_url": "https://www.dvidshub.net/video/embed/1032248",
+      "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112200973/DOD_112200973.mp4",
+      "license": "Public domain (DVIDS item rights notice; editorial review required)",
+      "license_url": "https://www.dvidshub.net/about/copyright",
+      "rights_checked_on": "2026-12-26",
+      "recorded_on": "2026-12-08",
+      "size_bytes": 169467223,
+      "duration_seconds": 193,
+      "curated_category": "culture",
+      "source_group": "dvids:3rd-infantry-division"
+    }
+  ]
+}

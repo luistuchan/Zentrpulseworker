@@ -22,6 +22,13 @@ def state():
 
 
 class LocalFallbackTests(unittest.TestCase):
+    def setUp(self):
+        # Unit tests never contact the curated source catalog. The provider
+        # has separate deterministic origin and expiry tests.
+        catalog = patch.object(public_media, "verified_dvids_candidates", return_value=iter([]))
+        catalog.start()
+        self.addCleanup(catalog.stop)
+
     def test_metadata_and_rights(self):
         self.assertTrue(w.local_fallback_eligible(media(), 'science interview'))
         self.assertFalse(w.local_fallback_eligible(media(license_url='https://creativecommons.org/licenses/by-nc/4.0/'), 'science interview'))
@@ -384,6 +391,33 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertFalse(w.local_fallback_eligible(media(title='Discussion about adult film scenes')))
         self.assertFalse(w.local_fallback_eligible(media(title='Official music video')))
         self.assertTrue(w.local_fallback_eligible(media(title='Musician interview', description='Music producer interview')))
+
+    def test_local_rejects_broadcast_reposts_and_obvious_unknown_language(self):
+        self.assertFalse(w.local_fallback_eligible(media(provider='PeerTube', title='Reality Winner: The 60 Minutes Interview', description='Presidential interview', language='en'), 'presidential interview'))
+        self.assertFalse(w.local_fallback_eligible(media(provider='PeerTube', title='Film production interview | مقابلة مع مخرج الفيلم', description='حديث مع مخرج الفيلم عن حياته. Film production interview', language={'id':None,'label':'Unknown'}), 'film production interview'))
+        self.assertTrue(w.local_fallback_eligible(media(provider='PeerTube', title='Film production interview: George Barbari', description='Film production interview about his work.', language='en'), 'film production interview'))
+
+    def test_catalog_source_respects_normal_attempt_budget_and_disclaimer(self):
+        from datetime import datetime, timezone
+        record = dict(public_media.dvids_catalog()[0])
+        record['rights_checked_on'] = datetime.now(timezone.utc).date().isoformat()
+        s = state()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'dvids_catalog', return_value=[record]), \
+             patch.object(public_media, 'verified_dvids_candidates', return_value=iter([record])), \
+             patch.object(public_media, 'discover', return_value=iter([])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Fixture draft held')) as process:
+            self.assertTrue(w.local_fallback_eligible(record))
+            self.assertEqual(w.local_editorial_category('', record), 'culture')
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w, max_attempts=1)
+            self.assertEqual(process.call_count, 1)
+            self.assertEqual(len(s['last_run']['attempted_ids']), 1)
+            self.assertEqual(s['last_run']['completed_ids'], [])
+            caption = Path(tmp) / 'caption.ass'
+            w.captions('test', 2, caption)
+            clipper.append_nonendorsement(caption, 2, w, public_media.DVIDS_DISCLAIMER)
+            self.assertIn('NonEndorsement', caption.read_text())
+            self.assertIn('does not imply or constitute DoW endorsement.', caption.read_text())
 
     def test_undelivered_review_drafts_cannot_reset_category_cooldown(self):
         s = state()

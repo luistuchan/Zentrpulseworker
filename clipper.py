@@ -860,6 +860,19 @@ def caption_file(words, start, end, path, api, creator='', *, margin_v=380):
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
+def append_nonendorsement(path, seconds, api, disclaimer):
+    if not disclaimer:
+        return
+    # A byline alone can imply endorsement. Keep the full official notice
+    # readable in the existing bottom safe area and in the copy-ready caption.
+    content = path.read_text()
+    style = ('Style: NonEndorsement,DejaVu Sans,30,&H00FFFFFF,&H000000FF,&H00101010,&H00000000,'
+             '0,0,0,0,100,100,0,0,1,3,0,2,53,53,88,1\n')
+    content = content.replace('[Events]', style + '[Events]', 1)
+    text = disclaimer.replace(' visual information', ' visual\\Ninformation')
+    path.write_text(content + f'Dialogue: 0,0:00:00.00,{api.ass_time(seconds)},NonEndorsement,,0,0,0,,{text}\n')
+
+
 SUBTITLE_CHECK_VERSION = 2
 _ARABIC_LETTERS = re.compile(r'[\u0621-\u064a\u0671-\u06d3]')
 
@@ -1091,7 +1104,7 @@ def contextual_broll(words, start, end, shots, folder, api):
     return selected
 
 
-def render(source, words, start, end, shots, folder, output, api, creator=''):
+def render(source, words, start, end, shots, folder, output, api, creator='', *, disclaimer=''):
     streams = api.probe(source)['streams']
     video = next(x for x in streams if x['codec_type'] == 'video')
     if not any(x['codec_type'] == 'audio' for x in streams):
@@ -1131,6 +1144,7 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
         # underneath our default caption band. Lift captions above that band.
         caption_file(words, lo, hi, subs, api, creator,
                      margin_v=560 if stable_speaker and cw/ch > 1.4 else 380)
+        append_nonendorsement(subs, hi-lo, api, disclaimer)
         def encode(input_path, offset, info, crop, focal_point, conservative=False, subject_focus=False):
             for safe_fit in (conservative, True):
                 visual_graph, record = api.adaptive_framing(info, focal_point, crop,
@@ -1238,13 +1252,14 @@ def editorial_teaser(words, api):
                     'method': 'extractive transcript teaser', 'gate_version': EDITORIAL_GATE_VERSION}
     raise api.Hold('Editorial gate: no specific standalone hook and substantial original payoff; find another excerpt')
 
-def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None):
+def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None, disclaimer=''):
     """Narrate over real source imagery, followed by the unmodified excerpt audio."""
     voice, seconds = api.narration({'id': 'clip-intro-v1', 'narration': intro['narration']}, folder, {})
     if not 1.5 <= seconds <= 6.0:
         raise api.Hold('Editorial gate: narrated introduction exceeds the short opening budget')
     subs = folder / 'clip-intro-v1.ass'
     api.captions(intro['narration'], seconds, subs)
+    append_nonendorsement(subs, seconds, api, disclaimer)
     watermark = folder / 'pulse-watermark.png'
     video = next(s for s in api.probe(source)['streams'] if s['codec_type'] == 'video')
     offset = max(0., start-seconds)
@@ -1360,11 +1375,13 @@ def process(entry, target, *, api, feedback=(), budget=None):
     shots = shot_plan(chosen, start, end, points, cuts)
     entry['framing_checked_version'] = CLIP_FRAMING_CHECK_VERSION
     output = api.OUTPUT / entry['id'] / 'video.mp4'
-    quality = render(source, chosen, start, end, shots, folder, output, api, metadata.get('creator') or entry.get('media', {}).get('creator', ''))
+    import public_media
+    disclaimer = public_media.DVIDS_DISCLAIMER if public_media.verified_dvids_source(entry.get('media', {})) else ''
+    quality = render(source, chosen, start, end, shots, folder, output, api, metadata.get('creator') or entry.get('media', {}).get('creator', ''), disclaimer=disclaimer)
     try:
         if quality.get('foreground_coverage', 0) < .45 and not quality.get('contextual_broll'):
             raise api.Hold('Editorial gate: prolonged small foreground and no relevant visual variation')
-        final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0])
+        final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer)
     except Exception:
         output.unlink(missing_ok=True)
         raise
@@ -1407,6 +1424,10 @@ def process(entry, target, *, api, feedback=(), budget=None):
                       ('\nLicense: ' + attribution['license_url'] if attribution['license_url'] else '') +
                       '\nEdited highlight with reframing and captions.\n'
                       'Verify creator permission and any third-party music before publishing.\n')
+    if disclaimer:
+        credit_caption += '\n' + disclaimer + '\n'
+        attribution['nonendorsement_notice'] = disclaimer
+        api.atomic_json(output.parent / 'review.json', review)
     if music.get('embedded'):
         credit_caption += '\nMusic credit: ' + music['track']['title'] + ' — ' + music['track']['artist']
     (output.parent / 'caption.txt').write_text(credit_caption)
