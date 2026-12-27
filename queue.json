@@ -43655,6 +43655,57 @@
       "created_at": "2026-12-27T19:14:26.611898+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "61286ffa4bc2da1a": {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T19:07:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T19:19:31.118696+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "61286ffa4bc2da1a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:20:08.992469+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "21be0c339b403093": {
+      "title": "Pochettino 'so happy' with win over Forest",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T19:14:52+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T19:20:00.385334+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "21be0c339b403093",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:20:09.136558+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "752962fd3e3f492a": {
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T18:24:04+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T19:19:55.997399+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "752962fd3e3f492a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:20:09.360724+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43662,11 +43713,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T19:14:26.679995+00:00",
+    "started_at": "2026-12-27T19:20:09.425301+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43681,46 +43732,43 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
-          "consecutive_service_failures": 0
+          "empty": 18,
+          "records": 11
         },
         "archive": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
           "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 27,
-          "cached": 0,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
           "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
       "categories_searched": {
+        "president": 4,
+        "movies": 4,
         "creators": 4,
-        "sports": 4,
-        "world_news": 4,
-        "president": 3,
+        "sports": 3,
         "music": 3,
+        "world_news": 3,
         "science": 3,
-        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43735,11 +43783,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "world_news"
+      "sports"
     ],
-    "finished_at": "2026-12-27T19:15:37.481430+00:00",
+    "finished_at": "2026-12-27T19:20:11.057954+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44191,7 +44239,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44780,11 +44828,11 @@
       "radar": true
     },
     {
-      "query": "rival protests erupt bangladesh over",
+      "query": "astronauts complete six hour spacewalk",
       "category": "world_news",
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "published_at": "2026-12-27T18:46:51+00:00",
-      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "published_at": "2026-12-27T19:07:14+00:00",
+      "research_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "priority": 0,
       "radar": false
     },
@@ -44807,6 +44855,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 3,
+  "trend_query_cursor": 6,
   "radar_generic_rejections": 5
 }
