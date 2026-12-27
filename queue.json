@@ -32820,7 +32820,7 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "c026da8eb34404df": {
       "id": "c026da8eb34404df",
@@ -32850,7 +32850,7 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "04ed05fcc9e14a3e": {
       "title": "A Christmas message from the International Space Station",
@@ -33520,7 +33520,7 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "fc2c59d12ef2e758": {
       "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
@@ -36237,7 +36237,7 @@
         "probability": 0.9941
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "0150da482ead76b9": {
       "id": "0150da482ead76b9",
@@ -36270,7 +36270,7 @@
         "probability": 0.9673
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "f6904fd3e11f467f": {
       "id": "f6904fd3e11f467f",
@@ -36511,7 +36511,7 @@
         "probability": 0.9949
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "47915e1a8d360897": {
       "title": "Halal butchery in France faces online Islamophobic attacks",
@@ -36622,7 +36622,7 @@
         "probability": 0.9997
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "6e3bd29129b6383f": {
       "id": "6e3bd29129b6383f",
@@ -36656,7 +36656,7 @@
         "probability": 0.999
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "cd21408feb091893": {
       "id": "cd21408feb091893",
@@ -36690,7 +36690,7 @@
         "probability": 0.9971
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "b863cace6048f764": {
       "id": "b863cace6048f764",
@@ -37014,7 +37014,7 @@
         "probability": 0.9972
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "26e576b325ca3dc8": {
       "id": "26e576b325ca3dc8",
@@ -37267,7 +37267,7 @@
         "probability": 0.9397
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "6f23c957b43d77b9": {
       "id": "6f23c957b43d77b9",
@@ -37301,7 +37301,7 @@
         "probability": 0.9942
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
-      "editorial_checked_version": 5
+      "editorial_checked_version": 6
     },
     "0ab7bf5354be79ff": {
       "id": "0ab7bf5354be79ff",
@@ -40103,58 +40103,89 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 4,
-  "content_batch": {
-    "category": "culture",
-    "completed": 1,
-    "story_keys": [
-      "meta resolves outage after instagram facebook and whatsapp go down"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
+  "content_cycle_index": 3,
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T04:43:32.559113+00:00",
-    "attempted_ids": [
-      "c47f29780d7a0992"
-    ],
-    "completed_ids": [
-      "c47f29780d7a0992"
-    ],
+    "started_at": "2026-12-27T04:47:58.606843+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
+    "attempted": 0,
+    "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "review_ready",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 0,
+      "queries": 24,
       "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 1,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
-      "providers": {},
-      "categories_attempted": {
-        "movies": 1
+      "search_records": 32,
+      "search_filtered": 31,
+      "providers": {
+        "archive": {
+          "calls": 12,
+          "cached": 12,
+          "errors": 0,
+          "empty": 11,
+          "records": 24,
+          "consecutive_service_failures": 0
+        },
+        "nasa": {
+          "calls": 24,
+          "cached": 0,
+          "errors": 0,
+          "empty": 24,
+          "records": 0,
+          "consecutive_service_failures": 0
+        },
+        "gov_library": {
+          "calls": 3,
+          "cached": 0,
+          "errors": 2,
+          "empty": 1,
+          "records": 0,
+          "consecutive_service_failures": 2,
+          "last_error_type": "Wait",
+          "circuit_skipped": 21
+        },
+        "peertube": {
+          "calls": 17,
+          "cached": 7,
+          "errors": 0,
+          "empty": 17,
+          "records": 8,
+          "consecutive_service_failures": 0
+        }
       },
-      "categories_searched": {},
-      "categories_deferred": [
-        "science"
-      ],
+      "categories_attempted": {},
+      "categories_searched": {
+        "sports": 3,
+        "president": 3,
+        "music": 3,
+        "world_news": 3,
+        "creators": 3,
+        "science": 3,
+        "movies": 3,
+        "culture": 3
+      },
+      "categories_deferred": [],
       "action_timing_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 0,
+      "editorial_rechecks": 12,
       "editorial_reopened": 0
     },
-    "local_editorial_category": "movies",
-    "finished_at": "2026-12-27T04:44:11.468362+00:00",
+    "categories_deferred": [
+      "culture",
+      "president",
+      "world_news",
+      "science"
+    ],
+    "finished_at": "2026-12-27T04:51:09.287184+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -40570,6 +40601,17 @@
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
     },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -40584,6 +40626,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
