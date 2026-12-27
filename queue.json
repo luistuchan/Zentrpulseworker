@@ -43026,17 +43026,67 @@
       "created_at": "2026-12-27T16:35:10.327179+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "1d9bd8113f993eb7": {
+      "title": "Gaza’s displaced children share their wishes for 2027",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:31:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T16:45:34.962503+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1d9bd8113f993eb7",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:46:12.720343+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "05a36c3f45d5f316": {
+      "title": "Russian attacks kill at least 12 across Ukraine",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:30:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T16:45:35.143278+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "05a36c3f45d5f316",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:46:12.901984+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b41247ef0d43bc3b": {
+      "title": "AI protein design moves from computational teams to the bench - Drug Discovery News",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNxT05DcTBhYndiNkd2WHdickFEWDdRUkR4QzdmVzNTZUlwVTZCQUZPdlM5SThGQ0Ffa09uaFRhejRHZEVqbERzaW1LQlFRRDhoR0k5TGlKX0NadEZuazJ4Z281ZWgzVVNuU0d6R1l4cTYwaWV2eXBJSmxkTHFYUVJ2cU1tUVpBc2dqaGJvUEVjNzJ0RFZ4dVdqWV8zbktjOGhV?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-22T14:34:09+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T16:45:52.498419+00:00",
+      "id": "b41247ef0d43bc3b",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T16:46:13.180269+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 3,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T16:40:28.262354+00:00",
+    "started_at": "2026-12-27T16:46:13.244617+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43051,35 +43101,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
-          "consecutive_service_failures": 0
+          "empty": 17,
+          "records": 12
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -43102,7 +43149,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T16:42:31.254028+00:00",
+    "missing_primary_footage": 3,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-27T16:46:14.585813+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43554,6 +43605,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
