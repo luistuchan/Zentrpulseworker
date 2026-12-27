@@ -44073,6 +44073,105 @@
       "created_at": "2026-12-27T21:23:55.981485+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "7123e52a3ce7026e": {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T21:55:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T22:13:49.981981+00:00",
+      "id": "7123e52a3ce7026e",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:13:59.575526+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "03b7e02702903910": {
+      "title": "Watch: Match of the Day",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T23:01:25+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T22:13:48.064113+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "03b7e02702903910",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:13:59.689993+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "ccc506f0698c2e93": {
+      "title": "US lawmakers warn against launching Cuba military action - The Australian",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRGpEM0t6eVBGOXBlclVab3pNbEt2UU4wWHpJWlhOXzVDSngzeHRNY0lzc1hBVU0zbFVUNkFwRFZKUVNnblVRcUNQeE1PUjdZbjlBbkRuU3FPbXh1UUcwMDkxblo3bzlDSDQwQlduM0xhcWVaS2JZNTNtc0hHNXpPQkU4QVFRdXN2ZVlfVFRLV05nMzhYOW4weVRTczJhb091aUJiOHhCVmpiWEdkU1ZRSEo0eEFqdC1aSzI1NzNDd09kdUJPR1I3UVk2bkhxeE5WNkF5ODl3bUpGVHRBY041WXZVcTY?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T21:43:36+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T22:13:57.730182+00:00",
+      "id": "ccc506f0698c2e93",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:13:59.982536+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f5c2b5c427287ff9": {
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T21:32:28+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T22:13:48.321525+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f5c2b5c427287ff9",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:14:00.239475+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "fc2d45dd728e122d": {
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T21:32:23+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T22:13:48.535997+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "fc2d45dd728e122d",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:14:00.454371+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "aa4e4b14b9579b37": {
+      "title": "What to Know About Rising Tensions Between the US and Cuba - U.S. News & World Report",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY2FKRlRkVmxMeWJLSVc3RzdFT0RGQXNpVklTRXJibnpkTXBDVlJxa0ZqUGVOdENIaWtiVC1NeVA0V1hndzBXZkpSQlAtMU95RVVaT2ZMcWVyOE4yQjVGWjR0S1pNaDVjLVJWRTJuaUkyLWlsUEVtRWhDS3NDN3JSNXROQWZ1VV9CQ09jaTZYY2hDY2pWRmw1akRMMEozNDNKRFU0ZldMRXRfYlk5cFJodTNR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:05:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T22:13:52.328527+00:00",
+      "id": "aa4e4b14b9579b37",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T22:14:00.785070+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -44080,11 +44179,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 5,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T21:23:56.043942+00:00",
+    "started_at": "2026-12-27T22:14:00.901060+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -44099,31 +44198,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 13,
+      "search_filtered": 13,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "trend_source_not_current": 2,
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
+          "empty": 17,
+          "records": 13,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -44132,14 +44232,14 @@
       },
       "categories_attempted": {},
       "categories_searched": {
-        "culture": 4,
-        "movies": 4,
-        "creators": 4,
-        "sports": 3,
-        "president": 3,
+        "sports": 4,
+        "president": 4,
+        "world_news": 4,
         "music": 3,
-        "world_news": 3,
-        "science": 3
+        "creators": 3,
+        "science": 3,
+        "movies": 3,
+        "culture": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -44150,14 +44250,14 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 0,
+      "trend_records": 2,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 6,
     "categories_deferred": [
-      "culture"
+      "sports"
     ],
-    "finished_at": "2026-12-27T21:23:59.512280+00:00",
+    "finished_at": "2026-12-27T22:16:06.292928+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44609,7 +44709,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -45198,20 +45298,20 @@
       "radar": true
     },
     {
+      "query": "trump says not sign bill",
+      "category": "president",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "published_at": "2026-12-27T21:55:02+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+      "priority": 0,
+      "radar": false
+    },
+    {
       "query": "houthis launch ballistic missiles drones",
       "category": "world_news",
       "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
       "published_at": "2026-12-27T20:37:26+00:00",
       "research_url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "cuba president says any attack",
-      "category": "president",
-      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
-      "published_at": "2026-12-27T20:32:01+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -45234,6 +45334,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 7,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5
 }
