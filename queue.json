@@ -43589,6 +43589,55 @@
       "created_at": "2026-12-27T18:19:39.744105+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a9ab50e2b43cd678": {
+      "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’ - The Washington Post",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHpTNklqd2lDWWduTGRkdkcwWmE1Ukc3c3JNRVFyaEhpNDBrVDQtSDRFYldRUzJuZmtfMG1BZlJjR2pBOHJvN0tIazU2Y1lubGtmOHJFV01kaHplZG5abEMwZjQxS2dveEJVWldDRmFkdFc1bF8yam9melBsU0dwX3pXZGdyNm10RkY5R0k4Ym9IWVk3eXNGUzJmVlhTTmFZZ0lHdHpQRzUwdzRMdFNhU0NGWjlOaFNjY0E?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T18:32:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T19:09:03.726922+00:00",
+      "id": "a9ab50e2b43cd678",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:09:11.406948+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "a4f6fad5b469e7eb": {
+      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T18:24:04+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T19:08:52.954541+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "a4f6fad5b469e7eb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:09:11.730272+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "255efdd4db464b53": {
+      "title": "Trump warns of imminent action against Cuba at 'Shield of Americas' summit - ABC News - Breaking News, Latest News and Videos",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmRBR25LTTVyNVRNNUZkVEFFeWVBVWJGcGZtbzdObmM0ZjhRTUxTNkhHOVZ0d2JTZ0dEZXNyZ0JRbHdEVzZCZGYxU2I1c1QxeFg0UklNb29rQW5YZ1JPU1hIdzRKSmJJQXZXakJ1a1BxbmxIOUpyOXYwUmR4dDN5enFVTHNHMDRnWDZGYmZXSFRvYmpyTzRTQTlnYmtPYjRkNTh4TEF30gGrAUFVX3lxTE4wUUVITlJORjVhajVXVzU4V1BhclZ4eVVKazc2UG5XRFN0ek5MYm1yUl9BRjloSHZwTDRRN0g4bGtqNk9EcVZLZ1A0aGUwaWRubHRrV0phcnNXMGpMTG5SczlScUZ0SlJnQ1hMUTdDQWUyQ0ROaTBhMzhUdy1ERjh6ZDR5WmQ0NFJDUGh3Y3cwbl9VSmRvNmU3bVpkbDN5MDVwbUlUSTIzZEFjcw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T16:40:10+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T19:09:01.124527+00:00",
+      "id": "255efdd4db464b53",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T19:09:12.231497+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43596,11 +43645,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T18:19:39.824309+00:00",
+    "started_at": "2026-12-27T19:09:12.316878+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43615,31 +43664,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
+          "empty": 18,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -43648,12 +43697,12 @@
       },
       "categories_attempted": {},
       "categories_searched": {
+        "president": 4,
+        "world_news": 4,
         "movies": 4,
-        "creators": 4,
-        "sports": 4,
-        "president": 3,
+        "sports": 3,
         "music": 3,
-        "world_news": 3,
+        "creators": 3,
         "science": 3,
         "culture": 3
       },
@@ -43669,11 +43718,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "world_news"
+      "sports"
     ],
-    "finished_at": "2026-12-27T18:19:45.535283+00:00",
+    "finished_at": "2026-12-27T19:11:10.555456+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44125,7 +44174,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44714,20 +44763,20 @@
       "radar": true
     },
     {
+      "query": "top house democrat warns against",
+      "category": "president",
+      "title": "Top House Democrat warns against Cuba strike: ‘A war of aggression is not the answer’",
+      "published_at": "2026-12-27T18:32:51+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHpTNklqd2lDWWduTGRkdkcwWmE1Ukc3c3JNRVFyaEhpNDBrVDQtSDRFYldRUzJuZmtfMG1BZlJjR2pBOHJvN0tIazU2Y1lubGtmOHJFV01kaHplZG5abEMwZjQxS2dveEJVWldDRmFkdFc1bF8yam9melBsU0dwX3pXZGdyNm10RkY5R0k4Ym9IWVk3eXNGUzJmVlhTTmFZZ0lHdHpQRzUwdzRMdFNhU0NGWjlOaFNjY0E?oc=5",
+      "priority": 0,
+      "radar": false
+    },
+    {
       "query": "wartime budget leaves iranian workers",
       "category": "world_news",
       "title": "Wartime budget leaves Iranian workers facing runaway inflation",
       "published_at": "2026-12-27T17:54:48+00:00",
       "research_url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "priority": 0,
-      "radar": false
-    },
-    {
-      "query": "united states already taking positions",
-      "category": "president",
-      "title": "The United States is already taking positions regarding Cuba: the Pentagon mobilizes some twenty military aircraft",
-      "published_at": "2026-12-27T15:45:47+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeHVMd3M3R1NSZy1TdEQzV3BUQWs2MTZvYnRkY0x1OEtIMUp2WExZY0pBekF6ZGt1OW5CYWRDa1JTM0Q5Rm00UjJxaGF2aDBjMVVEdDNLQlozYnNlUXVIY2U0SXM5MElncEpmZml1aU5POF9qbF85QXlYNWpnalYtZjIwNHZxWkVZaFF1X0F0MnRFcERpM25DcHZuV09DcjdMLVhTYkpueVYyOGJlMGJXdnpCRnZaaDJ6LXViUm5CWjR1NHlDcHkwT2cxTERlOEJ0Z1phWWRVQTlHQzM1MG1FMGxmSHZNY0VwNkp2Mzk4dEptb2cyUnV0eHJIMVJWTHVWcGfSAYICQVVfeXFMTmRlc1VNdmpTTkZ4eUlZdHhsNGN6OUU2TEJkUWlWMUxpMGNoazI2Y09tWlpCRUJDYVMzVHkwNlRDbjlmT0FyLXkzbmtSNlUwUG1mV2JRUjB3ZmRjc0hvODRJM0otNXZnOUxVSkM2ZlZLZEpWUERiN0ZLZXNtN3hmeTJTLThySkFfQUJPdU12RzgxWjVIZEZWcUJOOVp3SDA1TVNMdWMzSE1HZkpxOGpEWXp6XzFfcS1BZ1AwQ3k0SnlkclJiazRVWFB3NlFldGVaNnFsT29OTFM0Y2tyckVDbjR5TmVndmdmNzNNSk9rN1R1eDBoUWNFYXNYYWdON1dqM1F3?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -44741,6 +44790,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 7,
+  "trend_query_cursor": 5,
   "radar_generic_rejections": 5
 }
