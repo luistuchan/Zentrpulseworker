@@ -207,11 +207,56 @@ def reverify_commons_exchange(media,api):
             and 'public domain' in text.lower())
 
 
+COMMONS_SILENT_FILM_PROVIDER = 'Public domain silent film verified Commons editorial'
+
+
+def verified_commons_film(media):
+    """Only explicitly reviewed US public-domain silent films with no attached soundtrack."""
+    if not isinstance(media,dict) or media.get('provider')!=COMMONS_SILENT_FILM_PROVIDER or media.get('format')!='action_story':
+        return False
+    if not any(all(media.get(k)==v for k,v in r.items()) for r in dvids_catalog() if isinstance(r,dict)):
+        return False
+    try:
+        page=u.urlsplit(media['attribution_url']);src=u.urlsplit(media['source_url']);fact=u.urlsplit(media['fact_source_url'])
+        today=datetime.now(timezone.utc).date()
+        age=(today-date.fromisoformat(media['rights_checked_on'])).days
+        year=int(media['recorded_on'])
+        return bool(0<=age<=14 and 1890<=year<=today.year-96
+                    and page.scheme==src.scheme==fact.scheme=='https' and page.netloc=='commons.wikimedia.org'
+                    and page.path.startswith('/wiki/File:') and src.netloc=='upload.wikimedia.org'
+                    and re.fullmatch(r'/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+\.webm',src.path)
+                    and u.unquote(page.path.removeprefix('/wiki/File:'))==u.unquote(src.path.rsplit('/',1)[-1])
+                    and not any(x.query or x.fragment for x in (page,src,fact))
+                    and fact.netloc=='www.loc.gov' and fact.path.startswith('/static/programs/national-film-preservation-board/')
+                    and media['license'].startswith('Public domain (') and 'silent motion picture; no soundtrack' in media['license']
+                    and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
+                    and media.get('has_audio') is False and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                    and 20<=media['duration_seconds']<=1200 and 0<media['size_bytes']<=250_000_000)
+    except (KeyError,ValueError,TypeError):
+        return False
+
+
+def reverify_commons_film(media,api):
+    if not verified_commons_film(media):
+        return False
+    raw,final,_=api.http(media['attribution_url'],limit=1_000_000,retries=0)
+    page=html.unescape(raw.decode(errors='replace'))
+    return (u.unquote(final)==u.unquote(media['attribution_url'])
+            and u.unquote(media['source_url']) in u.unquote(page)
+            and media['parent_source'].replace(' ','_') in u.unquote(page)
+            and 'PD-US-expired' in page and 'public domain' in page.lower()
+            and media['recorded_on'] in page)
+
+
 def verified_dvids_candidates(api, *, excluded_urls=()):
     for media in dvids_catalog()[:12]:
         if media.get('editorial_veto') or media.get('source_url') in excluded_urls:
             continue
         try:
+            if verified_commons_film(media):
+                if reverify_commons_film(media,api):
+                    yield dict(media)
+                continue
             if verified_commons_exchange(media):
                 if reverify_commons_exchange(media,api):
                     yield dict(media)

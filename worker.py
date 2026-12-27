@@ -1746,6 +1746,12 @@ def narration_coverage(scenes, parts):
             'spoken_scene_fraction': round(share, 4)}
 
 
+def scene_audio_filter(scene):
+    # The exact-zero signal for an intentional visual-only beat must not go
+    # through loudnorm (which can emit non-finite samples into AAC).
+    return 'loudnorm=I=-16:TP=-1.5:LRA=11' if scene.get('narration','').strip() else 'anull'
+
+
 def render(plan, entry, folder, budget, target, *, sparse=False):
     if not shutil.which('ffmpeg') or not shutil.which('ffprobe'):
         raise Hold('FFmpeg/ffprobe missing')
@@ -1892,7 +1898,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
                  '-filter_complex_threads', '2', '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
                  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
-                 '-ac', '2', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-movflags', '+faststart', str(out)])
+                 '-ac', '2', '-af', scene_audio_filter(scene), '-movflags', '+faststart', str(out)])
             try:
                 framing_quality(out)
                 break
@@ -2639,9 +2645,9 @@ def local_editorial_category(query='', media=None):
     if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
                  actual_title, re.I) or re.search(r'\b(?:earth science concepts|biology lesson|physics lesson|chemistry lesson|science education animation)\b', actual_description, re.I):
         return 'science'
-    if (media or {}).get('provider') == 'DVIDS verified editorial':
+    if (media or {}).get('provider') in ('DVIDS verified editorial','Public domain silent film verified Commons editorial','White House verified Commons editorial'):
         import public_media
-        if public_media.verified_dvids_source(media) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
+        if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_commons_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
             return media['curated_category']
     for category, queries in LOCAL_FALLBACK_QUERY_GROUPS.items():
         if query in queries:
@@ -2687,7 +2693,7 @@ def local_fallback_eligible(media, query=''):
     import public_media
     provider = media.get('provider')
     seconds = public_media.media_seconds(media.get('duration_seconds'))
-    if (public_media.language_state(media.get('language')) == 'other' or media.get('has_audio') is False
+    if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media))
             or (seconds is not None and not 20 <= seconds <= 1200)):
         return False
     license_value = media.get('license_url') or media.get('license')
@@ -2704,6 +2710,9 @@ def local_fallback_eligible(media, query=''):
             return False
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
+            return False
+    elif provider == public_media.COMMONS_SILENT_FILM_PROVIDER:
+        if not public_media.verified_commons_film(media):
             return False
     elif provider == public_media.COMMONS_EXCHANGE_PROVIDER:
         if not public_media.verified_commons_exchange(media):
@@ -3014,7 +3023,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                     return False
             except (ValueError, TypeError):
                 pass
-        action = media.get('format') == 'action_story' and public_media.verified_dvids_source(media)
+        action = media.get('format') == 'action_story' and (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media))
         exchange = public_media.verified_commons_exchange(media)
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
                'content_type': 'verified_action_story' if action else 'verified_exchange' if exchange else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),

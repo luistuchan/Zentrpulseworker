@@ -638,6 +638,136 @@
           ]
         }
       ]
+    },
+    {
+      "provider": "Public domain silent film verified Commons editorial",
+      "format": "action_story",
+      "title": "Buster Keaton thought his house had escaped the train",
+      "description": "In the silent 1920 comedy One Week, Buster Keaton and Sybil Seely play newlyweds whose build-it-yourself house is stuck on railway tracks. A train narrowly passes before the film delivers its visual punchline. Original public-domain movie scene, not a real accident. Short factual narration introduces the story; the visual gag is left intact without music.",
+      "creator": "Edward F. Cline and Buster Keaton, One Week (1920), via Wikimedia Commons",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:Scene_from_One_Week_(1920).webm",
+      "parent_source": "File:One Week (1920).webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Scene_from_One_Week_%281920%29.webm",
+      "license": "Public domain (1920 U.S. silent motion picture; no soundtrack in this copy)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_checked_on": "2026-12-26",
+      "recorded_on": "1920",
+      "size_bytes": 5373843,
+      "duration_seconds": 43.944,
+      "source_sha256": "8a742568ae7b78290f7fd7765de5fe333b00576e8f03efb3a8528f4c68dd56b5",
+      "curated_category": "movies",
+      "source_group": "one-week-1920:public-domain-original",
+      "has_audio": false,
+      "source_audio_verified": "effectively silent (verified source has no audio stream; original silent motion picture)",
+      "fact_source_url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/one_week.pdf",
+      "facts": {
+        "f1": "One Week (1920), a comedy starring Buster Keaton and Sybil Seely, concerns newlyweds building a house on the wrong lot.",
+        "f2": "They move the whole house, leaving it stuck on railway tracks in this fictional scene.",
+        "f3": "First train visibly passes on neighboring track without destroying the house.",
+        "f4": "The couple visibly react with relief.",
+        "f5": "The second train visibly collides with the house, delivering the gag.",
+        "f6": "The Library of Congress film essay describes a full-size house constructed for the comedy; the final shot shows the characters recovering in front of the wreck."
+      },
+      "story_arc": {
+        "setup": [
+          "s01"
+        ],
+        "development": [
+          "s02",
+          "s03",
+          "s04"
+        ],
+        "resolution": [
+          "s05",
+          "s06"
+        ],
+        "visible_setup": "The crooked house is stalled on the railway as a steam train approaches.",
+        "visible_development": "The first train passes without damage and the relieved couple think danger has passed.",
+        "visible_resolution": "The second train collides with the house, and the couple look at its wreckage."
+      },
+      "duration_window": [
+        16,
+        30
+      ],
+      "scenes": [
+        {
+          "id": "s01",
+          "narration": "These newlyweds built their house on the wrong lot.",
+          "start": 11.0,
+          "end": 16.1,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "claim_id": "f1",
+          "visual": "The actual crooked house is on the railway, with smoke from the approaching train.",
+          "preserve_context": true
+        },
+        {
+          "id": "s02",
+          "narration": "They tried moving the entire house, but got stuck on the tracks.",
+          "start": 16.1,
+          "end": 21.7,
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "claim_id": "f2",
+          "visual": "The first train rolls past the house from the left; the couple have run clear.",
+          "preserve_context": true
+        },
+        {
+          "id": "s03",
+          "narration": "",
+          "audio_mode": "silent_visual",
+          "start": 21.7,
+          "end": 24.65,
+          "focus": [
+            0.6,
+            0.5
+          ],
+          "claim_id": "f3",
+          "visual": "The train clears the house, leaving it standing; this is the false resolution."
+        },
+        {
+          "id": "s04",
+          "narration": "For a second, it looks like they got lucky.",
+          "start": 24.7,
+          "end": 30.3,
+          "focus": [
+            0.55,
+            0.5
+          ],
+          "claim_id": "f4",
+          "visual": "Actual original closer shot of Keaton and Seely looking relieved after the near miss."
+        },
+        {
+          "id": "s05",
+          "narration": "",
+          "audio_mode": "silent_visual",
+          "start": 32.65,
+          "end": 38.1,
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "claim_id": "f5",
+          "visual": "Uninterrupted original view of second locomotive striking and demolishing the house, the climax of the staged film scene."
+        },
+        {
+          "id": "s06",
+          "narration": "They built a full size house for this comedy.",
+          "start": 39.75,
+          "end": 43.94,
+          "focus": [
+            0.51,
+            0.65
+          ],
+          "claim_id": "f6",
+          "visual": "The couple look at the wreck, then begin to get up."
+        }
+      ],
+      "context_title": "BUSTER KEATON · ONE WEEK (1920)"
     }
   ]
 }
