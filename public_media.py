@@ -157,7 +157,7 @@ def verified_dvids_source(media):
                     and page.netloc == embed.netloc == 'www.dvidshub.net'
                     and embed.path == '/video/embed/' + identity[1]
                     and src.netloc == 'd34w7g4gy10iej.cloudfront.net'
-                    and re.fullmatch(r'/video/\d{4}/(DOD_\d+)/\1\.mp4', src.path)
+                    and re.fullmatch(r'/video/\d{4}/(DOD_\d+)/\1(?:-\d+x\d+-\d+k)?\.mp4', src.path)
                     and not any(x.query or x.fragment for x in (page,embed,src))
                     and media['license_url'] == 'https://www.dvidshub.net/about/copyright'
                     and media['license'].startswith('Public domain (DVIDS item rights notice')

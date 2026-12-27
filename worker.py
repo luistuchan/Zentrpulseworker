@@ -2997,8 +2997,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                     return False
             except (ValueError, TypeError):
                 pass
+        action = media.get('format') == 'action_story' and public_media.verified_dvids_source(media)
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
-               'content_type': 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
+               'content_type': 'verified_action_story' if action else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
                'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
                'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
@@ -3017,7 +3018,11 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         stats['categories_attempted'] = dict(family_attempts)
         atomic_json(STATE / 'queue.json', state)
         try:
-            clipper.process(job, target, api=api, budget=budget)
+            if action:
+                import action_story
+                action_story.render(job, target, api=api)
+            else:
+                clipper.process(job, target, api=api, budget=budget)
             folder = OUTPUT / job_id
             review = load(folder / 'review.json', {})
             if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()

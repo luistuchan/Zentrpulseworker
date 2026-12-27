@@ -6,7 +6,7 @@ on:
     - cron: '17,47 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'assets/music_trends.json', 'tests/**']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'action_story.py', 'assets/editorial_sources.json', 'assets/music_trends.json', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:

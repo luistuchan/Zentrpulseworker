@@ -1,0 +1,208 @@
+"""Render a previously source-checked real action clip, without stock or paid AI.
+
+Only the repository's bounded DVIDS editorial catalog can authorize this lane.
+The narration and scene ranges are explicitly reviewed against the actual
+original footage and official item. They are never invented by a fallback.
+"""
+import base64
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+
+import clipper
+import public_media
+
+CONTENT_TYPE = 'verified_action_story'
+
+
+def recipe_hash(media):
+    return hashlib.sha256(json.dumps(media, sort_keys=True, ensure_ascii=False,
+                                     separators=(',', ':')).encode()).hexdigest()
+
+
+def catalog_record(media):
+    """Return the actual checked record rather than arbitrary job additions."""
+    return next((record for record in public_media.dvids_catalog()
+                 if record.get('format') == 'action_story'
+                 and all(media.get(k) == v for k, v in record.items())
+                 and public_media.verified_dvids_source(record)), None)
+
+
+def validate_recipe(media, api):
+    record = catalog_record(media)
+    if not record:
+        raise api.Hold('Action story requires an exact, currently checked first-party recipe')
+    scenes = record.get('scenes', [])
+    facts = record.get('facts', {})
+    if (not isinstance(scenes, list) or not 5 <= len(scenes) <= 8
+            or not isinstance(facts, dict) or len(facts) < 3
+            or len(record.get('source_sha256', '')) != 64
+            or 'effectively silent' not in record.get('source_audio_verified', '')):
+        raise api.Hold('Action story is missing checked evidence, source hash or scene plan')
+    last = -1.
+    ids = set()
+    for scene in scenes:
+        try:
+            start, end = float(scene['start']), float(scene['end'])
+            focus = scene['focus']
+            sid = scene['id']
+            if (not math.isfinite(start) or not math.isfinite(end) or start < last
+                    or not 0 <= start < end <= record['duration_seconds']
+                    or not 1.5 <= end-start <= 6.5 or sid in ids
+                    or scene['claim_id'] not in facts or not scene['visual'].strip()
+                    or not 4 <= len(scene['narration'].split()) <= 16
+                    or not isinstance(focus, list) or len(focus) != 2
+                    or not all(isinstance(v, (int, float)) and math.isfinite(v) and 0 <= v <= 1 for v in focus)):
+                raise ValueError()
+        except (KeyError, TypeError, ValueError, AttributeError):
+            raise api.Hold('Action story scene lacks bounded matching footage and a checked factual line') from None
+        last = end
+        ids.add(sid)
+    return record
+
+
+def signature(source, at, api):
+    # Compare actual source pixels, not filenames, subtitle changes or shot IDs.
+    data = api.run(['ffmpeg','-v','error','-ss',f'{at:.3f}','-i',str(source),
+                    '-map','0:v:0','-frames:v','1','-vf','scale=48:27,format=gray',
+                    '-f','rawvideo','-'], timeout=30)
+    if len(data) != 48*27:
+        raise api.Hold('Action scene source frame could not be decoded')
+    return data
+
+
+def variation(frames, api):
+    differences = [round(sum(abs(a-b) for a,b in zip(x,y))/len(x),2)
+                   for x,y in zip(frames,frames[1:])]
+    if sum(d >= 12. for d in differences) < 3:
+        raise api.Hold('Action edit lacks at least three visibly distinct source views')
+    return differences
+
+
+def get_source(record, folder, api):
+    path = folder/'action-source.mp4'
+    if path.is_file() and api.digest(path) != record['source_sha256']:
+        path.unlink()
+    if not path.is_file():
+        # Reconfirm the exact URL in the official public embed before using it.
+        other_urls={r.get('source_url') for r in public_media.dvids_catalog() if r != record}
+        if not any(x == record for x in public_media.verified_dvids_candidates(api, excluded_urls=other_urls)):
+            raise api.Wait('Official action source embed could not be reverified; retry later')
+        raw, final, mime = api.http(record['source_url'],limit=250_000_000,retries=0)
+        if (final != record['source_url'] or len(raw) != record['size_bytes']
+                or not (mime.startswith('video/') or 'octet-stream' in mime)
+                or hashlib.sha256(raw).hexdigest() != record['source_sha256']):
+            raise api.Hold('Action source bytes no longer match reviewed footage')
+        path.write_bytes(raw)
+    if api.digest(path) != record['source_sha256']:
+        raise api.Hold('Action source hash does not match reviewed footage')
+    return path
+
+
+def render(entry, target, *, api):
+    record = validate_recipe(entry.get('media', {}),api)
+    folder=api.WORK/entry['id']; folder.mkdir(parents=True,exist_ok=True)
+    source = get_source(record,folder,api)
+    return render_verified(entry, record, source, folder, target, api=api)
+
+
+def render_verified(entry, record, source, folder, target, *, api):
+    """Common renderer, usable for an offline smoke test of the exact source."""
+    record = validate_recipe(record,api)
+    if api.digest(source) != record['source_sha256']:
+        raise api.Hold('Action source hash does not match reviewed footage')
+    if abs(api.duration(source)-record['duration_seconds']) > .25:
+        raise api.Hold('Action source duration changed')
+    video=next((x for x in api.probe(source)['streams'] if x['codec_type']=='video'),None)
+    if not video:
+        raise api.Hold('Action source has no video')
+    scenes=record['scenes']
+    # Narration is appropriate because the inspected original track is silent.
+    # No stock or copyrighted soundtrack; only the original event footage.
+    timings=[]
+    for scene in scenes:
+        voice,secs=api.narration(scene,folder,{})
+        if not 1.3 <= secs <= min(5.5,scene['end']-scene['start']):
+            raise api.Hold('Action narration does not fit its reviewed source shot')
+        timings.append((voice,secs))
+    target_duration=sum(seconds for _,seconds in timings)
+    if not target*.75 <= target_duration <= target*1.25:
+        raise api.Hold('Action edit does not fit the requested duration without padding')
+    pixel_differences=variation([signature(source,s['start']+n/2,api) for s,(_,n) in zip(scenes,timings)],api)
+    watermark=folder/'pulse-watermark.png'
+    watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
+    parts=[];framing=[]
+    for scene,(voice,secs) in zip(scenes,timings):
+        subs=folder/(scene['id']+'.ass'); part=folder/(scene['id']+'-action.mp4')
+        api.captions(scene['narration'],secs,subs)
+        clipper.append_nonendorsement(subs,secs,api,public_media.DVIDS_DISCLAIMER)
+        # These narrow A/B source ranges have been checked to show the exact
+        # rescue. Preserve the actual subject with a modest tracking-free crop.
+        border=api.detect_letterbox(source,secs,scene['start'])
+        focus=scene['focus']
+        if border:
+            bw,bh,bx,by=border;vw,vh,_=api.picture_geometry(video)
+            focus=(max(0.,min(1.,(focus[0]*vw-bx)/bw)),max(0.,min(1.,(focus[1]*vh-by)/bh)))
+        graph,meta=api.adaptive_framing(video,focus,border,label='v',illustrative=True)
+        graph+=(';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+                '[v][brand]overlay=72:130:repeatlast=1[marked];'
+                f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out]')
+        api.run(['ffmpeg','-v','error','-y','-ss',f"{scene['start']:.3f}",'-i',str(source),'-i',str(voice),'-i',str(watermark),'-t',f'{secs:.3f}',
+                 '-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map','1:a:0','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-ar','48000','-ac','2','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(part)],timeout=300)
+        api.framing_quality(part)
+        framing.append(meta);parts.append(part)
+    if sum(x['foreground_height_fraction']*n for x,(_,n) in zip(framing,timings))/target_duration < .48:
+        raise api.Hold('Action foreground is too small; select another source')
+    manifest=folder/'action-concat.txt';manifest.write_text(''.join(f"file '{p.resolve()}'\n" for p in parts))
+    out=api.OUTPUT/entry['id']/'video.mp4';out.parent.mkdir(parents=True,exist_ok=True)
+    partial=out.with_name('video.partial.mp4')
+    api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(manifest),'-c','copy','-movflags','+faststart',str(partial)])
+    quality=api.media_quality(partial,target)
+    quality.update(scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
+                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration; estimated word timing',audio_edit='silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
+    partial.replace(out)
+    review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':record['curated_category'],
+            'video_sha256':api.digest(out),'generated_at':api.now(),'source_media_sha256':record['source_sha256'],
+            'source_recipe_sha256':recipe_hash(record),'editorial_gate_version':api.EDITORIAL_GATE_VERSION,
+            'editorial_review':{'method':'first-party item facts and original footage explicitly reviewed; deterministic render checks','status':'passed','facts':record['facts']},
+            'plan':{'title':record['title'],'description':record['description'],'scenes':scenes},'quality':quality,
+            'soundtrack':{'mode':'none','reason':'real rescue, narration only; source track silent','embedded':False},
+            'attribution':{'creator':record['creator'],'url':record['attribution_url'],'license':record['license'],'license_url':record['license_url'],'nonendorsement_notice':public_media.DVIDS_DISCLAIMER},
+            'publishing':'disabled; human review required'}
+    if not verify_delivery_manifest(review,api):
+        out.unlink(missing_ok=True)
+        raise api.Hold('Action delivery contract did not validate after render')
+    api.atomic_json(out.parent/'review.json',review)
+    (out.parent/'caption.txt').write_text(record['title']+'\n\n'+record['description']+'\n\nCredit: '+record['creator']+'\nOriginal video: '+record['attribution_url']+'\nLicense: '+record['license_url']+'\n'+public_media.DVIDS_DISCLAIMER+'\n')
+    entry.update(status='REVIEW_REQUIRED',video_sha256=review['video_sha256'],source_media_sha256=record['source_sha256'],completed_at=api.now())
+    entry.pop('blocker',None)
+    return out
+
+
+def verify_delivery_manifest(review, api):
+    """The special lane cannot be used for arbitrary narrated or restored drafts."""
+    record=next((r for r in public_media.dvids_catalog() if r.get('format')=='action_story' and recipe_hash(r)==review.get('source_recipe_sha256')),None)
+    if not record:
+        return False
+    try:
+        validate_recipe(record,api)
+    except api.Hold:
+        return False
+    quality=review.get('quality',{});plan=review.get('plan',{});editor=review.get('editorial_review',{})
+    durations=quality.get('scene_seconds',[]);frames=quality.get('scene_framing',[]);diff=quality.get('source_pixel_differences',[])
+    try:
+        return bool(review.get('editorial_gate_version')==api.EDITORIAL_GATE_VERSION
+                    and review.get('source_media_sha256')==record['source_sha256']
+                    and review.get('editorial_category')==record['curated_category']
+                    and editor.get('status')=='passed' and editor.get('facts')==record['facts']
+                    and plan.get('title')==record['title'] and plan.get('description')==record['description'] and plan.get('scenes')==record['scenes']
+                    and quality.get('exact_source_footage') is True and quality.get('decode')=='passed' and quality.get('dimensions')==[1080,1920]
+                    and len(durations)==len(frames)==len(record['scenes']) and all(1.3<=n<=5.5 for n in durations)
+                    and len(diff)==len(frames)-1 and sum(x>=12 for x in diff)>=3
+                    and sum(r['foreground_height_fraction']*n for r,n in zip(frames,durations))/sum(durations)>=.48
+                    and review.get('attribution',{}).get('nonendorsement_notice')==public_media.DVIDS_DISCLAIMER
+                    and review.get('soundtrack',{}).get('embedded') is False)
+    except (TypeError,KeyError,ZeroDivisionError,ValueError):
+        return False

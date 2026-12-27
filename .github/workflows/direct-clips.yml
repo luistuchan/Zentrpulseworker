@@ -1,10 +1,6 @@
 name: ZENTR Pulse Direct Clips
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/direct-clips.yml'
   workflow_dispatch:
 
 # Never run this secret-bearing workflow on pull_request or untrusted code.

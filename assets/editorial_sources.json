@@ -17,6 +17,107 @@
       "duration_seconds": 193,
       "curated_category": "culture",
       "source_group": "dvids:3rd-infantry-division"
+    },
+    {
+      "provider": "DVIDS verified editorial",
+      "format": "action_story",
+      "title": "Five people and a dog airlifted from a flooding fishing boat",
+      "description": "On October 28, 2026, a Coast Guard helicopter crew rescued five people and one dog from a commercial fishing vessel taking on water near Winyah Bay, South Carolina. The footage shows the actual rescue basket being hoisted, including the dog.",
+      "creator": "U.S. Coast Guard Southeast, via DVIDS",
+      "attribution_url": "https://www.dvidshub.net/video/1027964/coast-guard-rescues-five-people-and-dog-fishing-vessel-taking-water-near-winyah-bay",
+      "embed_url": "https://www.dvidshub.net/video/embed/1027964",
+      "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2610/DOD_112107946/DOD_112107946-1920x1080-9000k.mp4",
+      "license": "Public domain (DVIDS item rights notice; editorial review required)",
+      "license_url": "https://www.dvidshub.net/about/copyright",
+      "rights_checked_on": "2026-12-26",
+      "recorded_on": "2026-10-28",
+      "size_bytes": 108200978,
+      "duration_seconds": 95.966667,
+      "source_sha256": "545c23d33a21ac76c60819c290392120f0c2eeda0fd8345e7bf0c306b44d74a0",
+      "curated_category": "world_news",
+      "source_group": "dvids:coast-guard-southeast",
+      "source_audio_verified": "effectively silent (-91 dB peak); narration adds relevant context",
+      "facts": {
+        "f1": "Five people and one dog were on a fishing vessel taking on water.",
+        "f2": "The rescue occurred near Winyah Bay, South Carolina, October 28, 2026.",
+        "f3": "A Coast Guard helicopter aircrew rescued them. Original footage depicts the basket being hoisted.",
+        "f4": "The dog is visible inside the rescue basket in original source footage around 82 seconds.",
+        "f5": "The official item confirms all five people and one dog were rescued."
+      },
+      "scenes": [
+        {
+          "id": "s01",
+          "narration": "Five people and a dog were aboard a fishing boat taking on water.",
+          "start": 11.0,
+          "end": 17.0,
+          "focus": [
+            0.58,
+            0.48
+          ],
+          "claim_id": "f1",
+          "visual": "Actual stranded fishing vessel seen from rescue helicopter."
+        },
+        {
+          "id": "s02",
+          "narration": "The Coast Guard responded off South Carolina on October twenty-eighth.",
+          "start": 20.0,
+          "end": 26.0,
+          "focus": [
+            0.52,
+            0.56
+          ],
+          "claim_id": "f2",
+          "visual": "First observed retrieval, rescue basket rising above the water."
+        },
+        {
+          "id": "s03",
+          "narration": "From the helicopter, you can see the rescue basket coming up.",
+          "start": 32.0,
+          "end": 38.0,
+          "focus": [
+            0.57,
+            0.54
+          ],
+          "claim_id": "f3",
+          "visual": "Rescue basket rising from the water beside the fishing vessel."
+        },
+        {
+          "id": "s04",
+          "narration": "The crew lifted people away from the vessel.",
+          "start": 42.0,
+          "end": 48.0,
+          "focus": [
+            0.53,
+            0.64
+          ],
+          "claim_id": "f3",
+          "visual": "Close view of the basket and its occupant near the helicopter."
+        },
+        {
+          "id": "s05",
+          "narration": "Even the dog got a ride in the rescue basket.",
+          "start": 80.2,
+          "end": 85.9,
+          "focus": [
+            0.64,
+            0.63
+          ],
+          "claim_id": "f4",
+          "visual": "Dog directly visible as its rescue basket approaches the helicopter."
+        },
+        {
+          "id": "s06",
+          "narration": "All five people and the dog were rescued.",
+          "start": 86.0,
+          "end": 92.0,
+          "focus": [
+            0.53,
+            0.63
+          ],
+          "claim_id": "f5",
+          "visual": "Final source footage of a rescue basket being hoisted."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,55 @@
+import copy
+import tempfile
+import time
+import unittest
+from pathlib import Path
+from datetime import datetime, timezone
+from unittest.mock import patch
+
+import action_story as action
+import public_media as p
+import clipper
+from test_worker import w
+from test_local_fallback import state
+
+
+class VerifiedActionStoryTests(unittest.TestCase):
+    def setUp(self):
+        self.record=copy.deepcopy(next(x for x in p.dvids_catalog() if x.get('format')=='action_story'))
+        self.record['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
+        self.catalog=patch.object(p,'dvids_catalog',return_value=[self.record]);self.catalog.start();self.addCleanup(self.catalog.stop)
+
+    def test_exact_source_and_scene_mapping_only(self):
+        self.assertEqual(action.validate_recipe(self.record,w),self.record)
+        for edit in ({'source_url':'https://example.org/a.mp4'},{'source_sha256':'f'*64},{'license':'Public domain'}):
+            with self.assertRaises(w.Hold): action.validate_recipe({**self.record,**edit},w)
+        wrong=copy.deepcopy(self.record);wrong['scenes'][2]['narration']='made-up story'
+        with self.assertRaises(w.Hold): action.validate_recipe(wrong,w)
+
+    def test_no_repeated_visuals_or_fake_transitions(self):
+        with self.assertRaises(w.Hold):action.variation([b'\x01'*32]*6,w)
+        self.assertEqual(len(action.variation([bytes([i*30])*32 for i in range(6)],w)),5)
+
+    def test_delivery_requires_actual_source_recipe_and_verified_visual_quality(self):
+        n=len(self.record['scenes'])
+        review={'source_recipe_sha256':action.recipe_hash(self.record),'source_media_sha256':self.record['source_sha256'],
+                'editorial_gate_version':w.EDITORIAL_GATE_VERSION,'editorial_category':self.record['curated_category'],
+                'editorial_review':{'status':'passed','facts':self.record['facts']},
+                'plan':{'title':self.record['title'],'description':self.record['description'],'scenes':self.record['scenes']},
+                'quality':{'exact_source_footage':True,'decode':'passed','dimensions':[1080,1920],
+                           'scene_seconds':[4.2]*n,'scene_framing':[{'foreground_height_fraction':.6}]*n,
+                           'source_pixel_differences':[25.]*(n-1)},
+                'attribution':{'nonendorsement_notice':p.DVIDS_DISCLAIMER},'soundtrack':{'embedded':False}}
+        self.assertTrue(action.verify_delivery_manifest(review,w))
+        for field,value in [('source_recipe_sha256','incorrect'),('source_media_sha256','incorrect'),('editorial_gate_version',0)]:
+            self.assertFalse(action.verify_delivery_manifest({**review,field:value},w))
+        review['quality']['source_pixel_differences']=[2.]*(n-1)
+        self.assertFalse(action.verify_delivery_manifest(review,w))
+
+    def test_action_story_consumes_same_single_bounded_attempt(self):
+        s=state()
+        with tempfile.TemporaryDirectory() as tmp,patch.object(w,'STATE',Path(tmp)),patch.object(p,'verified_dvids_candidates',return_value=iter([self.record])),patch.object(p,'discover',return_value=iter([])),patch.object(action,'render',side_effect=w.Hold('fixture')) as render,patch.object(clipper,'process') as speech_only:
+            w.produce_local_fallback(s,30,time.monotonic()+60,api=w,max_attempts=1)
+            self.assertEqual(len(s['last_run']['attempted_ids']),1)
+            self.assertEqual(render.call_count,1);speech_only.assert_not_called()
+            self.assertEqual(s['last_run']['completed_ids'],[])

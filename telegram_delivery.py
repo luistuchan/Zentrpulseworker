@@ -219,7 +219,12 @@ def deliver(state):
         if review.get('editorial_gate_version') != w.EDITORIAL_GATE_VERSION:
             problems.append('Draft requires current editorial gate; regenerate before delivery')
             continue
-        if review.get('content_type') == 'clipper':
+        if review.get('content_type') == 'verified_action_story':
+            import action_story
+            if not action_story.verify_delivery_manifest(review, w):
+                problems.append('Action draft is missing the exact independently checked source recipe or visual quality evidence')
+                continue
+        elif review.get('content_type') == 'clipper':
             intro = review.get('intro', {})
             if intro.get('status') != 'passed' or not intro.get('narration') or not intro.get('evidence'):
                 problems.append('Creator clip missing verified narrated intro; regenerate before delivery')
