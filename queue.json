@@ -42243,17 +42243,49 @@
       "created_at": "2026-12-27T11:10:32.919016+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d7bc1660867b6ebf": {
+      "title": "Hobbled at home, Trump focuses on foreign policy. He’ll face hurdles there, too - Los Angeles Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzh6bHlvTmY2SV9vZjRSUFpMaEprdFhVMkh6VFc3b0lRZnIyREJxV0Z1enlkb2FDQXI4bUlwRVd0bEw1NnhVWk5PXzVFUXFMZGRjM29hazVtRXVYeTJiTXdWZm1JSmY3amhncWJjUGhZZ2d3cG9QODlzZWp2X2xSYU9ydTA3SFlP?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T11:15:46.312771+00:00",
+      "id": "d7bc1660867b6ebf",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:15:53.487766+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9cf77a77955e2998": {
+      "title": "10 Spoiler Questions Answered By 'Avengers Doomsday' Directors - MovieWeb",
+      "category": "movies",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqakRIem5mbjFFUXI3WTBobXppemo1RHZrcUNMWXd4LXREdWFuajBSLU5JWTF4YVdLMG1raGoxRFdYY3p3cnpWWTdHOHFoS05wMnVUeERyZFlLUGdYeUJGbWotZHU3dEFDdDVmS1pGNkFrenhR?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T01:30:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T11:15:22.577635+00:00",
+      "id": "9cf77a77955e2998",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:15:53.688485+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 4,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T11:10:33.000101+00:00",
+    "started_at": "2026-12-27T11:15:53.750329+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42268,18 +42300,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
+          "empty": 17,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42319,11 +42351,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 4,
+    "missing_primary_footage": 2,
     "categories_deferred": [
-      "world_news"
+      "movies"
     ],
-    "finished_at": "2026-12-27T11:11:31.856432+00:00",
+    "finished_at": "2026-12-27T11:17:15.786445+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42737,19 +42769,6 @@
     }
   },
   "deferred_content_batches": {
-    "movies": {
-      "category": "movies",
-      "completed": 2,
-      "story_keys": [
-        "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here",
-        "forget the full orchestra how the wicker score found magic in recorders"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
-        "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
-      ]
-    },
     "culture": {
       "category": "culture",
       "completed": 1,
@@ -42773,8 +42792,21 @@
         "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
         "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
+    },
+    "movies": {
+      "category": "movies",
+      "completed": 2,
+      "story_keys": [
+        "artificial screenwriter simon rich on ai we can t stop the storm the storm s already here",
+        "forget the full orchestra how the wicker score found magic in recorders"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
+        "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
+      ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
