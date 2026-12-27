@@ -32863,9 +32863,10 @@
       "discovered_at": "2026-12-25T01:20:18.731278+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "fece85118a59e0ef",
-      "status": "QUEUED",
+      "status": "HOLD",
       "created_at": "2026-12-25T01:20:53.382038+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "News candidate expired; discover a recent story"
     },
     "407811a63d08a257": {
       "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
@@ -36890,9 +36891,9 @@
       "category": "local_fallback",
       "content_type": "clipper",
       "discovery_query": "public science demonstration",
-      "status": "HOLD",
-      "attempts": 3,
-      "last_attempt_at": "2026-12-27T00:09:27.102944+00:00",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 4,
+      "last_attempt_at": "2026-12-27T00:32:10.116504+00:00",
       "created_at": "2026-12-26T22:57:44.266669+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -36915,10 +36916,13 @@
         "language": "en",
         "probability": 0.9997
       },
-      "blocker": "Editorial gate: prolonged small foreground and no relevant visual variation",
       "editorial_checked_version": 3,
-      "prior_editorial_blocker": "Conflicting embedded non-English subtitles detected; select another source",
-      "subtitle_checked_version": 2
+      "prior_editorial_blocker": "Editorial gate: prolonged small foreground and no relevant visual variation",
+      "subtitle_checked_version": 2,
+      "framing_checked_version": 2,
+      "video_sha256": "e06e514885fcf16c10c50b78c3d4b3c575191d85d380529bee84e4c9b9efd20c",
+      "source_media_sha256": "29dcecec1e4b13477da2037150435aeae9150e07577a4d5e829172e4867f0a68",
+      "completed_at": "2026-12-27T00:32:58.008540+00:00"
     },
     "9a70a55fe751cc5a": {
       "id": "9a70a55fe751cc5a",
@@ -37737,6 +37741,101 @@
         "probability": 0.5784
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "b3e3d2f9c9efc2d0": {
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:12:17+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:31:16.492668+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b3e3d2f9c9efc2d0",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:05.427924+00:00",
+      "attempts": 0
+    },
+    "0630d66c1ac34a85": {
+      "title": "Donald Trump’s ‘jarring decline’ exposed in side-by-side videos ahead of Christmas rant - Daily Express",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMHJQQi01eUMyMWZoeUVxS2NyNElyWk5PYTc1QmExUU85czFEYVlPM3Q4WGQ1Q1RBc2lEVXA3YVFMV0d3WlpEcGI3UHZKUlFJQjBNSmk5LVVzdy1telhjaGM0Yk41NVRqUHhNSTJtUXBhZC1Jdm9LUmtoelY4YldjZ0hvcHJEWGl4Mmxpc2o3RVZDaWfSAZgBQVVfeXFMTnM5emxfT1V2QkpDRzMyb3AxblJWMV8tcE0yLXpscllFTVg0dmVqWEdvSEg3MndMaHgzWk5hM0NiVy1wZEQ5UXFhU1AtMUplbWJ2Tmk4aGNkRV91ODJ1cUY1MkhzRXBNVldkNnEzR1AyZkN4UHh1eWZTTEJEalZOSjJ5Vnk1ejJCTFZsN2xsVUxQNlFYOUtTVUM?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T12:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T00:32:03.634222+00:00",
+      "id": "0630d66c1ac34a85",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:05.759784+00:00",
+      "attempts": 0
+    },
+    "33c4394622d738e1": {
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:00:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:31:16.669481+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "33c4394622d738e1",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:05.935454+00:00",
+      "attempts": 0
+    },
+    "6b7cba720c5e283e": {
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:00:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:31:16.918455+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6b7cba720c5e283e",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:06.181251+00:00",
+      "attempts": 0
+    },
+    "1254f66ac0777189": {
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T00:31:52.225395+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1254f66ac0777189",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:06.389130+00:00",
+      "attempts": 0
+    },
+    "49d42d7626a338f1": {
+      "title": "Is the injury time out law flawed?",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T00:31:52.356193+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "49d42d7626a338f1",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:32:06.519086+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -37755,65 +37854,33 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T00:09:18.132949+00:00",
+    "started_at": "2026-12-27T00:32:06.605456+00:00",
     "attempted_ids": [
-      "0924bb53a304e5df",
-      "0fedb6089f72316a",
-      "2d3bded02df26bda",
-      "feabbc56e9101211",
-      "bfd4aabc34a2ece1"
+      "0924bb53a304e5df"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "0924bb53a304e5df"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 5,
-    "completed": 0,
+    "attempted": 1,
+    "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "attempt_budget_exhausted",
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 6,
-      "discovered": 7,
-      "eligible": 5,
-      "attempted": 5,
-      "already_tried": 2,
+      "queries": 0,
+      "discovered": 1,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 4,
-      "providers": {
-        "nasa": {
-          "calls": 6,
-          "cached": 0,
-          "errors": 0,
-          "empty": 6,
-          "records": 0
-        },
-        "gov_library": {
-          "calls": 6,
-          "cached": 0,
-          "errors": 5,
-          "empty": 1,
-          "records": 0,
-          "last_error_type": "Hold"
-        },
-        "peertube": {
-          "calls": 5,
-          "cached": 1,
-          "errors": 0,
-          "empty": 5,
-          "records": 1
-        },
-        "archive": {
-          "calls": 6,
-          "cached": 0,
-          "errors": 0,
-          "empty": 2,
-          "records": 10
-        }
-      },
+      "search_records": 0,
+      "search_filtered": 0,
+      "providers": {},
       "editorial_rechecks": 1,
       "editorial_reopened": 1
     },
-    "finished_at": "2026-12-27T00:12:43.374738+00:00",
+    "finished_at": "2026-12-27T00:32:58.016219+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -38136,6 +38203,17 @@
           "message_id": 174
         }
       ]
+    },
+    "ac9154d57c54f57b772e8fa11da254ca19e1959c0d78e6adb7b6214073d6a10c": {
+      "status": "DELIVERED",
+      "video_sha256": "e06e514885fcf16c10c50b78c3d4b3c575191d85d380529bee84e4c9b9efd20c",
+      "started_at": "2026-12-27T00:33:00.447610+00:00",
+      "message_id": 187,
+      "completed_at": "2026-12-27T00:33:04.133698+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
