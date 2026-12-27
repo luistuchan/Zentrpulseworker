@@ -43839,6 +43839,56 @@
       "created_at": "2026-12-27T20:17:29.124892+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "485f24233d47c10b": {
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:01:39+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T20:21:34.372823+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "485f24233d47c10b",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T20:22:30.700734+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "da38d2e4dd2bea00": {
+      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba - NPR",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREhZREw5STFCRWhuXzJBYXNFOHhuZGZ3NTQ4dWR2OGx6dmRzakp2Zk1EcUpNU0JFUnJEMGNSM05EUHJEYVp1MkFjaWlYNlg4Vko0dWRaUjJFRTd2YlpkVWI1MktpdDdmTk13UDVMNHY4XzJlYmJWU1NkSUpXbXA2UzBmdHgxclh1TXNQZlpLWW10cW5jNXJvbUp0MzFGTm1fVGhfRkRUczhoYThtVXVVUTJWeDJocEE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:01:23+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T20:22:23.695345+00:00",
+      "id": "da38d2e4dd2bea00",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T20:22:31.022864+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4bbfc37639096af7": {
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T20:11:58+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T20:22:13.699848+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4bbfc37639096af7",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T20:22:31.277430+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43846,11 +43896,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 6,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T20:17:29.208904+00:00",
+    "started_at": "2026-12-27T20:22:31.362132+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43865,32 +43915,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 14,
-      "search_filtered": 14,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "trend_source_not_current": 2,
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
-          "empty": 19,
-          "records": 14,
+          "empty": 18,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 1,
+          "cached": 26,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -43899,13 +43948,13 @@
       },
       "categories_attempted": {},
       "categories_searched": {
+        "creators": 4,
+        "sports": 4,
         "world_news": 4,
-        "president": 4,
-        "movies": 4,
-        "sports": 3,
+        "president": 3,
         "music": 3,
-        "creators": 3,
         "science": 3,
+        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43917,14 +43966,14 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 2,
+      "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "sports"
+      "president"
     ],
-    "finished_at": "2026-12-27T20:18:48.369490+00:00",
+    "finished_at": "2026-12-27T20:22:36.388787+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44376,7 +44425,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -44965,20 +45014,20 @@
       "radar": true
     },
     {
-      "query": "iraq bring armed factions under",
+      "query": "polls close serbia election president",
       "category": "world_news",
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "published_at": "2026-12-27T19:53:49+00:00",
-      "research_url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "published_at": "2026-12-27T20:01:39+00:00",
+      "research_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "trump targets somali remittances national",
+      "query": "politics chat final week gop",
       "category": "president",
-      "title": "Trump targets Somali remittances in new national security move",
-      "published_at": "2026-12-27T20:01:16+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkQwbkVLV2FSd2d3ZzU5dHdsb2tTY1BDN1J1RUxHcnp6N2Y5bGQxRXIxT1EtRDhsaVo3aHhoR1pzUGg1WERRYUVmQVYwNkVfdTFtdjE3UnNCSEttY1FQTGNyNXV5ZVFKX2VVd3h5U0pyTUg2dnd2aXFzSnQ4WkFSUXBGTVB4c2FCR0JVZWtvb3RzUnNmNUxyVVc0SkJrbDBVT1E?oc=5",
+      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+      "published_at": "2026-12-27T13:01:23+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREhZREw5STFCRWhuXzJBYXNFOHhuZGZ3NTQ4dWR2OGx6dmRzakp2Zk1EcUpNU0JFUnJEMGNSM05EUHJEYVp1MkFjaWlYNlg4Vko0dWRaUjJFRTd2YlpkVWI1MktpdDdmTk13UDVMNHY4XzJlYmJWU1NkSUpXbXA2UzBmdHgxclh1TXNQZlpLWW10cW5jNXJvbUp0MzFGTm1fVGhfRkRUczhoYThtVXVVUTJWeDJocEE?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -44992,6 +45041,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 5,
+  "trend_query_cursor": 3,
   "radar_generic_rejections": 5
 }
