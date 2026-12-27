@@ -304,3 +304,30 @@ class LocalFallbackTests(unittest.TestCase):
                 ocr.assert_called_once()
                 self.assertEqual(job['status'], 'WAITING')
                 self.assertEqual(job['subtitle_checked_version'], clipper.SUBTITLE_CHECK_VERSION)
+
+    def test_framing_hold_requires_current_cached_native_cut_and_visible_subject(self):
+        s = state()
+        candidate = media('framing')
+        job = {'id': 'framing', 'category': 'local_fallback', 'content_type': 'clipper', 'status': 'HOLD',
+               'title': candidate['title'], 'blocker': 'Editorial gate: prolonged small foreground and no relevant visual variation',
+               'editorial_checked_version': clipper.EDITORIAL_GATE_VERSION, 'framing_checked_version': 1,
+               'attempts': 1, 'media': candidate}
+        s['jobs']['framing'] = job
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'framing'
+            folder.mkdir()
+            source = folder / 'source.mp4'
+            source.write_bytes(b'fixture')
+            sha = w.digest(source)
+            w.atomic_json(folder/'source.json', {'source_url': candidate['source_url'], 'filename': 'source.mp4', 'sha256': sha})
+            words = [{'word': 'word', 'start': i*.5, 'end': (i+1)*.5} for i in range(30)]
+            w.atomic_json(folder/'transcript.json', {'source_sha256': sha, 'language_verified': 'en', 'words': words})
+            with patch.object(w, 'WORK', root), patch.object(w, 'duration', return_value=60), \
+                 patch.object(clipper, 'editorial_highlight', return_value=(1, 27, words, 'fixture')), \
+                 patch.object(clipper, 'native_visual_cuts', return_value=[8.5]), \
+                 patch.object(clipper, 'track_faces', return_value=[]), \
+                 patch.object(clipper, 'shot_plan', return_value=[{'start': 0, 'end': 8.5, 'centers': [[0, 2, 2, 1]]}]):
+                self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w), (1, 1))
+                self.assertEqual(job['status'], 'WAITING')
+                self.assertEqual(job['framing_checked_version'], clipper.CLIP_FRAMING_CHECK_VERSION)

@@ -13,6 +13,7 @@ from pathlib import Path
 import re
 import sys
 import subprocess
+from statistics import median
 import urllib.parse
 
 
@@ -607,13 +608,63 @@ def track_faces(source, start, end, api):
     return points
 
 
-def shot_plan(words, start, end, points):
+CLIP_FRAMING_CHECK_VERSION = 2
+
+
+def native_visual_cuts(source, start, end, api):
+    """Find existing source edits without altering the original audio timeline."""
+    try:
+        proc = subprocess.run(['ffmpeg', '-hide_banner', '-ss', f'{start:.3f}', '-i', str(source),
+                               '-t', f'{end-start:.3f}', '-vf', "scale=320:-2,select='gt(scene,0.28)',showinfo",
+                               '-an', '-f', 'null', '-'], capture_output=True, check=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        return []
+    return [float(t) for t in re.findall(r'pts_time:([0-9.]+)', proc.stderr.decode(errors='replace'))
+            if 1. <= float(t) <= end-start-1.]
+
+
+def stable_single_face_centers(samples, lo):
+    """Recover one stable, spatially consistent subject across short detector gaps.
+
+    Never select a competing speaker merely because an ID temporarily vanished.
+    """
+    singles = []
+    for sample in samples:
+        if len(sample['faces']) != 1:
+            continue
+        x, y, w, h = sample['faces'][0]['box']
+        if w > 0:
+            singles.append([sample['time'] - lo, x+w/2, y+h/2, w])
+    if not singles:
+        return []
+    mx, my, mw = (median(c[i] for c in singles) for i in (1, 2, 3))
+    def fits(cx, cy, width):
+        return abs(cx-mx) <= .65*mw and abs(cy-my) <= .5*mw and .65*mw <= width <= 1.5*mw
+    centers = [c for c in singles if fits(*c[1:])]
+    competing = 0
+    for sample in samples:
+        if any(f['box'][2] >= .8*mw
+               and not fits(f['box'][0]+f['box'][2]/2, f['box'][1]+f['box'][3]/2, f['box'][2])
+               for f in sample['faces']):
+            competing += 1
+    if len(centers) < max(2, len(samples)*.6) or competing > len(samples)*.12:
+        return []
+    return centers
+
+
+def shot_plan(words, start, end, points, visual_cuts=()):
     boundaries = [0.]
+    duration = end - start
+    native = []
+    for cut in sorted(visual_cuts):
+        if cut - boundaries[-1] >= 1.0 and duration - cut >= 1.0:
+            boundaries.append(cut)
+            native.append(cut)
     for group in sentences(words)[:-1]:
         t = group[-1]['end'] - start
-        if t - boundaries[-1] >= 1.0 and end - start - t >= 1.0:
+        if t >= 1.0 and duration - t >= 1.0 and all(abs(t - b) >= 1.0 for b in boundaries):
             boundaries.append(t)
-    boundaries.append(end - start)
+    boundaries = sorted(boundaries + [duration])
     shots, active = [], None
     for lo, hi in zip(boundaries, boundaries[1:]):
         samples = [p for p in points if lo <= p['time'] < hi]
@@ -637,13 +688,18 @@ def shot_plan(words, start, end, points):
             if face:
                 x, y, width, height = face['box']
                 centers.append([sample['time'] - lo, x + width / 2, y + height / 2, width])
+        recovered = False
+        if not centers and active is None:
+            centers = stable_single_face_centers(samples, lo)
+            recovered = bool(centers)
         # When the speaker is uncertain, preserve the full scene with conservative framing.
         face_centers = [(f['box'][0] + f['box'][2] / 2, f['box'][1] + f['box'][3] / 2)
                         for p in samples for f in p['faces']]
         focus = ([sum(p[0] for p in face_centers) / len(face_centers),
                   sum(p[1] for p in face_centers) / len(face_centers)] if face_centers else None)
         shots.append({'start': lo, 'end': hi, 'speaker_track': active, 'centers': centers,
-                      'fallback_focus': focus, 'mode': 'face_follow' if centers else 'portrait_crop'})
+                      'fallback_focus': focus, 'native_source_cut': lo in native,
+                      'mode': 'stable_single_face' if recovered else 'face_follow' if centers else 'portrait_crop'})
     return shots
 
 
@@ -664,11 +720,12 @@ def motion_expression(points, axis, limit):
     return expression
 
 
-def caption_file(words, start, end, path, api, creator=''):
+def caption_file(words, start, end, path, api, creator='', *, margin_v=380):
     selected = [w for w in words if w['end'] > start and w['start'] < end]
     # Reuse the existing caption style but replace its estimated phrase timings.
     api.captions('caption style template', max(.1, end-start), path)
     header = path.read_text().split('Dialogue:', 1)[0].replace('&H00101010', '&H00552432').replace('&H0000D7FF', '&H0047D7FF')
+    header = header.replace(',110,110,380,1', f',110,110,{int(margin_v)},1')
     chunks, chunk = [], []
     for word in selected:
         if chunk and (len(chunk) >= 4 or len(' '.join(x['word'] for x in chunk + [word])) > 26):
@@ -939,7 +996,6 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     for i, shot in enumerate(shots):
         lo, hi = start + shot['start'], start + shot['end']
         subs, part = folder / f'clip-{i:03}.ass', folder / f'clip-{i:03}.mp4'
-        caption_file(words, lo, hi, subs, api, creator)
         # Analyze each shot's own embedded borders. Keep the same crop ceiling
         # for speakers and cutaways; uncertain speaker detection uses aspect-fit.
         crop = api.detect_letterbox(source, hi-lo, lo)
@@ -960,6 +1016,10 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
                           and (max(c[1] for c in centers) - min(c[1] for c in centers)) <= cw * .15
                           and (max(c[2] for c in centers) - min(c[2] for c in centers)) <= ch * .15
                           and max(c[3] for c in centers) <= cw * .32)
+        # A tighter landscape speaker crop often moves baked-in name straps
+        # underneath our default caption band. Lift captions above that band.
+        caption_file(words, lo, hi, subs, api, creator,
+                     margin_v=560 if stable_speaker and cw/ch > 1.4 else 380)
         def encode(input_path, offset, info, crop, focal_point, conservative=False, subject_focus=False):
             for safe_fit in (conservative, True):
                 visual_graph, record = api.adaptive_framing(info, focal_point, crop,
@@ -1006,7 +1066,9 @@ def render(source, words, start, end, shots, folder, output, api, creator=''):
     measured = active_picture(partial, 0, end-start, 1080, 1920, api)
     if measured[0] < 1080*.94 or measured[1] < 1920*.94:
         raise api.Hold('Output still contains persistent black borders; reject rather than deliver')
-    quality['foreground_coverage'] = round(sum(r['foreground_height_fraction'] for r in framing_records) / len(framing_records), 4)
+    quality['foreground_coverage'] = round(sum(r['foreground_height_fraction'] * (s['end']-s['start'])
+                                               for r, s in zip(framing_records, shots)) / (end-start), 4)
+    quality['native_source_cuts'] = sum(bool(s.get('native_source_cut')) for s in shots)
     quality['source_active_picture'] = [active_w, active_h, active_x, active_y]
     quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
     partial.replace(output)
@@ -1065,7 +1127,7 @@ def editorial_teaser(words, api):
                     'method': 'extractive transcript teaser', 'gate_version': EDITORIAL_GATE_VERSION}
     raise api.Hold('Editorial gate: no specific standalone hook and substantial original payoff; find another excerpt')
 
-def prepend_editorial_intro(source, start, end, intro, folder, output, api, target):
+def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None):
     """Narrate over real source imagery, followed by the unmodified excerpt audio."""
     voice, seconds = api.narration({'id': 'clip-intro-v1', 'narration': intro['narration']}, folder, {})
     if not 1.5 <= seconds <= 6.0:
@@ -1076,7 +1138,19 @@ def prepend_editorial_intro(source, start, end, intro, folder, output, api, targ
     video = next(s for s in api.probe(source)['streams'] if s['codec_type'] == 'video')
     offset = max(0., start-seconds)
     crop = api.detect_letterbox(source, seconds, offset)
-    graph, framing = api.adaptive_framing(video, (.5,.5), crop, label='v')
+    focus = (.5, .5)
+    stable = False
+    if opening_shot and start <= seconds and opening_shot.get('centers'):
+        vw, vh, _ = api.picture_geometry(video)
+        cw, ch, cx, cy = crop if crop else (vw, vh, 0, 0)
+        centers = opening_shot['centers']
+        stable = (len(centers) >= 2 and max(c[1] for c in centers)-min(c[1] for c in centers) <= cw*.15
+                  and max(c[2] for c in centers)-min(c[2] for c in centers) <= ch*.15
+                  and max(c[3] for c in centers) <= cw*.32)
+        if stable:
+            mid = centers[len(centers)//2]
+            focus = ((mid[1]-cx)/cw, (mid[2]-cy)/ch)
+    graph, framing = api.adaptive_framing(video, focus, crop, label='v', subject_focus=stable)
     graph += (';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
               '[v][brand]overlay=72:130:repeatlast=1[marked];'
               f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out]')
@@ -1171,13 +1245,15 @@ def process(entry, target, *, api, feedback=(), budget=None):
     points = track_faces(source, start, end, api)
     if not points:
         raise api.Hold('Creator highlight requires visible human presence; reject faceless gameplay or static footage')
-    shots = shot_plan(chosen, start, end, points)
+    cuts = native_visual_cuts(source, start, end, api)
+    shots = shot_plan(chosen, start, end, points, cuts)
+    entry['framing_checked_version'] = CLIP_FRAMING_CHECK_VERSION
     output = api.OUTPUT / entry['id'] / 'video.mp4'
     quality = render(source, chosen, start, end, shots, folder, output, api, metadata.get('creator') or entry.get('media', {}).get('creator', ''))
     try:
         if quality.get('foreground_coverage', 0) < .45 and not quality.get('contextual_broll'):
             raise api.Hold('Editorial gate: prolonged small foreground and no relevant visual variation')
-        final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target)
+        final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0])
     except Exception:
         output.unlink(missing_ok=True)
         raise

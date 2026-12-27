@@ -2649,10 +2649,15 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
         return (job.get('blocker') == 'Conflicting embedded non-English subtitles detected; select another source'
                 and job.get('subtitle_checked_version', 0) < clipper.SUBTITLE_CHECK_VERSION)
 
+    def old_framing(job):
+        return (job.get('blocker') == 'Editorial gate: prolonged small foreground and no relevant visual variation'
+                and job.get('framing_checked_version', 0) < clipper.CLIP_FRAMING_CHECK_VERSION)
+
     candidates = [job for job in state['jobs'].values()
                   if job.get('category') == 'local_fallback' and job.get('status') == 'HOLD'
-                  and (old_editorial(job) or old_subtitle(job)) and job.get('attempts', 0) < 5]
+                  and (old_editorial(job) or old_subtitle(job) or old_framing(job)) and job.get('attempts', 0) < 5]
     subtitle_checks = 0
+    framing_checks = 0
     # Prefer reputable, explicitly attributed public-domain originals and
     # confident English, then recently examined sources.
     def rank(job):
@@ -2664,12 +2669,15 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
         if checked >= 24 or time.monotonic() >= deadline:
             break
         subtitle_recheck = old_subtitle(job)
-        if subtitle_recheck and subtitle_checks >= 2:
+        framing_recheck = old_framing(job)
+        if (subtitle_recheck and subtitle_checks >= 2) or (framing_recheck and framing_checks >= 2):
             continue
         checked += 1
         job['editorial_checked_version'] = clipper.EDITORIAL_GATE_VERSION
         if subtitle_recheck:
             job['subtitle_checked_version'] = clipper.SUBTITLE_CHECK_VERSION
+        if framing_recheck:
+            job['framing_checked_version'] = clipper.CLIP_FRAMING_CHECK_VERSION
         media = job.get('media', {})
         if not local_fallback_eligible(media, job.get('discovery_query', '')) or not clipper.editorial_allowed(job):
             continue
@@ -2684,15 +2692,26 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
                     or not path.is_file() or not path.resolve().is_relative_to(folder.resolve())):
                 continue
             words = clipper.normalize_asr_words(transcript.get('words', []), api.duration(path), api)
-            start, end, _, _ = clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
+            start, end, chosen, _ = clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
             if api.digest(path) != sha:
                 continue
             if subtitle_recheck:
                 subtitle_checks += 1
                 clipper.check_embedded_subtitles(path, start, end, folder, api)
+            if framing_recheck:
+                framing_checks += 1
+                cuts = clipper.native_visual_cuts(path, start, end, api)
+                if not cuts:
+                    continue
+                points = clipper.track_faces(path, start, end, api)
+                shots = clipper.shot_plan(chosen, start, end, points, cuts)
+                if not any(shot.get('centers') and shot['end']-shot['start'] >= 1 for shot in shots):
+                    continue
         except Wait:
             if subtitle_recheck:
                 job.pop('subtitle_checked_version', None)
+            if framing_recheck:
+                job.pop('framing_checked_version', None)
             continue
         except (Hold, ValueError, TypeError, OSError):
             continue
