@@ -35986,7 +35986,8 @@
         "language": "en",
         "probability": 0.996
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "45387a4579ee8e6d": {
       "id": "45387a4579ee8e6d",
@@ -36683,7 +36684,8 @@
         "language": "en",
         "probability": 0.9843
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "fdfc1198e7757c7e": {
       "id": "fdfc1198e7757c7e",
@@ -36716,7 +36718,9 @@
         "language": "en",
         "probability": 0.9908
       },
-      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+      "blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "editorial_checked_version": 3,
+      "subtitle_checked_version": 2
     },
     "f539aa4c6c400cfa": {
       "title": "Japan's defence minister admits failures over soldier's death",
@@ -37401,9 +37405,9 @@
       "category": "local_fallback",
       "content_type": "clipper",
       "discovery_query": "funny interview",
-      "status": "HOLD",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T23:42:57.521996+00:00",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-27T00:47:33.288398+00:00",
       "created_at": "2026-12-26T23:42:57.522016+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -37427,7 +37431,13 @@
         "language": "en",
         "probability": 0.8985
       },
-      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+      "subtitle_checked_version": 2,
+      "prior_editorial_blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "editorial_category": "creators",
+      "framing_checked_version": 2,
+      "video_sha256": "2e01a5ff5e4ead804d072652e315a701a3f78fa02c4f6ba8de94f75fe4fed292",
+      "source_media_sha256": "569a335d2493fe56a57776c7a17c8458787a4f2d3649572eb78b5043d4a06391",
+      "completed_at": "2026-12-27T00:48:29.445635+00:00"
     },
     "adbbe63e36d444f3": {
       "id": "adbbe63e36d444f3",
@@ -38033,6 +38043,22 @@
       "video_sha256": "e0ef383a432ed3824e52f974cd9f17b9686e884da9f8e2fe485f10b072729b55",
       "source_media_sha256": "2a800284a90ec361e8c320f5a58548f147f2fa17570df85dac3e89ebbc6eaaf2",
       "completed_at": "2026-12-27T00:44:01.628961+00:00"
+    },
+    "9757c25b4f58875b": {
+      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:40:13+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:46:37.688434+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9757c25b4f58875b",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:47:24.668518+00:00",
+      "attempts": 0
     }
   },
   "budget": {
@@ -38051,65 +38077,41 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T00:40:20.102186+00:00",
+    "started_at": "2026-12-27T00:47:24.754443+00:00",
     "attempted_ids": [
-      "b03c8f79670d716b",
-      "219239721e998d55",
-      "eadafc3c8b683089"
+      "5b2ee5dce6499e99"
     ],
     "completed_ids": [
-      "eadafc3c8b683089"
+      "5b2ee5dce6499e99"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 3,
+    "attempted": 1,
     "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 4,
-      "discovered": 3,
-      "eligible": 3,
-      "attempted": 3,
+      "queries": 0,
+      "discovered": 1,
+      "eligible": 1,
+      "attempted": 1,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 3,
+      "search_records": 0,
       "search_filtered": 0,
-      "providers": {
-        "peertube": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 0,
-          "empty": 4,
-          "records": 0
-        },
-        "archive": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 0,
-          "empty": 3,
-          "records": 3
-        },
-        "nasa": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 0,
-          "empty": 4,
-          "records": 0
-        },
-        "gov_library": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 4,
-          "empty": 0,
-          "records": 0,
-          "last_error_type": "Wait"
-        }
+      "providers": {},
+      "categories_attempted": {
+        "creators": 1
       },
+      "categories_searched": {},
+      "categories_deferred": [
+        "science"
+      ],
       "editorial_rechecks": 4,
       "editorial_reopened": 1
     },
-    "finished_at": "2026-12-27T00:44:01.633184+00:00",
+    "local_editorial_category": "creators",
+    "finished_at": "2026-12-27T00:48:29.453304+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
