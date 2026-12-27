@@ -2586,6 +2586,73 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
 
 
 
+# The local editor must cover the same editorial families as the narrated
+# route. Interleave one query from each rather than exhausting a science list.
+LOCAL_FALLBACK_QUERY_GROUPS = {
+    'world_news': ('international affairs interview', 'world news interview', 'public affairs interview',
+                   'international press conference', 'world events discussion', 'public official interview'),
+    'creators': ('funny interview', 'comedian interview', 'creator interview',
+                 'creative podcast interview', 'comedy conversation', 'content creator interview'),
+    'science': ('science interview', 'inventor demonstration', 'astronaut interview',
+                'technology demonstration', 'scientist discusses', 'unexpected discovery interview'),
+    'movies': ('actor interview', 'film director interview', 'filmmaker interview',
+               'movie cast interview', 'cinematographer interview', 'film production interview'),
+    'culture': ('cultural interview', 'historian interview', 'museum curator interview',
+                'artist interview', 'public storytelling interview', 'architecture interview'),
+    'sports': ('athlete interview', 'sports interview', 'coach interview',
+               'Olympic athlete interview', 'sports press conference', 'athlete funny interview'),
+    'president': ('presidential interview', 'president press conference', 'presidential speech',
+                  'presidential address', 'president public remarks', 'presidential question answer'),
+    # Speech about music only. Do not search for recordings, tracks or performances.
+    'music': ('musician interview', 'songwriter interview', 'music producer interview',
+              'composer interview', 'recording engineer interview', 'music industry interview'),
+}
+LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS.values()) for query in row)
+
+
+def local_editorial_category(query='', media=None):
+    query = str(query or '').lower().strip()
+    actual_title = str((media or {}).get('title', ''))
+    # An explicitly biology/science-led result from a different search still
+    # counts as science. A query label cannot evade the cooldown.
+    if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment)\b',
+                 actual_title, re.I):
+        return 'science'
+    for category, queries in LOCAL_FALLBACK_QUERY_GROUPS.items():
+        if query in queries:
+            return category
+    # Older cached candidates predate category tags. Resolve conservatively
+    # from their discovery query first, then their title if no query exists.
+    text = query or str((media or {}).get('title', '')).lower()
+    for category, pattern in (
+        ('president', r'\b(?:president|presidential)\b'),
+        ('sports', r'\b(?:athlete|sport|sports|olympic|coach)\b'),
+        ('music', r'\b(?:music|musician|songwriter|composer)\b'),
+        ('movies', r'\b(?:actor|film|filmmaker|movie|cinematographer)\b'),
+        ('creators', r'\b(?:creator|comedian|comedy|creative podcast|funny)\b'),
+        ('world_news', r'\b(?:world news|world affairs|international|public affairs)\b'),
+        ('science', r'\b(?:science|scientist|engineering|researcher|astronaut|technology|inventor|robotics|ocean|oceanographer|physics|volcano|wildlife|geology|space|innovation|ecology|planetary|edna|biology|biologist|observatory|astronomer|computer|demonstration|marine)\b')):
+        if re.search(pattern, text, re.I):
+            return category
+    return 'culture'
+
+
+def recent_editorial_categories(state, count=2):
+    finished = [j for j in state['jobs'].values() if j.get('completed_at')
+                and j.get('status') in ('REVIEW_REQUIRED', 'APPROVED', 'PUBLISHED')]
+    finished.sort(key=lambda j: j['completed_at'], reverse=True)
+    result = []
+    for job in finished:
+        category = job.get('editorial_category') or job.get('category')
+        if category == 'local_fallback':
+            category = local_editorial_category(job.get('discovery_query'), job.get('media'))
+        if category in LOCAL_FALLBACK_QUERY_GROUPS:
+            result.append(category)
+        if len(result) >= count:
+            break
+    return result
+
+
 def local_fallback_eligible(media, query=''):
     """Only the existing reuse-screened providers; never use unverified social clips."""
     import public_media
@@ -2619,6 +2686,12 @@ def local_fallback_eligible(media, query=''):
         return False
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
+    if re.search(r'\b(?:music video|official audio|live concert|song performance|instrumental track|music system)\b', title, re.I):
+        return False
+    # Adult-content interviews can be falsely returned for broad sports or
+    # creator searches. Keep explicit material out of unattended production.
+    if re.search(r'\b(?:bukkake|pornography|pornographic|pornstar|porn star|adult film|explicit sex|xxx|onlyfans)\b', title, re.I):
+        return False
     # A Public Domain Mark asserted by an unrelated uploader does not
     # establish rights to a recognizable third-party television broadcast.
     if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
@@ -2631,7 +2704,7 @@ def local_fallback_eligible(media, query=''):
                 and not re.search(r'\b(streamer|gaming|gameplay|prank|reaction|true crime)\b', title, re.I))
 
 
-def recheck_cached_editorial_hold(state, target, deadline, *, api):
+def recheck_cached_editorial_hold(state, target, deadline, *, api, excluded_categories=()):
     """Reconsider at most one real cached source after a relevant gate changes.
 
     A stricter or improved editor may now identify a valid passage in an old
@@ -2668,6 +2741,8 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
     for job in sorted(candidates, key=rank):
         if checked >= 24 or time.monotonic() >= deadline:
             break
+        if local_editorial_category(job.get('discovery_query'), job.get('media')) in excluded_categories:
+            continue
         subtitle_recheck = old_subtitle(job)
         framing_recheck = old_framing(job)
         if (subtitle_recheck and subtitle_checks >= 2) or (framing_recheck and framing_checks >= 2):
@@ -2745,8 +2820,16 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0,
                                                 'already_tried': 0, 'metadata_rejected': 0,
                                                 'search_records': 0, 'search_filtered': 0, 'providers': {}}
+    recent_categories = recent_editorial_categories(state)
+    # A science fallback must not become the default channel. Wait until two
+    # other outputs have been produced before another science fallback.
+    excluded_categories = {'science'} if 'science' in recent_categories else set()
+    family_attempts = Counter()
+    stats['categories_attempted'] = {}
+    stats['categories_searched'] = {}
+    stats['categories_deferred'] = sorted(excluded_categories)
     stats['editorial_rechecks'], stats['editorial_reopened'] = recheck_cached_editorial_hold(
-        state, target, deadline, api=api)
+        state, target, deadline, api=api, excluded_categories=excluded_categories)
     # Resume a temporary failure or specifically revalidated prior excerpt
     # before requesting new media. Do not recycle arbitrary held candidates.
     used_items = {j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
@@ -2793,6 +2876,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         nonlocal remaining
         if remaining <= 0 or time.monotonic() >= deadline:
             return False
+        family = local_editorial_category(query, media)
+        if family in excluded_categories:
+            return False
         stats['discovered'] += 1
         if not local_fallback_eligible(media, query):
             stats['metadata_rejected'] += 1
@@ -2816,7 +2902,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             except (ValueError, TypeError):
                 pass
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
-               'content_type': 'clipper', 'discovery_query': query or previous.get('discovery_query', ''),
+               'content_type': 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
                'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
                'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
@@ -2831,6 +2917,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             tried_groups[media['source_group']] = media.get('attribution_url') or url
         remaining -= 1
         stats['attempted'] += 1
+        family_attempts[family] += 1
+        stats['categories_attempted'] = dict(family_attempts)
         atomic_json(STATE / 'queue.json', state)
         try:
             clipper.process(job, target, api=api, budget=None)
@@ -2839,7 +2927,10 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()
                     or review.get('video_sha256') != digest(folder / 'video.mp4')):
                 raise Hold('Local fallback has no matching review-ready MP4')
+            review['editorial_category'] = family
+            atomic_json(folder / 'review.json', review)
             info['completed_ids'].append(job_id)
+            info['local_editorial_category'] = family
             info['local_fallback'] = 'review_ready'
             return True
         except Wait as exc:
@@ -2863,7 +2954,10 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     pending = sorted(state['jobs'].values(), key=lambda j: not j.get('editorial_recheck_pending'))
     for job in pending:
         if job.get('category') == 'local_fallback' and job.get('status') in ('WAITING', 'PRODUCING'):
-            if try_media(job.get('media', {})):
+            family = local_editorial_category(job.get('discovery_query'), job.get('media'))
+            if family in excluded_categories or family_attempts[family] != 0:
+                continue
+            if try_media(job.get('media', {}), job.get('discovery_query', '')):
                 return
 
     # Keep an inventory of untried, reuse-screened source alternatives across runs.
@@ -2872,29 +2966,26 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     if not isinstance(bank, list):
         bank = state['local_source_bank'] = []
     bank[:] = [item for item in bank if isinstance(item, dict) and isinstance(item.get('media'), dict)]
-    bank.sort(key=lambda item: public_media.source_priority(item['media']))
-    while bank and remaining > 0 and time.monotonic() < deadline:
-        item = bank.pop(0)
-        if try_media(item['media'], item.get('query', '')):
-            return
-    queries = ('science interview', 'funny interview', 'comedian interview', 'actor interview', 'inventor demonstration',
-               'unexpected discovery interview', 'creative podcast interview', 'film interview', 'technology interview',
-               'astronaut interview', 'science lecture', 'documentary interview', 'engineering demonstration',
-               'filmmaker', 'astronaut', 'scientist', 'cultural interview',
-               'short science talk', 'researcher explains', 'science demonstration',
-               'museum interview', 'engineering interview', 'space station interview',
-               'scientist discusses', 'public lecture excerpt', 'science question answer',
-               'technology demonstration', 'short documentary', 'historian interview',
-               'robotics engineer interview', 'oceanographer explains', 'volcano research interview',
-               'observatory astronomer', 'weather scientist interview', 'wildlife researcher interview',
-               'geology field interview', 'materials science demonstration', 'inventor interview',
-               'aviation engineer interview', 'museum curator explains', 'archaeology field interview',
-               'marine biologist interview', 'innovation demonstration', 'space researcher interview',
-               'ecology researcher explains', 'physics experiment interview', 'public science demonstration',
-               'science museum interview', 'historical archive interview', 'architecture historian',
-               'computer science researcher', 'renewable energy engineering', 'geophysics interview',
-               'planetary scientist interview', 'robotics demonstration', 'science expert explains',
-               'earth science interview', 'engineering researcher interview', 'research laboratory interview')
+    def drain_bank(*, distinct_categories=True):
+        while bank and remaining > 0 and time.monotonic() < deadline:
+            eligible = [(i, item) for i, item in enumerate(bank)
+                        if local_editorial_category(item.get('query'), item['media']) not in excluded_categories
+                        and (not distinct_categories or family_attempts[local_editorial_category(item.get('query'), item['media'])] == 0)]
+            if not eligible:
+                break
+            def priority(pair):
+                family = local_editorial_category(pair[1].get('query'), pair[1]['media'])
+                return (family_attempts[family], family in recent_categories,
+                        public_media.source_priority(pair[1]['media']))
+            i, item = min(eligible, key=priority)
+            del bank[i]
+            if try_media(item['media'], item.get('query', '')):
+                return True
+        return False
+
+    if drain_bank():
+        return
+    queries = LOCAL_FALLBACK_QUERIES
     offset = int(state.get('local_query_cursor', 0)) % len(queries)
     queries = queries[offset:] + queries[:offset]
     # Advance for every search actually visited: each run gets a new window
@@ -2905,6 +2996,10 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             break
         stats['queries'] += 1
         state['local_query_cursor'] = (offset + stats['queries']) % len(queries)
+        family = local_editorial_category(query)
+        if family in excluded_categories:
+            continue
+        stats['categories_searched'][family] = stats['categories_searched'].get(family, 0) + 1
         try:
             # Rotate the provider order, collect the bounded result set, then rank by
             # speech/language metadata rather than burning attempts in API return order.
@@ -2922,14 +3017,25 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                 else:
                     stats['search_filtered'] += 1
             bank.sort(key=lambda item: public_media.source_priority(item['media']))
-            del bank[48:]
+            # Retain up to six promising leads per family; one prolific
+            # science query cannot crowd all other categories out of the bank.
+            counts = Counter()
+            diversified = []
+            for item in bank:
+                category = local_editorial_category(item.get('query'), item['media'])
+                if counts[category] < 6:
+                    diversified.append(item)
+                    counts[category] += 1
+            bank[:] = diversified
             atomic_json(STATE / 'queue.json', state)
-            while bank and remaining > 0 and time.monotonic() < deadline:
-                item = bank.pop(0)
-                if try_media(item['media'], item.get('query', '')):
-                    return
+            if drain_bank():
+                return
         except (Hold, Wait, ValueError, TypeError):
             continue
+    # Only after searching diverse categories may an unused attempt try a
+    # second candidate from a family. The science cooldown always applies.
+    if drain_bank(distinct_categories=False):
+        return
     info['local_fallback'] = ('deadline_exhausted' if time.monotonic() >= deadline else
                               'attempt_budget_exhausted' if remaining <= 0 else 'no_review_ready_source')
 

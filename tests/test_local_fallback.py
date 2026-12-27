@@ -54,7 +54,7 @@ class LocalFallbackTests(unittest.TestCase):
         s = state()
         s['last_run']['attempted_ids'] = ['a', 'b', 'c', 'd']
         with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
-             patch.object(public_media, 'discover', return_value=iter([media(), media('second')])), \
+             patch.object(public_media, 'discover', side_effect=lambda query, *a, **k: iter([media(), media('second')]) if query == 'science interview' else iter([])), \
              patch.object(clipper, 'process', side_effect=w.Hold('Not usable')) as process:
             w.produce_local_fallback(s, 30, time.monotonic() + 60, api=w)
         self.assertEqual(process.call_count, 1)
@@ -75,7 +75,7 @@ class LocalFallbackTests(unittest.TestCase):
                 w.atomic_json(folder / 'review.json', {'video_sha256': w.digest(video)})
                 job['status'] = 'REVIEW_REQUIRED'
             with patch.object(w, 'STATE', root), patch.object(w, 'OUTPUT', root), \
-                 patch.object(public_media, 'discover', return_value=iter([media(), media('second')])), \
+                 patch.object(public_media, 'discover', side_effect=lambda query, *a, **k: iter([media(), media('second')]) if query == 'science interview' else iter([])), \
                  patch.object(clipper, 'process', side_effect=process), patch.object(w, 'ai') as ai:
                 w.produce_local_fallback(s, 30, time.monotonic() + 60, api=w)
             self.assertEqual(s['last_run']['local_fallback'], 'review_ready')
@@ -137,7 +137,7 @@ class LocalFallbackTests(unittest.TestCase):
         unknown = media('unknown')
         english = media('english', language='en')
         with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
-             patch.object(public_media, 'discover', return_value=iter([alternate, unknown, english])), \
+             patch.object(public_media, 'discover', side_effect=lambda query, *a, **k: iter([alternate, unknown, english]) if query == 'science interview' else iter([])), \
              patch.object(clipper, 'process', side_effect=w.Hold('Not usable')) as process:
             w.produce_local_fallback(s, 30, time.monotonic()+60, api=w, max_attempts=1)
         self.assertEqual(process.call_args.args[0]['media']['source_url'], english['source_url'])
@@ -331,3 +331,44 @@ class LocalFallbackTests(unittest.TestCase):
                 self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w), (1, 1))
                 self.assertEqual(job['status'], 'WAITING')
                 self.assertEqual(job['framing_checked_version'], clipper.CLIP_FRAMING_CHECK_VERSION)
+
+    def test_local_search_interleaves_all_eight_categories(self):
+        self.assertEqual(set(w.LOCAL_FALLBACK_QUERY_GROUPS), set(w.CONTENT_CYCLE))
+        for off in range(0, len(w.LOCAL_FALLBACK_QUERIES), 8):
+            families = [w.local_editorial_category(q) for q in w.LOCAL_FALLBACK_QUERIES[off:off+8]]
+            self.assertEqual(len(families), 8)
+            self.assertEqual(set(families), set(w.CONTENT_CYCLE))
+
+    def test_recent_science_output_blocks_repeat_science_even_under_other_query(self):
+        s = state()
+        s['jobs']['recent'] = {'category':'local_fallback','status':'REVIEW_REQUIRED',
+                               'editorial_category':'science','completed_at':'2026-12-26T22:00:00Z'}
+        s['local_source_bank'] = [{'query':'museum curator interview', 'media': media('science',
+            title='NOAA Ocean Exploration eDNA', description='Museum curator interview about eDNA')},
+            {'query':'sports interview','media':media('sports', title='Athlete sports interview',description='Sports interview')}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=lambda *a, **k: iter([])), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Fixture')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+        self.assertEqual([c.args[0]['editorial_category'] for c in process.call_args_list], ['sports'])
+        self.assertEqual(s['last_run']['local_fallback_diagnostics']['categories_deferred'], ['science'])
+        self.assertEqual(w.local_editorial_category('museum curator interview', {'title':'NOAA Ocean Exploration eDNA'}), 'science')
+
+    def test_multiple_candidates_in_one_category_do_not_starve_other_categories(self):
+        s = state()
+        def discover(query, *args, **kwargs):
+            if query == 'world news interview' or query == 'international affairs interview':
+                return iter([media(f'world{i}',title='International affairs interview',description='International affairs interview') for i in range(5)])
+            return iter([media(query.replace(' ','-'),title=query,description=query)])
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=discover), \
+             patch.object(clipper, 'process', side_effect=w.Hold('Fixture')) as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)
+        categories = [c.args[0]['editorial_category'] for c in process.call_args_list]
+        self.assertEqual(len(categories), 5)
+        self.assertEqual(len(set(categories)), 5)
+
+    def test_unrelated_explicit_title_and_music_performance_not_downloaded(self):
+        self.assertFalse(w.local_fallback_eligible(media(title='Discussion about adult film scenes')))
+        self.assertFalse(w.local_fallback_eligible(media(title='Official music video')))
+        self.assertTrue(w.local_fallback_eligible(media(title='Musician interview', description='Music producer interview')))
