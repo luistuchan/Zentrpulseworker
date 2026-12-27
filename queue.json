@@ -42724,6 +42724,22 @@
       "created_at": "2026-12-27T14:51:22.093705+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "ab0aadd37ca14b42": {
+      "title": "Trump's new press secretary Mike Waltz fumbles address as fears of Cuba invasion rise - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb1hFdHYwSTFNNjNrTndCWEt4OC1CX1JtT0o2TWtobUlmc1JqdElOVk5nNjJ0UHJfZURkOHBuQV9vM0QzVXUtMkJfRldsWDlFSnBvMllQQTVGOEp0QlRiQVJiOHFielY0T2x5UW01Vk1jQlhxdURPd3czRktUaVhONWg1WlZHVW5FS0hsU2pIU1hLT19FZ2pfUnNUU3NjRXZIRkN2QWNPd3FRLUl4NUJCNl9VcXFIMENwdHc3cE5kSzc5bm1BalpYT01WSFg0T3VVbDd6LVF2M1pDLURaaXZYOA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T06:28:41+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T14:56:23.876381+00:00",
+      "id": "ab0aadd37ca14b42",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:56:27.349523+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -42734,7 +42750,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T14:51:22.175851+00:00",
+    "started_at": "2026-12-27T14:56:27.399818+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42749,18 +42765,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
+          "empty": 17,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42804,7 +42820,7 @@
     "categories_deferred": [
       "president"
     ],
-    "finished_at": "2026-12-27T14:53:09.163597+00:00",
+    "finished_at": "2026-12-27T14:57:36.299676+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43256,6 +43272,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
