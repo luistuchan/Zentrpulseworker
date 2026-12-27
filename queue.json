@@ -41906,26 +41906,90 @@
       "created_at": "2026-12-27T07:35:59.128817+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f0e2bef14e14d14d": {
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T07:17:03+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T08:06:05.622180+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f0e2bef14e14d14d",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T08:06:43.664533+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "6615328eb4719952": {
+      "title": "Trump has not lost his power to shape US politics",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T07:04:44+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T08:06:05.800595+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6615328eb4719952",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T08:06:43.842030+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "6c27713ad745ccbb": {
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T02:30:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T08:06:07.918481+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6c27713ad745ccbb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T08:06:44.057058+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "2fefc8a5b1a61dad": {
+      "title": "Atom - Quantum Mechanics, Subatomic Particles, Electrons - Britannica",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KbkZfN2VvVnJyQWNBQ1dscVNRcDdLRjh5V0lWbWJidXZNaTRDUFhYdktXN1ZSTl95eDgwZUMxMVcxdVlxSEw1LWN4UGE0ODBrejNBSjlCa205X2hKaWdZMVU1VXlxSFYxb25uNVVSRUZ6aHdXTzBuRg?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-23T08:00:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T08:06:24.740039+00:00",
+      "id": "2fefc8a5b1a61dad",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T08:06:44.262492+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
-    "day": "2026-12-26",
-    "reset_timezone": "America/Los_Angeles",
-    "ai": 96,
-    "pixabay": 51
+    "day": "2026-12-27",
+    "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T07:35:59.193417+00:00",
+    "started_at": "2026-12-27T08:06:44.328992+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
     "attempted": 0,
     "completed": 0,
-    "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
@@ -41934,15 +41998,15 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -41982,11 +42046,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 4,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T07:37:04.959926+00:00",
+    "finished_at": "2026-12-27T08:07:38.232123+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42438,6 +42502,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
