@@ -208,11 +208,13 @@ def reverify_commons_exchange(media,api):
 
 
 COMMONS_SILENT_FILM_PROVIDER = 'Public domain silent film verified Commons editorial'
+LOC_SILENT_FILM_PROVIDER = 'Library of Congress verified silent archival editorial'
+SILENT_FILM_PROVIDERS = (COMMONS_SILENT_FILM_PROVIDER, LOC_SILENT_FILM_PROVIDER)
 
 
 def verified_commons_film(media):
     """Only explicitly reviewed US public-domain silent films with no attached soundtrack."""
-    if not isinstance(media,dict) or media.get('provider')!=COMMONS_SILENT_FILM_PROVIDER or media.get('format')!='action_story':
+    if not isinstance(media,dict) or media.get('provider') not in SILENT_FILM_PROVIDERS or media.get('format')!='action_story':
         return False
     if not any(all(media.get(k)==v for k,v in r.items()) for r in dvids_catalog() if isinstance(r,dict)):
         return False
@@ -221,6 +223,22 @@ def verified_commons_film(media):
         today=datetime.now(timezone.utc).date()
         age=(today-date.fromisoformat(media['rights_checked_on'])).days
         year=int(media['recorded_on'])
+        if media['provider']==LOC_SILENT_FILM_PROVIDER:
+            match=re.fullmatch(r'ntscrm\.(\d{8})',media['parent_source'])
+            return bool(match and 0<=age<=14 and 1890<=year<=today.year-96
+                        and page.scheme==src.scheme==fact.scheme=='https'
+                        and page.netloc==fact.netloc=='www.loc.gov'
+                        and re.fullmatch(r'/item/\d{8}/',page.path) and page==fact
+                        and src.netloc=='tile.loc.gov'
+                        and src.path==f'/storage-services/service/mbrs/ntscrm/{match[1]}/{match[1]}.mp4'
+                        and not any(x.query or x.fragment for x in (page,src,fact))
+                        and media['license'].startswith('Public domain (') and 'silent motion picture; no soundtrack' in media['license']
+                        and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
+                        and media.get('has_audio') is False and media.get('source_audio_exact_zero') is True
+                        and media.get('curated_category') in ('culture','sports')
+                        and 20<=media['duration_seconds']<=300
+                        and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                        and 20<=media['duration_seconds']<=1200 and 0<media['size_bytes']<=250_000_000)
         return bool(0<=age<=14 and 1890<=year<=today.year-96
                     and page.scheme==src.scheme==fact.scheme=='https' and page.netloc=='commons.wikimedia.org'
                     and page.path.startswith('/wiki/File:') and src.netloc=='upload.wikimedia.org'
@@ -239,6 +257,20 @@ def verified_commons_film(media):
 def reverify_commons_film(media,api):
     if not verified_commons_film(media):
         return False
+    if media['provider']==LOC_SILENT_FILM_PROVIDER:
+        response=api.json_http(media['attribution_url']+'?fo=json',retries=0)
+        item=response.get('item',{})
+        if (item.get('access_restricted') is not False or item.get('title')!=media['archive_title']
+                or str(item.get('date'))!=media['recorded_on']
+                or 'Silent films' not in item.get('genre',[]) or 'Nonfiction films' not in item.get('genre',[])
+                or 'https://hdl.loc.gov/loc.mbrsmi/'+media['parent_source'] not in item.get('digital_id',[])
+                or not any('Copyright:' in n and media['copyright_registration'] in n for n in item.get('notes',[]))
+                or not any('United States' in s and media['recorded_on'] in s for s in item.get('created_published',[]))):
+            return False
+        return any(r.get('download_restricted') is False and any(
+                       f.get('url')==media['source_url'] and f.get('mimetype')=='video/mp4' and f.get('size')==media['size_bytes']
+                       for group in r.get('files',[]) for f in (group if isinstance(group,list) else [group]) if isinstance(f,dict))
+                   for r in response.get('resources',[]))
     raw,final,_=api.http(media['attribution_url'],limit=1_000_000,retries=0)
     page=html.unescape(raw.decode(errors='replace'))
     return (u.unquote(final)==u.unquote(media['attribution_url'])
@@ -249,9 +281,7 @@ def reverify_commons_film(media,api):
 
 
 def verified_dvids_candidates(api, *, excluded_urls=()):
-    for media in dvids_catalog()[:12]:
-        if media.get('editorial_veto') or media.get('source_url') in excluded_urls:
-            continue
+    for media in islice((m for m in dvids_catalog() if isinstance(m,dict) and not m.get('editorial_veto') and m.get('source_url') not in excluded_urls),12):
         try:
             if verified_commons_film(media):
                 if reverify_commons_film(media,api):

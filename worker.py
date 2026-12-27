@@ -2645,7 +2645,7 @@ def local_editorial_category(query='', media=None):
     if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
                  actual_title, re.I) or re.search(r'\b(?:earth science concepts|biology lesson|physics lesson|chemistry lesson|science education animation)\b', actual_description, re.I):
         return 'science'
-    if (media or {}).get('provider') in ('DVIDS verified editorial','Public domain silent film verified Commons editorial','White House verified Commons editorial'):
+    if (media or {}).get('provider') in ('DVIDS verified editorial','Public domain silent film verified Commons editorial','White House verified Commons editorial','Library of Congress verified silent archival editorial'):
         import public_media
         if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_commons_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
             return media['curated_category']
@@ -2711,7 +2711,7 @@ def local_fallback_eligible(media, query=''):
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
             return False
-    elif provider == public_media.COMMONS_SILENT_FILM_PROVIDER:
+    elif provider in public_media.SILENT_FILM_PROVIDERS:
         if not public_media.verified_commons_film(media):
             return False
     elif provider == public_media.COMMONS_EXCHANGE_PROVIDER:
