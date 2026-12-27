@@ -42458,17 +42458,133 @@
       "created_at": "2026-12-27T12:36:25.724286+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "13379f8d79d743bb": {
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:53:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T13:11:19.092508+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "13379f8d79d743bb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:22.874403+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "42cd9ab6546a8cfb": {
+      "title": "As Trump considers military intervention, the rocky US-Cuba relationship comes into focus - WSVN",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdG9Nd1pIUllCTFNBbkJFN2tmUko2X2J4ekU3WEUwa3pLdnpIbmJLQjdRdGVsMndtZGZqOTlaRmZQVTh1TklkMnd4MDMzZHNzRFQwdzNVaExONXVKWk9FVm9XMnRqUUFKR01XZzZjV1hPR2YyN1hPVk1pbFIwTnFjLWNPcXBSeFl6Wi0yMWJYMU1NUDlOVlF3X2g2YnZBNWNnM1RIWXI4TjVtTnREb25TLUhoYzlwbVBNN1Z5Mw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:44:51+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T13:12:15.507459+00:00",
+      "id": "42cd9ab6546a8cfb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:23.253520+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "87cfc9c2348a6459": {
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:35:57+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T13:11:27.614762+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "87cfc9c2348a6459",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:23.513370+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "14898ec534ccacf6": {
+      "title": "Trump gets NASA’s bold new space proposal - Qazinform",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE80TUhkR2diZHAyZWV3V0dzZXNMLTQ2b3pyMVUtaFRCZHIxZTVnWjFaTjVCLVBieFRkelRFUmdFZGt1M1h2VVRjUkdHbnpGVWJKQ0c0SzkzZjVId2hFOEpXbWdLVHMwZFViMEpXYkxLNHVIMnYxcFhwajllbkgySTDSAX9BVV95cUxOSVk2dUZiOTJRYVpfckU4cWhQWEJkU0xhaXlHY2tpZFM4cTdQekZ2Wk80X1dScTdGUTNmT29wNmtDajRQbzBhWEViSmZMbjB5cGJMRXp1dlE1QTBIaWkxMlgwMElsbldFSTBSYVFORzE2RVJKVTNCV3BSXzJZZEpr?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:16:21+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T13:12:16.388628+00:00",
+      "id": "14898ec534ccacf6",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:23.748728+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8d9c92c28a92e68b": {
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:13:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T13:11:27.848276+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8d9c92c28a92e68b",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:23.980207+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "be522eb742cb951f": {
+      "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure - The Tribune-Democrat",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZmRpWGNzNGJYS1QtZWw2RnJHcXV2WmZ6UFYyNUFIbUxKSFlOQ2JxX3g1dlFXbzZ0Z00tckxwRHVBUmxuZVVFOUYzMjg3ajRPTUhwaGVFTnlBM3lCZF81U2t6Nnhod3RreXpKMHlKXzA2cGp5amtlbTdLNWFfLUUyem5OVmp6WFFLWGRFZ3hfMm80cTFrc2R0UndHNzZhazlTNGxnVU1LTmNCTU9VMUhhS29zRlY3MnVLcHMteW4yRDZKYnVUNEYtTHZlYTA2SmhzaFE4WGVMMVQ0NUNkdjB3WHVBYUVTMlBSVHhLSWdubWRUdGZiSmR6cnpDbFV6X0piODVZanluNnlabUU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:40:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T13:12:22.547567+00:00",
+      "id": "be522eb742cb951f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:24.416450+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f85e0b62bc3799db": {
+      "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T11:22:46+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T13:12:04.801058+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f85e0b62bc3799db",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T13:12:24.716533+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T12:36:25.782504+00:00",
+    "started_at": "2026-12-27T13:12:24.799192+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42483,18 +42599,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 17,
-          "cached": 7,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42534,11 +42650,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 7,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T12:37:05.790188+00:00",
+    "finished_at": "2026-12-27T13:14:22.010565+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42990,6 +43106,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
