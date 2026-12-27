@@ -41840,6 +41840,22 @@
       "created_at": "2026-12-27T07:14:52.755573+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "040832d6259c8fe6": {
+      "title": "Scientists discover new dinosaur species deep in the Sahara Desert - ABC News - Breaking News, Latest News and Videos",
+      "category": "science",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmJsWk01Sko4WjhxWGN5U0pOQUdCZ0xPWDU3dHFDaVhNdE5kQWxDQVJrS3pRbDFSSHFfZ1ZUN0tJNmtJeFMwaUpRUWZSa2JteWZ2bGhrVzBRZGhkdWFPSkFWTWM1TFJkelk1LTN4NFNsM24tV251aW5aYlRJMGxqSjgzSU9veU00X2RhQ1VjMUJkNmc0ZTFRWERETWRGRlh6eWlqSlI2dXpzV3V1aGtia1JB0gG3AUFVX3lxTE9xRnFuT19MRHA0RlZCc0otc21sN3NLUEJ0bTFhUnYxQzRnYjlsZjFnUG5sSEcyQ0dvcU1BY3dCS3B2LWEtSzM2eV9CQVdRVXR3Rk9ZSm9USG4yQktlOTdncmVmS2VEajJYOGpwN2k2dFhyVXd2RTY5Wm5RdEtYYjFZdGlJOEtvelpLS2dHSFU5OE56RGJMdmFIQXA4anZKcmxacGY5bHFNNjNTU3lKM2Q4aEVkSzBhUQ?oc=5"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-25T03:31:20+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T07:22:20.303673+00:00",
+      "id": "040832d6259c8fe6",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T07:22:37.524405+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -41848,11 +41864,11 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 3,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T07:14:52.822119+00:00",
+    "started_at": "2026-12-27T07:22:37.585120+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -41868,15 +41884,15 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
+      "search_records": 1,
+      "search_filtered": 1,
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 24,
-          "records": 0,
+          "empty": 23,
+          "records": 1,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -41912,15 +41928,15 @@
       "action_speech_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 1,
+      "editorial_rechecks": 0,
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 151,
+    "missing_primary_footage": 1,
     "categories_deferred": [
-      "president"
+      "science"
     ],
-    "finished_at": "2026-12-27T07:17:57.296275+00:00",
+    "finished_at": "2026-12-27T07:28:35.273999+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42372,6 +42388,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
