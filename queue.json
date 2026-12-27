@@ -42840,17 +42840,67 @@
       "created_at": "2026-12-27T15:34:27.762519+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "50faa5ba0ddfe670": {
+      "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T14:54:31+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:39:08.956329+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "50faa5ba0ddfe670",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:39:40.098420+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "e3947bf8972fb1ef": {
+      "title": "US Embassy praises Finland over airspace violation response | America News - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2RJd1pRUnJJcmphZENmc2g1eF8yMjJnTS1IRDhyTnRCbllWOTFWamdxRm1OWWtKT1hDdDlXbkFKUTVIZllvSzFFT0FVRERGdEVGdHZGckJhRkhQdUcwbjYtMExVMWJHcEVvRk9jSWNZMlRXcjdESUt3LWtEeDlPTFVFMzlpdXZpWWRhOTIyZzczWWFPY1FXUHJvcmVDTjQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T10:08:19+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T15:39:37.366235+00:00",
+      "id": "e3947bf8972fb1ef",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:39:40.316035+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "5e0f4ba9ecec35ff": {
+      "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T14:50:32+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:39:09.122967+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5e0f4ba9ecec35ff",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:39:40.477834+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T15:34:27.838470+00:00",
+    "started_at": "2026-12-27T15:39:40.527617+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42865,18 +42915,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
+          "empty": 17,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42916,11 +42966,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 6,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "world_news"
+      "president"
     ],
-    "finished_at": "2026-12-27T15:36:12.028667+00:00",
+    "finished_at": "2026-12-27T15:40:54.620617+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43372,6 +43422,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
