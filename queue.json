@@ -42442,6 +42442,22 @@
       "created_at": "2026-12-27T12:16:45.688270+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "d60a22932e1f9bb1": {
+      "title": "Swiss consensus model pertinent in Guatemala, says its president - SWI swissinfo.ch",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM3dYWnloa0czUE53ZmdEOHZvVS0ydkQzOGliaEdLXzVBWTdmQnZoeVZYQXFpeHNVMnNwMVFvelF2RTVKU0l5dm94Wkh1OTdFV2h0VnFnNVNYUkNuQzcwZTFWWVFwXzFoaHJKRV9wbG1ZdC1QdVc4cjNjQUJlYmZNa1lvTUY1cUh3cURFSmdhZE10SmVjWGZOR1cySFp0c2E3ZHc0aE55NVJOaXJZbTJfUGQ3bHhOY1loZ3ZKM0o5bXdhd1hkUHdmRWtSbERUaGlMYmVKXzRRdU1vYlBZVzFwM1pZT1YtM0hjUjNNY04wLXU4Vmphak53NEtQUjZ5NUhheDZDQmhaSUhLVzJUOUdFdVJucEFnQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T10:27:25+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T12:36:22.617984+00:00",
+      "id": "d60a22932e1f9bb1",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:36:25.724286+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -42452,7 +42468,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T12:16:45.762914+00:00",
+    "started_at": "2026-12-27T12:36:25.782504+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42467,18 +42483,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 17,
+          "cached": 7,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
+          "empty": 17,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42518,11 +42534,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 1,
     "categories_deferred": [
       "president"
     ],
-    "finished_at": "2026-12-27T12:18:31.967504+00:00",
+    "finished_at": "2026-12-27T12:37:05.790188+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42974,6 +42990,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
