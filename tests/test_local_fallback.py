@@ -155,7 +155,22 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertEqual([item['media']['source_url'] for item in s['local_source_bank']], [unknown['source_url']])
         self.assertEqual(s['last_run']['local_fallback_diagnostics']['search_records'], 3)
         self.assertEqual(s['last_run']['local_fallback_diagnostics']['search_filtered'], 1)
+        self.assertEqual(s['last_run']['local_fallback_diagnostics']['search_rejection_reasons'], {'previously_rejected_or_used': 1})
 
+
+    def test_rejected_search_records_report_specific_bounded_reasons(self):
+        s = state()
+        wrong = media('wrong', title='Unrelated event', description='Unrelated details')
+        license_denied = media('denied', license_url='https://creativecommons.org/licenses/by-nc/4.0/')
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
+             patch.object(public_media, 'discover', side_effect=lambda query, *a, **k: iter([wrong, license_denied]) if query == 'science interview' else iter([])), \
+             patch.object(clipper, 'process') as process:
+            w.produce_local_fallback(s, 30, time.monotonic()+60, api=w, max_attempts=1)
+        process.assert_not_called()
+        info = s['last_run']['local_fallback_diagnostics']
+        self.assertEqual(info['search_records'], 2)
+        self.assertEqual(info['search_filtered'], 2)
+        self.assertEqual(info['search_rejection_reasons'], {'query_metadata_mismatch': 1, 'license_not_permitted': 1})
 
     def test_missing_audio_item_does_not_consume_alternate_unknown_encodes(self):
         s = state()

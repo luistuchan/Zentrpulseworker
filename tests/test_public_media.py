@@ -160,6 +160,25 @@ class PublicMediaTests(unittest.TestCase):
         self.assertEqual(report['successful']['records'], 1)
         self.assertNotIn('private response detail', str(report))
 
+    def test_recent_positive_metadata_refreshes_without_disabling_cache(self):
+        api = API()
+        api.WORK = Path('/unused')
+        calls = []
+        def provider(query, api):
+            calls.append(query)
+            return iter([{'source_url': 'https://example.org/new.mp4'}])
+        old = {'items':[{'source_url': 'https://example.org/old.mp4'}], 'time': 10000}
+        with patch.object(api, 'load', return_value=old), patch.object(p.time, 'time', return_value=11799):
+            self.assertIn('old.mp4', list(p.discover('new event', api, providers=[provider], recent_only=True))[0]['source_url'])
+        self.assertEqual(calls, [])
+        with patch.object(api, 'load', return_value=old), patch.object(p.time, 'time', return_value=11800):
+            self.assertIn('new.mp4', list(p.discover('new event', api, providers=[provider], recent_only=True))[0]['source_url'])
+            self.assertIn('old.mp4', list(p.discover('older archive', api, providers=[provider]))[0]['source_url'])
+        self.assertEqual(calls, ['new event'])
+        with patch.object(api, 'load', return_value={'items': [], 'time': 10000}), patch.object(p.time,'time',return_value=10899):
+            self.assertEqual(list(p.discover('empty', api, providers=[provider], recent_only=True)), [])
+        self.assertEqual(calls, ['new event'])
+
     def test_archive_search_license_never_overrides_item_license(self):
         api = API()
         search = {'response': {'docs': [{'identifier': 'mismatch', 'title': 'Science interview',

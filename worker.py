@@ -2733,80 +2733,87 @@ def retire_stale_sources(state):
                 job.pop('editorial_recheck_pending', None)
 
 
-def local_fallback_eligible(media, query=''):
-    """Only the existing reuse-screened providers; never use unverified social clips."""
+def local_fallback_rejection_reason(media, query=''):
+    """Return a bounded diagnostic label, or None for metadata that passes."""
     import public_media
     if not public_media.fresh_source(media):
-        return False
+        return 'stale_or_undated'
     provider = media.get('provider')
     seconds = public_media.media_seconds(media.get('duration_seconds'))
     if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media))
             or (seconds is not None and not 20 <= seconds <= 1200)):
-        return False
+        return 'language_audio_or_duration'
     license_value = media.get('license_url') or media.get('license')
     url = str(media.get('source_url') or '')
     parsed = urllib.parse.urlsplit(url)
     if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
-        return False
+        return 'invalid_media_url'
     if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')):
-        return False
+        return 'not_direct_video'
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
-            return False
+            return 'license_not_permitted'
         if public_media.archive_unverified_copy(media.get('title'), media.get('attribution_url')):
-            return False
+            return 'unverified_copy'
         if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
                 and not public_media.archive_mark_supported(media.get('creator'), media.get('description'))):
-            return False
+            return 'unverified_public_domain_mark'
     elif provider in public_media.SILENT_FILM_PROVIDERS:
         if not public_media.verified_commons_film(media):
-            return False
+            return 'unverified_commons_film'
     elif provider == public_media.COMMONS_EXCHANGE_PROVIDER:
         if not public_media.verified_commons_exchange(media):
-            return False
+            return 'unverified_commons_exchange'
     elif provider == public_media.DVIDS_PROVIDER:
         if not public_media.verified_dvids_source(media):
-            return False
+            return 'unverified_dvids_source'
     elif provider == 'NASA':
         if (parsed.hostname not in ('images-assets.nasa.gov', 'images.nasa.gov')
                 or media.get('license') != 'Public domain (item description)'):
-            return False
+            return 'unverified_nasa_source'
     elif provider == 'Library of Congress':
         if (not (parsed.hostname == 'loc.gov' or parsed.hostname.endswith('.loc.gov'))
                 or not re.search(r'public domain', str(media.get('license') or ''), re.I)):
-            return False
+            return 'unverified_loc_source'
     else:
-        return False
+        return 'unapproved_provider'
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
     # Multiple rejected sit-down interviews plus explicit negative audience
     # feedback (#386) make this exact series unsuitable for unattended Pulse.
     # This does not exclude the filmmaker or documentary interviews generally.
     if re.match(r'^MarginalizedAadhaar\s*:', title, re.I):
-        return False
+        return 'rejected_low_interest_series'
     if public_media.unknown_language_risk(title, description, media.get('language')):
-        return False
+        return 'language_risk'
     if public_media.known_soundtrack_or_repost(title,description) or re.search(r'\bmusic system\b', title, re.I):
-        return False
+        return 'soundtrack_or_repost'
     # Adult-content interviews can be falsely returned for broad sports or
     # creator searches. Keep explicit material out of unattended production.
     if re.search(r'\b(?:bukkake|pornography|pornographic|pornstar|porn star|adult film|explicit sex|xxx|onlyfans)\b', title, re.I):
-        return False
+        return 'adult_content'
     # A Public Domain Mark asserted by an unrelated uploader does not
     # establish rights to a recognizable third-party television broadcast.
     if (provider == 'Internet Archive' and '/publicdomain/mark/' in str(license_value).lower()
             and re.search(r'\b(?:tv news|radio and television|cctv|rtl2?|sat\.?\s*1|prosieben)\b', title, re.I)):
-        return False
+        return 'unverified_broadcast'
     # A stock reel without evidence of audio is not a speech-led highlight.
     if media.get('has_audio') is not True and re.search(r'\b(?:stock footage|silent film|silent footage|b-roll)\b', title, re.I):
-        return False
+        return 'stock_or_silent_without_audio'
     # Apply stricter proximity to current search families; older cached sources
     # preserve their existing verification path. An exact metadata match cannot
     # replace the actual editorial gate.
     query_match = (public_media.editorial_query_relevant(query, title, description)
                    if query in LOCAL_FALLBACK_QUERIES else (not query or public_media.relevant(query, title + ' ' + description)))
-    return bool(title and query_match
-                and not re.search(r'\b(gaming|gameplay|prank|reaction compilation|reaction video|reupload|true crime)\b', title, re.I))
+    if not title or not query_match:
+        return 'query_metadata_mismatch'
+    if re.search(r'\b(gaming|gameplay|prank|reaction compilation|reaction video|reupload|true crime)\b', title, re.I):
+        return 'excluded_content_type'
+    return None
+
+
+def local_fallback_eligible(media, query=''):
+    return local_fallback_rejection_reason(media, query) is None
 
 
 def recheck_undelivered_local_drafts(state, target, deadline, *, api, excluded_categories=()):
@@ -2981,7 +2988,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     info['local_fallback'] = 'started'
     stats = info['local_fallback_diagnostics'] = {'queries': 0, 'discovered': 0, 'eligible': 0, 'attempted': 0,
                                                 'already_tried': 0, 'metadata_rejected': 0,
-                                                'search_records': 0, 'search_filtered': 0, 'providers': {}}
+                                                'search_records': 0, 'search_filtered': 0, 'search_rejection_reasons': {}, 'providers': {}}
     recent_categories = recent_editorial_categories(state)
     # A science fallback must not become the default channel. Wait until two
     # other outputs have been produced before another science fallback.
@@ -3205,12 +3212,16 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             stats['search_records'] += len(leads)
             existing = {item['media'].get('source_url') for item in bank}
             for media in sorted(leads, key=public_media.source_priority):
-                if (media.get('source_url') not in existing and not rejected_item(media)
-                        and local_fallback_eligible(media, query)):
+                reason = ('duplicate_in_bank' if media.get('source_url') in existing else
+                          'previously_rejected_or_used' if rejected_item(media) else
+                          local_fallback_rejection_reason(media, query))
+                if reason is None:
                     bank.append({'query': query, 'media': media})
                     existing.add(media.get('source_url'))
                 else:
                     stats['search_filtered'] += 1
+                    reasons = stats['search_rejection_reasons']
+                    reasons[reason] = reasons.get(reason, 0) + 1
             bank.sort(key=lambda item: public_media.source_priority(item['media']))
             # Retain up to six promising leads per family; one prolific
             # science query cannot crowd all other categories out of the bank.

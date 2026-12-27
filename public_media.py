@@ -771,7 +771,11 @@ def discover(query, api, *, providers=None, deadline=None, diagnostics=None, rec
         report = (diagnostics.setdefault(provider.__name__, {'calls': 0, 'cached': 0, 'errors': 0, 'empty': 0, 'records': 0})
                   if diagnostics is not None else None)
         old = api.load(cache,{})
-        if old and time.time()-old.get('time',0)<(86400 if old.get('items') else 900):
+        # Current-event searches must not reuse yesterday's unsuitable positive
+        # results for a full day. Keep the free-provider cache and short empty
+        # cache, but rescan positive recent metadata every 30 minutes.
+        positive_ttl = 1800 if recent_only else 86400
+        if old and time.time()-old.get('time',0)<(positive_ttl if old.get('items') else 900):
             if report is not None:
                 report['cached'] += 1
                 report['empty'] += int(not old.get('items'))
