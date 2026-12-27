@@ -21334,7 +21334,7 @@
       "created_at": "2026-12-16T01:54:50.348670+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T19:11:04.033656+00:00",
+      "last_attempt_at": "2026-12-27T02:05:32.966860+00:00",
       "stock_reviews": {
         "8d194833d08d9a38e91e85dff9bf1b8502f87fa7cab53e084d63c0a64251b98a": {
           "matches": true,
@@ -21421,7 +21421,7 @@
           "reason": "Surfers in the ocean represent generic recreational activity and do not relate to the video topic about NASA interns."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "93eeb8bc2a58d271": {
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -36760,9 +36760,10 @@
       "discovered_at": "2026-12-26T22:48:07.866109+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f539aa4c6c400cfa",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T22:49:00.264423+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ce31ff76cfa3841e": {
       "title": "Trump on Serbia factory blasts: 'Why would it be Russia?' - 1News",
@@ -36823,9 +36824,10 @@
       "discovered_at": "2026-12-26T22:48:47.309128+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "4c615c2059ac3ff3",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T22:49:01.247195+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "90bfbbe41645f165": {
       "title": "Contentious Hull equaliser earns draw with Liverpool",
@@ -36839,9 +36841,10 @@
       "discovered_at": "2026-12-26T22:48:47.524964+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "90bfbbe41645f165",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T22:49:01.462712+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "61a749c5a0b838cf": {
       "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
@@ -36855,9 +36858,10 @@
       "discovered_at": "2026-12-26T22:48:47.749860+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "61a749c5a0b838cf",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T22:49:01.681597+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "022a7449508190f8": {
       "id": "022a7449508190f8",
@@ -37111,9 +37115,10 @@
       "discovered_at": "2026-12-26T23:08:44.275813+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "cd8dc631346d38a4",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T23:08:58.491322+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "27d0f31cb7ad41df": {
       "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
@@ -37127,9 +37132,10 @@
       "discovered_at": "2026-12-26T23:08:44.511253+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "27d0f31cb7ad41df",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T23:08:58.725271+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "032cdb730461e340": {
       "title": "Sunderland win at Everton as pressure mounts on Moyes",
@@ -37143,9 +37149,10 @@
       "discovered_at": "2026-12-26T23:08:44.728608+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "032cdb730461e340",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T23:08:58.940722+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "352548e6ce5fe358": {
       "id": "352548e6ce5fe358",
@@ -37375,9 +37382,10 @@
       "discovered_at": "2026-12-26T23:38:27.582547+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "134839ab08693954",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T23:39:17.450570+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "f791a250a30f702d": {
       "title": "'You have to think to change something' - Maresca on Donnarumma error",
@@ -37391,9 +37399,10 @@
       "discovered_at": "2026-12-26T23:38:30.815115+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "f791a250a30f702d",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-26T23:39:17.647206+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "b03c8f79670d716b": {
       "id": "b03c8f79670d716b",
@@ -37651,9 +37660,10 @@
       "discovered_at": "2026-12-27T00:08:57.511363+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "eb35d89e22ffb87c",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-27T00:09:17.536926+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "ea1316a16cd26789": {
       "title": "JoyNews' Dr. Emmanuel Samani becomes the first African selected for ISTA's Journalist in Residence programme in Austria - MyJoyOnline",
@@ -37881,9 +37891,10 @@
       "discovered_at": "2026-12-27T00:31:52.225395+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "1254f66ac0777189",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-27T00:32:06.389130+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "49d42d7626a338f1": {
       "title": "Is the injury time out law flawed?",
@@ -37897,9 +37908,10 @@
       "discovered_at": "2026-12-27T00:31:52.356193+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "49d42d7626a338f1",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-27T00:32:06.519086+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "5e722a41cffb5cf1": {
       "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
@@ -38430,9 +38442,10 @@
       "headline_score": 1,
       "discovered_at": "2026-12-27T01:36:37.901522+00:00",
       "id": "100c7f2a80ea1833",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-27T01:37:17.257700+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a51971f425225b87": {
       "id": "a51971f425225b87",
@@ -38608,6 +38621,182 @@
         "probability": 0.9188
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "dac370ef73de64e1": {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T01:37:04+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T01:57:54.597100+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "dac370ef73de64e1",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T01:58:48.622199+00:00",
+      "attempts": 0
+    },
+    "6078bb2e5eb21331": {
+      "title": "DOJ seeks new judge in lawsuit over Trump's Washington projects - upi",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU29KZHByQlEzSUJpQjRpNVFWRnRQaElJakhETWlmRl8tZXB5ZUNSclJoR2p1ZUxkc2E4RnV1Wk1TLWpyRXhmenhzTkpUb3RWNkF4ZHFVdjdLdUJ6dlhJaFotMXpTVW5UMl9xdUZfR0IzR0hTZUNGOElHQVpidEFCY2lLYm9CZmE1VS1WcVlxQndfdG9RVEcwZWcxdDDSAaIBQVVfeXFMUExla3Zjc3R5dTk1RDc4VHRQM2xfT0dEVHV1WDRDQkVZZC1lMTlDbVJ4cjlEUVFQQjM2NGlXUVZTWXZTbHgwaGJKXy14NkZuTUJxci1TU25wT0Y0OV9LekVkV1A4U3ZSVVd0RDZPWWk3WU9HUEdBVGI0S2NsdGtEQXB6UDZzcDJtZzFiSEFlTlZOTTZxZkNSYWY3RTFYRUFtdGx3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T00:27:03+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T01:58:41.432049+00:00",
+      "id": "6078bb2e5eb21331",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T01:58:48.892818+00:00",
+      "attempts": 0
+    },
+    "8b8b91ffad5faf1e": {
+      "id": "8b8b91ffad5faf1e",
+      "title": "Rocky the Bulldog: how a drawing became a real-life mascot",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "culture",
+      "discovery_query": "",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T01:58:49.175410+00:00",
+      "created_at": "2026-12-27T01:58:49.175420+00:00",
+      "media": {
+        "provider": "DVIDS verified editorial",
+        "title": "Rocky the Bulldog: how a drawing became a real-life mascot",
+        "description": "Original interview with Command Sgt. Maj. Donald Durgin about the history of the 3rd Infantry Division mascot Rocky the Bulldog, including the first live mascot in May 2025.",
+        "creator": "Staff Sgt. Anthony Herrera, U.S. Army, via DVIDS",
+        "attribution_url": "https://www.dvidshub.net/video/1032248/rocky-bulldog-told-csm-donald-durgin-roll",
+        "embed_url": "https://www.dvidshub.net/video/embed/1032248",
+        "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112200973/DOD_112200973.mp4",
+        "license": "Public domain (DVIDS item rights notice; editorial review required)",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "rights_checked_on": "2026-12-26",
+        "recorded_on": "2026-12-08",
+        "size_bytes": 169467223,
+        "duration_seconds": 193,
+        "curated_category": "culture",
+        "source_group": "dvids:3rd-infantry-division",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 4,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9991
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "a66a0d7eb9d32d13": {
+      "id": "a66a0d7eb9d32d13",
+      "title": "UFO - Nick Pope Ultimate 9/11 Expert? - Anthony J Hilder",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "movies",
+      "discovery_query": "filmmaker interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T02:01:58.011178+00:00",
+      "created_at": "2026-12-27T02:01:58.011194+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/UFO-NickPopeUltimate9_11Expert_-AnthonyJHilder/mp430nickpopeanthonyjhilder.mp4",
+        "title": "UFO - Nick Pope Ultimate 9/11 Expert? - Anthony J Hilder",
+        "description": "Mr Pope, Former High Functionary in The British Ministry of Defense shares his \"insider Knowledge and keen view\" on the much disguised 9.11 world trade center atrocity. In this interview with filmmaker Anthony J. Hilder, Mr Pope Proves conclusively that the conspiracy throes claiming \"it was an inside job\" are either completely irrelevant or unfounded. Must see video!!\n\nFree World Film Works \nhttp://www.freeworldfilmworks.com/ commoncrime.net\nhttp://commoncrime.net/ \nourenglanduk.com\n http://ourenglanduk.com/",
+        "attribution_url": "https://archive.org/details/UFO-NickPopeUltimate9_11Expert_-AnthonyJHilder",
+        "creator": "anthonyjhilder@hotmail.com",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "license_url": "http://creativecommons.org/licenses/by/3.0/",
+        "duration_seconds": 1014.96,
+        "language": null,
+        "has_audio": null,
+        "source_group": "archive:661ca5fc40c68e8d7dbe1317",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 4,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.997
+      },
+      "subtitle_checked_version": 2,
+      "framing_checked_version": 2,
+      "blocker": "Editorial gate: prolonged small foreground and no relevant visual variation"
+    },
+    "f11431f72dae37f6": {
+      "id": "f11431f72dae37f6",
+      "title": "Eleanor Roosevelt Addressing the United Nations General Assembly",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "president",
+      "discovery_query": "presidential speech",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T02:03:56.594927+00:00",
+      "created_at": "2026-12-27T02:03:56.594945+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.fdr.308/gov.fdr.308_512kb.mp4",
+        "title": "Eleanor Roosevelt Addressing the United Nations General Assembly",
+        "description": "FDR Presidential Library<br /><br />Video 308<br /><br />Eleanor Roosevelt Addressing the United Nations General Assembly<br /><br />MP81-1(1) ER Addressing the United Nations General Assembly c. 1952 1 min. 50 sec. (63 ft), sound, b & w, 16mm Excerpt from speech apparently given at end of session. Donated by Estelle Linzer Archival footage from the FDR Presidential Library.<br /><br />",
+        "attribution_url": "https://archive.org/details/gov.fdr.308",
+        "creator": "FDR Presidential Library",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 99.03,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 4,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9694
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "6479b36673112458": {
+      "id": "6479b36673112458",
+      "title": "CA 008",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "culture",
+      "discovery_query": "artist interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T02:05:18.404683+00:00",
+      "created_at": "2026-12-27T02:05:18.404699+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/ca008_201909/CA_008.mp4",
+        "title": "CA 008",
+        "description": "Kelly Baum, the Museum's Locks Curatorial Fellow for Contemporary Art, gives viewers access to one of the contemporary art world's brightest stars--California-based artist Jim Isermann. In this interview, Isermann talks about his work, his inspiration, and one of his newest sculptures Untitled (ORFE/SEAS), a commissioned piece now installed in Princeton University's Sherrerd Hall",
+        "attribution_url": "https://archive.org/details/ca008_201909",
+        "creator": "Princeton University Art Museum",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 234.66,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:01e1ddb2ee1fcdd29cf60698",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 4,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9986
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
@@ -38616,40 +38805,46 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 0,
+  "content_cycle_index": 4,
   "content_batch": {
-    "category": "world_news",
-    "completed": 0,
-    "story_keys": [],
+    "category": "culture",
+    "completed": 1,
+    "story_keys": [
+      "meta resolves outage after instagram facebook and whatsapp go down"
+    ],
     "media_hashes": [],
-    "source_urls": []
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    ]
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T01:37:17.358939+00:00",
+    "started_at": "2026-12-27T01:58:49.002611+00:00",
     "attempted_ids": [
-      "a51971f425225b87",
-      "6796ee465d086cc1",
-      "d58abcaa7d28b507",
-      "077978ace57be254",
-      "2a68ca0a9b8b0f55"
+      "8b8b91ffad5faf1e",
+      "a66a0d7eb9d32d13",
+      "f11431f72dae37f6",
+      "6479b36673112458",
+      "0e4335196445080e"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
+    "ai_requests_by_candidate": {
+      "0e4335196445080e": 0
+    },
     "attempted": 5,
     "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "attempt_budget_exhausted",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 7,
-      "eligible": 5,
-      "attempted": 5,
-      "already_tried": 0,
+      "discovered": 8,
+      "eligible": 4,
+      "attempted": 4,
+      "already_tried": 2,
       "metadata_rejected": 2,
-      "search_records": 28,
-      "search_filtered": 25,
+      "search_records": 35,
+      "search_filtered": 30,
       "providers": {
         "gov_library": {
           "calls": 2,
@@ -38662,19 +38857,19 @@
           "circuit_skipped": 19
         },
         "peertube": {
-          "calls": 20,
-          "cached": 1,
+          "calls": 17,
+          "cached": 4,
           "errors": 0,
           "empty": 16,
-          "records": 8,
+          "records": 6,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 21,
-          "cached": 0,
+          "calls": 14,
+          "cached": 7,
           "errors": 0,
-          "empty": 11,
-          "records": 20,
+          "empty": 8,
+          "records": 29,
           "consecutive_service_failures": 0
         },
         "nasa": {
@@ -38687,9 +38882,8 @@
         }
       },
       "categories_attempted": {
-        "culture": 1,
-        "music": 1,
-        "movies": 2,
+        "culture": 2,
+        "movies": 1,
         "president": 1
       },
       "categories_searched": {
@@ -38706,10 +38900,16 @@
       ],
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 4,
+      "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "finished_at": "2026-12-27T01:43:36.063950+00:00",
+    "finished_at": "2026-12-27T02:05:33.132508+00:00",
+    "missing_primary_footage": 13,
+    "categories_deferred": [
+      "world_news",
+      "science"
+    ],
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39057,19 +39257,6 @@
     }
   },
   "deferred_content_batches": {
-    "science": {
-      "category": "science",
-      "completed": 2,
-      "story_keys": [
-        "new protein discovery helps solve maternal dna inheritance mystery",
-        "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
-        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
-      ]
-    },
     "movies": {
       "category": "movies",
       "completed": 2,
@@ -39083,53 +39270,20 @@
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
     },
-    "culture": {
-      "category": "culture",
-      "completed": 1,
+    "science": {
+      "category": "science",
+      "completed": 2,
       "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
+        "new protein discovery helps solve maternal dna inheritance mystery",
+        "why mechanism matters and how lpc is shaping the next generation in brain health and healthspan"
       ],
       "media_hashes": [],
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx",
+        "https://www.wholefoodsmagazine.com/articles/18206-why-mechanism-matters-and-how-lpc-is-shaping-the-next-generation-in-brain-health-and-healthspan"
       ]
     }
   },
-  "local_query_cursor": 10,
-  "local_source_bank": [
-    {
-      "query": "music producer interview",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/sa-1-alchemy/SA%201%20%40%20Alchemy.mp4",
-        "title": "Stephen Allkins [Love] Tattoo on Alchemy TV Show (SBS) ",
-        "description": "<h2 class=\"mb-2 mt-4 [.has-inline-images_&amp;]:clear-end font-sans visRefresh2026AnswerSerif:font-editorial font-semimedium visRefresh2026Fonts:font-bold text-base visRefresh2026Fonts:text-lg first:mt-0 md:text-lg [hr+&amp;]:mt-4\" style=\"border-width:0px;border-style:solid;font-size:1.125rem;margin:1.5rem 0px 0.5rem;line-height:1.75rem;font-family:fkGroteskNeue, 'ui-sans-serif', 'system-ui', '-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo', 'Yu Gothic', 'Microsoft YaHei', 'Microsoft JhengHei', Meiryo;\"></h2><div class=\"prose dark:prose-invert inline leading-relaxed break-words min-w-0 [word-break:break-word] prose-strong:font-medium visRefresh2026Fonts:prose-strong:font-bold [&amp;_&gt;*:first-child]:mt-0\"><p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\">Throwback to 1998: Stephen Allkins ([Love] Tattoo) on SBS's <em>Alchemy</em> TV – a game-changer for Sydney's underground club scene!</p>\n<p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\">Dive into this rare clip from SBS's pioneering late-night music show <em>Alchemy</em> (1998–2001), where DJ/producer Stephen Allkins, aka [Love] Tattoo, breaks down the vibes that put Sydney's electronic music on the map. This segment introduced a whole new audience to the pulsating heart of our club culture – raw, real, and revolutionary.</p>\n<p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\">Fast-forward: Allkins blew up with his 2001 banger \"Bass Has Got Me Movin'\" (ARIA #56, Best Dance Release nom), plus killer albums <em>[Love] Tattoo</em> (2001) and <em>Body Work</em> (2006). These clips are pure gold for Aussie dance music archives!</p>\n<p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\"><a class=\"reset interactable cursor-pointer decoration-1 underline-offset-1 text-super hover:underline font-semibold\" href=\"https://www.facebook.com/soulofsydney/videos/stephen-allkins-on-alchemy-tv-sbs-1998/1307661668033625/\" rel=\"ugc nofollow\"><span class=\"text-box-trim-both\">https://www.facebook.com/soulofsydney/videos/stephen-allkins-on-alchemy-tv-sbs-1998/1307661668033625/</span></a></p>\n<p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\">Full interview recap on YouTube: <a class=\"reset interactable cursor-pointer decoration-1 underline-offset-1 text-super hover:underline font-semibold\" href=\"https://www.youtube.com/watch?v=xWCGP4DRxpQ\" rel=\"ugc nofollow\"><span class=\"text-box-trim-both\">https://www.youtube.com/watch?v=xWCGP4DRxpQ</span></a></p>\n<p class=\"my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2\">Relive the roots of house, funk, and disco that still fuel events today. <br /><br /></p></div>",
-        "attribution_url": "https://archive.org/details/sa-1-alchemy",
-        "creator": "SBS",
-        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "duration_seconds": 332.99,
-        "language": null,
-        "has_audio": null,
-        "source_group": "archive:a1a0bcbd710bd0731214a0ad"
-      }
-    },
-    {
-      "query": "composer interview",
-      "media": {
-        "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/Hughsung-InterviewWithKarlMiddlemanOfThePhiladelphiaClassicalSymp708/Hughsung-InterviewWithKarlMiddlemanOfThePhiladelphiaClassicalSymp708_512kb.mp4",
-        "title": "Interview with Karl Middleman of the Philadelphia Classical Symphony",
-        "description": "In preparation for a concert with the Philadelphia Classical Symphony on Oct. 31, 8 pm at the First Unitarian Church in Philadelphia, Hugh Sung interviews the PCS's Artistic Director Karl Middleman. Karl is a master of thematic programs that bear the fruits of his amazing scholarly insights. The Oct. 31st recital will feature soloists Madeline Blood, harp, Hirono Oka, violin, and C.J. Chang on both viola and violin, and feature works by Mozart, Stamitz, Boieldieu, Beck, and the remarkable Afro-French Rennaisance composer Chevalier Saint-George.",
-        "attribution_url": "https://archive.org/details/Hughsung-InterviewWithKarlMiddlemanOfThePhiladelphiaClassicalSymp708",
-        "creator": "",
-        "license": "http://creativecommons.org/licenses/by/2.0/",
-        "license_url": "http://creativecommons.org/licenses/by/2.0/",
-        "duration_seconds": 575.38,
-        "language": null,
-        "has_audio": null,
-        "source_group": "archive:b57cb333933193aadabd78d2"
-      }
-    }
-  ]
+  "local_query_cursor": 34,
+  "local_source_bank": []
 }
