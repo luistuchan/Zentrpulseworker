@@ -38797,6 +38797,76 @@
         "probability": 0.9986
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "04a4ee91fd8d04a5": {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T01:53:44+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T02:08:04.675471+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "04a4ee91fd8d04a5",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T02:08:37.493980+00:00",
+      "attempts": 0
+    },
+    "b8a8a5be8d524966": {
+      "title": "Trump's Mar-a-Lago sideshow sparks GOP panic with record-setting stay in winter White House - NewsBreak: Local News & Alerts",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTdwZXJiMk4tRmlaanVOX1J4TkNnTXQ0Rlk3Z01UY2Q1QkZrUTI4RmhVOWZiVWtSeGk5U2RQMTIzX0hSSVllR1lnamNfODFxc3JGcWJlU0puRjNsM0k0Q1M2Tm1mRnFZTUcwTDhtTWFkZmtsQm1zTE5HUi11U0txeHd6Y0oxLXVyMHIwcUlLQmFNNTNGVWRKM1p5cHdad2VSbURJOS03RWZEMS1SdTg4bWxITzV4MTVobWp3TzI2bGpvRzRzVFVGZkdFYUZkVmJJam10aDBza0VhdXJJTTdsMGxUcWhOVFR3?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-26T18:09:49+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T02:08:35.034615+00:00",
+      "id": "b8a8a5be8d524966",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T02:08:37.790510+00:00",
+      "attempts": 0
+    },
+    "1e67a4fcb068b06f": {
+      "id": "1e67a4fcb068b06f",
+      "title": "MarginalizedAadhaar: T Shrinivasan",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "culture",
+      "discovery_query": "architecture interview",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T02:10:48.601548+00:00",
+      "created_at": "2026-12-27T02:10:48.601566+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/marginalized-aadhaar-t-shrinivasan/A-Shrinivasan_01.ia.mp4",
+        "title": "MarginalizedAadhaar: T Shrinivasan",
+        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of T. \"Shrini\" Srinivasan, Linux and Free and Open Source Software (FOSS) advocate and technologist, was conducted by Subhashish Panigrahi in 2019 in Chennai, Tamil Nadu, India, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Srinivasan elaborates on the importance of FOSS and the software backbone of the Aadhaar architecture.</span>",
+        "attribution_url": "https://archive.org/details/marginalized-aadhaar-t-shrinivasan",
+        "creator": "Subhashish Panigrahi",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 400.7,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:39a9e16d4c5629859e7450fa",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 4,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.7366
+      },
+      "subtitle_checked_version": 2,
+      "framing_checked_version": 2,
+      "video_sha256": "848cf42da4cb3320a7a4faf8ff650ab9760e16da7f0ed60cdde9336217b1e98a",
+      "source_media_sha256": "58dcf26377a5ba33f19f425712e265475a85ab3c86f0846d372a9ecf56f4ffa8",
+      "completed_at": "2026-12-27T02:11:51.636182+00:00"
     }
   },
   "budget": {
@@ -38819,32 +38889,28 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T01:58:49.002611+00:00",
+    "started_at": "2026-12-27T02:08:37.857857+00:00",
     "attempted_ids": [
-      "8b8b91ffad5faf1e",
-      "a66a0d7eb9d32d13",
-      "f11431f72dae37f6",
-      "6479b36673112458",
-      "0e4335196445080e"
+      "1e67a4fcb068b06f"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "1e67a4fcb068b06f"
+    ],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {
-      "0e4335196445080e": 0
-    },
-    "attempted": 5,
-    "completed": 0,
+    "ai_requests_by_candidate": {},
+    "attempted": 1,
+    "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 24,
-      "discovered": 8,
-      "eligible": 4,
-      "attempted": 4,
-      "already_tried": 2,
-      "metadata_rejected": 2,
-      "search_records": 35,
-      "search_filtered": 30,
+      "queries": 11,
+      "discovered": 1,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 0,
+      "metadata_rejected": 0,
+      "search_records": 13,
+      "search_filtered": 12,
       "providers": {
         "gov_library": {
           "calls": 2,
@@ -38854,46 +38920,44 @@
           "records": 0,
           "last_error_type": "Wait",
           "consecutive_service_failures": 2,
-          "circuit_skipped": 19
+          "circuit_skipped": 7
         },
         "peertube": {
-          "calls": 17,
-          "cached": 4,
+          "calls": 7,
+          "cached": 2,
           "errors": 0,
-          "empty": 16,
-          "records": 6,
+          "empty": 7,
+          "records": 5,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 14,
-          "cached": 7,
+          "calls": 4,
+          "cached": 5,
           "errors": 0,
-          "empty": 8,
-          "records": 29,
+          "empty": 4,
+          "records": 8,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 21,
+          "calls": 9,
           "cached": 0,
           "errors": 0,
-          "empty": 21,
+          "empty": 9,
           "records": 0,
           "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {
-        "culture": 2,
-        "movies": 1,
-        "president": 1
+        "culture": 1
       },
       "categories_searched": {
-        "movies": 3,
-        "culture": 3,
-        "sports": 3,
-        "president": 3,
-        "music": 3,
-        "world_news": 3,
-        "creators": 3
+        "movies": 2,
+        "culture": 2,
+        "sports": 1,
+        "president": 1,
+        "music": 1,
+        "world_news": 1,
+        "creators": 1
       },
       "categories_deferred": [
         "science"
@@ -38903,13 +38967,8 @@
       "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "finished_at": "2026-12-27T02:05:33.132508+00:00",
-    "missing_primary_footage": 13,
-    "categories_deferred": [
-      "world_news",
-      "science"
-    ],
-    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "local_editorial_category": "culture",
+    "finished_at": "2026-12-27T02:11:51.641233+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39254,6 +39313,17 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "56c62f0897daa29739d294e0d08380370768f7ca0022eb0c26e6a7c9839ecdbb": {
+      "status": "DELIVERED",
+      "video_sha256": "848cf42da4cb3320a7a4faf8ff650ab9760e16da7f0ed60cdde9336217b1e98a",
+      "started_at": "2026-12-27T02:11:53.892097+00:00",
+      "message_id": 194,
+      "completed_at": "2026-12-27T02:11:58.959672+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
@@ -39284,6 +39354,6 @@
       ]
     }
   },
-  "local_query_cursor": 34,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
