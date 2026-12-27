@@ -42890,17 +42890,68 @@
       "created_at": "2026-12-27T15:39:40.477834+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "de81c2bee7618f07": {
+      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:23:21+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:43:54.641532+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "de81c2bee7618f07",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:44:45.455330+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "1536fc6fb167619a": {
+      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:23:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:43:54.912755+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1536fc6fb167619a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:44:45.720327+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "2dec36ab75399824": {
+      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:21:37+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:43:55.224115+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2dec36ab75399824",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:44:46.029687+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T15:39:40.527617+00:00",
+    "started_at": "2026-12-27T15:44:46.105664+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42915,35 +42966,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
-          "consecutive_service_failures": 0
+          "empty": 15,
+          "records": 11
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -42968,9 +43016,9 @@
     },
     "missing_primary_footage": 3,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T15:40:54.620617+00:00",
+    "finished_at": "2026-12-27T15:44:47.856849+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43422,6 +43470,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
