@@ -42740,17 +42740,117 @@
       "created_at": "2026-12-27T14:56:27.349523+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "1221ac1269cbb439": {
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:06:02+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:33:35.431847+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "1221ac1269cbb439",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:26.153800+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "87ced20522f8bc74": {
+      "title": "Putin says Russia ready to restore Europe ties, hopes for Ukraine peace - Yeni Safak English",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmxudWpUbEp1a2RrMko3cVJhNkdsNm5weGRKQVBwbEljMGtNVDBZVkFzSlZ4bFc5eWVLR1RQQk01VlllZ2twS2VoOHlLcmd3OUxWdXJUV3FGUEctVUpPT09ULVRCNWRabENiUGhnaUtMel96M0xRbXRadW1vMXMyNnFqbXFsclFtMU5BZEowMUQwY0ZlRDlLYnlzMFd2OHVmbnRHVGNFS2NqSDVYOEE?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T14:52:34+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T15:34:18.681352+00:00",
+      "id": "87ced20522f8bc74",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:26.522874+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b996dd0c44608746": {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:04:29+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:33:29.683215+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "b996dd0c44608746",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:26.830529+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "7dffb80c0506fe7f": {
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:00:43+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T15:33:35.748052+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7dffb80c0506fe7f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:27.146669+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "6cc6aa09beeadcf2": {
+      "title": "Kennedy 'sore but conscious' after Leopardstown fall",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T14:47:32+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T15:34:09.021965+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6cc6aa09beeadcf2",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:27.360558+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "48def117e69414c4": {
+      "title": "US says Cuban regime ‘losing its footing’; Havana acquires Iranian drones, vows not to surrender - Ynetnews",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ONWFPX2xpaUQ3c25rbXd5MHdTWGItb3pVOTFuY1Y2MG1wUkdkUEZIYUlVWDlzck9OTVpxWHA3Zl9RQjRJVDhtRUl2NHhOemdHaTBTVGNaVjA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:52:08+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T15:34:16.663541+00:00",
+      "id": "48def117e69414c4",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T15:34:27.762519+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T14:56:27.399818+00:00",
+    "started_at": "2026-12-27T15:34:27.838470+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42765,18 +42865,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42816,11 +42916,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 6,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T14:57:36.299676+00:00",
+    "finished_at": "2026-12-27T15:36:12.028667+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43272,6 +43372,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
