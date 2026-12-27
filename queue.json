@@ -43889,6 +43889,140 @@
       "created_at": "2026-12-27T20:22:31.277430+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "52da2c76a0dc4ef3": {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T21:08:48+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T21:12:08.588134+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "52da2c76a0dc4ef3",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:02.989903+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f7dadd6845e41404": {
+      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’ - The Washington Post",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:32:01+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T21:12:54.244200+00:00",
+      "id": "f7dadd6845e41404",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:03.342559+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9107b6178adeb98f": {
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T21:09:17+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T21:12:46.933899+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9107b6178adeb98f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:03.616717+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4abf780b2d1a87e7": {
+      "title": "Schindler hits nine-darter to progress to last 16",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T21:08:28+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T21:12:50.988053+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4abf780b2d1a87e7",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:03.864337+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "5671c759c8b63c18": {
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:50:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T21:12:15.677056+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5671c759c8b63c18",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:04.185761+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "2eb17e9b3907a954": {
+      "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T20:48:13+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T21:12:48.040861+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2eb17e9b3907a954",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:04.409962+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "ded18b5d056f522a": {
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T20:45:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T21:12:15.994870+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ded18b5d056f522a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:04.729653+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "87ffe1ebecd548eb": {
+      "title": "Cuba will not surrender to American aggression, claims president - lenouvelliste.com",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzh6dktNNG03WGtYYV9TNy1NLXlGSVBoelozZ0dIWEY2SF9PY0dWLW4tOVFWS085U1FySXI4NU5WVGFmWkdoTDRlSEFqUFJ5cUtEbk5jdmsxdmRsMWw5UFZLQ3d5aWVwcm1tMktYZ25mZUNLWWF4UXhOcS1DVjNWZmF2MnM4QzNCRFJBQVBsVDB4S0ljRUdKVTZremRXQnNrYkNMUjlyS3hkcFk?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T15:49:02+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T21:13:02.646821+00:00",
+      "id": "87ffe1ebecd548eb",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T21:13:05.093050+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -43896,11 +44030,11 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 8
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T20:22:31.362132+00:00",
+    "started_at": "2026-12-27T21:13:05.177822+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -43915,31 +44049,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 18,
-          "records": 11,
+          "empty": 20,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
           "empty": 27,
           "records": 0,
@@ -43948,13 +44082,13 @@
       },
       "categories_attempted": {},
       "categories_searched": {
+        "president": 4,
+        "movies": 4,
         "creators": 4,
-        "sports": 4,
-        "world_news": 4,
-        "president": 3,
+        "sports": 3,
         "music": 3,
+        "world_news": 3,
         "science": 3,
-        "movies": 3,
         "culture": 3
       },
       "categories_deferred": [],
@@ -43969,11 +44103,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 8,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T20:22:36.388787+00:00",
+    "finished_at": "2026-12-27T21:14:21.379463+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -44425,7 +44559,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798393089.0147457,
@@ -45014,20 +45148,20 @@
       "radar": true
     },
     {
-      "query": "polls close serbia election president",
+      "query": "serbia student led movement declares",
       "category": "world_news",
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "published_at": "2026-12-27T20:01:39+00:00",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "published_at": "2026-12-27T21:08:48+00:00",
       "research_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "politics chat final week gop",
+      "query": "cuba president says any attack",
       "category": "president",
-      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
-      "published_at": "2026-12-27T13:01:23+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREhZREw5STFCRWhuXzJBYXNFOHhuZGZ3NTQ4dWR2OGx6dmRzakp2Zk1EcUpNU0JFUnJEMGNSM05EUHJEYVp1MkFjaWlYNlg4Vko0dWRaUjJFRTd2YlpkVWI1MktpdDdmTk13UDVMNHY4XzJlYmJWU1NkSUpXbXA2UzBmdHgxclh1TXNQZlpLWW10cW5jNXJvbUp0MzFGTm1fVGhfRkRUczhoYThtVXVVUTJWeDJocEE?oc=5",
+      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+      "published_at": "2026-12-27T20:32:01+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -45041,6 +45175,6 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 3,
+  "trend_query_cursor": 6,
   "radar_generic_rejections": 5
 }
