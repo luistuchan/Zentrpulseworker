@@ -42326,17 +42326,84 @@
       "created_at": "2026-12-27T11:21:14.376732+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "6823acc8ab4ad755": {
+      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:34:26+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T12:10:35.721510+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "6823acc8ab4ad755",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:11:30.208912+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "158f7d63cbf16b10": {
+      "title": "Women's hockey under check by latest US bill - Inside The Games",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPQThRQkU2ejN4MnNsTlBMei1HWVB5NTg4VVBpa0pXMG5pdTFSVWhjellQZXJ5ODNlMk5yVUlPblBuNUU2cHpoT3RCeXU3ZUtDZmJ0UmE4cF8xUl9KZm1BdF95LUN3aWlWeXByUVpRNHExMWhhWXZRRWhZOGdMY1hIVEladkRIU0tRQzF3Q0hKTG14cGNDRnRweHp4RnQ2dm1FZ19JQmduWXUwaE1BUXFTS1RoMU5HSXdkcklEOHlTeDZFS3hac0dvOGwzUTN3Rm9DZWZDQWktbUdMM3ktUE9VWHVRQ1lXaFFDMFMtM2xfemZmUEExSVpCREhUWTZsQWFjRHNyUlN1WmVnQzRSLXROQ1g0QkNZcnV5WXN4T3VVM1NEWThCNGJ2NE1EY3lseUd2V2hpcU14WFVlQnFGY0xLUXI0SDZVY08yNDRFdWlFdW5HemRvZ2Y0eGVVLVVYc0xCN0xNcDAtaXY3RUJReVFGX25kamxmN3p1WWVvSEZvNURlV2ozWFZFX0lpd2JYNk9XSVB0WEZVZ3lYaDBfVF9tLUlCS3ZNZlk4V1hVbXNDNFBzaDFNa2Q5VXVvSGwtdHAxUWVZQXB0VTJmSDlCWkZ2QndrLWYxQWxmMVZwb1kxcUVhVk0tY3lSb01wREpLZTBXRGhSM2o0c1ltR3phbmdBblJtcW9KYl91ZWRRTnVHSXF6OEEwdTZaaXUzQlFNZ3FZQkh1QjBBLVpBcFQtSFVGa0FOQ19LczhzNUMtNUVqa0R4UQ?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T12:00:52+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T12:11:20.278318+00:00",
+      "id": "158f7d63cbf16b10",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:11:30.473930+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8f8f3d9a079e1008": {
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:24:35+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T12:10:36.006669+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "8f8f3d9a079e1008",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:11:30.761269+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "7d440eb2bcedd0e0": {
+      "title": "Darts ace, 13, 'buzzing' after skills land him share of £10k prize",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwddd7vq50l4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T07:25:00+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T12:11:12.969277+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "7d440eb2bcedd0e0",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T12:11:31.024277+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T11:21:14.440383+00:00",
+    "started_at": "2026-12-27T12:11:31.109330+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42351,32 +42418,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 15,
-          "records": 11
+          "empty": 17,
+          "records": 12,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42399,11 +42469,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 3,
+    "missing_primary_footage": 4,
     "categories_deferred": [
-      "world_news"
+      "sports"
     ],
-    "finished_at": "2026-12-27T11:21:15.804336+00:00",
+    "finished_at": "2026-12-27T12:12:35.692666+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42855,6 +42925,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
