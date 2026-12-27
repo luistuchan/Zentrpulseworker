@@ -39511,6 +39511,362 @@
         "probability": 0.5679
       },
       "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "688e012f748ea417": {
+      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T03:44:05+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T04:13:38.041673+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "688e012f748ea417",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T04:14:08.429044+00:00",
+      "attempts": 0
+    },
+    "41631f7fee516154": {
+      "id": "41631f7fee516154",
+      "title": "President Trump asks a Santa caller if they know the First Lady",
+      "category": "local_fallback",
+      "content_type": "verified_exchange",
+      "editorial_category": "president",
+      "discovery_query": "",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T04:14:08.943127+00:00",
+      "created_at": "2026-12-27T04:14:08.943133+00:00",
+      "media": {
+        "provider": "White House verified Commons editorial",
+        "format": "speech_exchange",
+        "title": "President Trump asks a Santa caller if they know the First Lady",
+        "description": "During the official NORAD Santa calls on Christmas Eve, December 24, 2026, President Trump introduced the First Lady. The child answered no, prompting a surprised reaction and laughter. Original continuous exchange, not a reconstructed or AI-dubbed statement.",
+        "creator": "The White House, via Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_and_the_First_Lady_Participate_in_NORAD_Santa_Calls.webm",
+        "official_url": "https://www.whitehouse.gov/videos/president-trump-and-the-first-lady-participate-in-norad-santa-calls/",
+        "official_video_id": "VIfOEl5xCKo",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/President_Trump_and_the_First_Lady_Participate_in_NORAD_Santa_Calls.webm",
+        "license": "Public domain (official U.S. Executive Office of the President footage; independently checked provenance)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_checked_on": "2026-12-26",
+        "recorded_on": "2026-12-24",
+        "size_bytes": 180956823,
+        "duration_seconds": 1028.788,
+        "source_sha256": "fa1c2b4b492df9ba6c523a96172066c1b1f73fafae426365dc13335a5d1ad615",
+        "curated_category": "president",
+        "source_group": "white-house:original",
+        "has_audio": true,
+        "language": "en",
+        "source_range": {
+          "start": 650.1,
+          "end": 667.65
+        },
+        "context": "CHRISTMAS EVE SANTA CALL",
+        "facts_source": "https://trump-archive.com/item/9cdefdd1-333a-4784-a3cd-5d0a972cb980",
+        "story_arc": {
+          "setup": "Trump asks who is present and introduces the First Lady.",
+          "development": "He asks the child if they have heard of Melania; the child says no.",
+          "resolution": "Trump reacts with surprise; both smile and he acknowledges that the child is eight."
+        },
+        "transcript_words": [
+          {
+            "start": 650.3,
+            "end": 650.4,
+            "word": "You"
+          },
+          {
+            "start": 650.4,
+            "end": 650.5,
+            "word": "know"
+          },
+          {
+            "start": 650.5,
+            "end": 650.76,
+            "word": "who's"
+          },
+          {
+            "start": 650.76,
+            "end": 650.94,
+            "word": "here?"
+          },
+          {
+            "start": 651.58,
+            "end": 651.7,
+            "word": "A"
+          },
+          {
+            "start": 651.7,
+            "end": 651.92,
+            "word": "very"
+          },
+          {
+            "start": 651.92,
+            "end": 652.3,
+            "word": "special"
+          },
+          {
+            "start": 652.3,
+            "end": 652.64,
+            "word": "woman"
+          },
+          {
+            "start": 652.64,
+            "end": 652.88,
+            "word": "is"
+          },
+          {
+            "start": 652.88,
+            "end": 652.98,
+            "word": "here."
+          },
+          {
+            "start": 653.14,
+            "end": 653.16,
+            "word": "The"
+          },
+          {
+            "start": 653.16,
+            "end": 653.36,
+            "word": "first"
+          },
+          {
+            "start": 653.36,
+            "end": 653.72,
+            "word": "lady"
+          },
+          {
+            "start": 653.72,
+            "end": 653.88,
+            "word": "of"
+          },
+          {
+            "start": 653.88,
+            "end": 653.98,
+            "word": "the"
+          },
+          {
+            "start": 653.98,
+            "end": 654.22,
+            "word": "United"
+          },
+          {
+            "start": 654.22,
+            "end": 654.86,
+            "word": "States."
+          },
+          {
+            "start": 654.86,
+            "end": 655.5,
+            "word": "Did"
+          },
+          {
+            "start": 655.5,
+            "end": 655.68,
+            "word": "you"
+          },
+          {
+            "start": 655.68,
+            "end": 655.8,
+            "word": "ever"
+          },
+          {
+            "start": 655.8,
+            "end": 655.96,
+            "word": "hear"
+          },
+          {
+            "start": 655.96,
+            "end": 656.05,
+            "word": "of"
+          },
+          {
+            "start": 656.05,
+            "end": 656.54,
+            "word": "Melania,"
+          },
+          {
+            "start": 656.54,
+            "end": 656.84,
+            "word": "first"
+          },
+          {
+            "start": 656.84,
+            "end": 657.24,
+            "word": "lady?"
+          },
+          {
+            "start": 659.06,
+            "end": 659.58,
+            "word": "No."
+          },
+          {
+            "start": 659.94,
+            "end": 660.24,
+            "word": "Oh,"
+          },
+          {
+            "start": 660.46,
+            "end": 660.56,
+            "word": "no,"
+          },
+          {
+            "start": 660.68,
+            "end": 660.92,
+            "word": "that's"
+          },
+          {
+            "start": 660.92,
+            "end": 661.3,
+            "word": "terrible."
+          },
+          {
+            "start": 662.36,
+            "end": 662.56,
+            "word": "No."
+          },
+          {
+            "start": 664.42,
+            "end": 664.6,
+            "word": "Well,"
+          },
+          {
+            "start": 665.02,
+            "end": 665.24,
+            "word": "I"
+          },
+          {
+            "start": 665.24,
+            "end": 665.38,
+            "word": "guess"
+          },
+          {
+            "start": 665.38,
+            "end": 665.7,
+            "word": "somebody"
+          },
+          {
+            "start": 665.7,
+            "end": 665.92,
+            "word": "could"
+          },
+          {
+            "start": 665.92,
+            "end": 666.14,
+            "word": "say"
+          },
+          {
+            "start": 666.14,
+            "end": 666.4,
+            "word": "that"
+          },
+          {
+            "start": 666.4,
+            "end": 666.66,
+            "word": "they're"
+          },
+          {
+            "start": 666.66,
+            "end": 666.82,
+            "word": "eight"
+          },
+          {
+            "start": 666.82,
+            "end": 667.06,
+            "word": "years"
+          },
+          {
+            "start": 667.06,
+            "end": 667.36,
+            "word": "old."
+          }
+        ],
+        "transcript_method": "Actual local ASR word times and dated verbatim transcript corroborate the key question, no reply, reaction and complete last sentence; one ambiguous brief aside not captioned. Original audio preserved continuously and independently waveform matched.",
+        "shots": [
+          {
+            "start": 650.1,
+            "end": 654.9,
+            "subject": "Trump introducing the First Lady",
+            "crop": [
+              1120,
+              880,
+              0,
+              0
+            ],
+            "focus": [
+              0.39,
+              0.5
+            ]
+          },
+          {
+            "start": 654.9,
+            "end": 659.82,
+            "subject": "Melania listens to the question and reply",
+            "crop": [
+              1120,
+              880,
+              800,
+              0
+            ],
+            "focus": [
+              0.65,
+              0.5
+            ]
+          },
+          {
+            "start": 659.82,
+            "end": 662.2,
+            "subject": "Trump visibly surprised and laughing",
+            "crop": [
+              1120,
+              880,
+              0,
+              0
+            ],
+            "focus": [
+              0.39,
+              0.5
+            ]
+          },
+          {
+            "start": 662.2,
+            "end": 664.32,
+            "subject": "Melania smiling at the reaction",
+            "crop": [
+              1120,
+              880,
+              800,
+              0
+            ],
+            "focus": [
+              0.65,
+              0.5
+            ]
+          },
+          {
+            "start": 664.32,
+            "end": 667.65,
+            "subject": "Trump closes the joke by acknowledging the child is eight",
+            "crop": [
+              1120,
+              880,
+              0,
+              0
+            ],
+            "focus": [
+              0.39,
+              0.5
+            ]
+          }
+        ],
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 6,
+      "video_sha256": "5d96284b8562e6f1035d471b3b81f89874f9baaaaf085c0904ab5ea02e0bf3e4",
+      "completed_at": "2026-12-27T04:14:26.067095+00:00"
     }
   },
   "budget": {
@@ -39519,90 +39875,58 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 3,
-  "content_batch": null,
+  "content_cycle_index": 4,
+  "content_batch": {
+    "category": "culture",
+    "completed": 1,
+    "story_keys": [
+      "meta resolves outage after instagram facebook and whatsapp go down"
+    ],
+    "media_hashes": [],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    ]
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T03:55:47.816721+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
+    "started_at": "2026-12-27T04:14:08.491006+00:00",
+    "attempted_ids": [
+      "41631f7fee516154"
+    ],
+    "completed_ids": [
+      "41631f7fee516154"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
-    "completed": 0,
+    "attempted": 1,
+    "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "no_review_ready_source",
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 24,
+      "queries": 0,
       "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
-      "already_tried": 1,
+      "eligible": 1,
+      "attempted": 1,
+      "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 30,
-      "search_filtered": 29,
-      "providers": {
-        "archive": {
-          "calls": 10,
-          "cached": 11,
-          "errors": 0,
-          "empty": 9,
-          "records": 23,
-          "consecutive_service_failures": 0
-        },
-        "nasa": {
-          "calls": 21,
-          "cached": 0,
-          "errors": 0,
-          "empty": 21,
-          "records": 0,
-          "consecutive_service_failures": 0
-        },
-        "gov_library": {
-          "calls": 4,
-          "cached": 0,
-          "errors": 3,
-          "empty": 1,
-          "records": 0,
-          "consecutive_service_failures": 2,
-          "last_error_type": "Wait",
-          "circuit_skipped": 17
-        },
-        "peertube": {
-          "calls": 15,
-          "cached": 6,
-          "errors": 0,
-          "empty": 15,
-          "records": 7,
-          "consecutive_service_failures": 0
-        }
+      "search_records": 0,
+      "search_filtered": 0,
+      "providers": {},
+      "categories_attempted": {
+        "president": 1
       },
-      "categories_attempted": {},
-      "categories_searched": {
-        "sports": 3,
-        "president": 3,
-        "music": 3,
-        "world_news": 3,
-        "creators": 3,
-        "movies": 3,
-        "culture": 3
-      },
+      "categories_searched": {},
       "categories_deferred": [
         "science"
       ],
       "action_timing_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 24,
+      "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "categories_deferred": [
-      "culture",
-      "president",
-      "world_news",
-      "science"
-    ],
-    "finished_at": "2026-12-27T03:59:26.811771+00:00",
+    "local_editorial_category": "president",
+    "finished_at": "2026-12-27T04:14:26.079044+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39980,6 +40304,17 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "6415ecf75d1dec9ce0ebf2acf288673f576d4053495433fe6bc6576b49b5bb92": {
+      "status": "DELIVERED",
+      "video_sha256": "5d96284b8562e6f1035d471b3b81f89874f9baaaaf085c0904ab5ea02e0bf3e4",
+      "started_at": "2026-12-27T04:14:27.644264+00:00",
+      "message_id": 203,
+      "completed_at": "2026-12-27T04:14:30.548711+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
@@ -39994,17 +40329,6 @@
       "source_urls": [
         "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
-      ]
-    },
-    "culture": {
-      "category": "culture",
-      "completed": 1,
-      "story_keys": [
-        "meta resolves outage after instagram facebook and whatsapp go down"
-      ],
-      "media_hashes": [],
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
       ]
     },
     "science": {
