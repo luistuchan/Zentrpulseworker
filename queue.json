@@ -41990,17 +41990,85 @@
       "created_at": "2026-12-27T08:38:08.323296+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4c4b8d03eefaead9": {
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T08:36:45+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T09:08:50.626416+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "4c4b8d03eefaead9",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:09:29.583705+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "c147af531178c3c5": {
+      "title": "Chohan to have surgery on facial fracture after team-mate collision",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T08:45:11+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T09:09:17.434156+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c147af531178c3c5",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:09:29.794635+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "9031ab569b17fbb7": {
+      "title": "Five WSL players we should all know about for 2027",
+      "category": "sports",
+      "source_urls": [
+        "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "explainer",
+      "source_published_at": "2026-12-27T08:35:14+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T09:09:16.814969+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9031ab569b17fbb7",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:09:29.944917+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "04af2c60898f4e47": {
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T08:23:42+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T09:08:50.846688+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "04af2c60898f4e47",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T09:09:30.165850+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 6,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T08:38:08.405562+00:00",
+    "started_at": "2026-12-27T09:09:30.227460+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42015,18 +42083,18 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
           "calls": 24,
           "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -42066,11 +42134,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 1,
+    "missing_primary_footage": 4,
     "categories_deferred": [
-      "world_news"
+      "sports"
     ],
-    "finished_at": "2026-12-27T08:39:06.727525+00:00",
+    "finished_at": "2026-12-27T09:10:37.121482+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42522,6 +42590,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
