@@ -40095,6 +40095,124 @@
       "video_sha256": "db9624ea1c481c2a0a7acd805d6ebedbb3dff69c9405a25e51d0dacf7b1e2e2d",
       "source_media_sha256": "8a742568ae7b78290f7fd7765de5fe333b00576e8f03efb3a8528f4c68dd56b5",
       "completed_at": "2026-12-27T04:44:11.462852+00:00"
+    },
+    "54712da7c030859e": {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T05:17:18+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T05:53:36.304194+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "54712da7c030859e",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T05:54:38.244130+00:00",
+      "attempts": 0
+    },
+    "399fc78a55ebcf7a": {
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T05:06:12+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T05:53:44.857559+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "399fc78a55ebcf7a",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T05:54:38.523353+00:00",
+      "attempts": 0
+    },
+    "467bcb5585243b37": {
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T03:11:59+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T05:53:46.305149+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "467bcb5585243b37",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T05:54:38.820359+00:00",
+      "attempts": 0
+    },
+    "b4796e02435a35d1": {
+      "id": "b4796e02435a35d1",
+      "title": "Innovative Pavement Maintenance Technology",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "science",
+      "discovery_query": "technology demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T05:56:11.374834+00:00",
+      "created_at": "2026-12-27T05:56:11.374848+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.fhwa.ttp.vh-412/gov.fhwa.ttp.vh-412_512kb.mp4",
+        "title": "Innovative Pavement Maintenance Technology",
+        "description": "Colorado Department of Transportation<br /><br />Video VH-412<br /><br />Innovative Pavement Maintenance Technology<br /><br />An overview of a field demonstration program conducted by Ahmad Ardani of Colorado DOT in April 1998. Ardani presented what SHRP has learned about joint seals in concrete pavements, demonstrated use of a Georgia Fault Meter (to measure differences in elevation across joint seals), and demonstrated use of an Iowa Vacuum Tester (to detect leaks in joint seals), however there were no details in the video, only mention that these things were done during the program. The video briefly demonstrated the step by step use of spray injection pavement patching systems and includes contact information for the Dura Patcher and Roadpatcher systems. <br /><br />",
+        "attribution_url": "https://archive.org/details/gov.fhwa.ttp.vh-412",
+        "creator": "Colorado Department of Transportation",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 299.27,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 6,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9984
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "2b22358d34c01a6e": {
+      "id": "2b22358d34c01a6e",
+      "title": "What is Orpheus ? - NOAA Ocean Exploration",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "editorial_category": "science",
+      "discovery_query": "technology demonstration",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T05:59:51.027977+00:00",
+      "created_at": "2026-12-27T05:59:51.027994+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-whatisorpheus/v2-video051821-whatisorpheus.mp4",
+        "title": "What is Orpheus ? - NOAA Ocean Exploration",
+        "description": "What is Orpheus ? - deep-ocean video from the NOAA Ocean Exploration media gallery.\n\nDESCRIPTION\nMay 18, 2021. Woods Hole Oceanographic Institution engineer Casey Machado discusses Orpheus class autonomous underwater vehicles. Learn more\n\nCREDIT\nNOAA Ocean Exploration, 2021 Technology Demonstration\n\nSOURCE\nItem page: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2102-features-photolog-media-whatisorpheus/\nGallery: https://oceanexplorer.noaa.gov/multimedia/\nExpedition: 2021 Technology Demonstration\nExpedition year: 2021\n2 resolution variants published; this is the highest-resolution copy.\n\nRIGHTS\nPublic domain. Per the NOAA Ocean Exploration media kit, all imagery and video\nproduced by NOAA Ocean Exploration is \"in the public domain and should be\ncredited to NOAA Ocean Exploration.\" As a work of the United States Government\n(17 U.S.C. sec. 105) it is not subject to copyright; no restrictions on reuse,\nmodification, redistribution, or commercial use.\n\nThis mirror is an unmodified preservation copy of the highest-resolution file published (v2-video051821-whatisorpheus.mp4). Mirrored to archive.org by the Hessel Digital Library for preservation access.",
+        "attribution_url": "https://archive.org/details/noaa-oe-video-okeanos-explorations-ex2102-features-photolog-media-whatisorpheus",
+        "creator": "United States. National Oceanic and Atmospheric Administration. Ocean Exploration",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "duration_seconds": 76.28,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:8def4e446fff3b929ed7e6f8",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 6,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9981
+      },
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
     }
   },
   "budget": {
@@ -40107,31 +40225,34 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T04:47:58.606843+00:00",
-    "attempted_ids": [],
+    "started_at": "2026-12-27T05:54:38.932243+00:00",
+    "attempted_ids": [
+      "b4796e02435a35d1",
+      "2b22358d34c01a6e"
+    ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
+    "attempted": 2,
     "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
+      "discovered": 3,
+      "eligible": 2,
+      "attempted": 2,
       "already_tried": 1,
       "metadata_rejected": 0,
-      "search_records": 32,
-      "search_filtered": 31,
+      "search_records": 44,
+      "search_filtered": 41,
       "providers": {
         "archive": {
-          "calls": 12,
-          "cached": 12,
+          "calls": 11,
+          "cached": 13,
           "errors": 0,
-          "empty": 11,
-          "records": 24,
+          "empty": 10,
+          "records": 33,
           "consecutive_service_failures": 0
         },
         "nasa": {
@@ -40143,25 +40264,27 @@
           "consecutive_service_failures": 0
         },
         "gov_library": {
-          "calls": 3,
+          "calls": 11,
           "cached": 0,
-          "errors": 2,
-          "empty": 1,
+          "errors": 9,
+          "empty": 2,
           "records": 0,
-          "consecutive_service_failures": 2,
           "last_error_type": "Wait",
-          "circuit_skipped": 21
+          "consecutive_service_failures": 2,
+          "circuit_skipped": 13
         },
         "peertube": {
-          "calls": 17,
-          "cached": 7,
+          "calls": 16,
+          "cached": 8,
           "errors": 0,
-          "empty": 17,
-          "records": 8,
+          "empty": 16,
+          "records": 11,
           "consecutive_service_failures": 0
         }
       },
-      "categories_attempted": {},
+      "categories_attempted": {
+        "science": 2
+      },
       "categories_searched": {
         "sports": 3,
         "president": 3,
@@ -40176,16 +40299,16 @@
       "action_timing_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
-      "editorial_rechecks": 12,
+      "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
+    "finished_at": "2026-12-27T06:01:28.001892+00:00",
     "categories_deferred": [
       "culture",
       "president",
       "world_news",
       "science"
     ],
-    "finished_at": "2026-12-27T04:51:09.287184+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -40626,6 +40749,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
