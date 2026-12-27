@@ -77,6 +77,9 @@ def verified_source_audio(source,out,start,end,api):
 
 
 def render(entry,target,*,api):
+    if entry.get('media',{}).get('bounded_source') is True:
+        import official_range
+        return official_range.render(entry,target,api=api)
     record=validate(entry.get('media',{}),api)
     folder=api.WORK/entry['id'];folder.mkdir(parents=True,exist_ok=True)
     source=folder/'exchange-source.webm'
@@ -153,6 +156,9 @@ def render_verified(entry,record,source,folder,target,*,api):
     return out
 
 def verify_delivery_manifest(review,api):
+    if review.get('bounded_source') is True:
+        import official_range
+        return official_range.verify(review,api)
     try:
         record=next(r for r in public_media.dvids_catalog() if r.get('format')=='speech_exchange' and recipe_hash(r)==review.get('source_recipe_sha256'))
         validate(record,api)

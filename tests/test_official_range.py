@@ -1,0 +1,52 @@
+import copy
+from unittest.mock import patch
+import unittest
+import official_range as o
+import official_media
+import speech_integrity as speech
+import public_media as p
+from test_worker import w
+
+class ApprovedRange(unittest.TestCase):
+    def setUp(self):
+        self.r=copy.deepcopy(next(x for x in p.dvids_catalog() if x.get('bounded_source') is True))
+    def test_reviewed_range_is_eligible(self):
+        self.assertTrue(p.verified_commons_exchange(self.r))
+        self.assertTrue(w.local_fallback_eligible(self.r))
+        self.assertEqual(o.validate(self.r,w),self.r)
+    def test_exact_metadata_no_arbitrary_sources(self):
+        for k,v in [('source_url','https://example.com/video.webm'),('upstream_sha1','a'*40),('absolute_source_range',{'start':0,'end':22.68}),('bounded_source',False)]:
+            r={**self.r,k:v}
+            self.assertFalse(p.verified_commons_exchange(r))
+            with self.assertRaises(w.Hold):o.validate(r,w)
+    def test_reverify_requires_original_file_identity(self):
+        x={**self.r,'source_size_bytes':self.r['size_bytes']}
+        with patch.object(official_media,'discover',return_value=[x]):
+            self.assertTrue(o.reverify(self.r,w))
+        with patch.object(official_media,'discover',return_value=[{**x,'upstream_sha1':'wrong'}]):
+            self.assertFalse(o.reverify(self.r,w))
+    def test_missing_receipt_proof_rejected(self):
+        import exchange_story
+        self.assertFalse(exchange_story.verify_delivery_manifest({'bounded_source':True,'source_recipe_sha256':exchange_story.recipe_hash(self.r)},w))
+    def test_repeated_ending_requires_exact_independent_tail_and_waveform(self):
+        r=self.r; words=r['transcript_words']; expected=' '.join(x['word'] for x in words)
+        check=speech.compare(expected,' '.join(x['word'] for x in words[:-4]),partial=True)
+        self.assertFalse(check['pass'])
+        check['tail_proof']={'expected':' '.join(x['word'] for x in words[-4:]),
+                             'heard':'They don’t expect it.', 'start':words[-4]['start']-.10,
+                             'end':r['source_range']['end']}
+        review={**r,'video_sha256':'video','quality':{'source_audio_proof':{'pass':True,'video_sha256':'video'}}}
+        self.assertTrue(speech.bounded_tail_matches(review,check,expected))
+        check['tail_proof']['heard']='They don’t expect.'
+        self.assertFalse(speech.bounded_tail_matches(review,check,expected))
+        check['tail_proof']['heard']='They don’t expect it.'
+        review['quality']['source_audio_proof']['pass']=False
+        self.assertFalse(speech.bounded_tail_matches(review,check,expected))
+
+    def test_frame_proof_rejects_unrelated_pixels(self):
+        class API:
+            Hold=w.Hold
+            def run(self,*a,**kw):return bytes(576)
+        with self.assertRaises(w.Hold):o.frame_proof(self.r,'unrelated.mp4',API())
+
+if __name__=='__main__':unittest.main()

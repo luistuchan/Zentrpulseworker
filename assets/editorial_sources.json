@@ -940,6 +940,457 @@
         "failed_output_sha256": "332c130d830b07475fd64d7032758565e38ccf6f4d90894f8d9c4806e9126160",
         "reason": "Actual production #400 final speech audit: Their/They're and stacked/stack mismatches. Use unambiguous factual phrasing; preserve actual footage and exact final word gate."
       }
+    },
+    {
+      "provider": "White House verified Commons editorial",
+      "format": "speech_exchange",
+      "bounded_source": true,
+      "title": "Trump says Israel no longer needs U.S. aid, gives no end date",
+      "description": "At a Dec. 22 meeting with Israeli Prime Minister Gadi Eisenkot, Trump was asked about the timeline for U.S. aid. His actual reply says Israel no longer needs U.S. assistance but does not specify an end date. No AI voice, no music.",
+      "creator": "The White House, via Wikimedia Commons",
+      "official_url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-prime-minister-of-the-state-of-israel/",
+      "official_video_id": "9YoC172HTyA",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+      "license": "Public domain (official U.S. Executive Office of the President footage; exact original ID and reviewed speech interval)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_checked_on": "2026-12-27",
+      "recorded_on": "2026-12-22",
+      "size_bytes": 221055015,
+      "duration_seconds": 790.468,
+      "upstream_sha1": "0fc5c410e161baed3e20dd8bbff28438a91e4d60",
+      "curated_category": "president",
+      "source_group": "white-house:original",
+      "has_audio": true,
+      "language": "en",
+      "absolute_source_range": {
+        "start": 439.97,
+        "end": 462.65
+      },
+      "source_range": {
+        "start": 0.0,
+        "end": 22.68
+      },
+      "context": "TRUMP ON U.S. AID TO ISRAEL",
+      "date_context": "DEC 22 • MAR-A-LAGO",
+      "end_context": "NO END DATE GIVEN",
+      "facts_source": "https://www.timesofisrael.com/liveblog_entry/trump-avoids-answering-whether-military-aid-to-israel-is-ending-next-week-or-in-2028/",
+      "story_arc": {
+        "setup": "Trump answers a question about US aid to Israel.",
+        "development": "He says he discussed the aid with both Israeli leaders.",
+        "resolution": "He says it is no longer needed without giving an end date."
+      },
+      "transcript_method": "Reviewed actual audio, local unprompted ASR with original speech word timings, confirmed by dated transcript; opening and closing words independently recognized, actual source waveform preserved.",
+      "transcript_words": [
+        {
+          "start": 0.21,
+          "end": 0.41,
+          "word": "We"
+        },
+        {
+          "start": 0.41,
+          "end": 0.71,
+          "word": "pay"
+        },
+        {
+          "start": 0.71,
+          "end": 1.61,
+          "word": "Israel"
+        },
+        {
+          "start": 1.61,
+          "end": 1.95,
+          "word": "for"
+        },
+        {
+          "start": 1.95,
+          "end": 2.15,
+          "word": "many"
+        },
+        {
+          "start": 2.15,
+          "end": 2.49,
+          "word": "years"
+        },
+        {
+          "start": 2.49,
+          "end": 3.31,
+          "word": "a"
+        },
+        {
+          "start": 3.31,
+          "end": 3.45,
+          "word": "lot"
+        },
+        {
+          "start": 3.45,
+          "end": 3.55,
+          "word": "of"
+        },
+        {
+          "start": 3.55,
+          "end": 3.85,
+          "word": "money."
+        },
+        {
+          "start": 4.57,
+          "end": 4.81,
+          "word": "And"
+        },
+        {
+          "start": 4.81,
+          "end": 5.61,
+          "word": "I"
+        },
+        {
+          "start": 5.61,
+          "end": 5.83,
+          "word": "discussed"
+        },
+        {
+          "start": 5.83,
+          "end": 6.21,
+          "word": "it"
+        },
+        {
+          "start": 6.21,
+          "end": 6.33,
+          "word": "with"
+        },
+        {
+          "start": 6.33,
+          "end": 6.63,
+          "word": "Bibi"
+        },
+        {
+          "start": 6.63,
+          "end": 6.87,
+          "word": "and"
+        },
+        {
+          "start": 6.87,
+          "end": 7.01,
+          "word": "we"
+        },
+        {
+          "start": 7.01,
+          "end": 7.41,
+          "word": "discussed"
+        },
+        {
+          "start": 7.41,
+          "end": 7.79,
+          "word": "it"
+        },
+        {
+          "start": 7.79,
+          "end": 7.99,
+          "word": "with"
+        },
+        {
+          "start": 7.99,
+          "end": 8.23,
+          "word": "the"
+        },
+        {
+          "start": 8.23,
+          "end": 8.65,
+          "word": "Prime"
+        },
+        {
+          "start": 8.65,
+          "end": 9.01,
+          "word": "Minister."
+        },
+        {
+          "start": 9.99,
+          "end": 10.59,
+          "word": "And"
+        },
+        {
+          "start": 10.59,
+          "end": 11.33,
+          "word": "they"
+        },
+        {
+          "start": 11.33,
+          "end": 11.49,
+          "word": "don't"
+        },
+        {
+          "start": 11.49,
+          "end": 11.81,
+          "word": "expect"
+        },
+        {
+          "start": 11.81,
+          "end": 12.03,
+          "word": "to"
+        },
+        {
+          "start": 12.03,
+          "end": 12.17,
+          "word": "get"
+        },
+        {
+          "start": 12.17,
+          "end": 12.39,
+          "word": "that"
+        },
+        {
+          "start": 12.39,
+          "end": 12.71,
+          "word": "money"
+        },
+        {
+          "start": 12.71,
+          "end": 13.01,
+          "word": "anymore."
+        },
+        {
+          "start": 13.79,
+          "end": 14.31,
+          "word": "And"
+        },
+        {
+          "start": 14.31,
+          "end": 14.43,
+          "word": "they"
+        },
+        {
+          "start": 14.43,
+          "end": 14.85,
+          "word": "don't"
+        },
+        {
+          "start": 14.85,
+          "end": 15.01,
+          "word": "need"
+        },
+        {
+          "start": 15.01,
+          "end": 15.15,
+          "word": "it"
+        },
+        {
+          "start": 15.15,
+          "end": 15.53,
+          "word": "anymore."
+        },
+        {
+          "start": 15.69,
+          "end": 15.73,
+          "word": "It's"
+        },
+        {
+          "start": 15.73,
+          "end": 15.75,
+          "word": "a"
+        },
+        {
+          "start": 15.75,
+          "end": 15.89,
+          "word": "very"
+        },
+        {
+          "start": 15.89,
+          "end": 16.31,
+          "word": "successful"
+        },
+        {
+          "start": 16.31,
+          "end": 16.83,
+          "word": "country."
+        },
+        {
+          "start": 17.09,
+          "end": 17.17,
+          "word": "So"
+        },
+        {
+          "start": 17.17,
+          "end": 17.31,
+          "word": "they"
+        },
+        {
+          "start": 17.31,
+          "end": 17.47,
+          "word": "won't"
+        },
+        {
+          "start": 17.47,
+          "end": 17.69,
+          "word": "need"
+        },
+        {
+          "start": 17.69,
+          "end": 18.39,
+          "word": "money"
+        },
+        {
+          "start": 18.39,
+          "end": 18.65,
+          "word": "from"
+        },
+        {
+          "start": 18.65,
+          "end": 18.79,
+          "word": "the"
+        },
+        {
+          "start": 18.79,
+          "end": 18.91,
+          "word": "United"
+        },
+        {
+          "start": 18.91,
+          "end": 19.41,
+          "word": "States"
+        },
+        {
+          "start": 19.41,
+          "end": 19.81,
+          "word": "anymore."
+        },
+        {
+          "start": 20.53,
+          "end": 20.73,
+          "word": "And"
+        },
+        {
+          "start": 20.73,
+          "end": 20.85,
+          "word": "they"
+        },
+        {
+          "start": 20.85,
+          "end": 21.15,
+          "word": "don't"
+        },
+        {
+          "start": 21.15,
+          "end": 21.23,
+          "word": "expect"
+        },
+        {
+          "start": 21.23,
+          "end": 21.45,
+          "word": "it."
+        },
+        {
+          "start": 21.65,
+          "end": 21.75,
+          "word": "They"
+        },
+        {
+          "start": 21.75,
+          "end": 21.93,
+          "word": "don't"
+        },
+        {
+          "start": 21.93,
+          "end": 22.19,
+          "word": "expect"
+        },
+        {
+          "start": 22.19,
+          "end": 22.49,
+          "word": "it."
+        }
+      ],
+      "shots": [
+        {
+          "start": 0.0,
+          "end": 4.35,
+          "crop": [
+            486,
+            864,
+            1138,
+            14
+          ],
+          "subject": "Trump states the longstanding aid"
+        },
+        {
+          "start": 4.35,
+          "end": 7.79,
+          "crop": [
+            450,
+            800,
+            1150,
+            60
+          ],
+          "subject": "Trump references Netanyahu"
+        },
+        {
+          "start": 7.79,
+          "end": 9.65,
+          "crop": [
+            486,
+            864,
+            230,
+            14
+          ],
+          "subject": "Eisenkot listens as Trump names the prime minister"
+        },
+        {
+          "start": 9.65,
+          "end": 13.51,
+          "crop": [
+            486,
+            864,
+            1138,
+            14
+          ],
+          "subject": "Trump states his claim on aid"
+        },
+        {
+          "start": 13.51,
+          "end": 17.09,
+          "crop": [
+            432,
+            768,
+            1160,
+            82
+          ],
+          "subject": "Trump gives his reason"
+        },
+        {
+          "start": 17.09,
+          "end": 20.48,
+          "crop": [
+            486,
+            864,
+            1138,
+            14
+          ],
+          "subject": "Trump says aid is not needed"
+        },
+        {
+          "start": 20.48,
+          "end": 22.68,
+          "crop": [
+            450,
+            800,
+            1150,
+            60
+          ],
+          "subject": "Trump completes his answer"
+        }
+      ],
+      "frame_references": [
+        {
+          "at": 1,
+          "pixels_b64": "vLmdTUx/srDq8O7Bsra1urKtyodHS5mx3/HcypKXm5nAm6pyWpGrt+yl1cyssbG3ra6rtl6LvqzbrqHBkJicm7+rcaxvwK6inKKSoa6vrrOtr7B9uXm9ppOqrqKVl5mdvbKeiJyBp5uP4rKksbKvtayuvp+RqomomLzEopKgr6W9gqd5pIaBj5eSmKCdnpihlJ2KpIuilp+fmZu+i5agnZmha65uZlGGhILJ2IuOjo6LirWFdjF0qVFVueiIlaKdj5SSb081QHhjVt3Tjo+PopiNebA4K3G4Riy34Xt6g36TY5ZuNzg3RVQ3wNSGhLPk25p1ZTEkSpQ/H57glZSaotDAa6o/MTE+OSWUxZKUtLfDtsNqHjpwjTQgjNbMzMvT6PKfcXAtNjo2L2CZb35/Z3BzboImWXl8Qh+bxMPDwcTb39Z0SyNMhGxRWItZOlJYWlNAgzMmFRkoJGiwr7Gxs9PWzrhiQjlIQi85bndgg2ihrXJ6MSVJPCRMUoO/vruzirnPyXlLNiw3NSpPaVtwY4yGYm4oHFROF0R+boqEhXksK2yQVkFCHk4vLlBPRlNPX2BQaiQWbV8POYt5d3l6fiUmaLSQb4Rdd153g3p2fHV9f3+QbVmWhlFsj5yZjYl/N0GH1cbiyMnM3dDGyM/DyMHJz8HAz77Bwez//+mRl3tAR26Of4WEfHyDgH+BgoB/f4GCgX5+goGAgYaSnpebcDhEdmpSUmpTSU5UXGZhXFdfY2FpWlBpY1RUYGloc3Fb"
+        },
+        {
+          "at": 9,
+          "pixels_b64": "trqUS1J5sKzc+O7BsrW1uLSuxXlJQoi0zfvqx5WYoJW4q7VvSm+rr+jN4NmssbG3sKy5ulFnoqvb1rDWlZacmLmrdqtit62tvZSYsKuvrrWurayKrHrOqqWbmqGVkZaZuLuYipuKtpqPzbybsrCxtLCsx5GempGnobTZpZ+bq6O7mK96p3+NmIyopZWmq6SrpKiWsISamaOymaCnkJKjoKCcb6p2kVmFl5Gi1JCPjJCKi6qCl06DnnOLo+uWlaSej6CMgnE5QH1tWNDhlJCQlI6Mj7FCJ3K/QDC664t+j46NbZxrPjo6TmU5vN6RhpjIyJdvfEIpUaVDI5znjnuFibKlZ6tANDA5QSaR15eOtNnct7FoIyVOjzkadt/CwcLI5vKde3gwMzc4JWCqi5WafoaQmY4mVY2TTB6IzMrLycvg6NtyZio7bFJSTo9gP1BaV1E5hkErJCw1HGu3srKxss3Ryq9POTlpY0I/dXVTbmZ9k2h3OicwLiY5To68wcDArNPe2o5cNC4rKy5Jdl1/Zp2heHY9GUtTHD5vZJ2XlZEwPXSgaDpEHEA8IkhTSlVSZmVSZSoPWmUUJ4t5enl6fiYnVaiUbIRbemRpg3x3fXt+gX2UcVKLklNklpyWjIh+Kj+J08bixsnN3dDHx8/EyL/HzsHAz8DBwOv//+mSmHxFR2yPf4KDfHp/gH+BgoGAgIKBgX9/gX9+g4iSn5ecckEycG9XS2tIOkNSV2JiWlRYX2BqXU9lZVNWWmRqdG9k"
+        },
+        {
+          "at": 19,
+          "pixels_b64": "qr25bE9Vlq+27fjgtrS1t7iwtbNSSlKtreX84q+OmZipvKuuUFGKrbzvyu2+rbGztq2xxpBCda6x8sPOv46YmKm/jo+KermstLuKr66tr7C0q7WNrnqnyKWwl5eni5WYqrq5dqx2sKWZld2WrK6wsbSqtr14vICkr47csK6Ro6WqvJKudql2k6SSu5efraqqr6SumqmGopWzm6qfn4mhqJSngoyQkHRvhp2DxbGNjo+QipiUl31qlpCRj8HRiKCfiZOqcZxMPVaLUonpwIqRkZCKi62DMjaelyde4c52j5WGi3KfS0A5O2JIZ+G9hImnyKyIaIImOIabKDzTyHF+gai3f4iIMDMzPzc+zbuNktLhz6uVPh4pYoEjJbbUtbi64OvlbpdKMDQ7LTGSp5CglYOSn6hdInWUgis0usvOzcvZ5OizZVQjVFtWQHWISkldVlpBWHoqODZCKS2jt7e1tL/RzMt/RCpVbF46V4FeVHBhhXtebSYmKCEqPGytvb69lsfh3cF3RTAvJC4wbGZwe3etnml0HiZgNh9hVI+noaE3OVOUlEVHLSNNJjFQUUtYWmxhWFUPKGs/DVWFeXx6fSIqOpOod39tZXhdeH19d4J8goGHkVZlnnNRgaeWi4h7MkKH1MXjxcrM3dDHyM/Ex8DGzcK/z8DBwuv//+mRl31HSmiOgYKCgXp9fX+BgoCBgIOCgIB/gIF8gIiSn5ecc002SHJoR11iODtLU11kXVdTXWBkaFNUa1NSVl5sdXBl"
+        }
+      ]
     }
   ]
 }

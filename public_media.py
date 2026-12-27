@@ -245,7 +245,8 @@ def verified_commons_exchange(media):
                     and page.path.removeprefix('/wiki/File:')==src.path.rsplit('/',1)[-1]
                     and not any(x.query or x.fragment for x in (page,official,src))
                     and re.fullmatch(r'[A-Za-z0-9_-]{11}',media['official_video_id'])
-                    and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                    and ((media.get('bounded_source') is True and re.fullmatch(r'[a-z0-9]{20,45}',media['upstream_sha1']))
+                         or (not media.get('bounded_source') and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])))
                     and media['license'].startswith('Public domain (official U.S. Executive Office of the President footage')
                     and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
                     and 0<=age<=14 and 0<media['size_bytes']<=250_000_000 and 20<=media['duration_seconds']<=1200)
@@ -256,6 +257,9 @@ def verified_commons_exchange(media):
 def reverify_commons_exchange(media,api):
     if not verified_commons_exchange(media):
         return False
+    if media.get('bounded_source') is True:
+        import official_range
+        return official_range.reverify(media,api)
     page,final,_=api.http(media['attribution_url'],limit=1_000_000,retries=0)
     official,actual,_=api.http(media['official_url'],limit=1_000_000,retries=0)
     text=html.unescape(page.decode(errors='replace'))
@@ -296,7 +300,8 @@ def verified_commons_film(media):
                         and media.get('has_audio') is False and media.get('source_audio_exact_zero') is True
                         and media.get('curated_category') in ('culture','sports')
                         and 20<=media['duration_seconds']<=300
-                        and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                        and ((media.get('bounded_source') is True and re.fullmatch(r'[a-z0-9]{20,45}',media['upstream_sha1']))
+                         or (not media.get('bounded_source') and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])))
                         and 20<=media['duration_seconds']<=1200 and 0<media['size_bytes']<=250_000_000)
         return bool(0<=age<=14 and 1890<=year<=today.year-96
                     and page.scheme==src.scheme==fact.scheme=='https' and page.netloc=='commons.wikimedia.org'
@@ -307,7 +312,8 @@ def verified_commons_film(media):
                     and fact.netloc=='www.loc.gov' and fact.path.startswith('/static/programs/national-film-preservation-board/')
                     and media['license'].startswith('Public domain (') and 'silent motion picture; no soundtrack' in media['license']
                     and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
-                    and media.get('has_audio') is False and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])
+                    and media.get('has_audio') is False and ((media.get('bounded_source') is True and re.fullmatch(r'[a-z0-9]{20,45}',media['upstream_sha1']))
+                         or (not media.get('bounded_source') and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])))
                     and 20<=media['duration_seconds']<=1200 and 0<media['size_bytes']<=250_000_000)
     except (KeyError,ValueError,TypeError):
         return False

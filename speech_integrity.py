@@ -100,6 +100,30 @@ def transcribe(path, api, start=None, end=None):
                              vad_filter=False,condition_on_previous_text=False,beam_size=5)
     return [(float(w.start),float(w.end),w.word) for p in parts for w in (p.words or [])]
 
+def bounded_tail_matches(review, check, expected):
+    """Disambiguate repeated ending tokens using an independent short ASR window.
+
+    Whole-clip ASR can collapse a repeated final phrase. Only use this for a
+    reviewed original range with verified continuous waveform and a separately
+    decoded exact four-word ending; never excuse an actually omitted final word.
+    """
+    try:
+        proof = review['quality']['source_audio_proof']
+        tail = check['tail_proof']
+        words = review['transcript_words']
+        target = ' '.join(w['word'] for w in words[-4:])
+        bounds = (max(0., words[-4]['start']-.10), review['source_range']['end'])
+        observed = compare(expected, check['heard'], partial=True)
+        return bool(review.get('bounded_source') is True and proof['pass'] is True
+                    and proof['video_sha256']==review['video_sha256']
+                    and observed['opening'] and observed['matched_fraction']>=.85
+                    and tail['expected']==target and tail['heard']
+                    and abs(tail['start']-bounds[0])<.001 and abs(tail['end']-bounds[1])<.001
+                    and compare(target,tail['heard'],partial=False)['pass'])
+    except (KeyError,TypeError,ValueError):
+        return False
+
+
 def ensure(review, path, api):
     try:
         sections=expected_sections(review)
@@ -122,6 +146,19 @@ def ensure(review, path, api):
                     check=isolated_check
             except Exception:
                 pass
+        if (not check['pass'] and partial and review.get('bounded_source') is True
+                and check['opening'] and check['matched_fraction']>=.85 and not check['ending']):
+            try:
+                tail_words=review['transcript_words'][-4:]
+                tail_start=max(0.,tail_words[0]['start']-.10)
+                tail_end=review['source_range']['end']
+                tail_heard=' '.join(w for _,_,w in transcribe(path,api,tail_start,tail_end))
+                check['tail_proof']={'expected':' '.join(w['word'] for w in tail_words),
+                                     'heard':tail_heard,'start':tail_start,'end':tail_end}
+                if bounded_tail_matches(review,check,expected):
+                    check['pass']=check['ending']=True
+            except Exception:
+                pass
         check.update(start=round(start,3),end=round(end,3),original=partial)
         checks.append(check)
     report={'version':VERSION,'video_sha256':api.digest(path),'method':'unprompted ASR on final encoded MP4',
@@ -142,7 +179,8 @@ def verified(review):
                 and report.get('video_sha256')==review['video_sha256']
                 and len(checks)==len(sections)>0
                 and all(c.get('pass') is True and c.get('opening') is True and c.get('ending') is True
-                        and c.get('expected')==s[2] and compare(s[2],c.get('heard',''),partial=s[3])['pass']
+                        and c.get('expected')==s[2] and (compare(s[2],c.get('heard',''),partial=s[3])['pass']
+                                                            or bounded_tail_matches(review,c,s[2]))
                         and abs(c['start']-s[0])<.002 and abs(c['end']-s[1])<.002
                         for c,s in zip(checks,sections)))
     except (KeyError,TypeError,ValueError):
