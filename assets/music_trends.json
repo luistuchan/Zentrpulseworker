@@ -1,16 +1,165 @@
 {
-  "note": "Text-only trend candidates reported by dated public sources. Not downloaded audio, not licenses, and not a guarantee of commercial use or continued trend status.",
+  "note": "Text-only trend candidates from dated public secondary sources (Tokchart US TikTok chart, Virlo sampled Reels chart, and Chartex's reporting of the YouTube US Shorts chart). Prior still-current candidates retained until their original expiry. Fit labels are editorial suggestions, not platform claims. No audio downloaded, no license or commercial-use promise.",
   "tracks": [
-    {"platform":"tiktok","title":"Boom Clap (sped up)","artist":"Charli xcx","fits":["celebration","reveal","energy"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://theinfluencerprogram.com/news/tiktok-songs/"},
-    {"platform":"tiktok","title":"Famous","artist":"Mozzy and Iamsu!","fits":["comedy"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://theinfluencerprogram.com/news/tiktok-songs/"},
-    {"platform":"tiktok","title":"My Starlight Angel","artist":"Martina Beckley","fits":["nostalgia"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://theinfluencerprogram.com/news/tiktok-songs/"},
-    {"platform":"tiktok","title":"VOGUE","artist":"Don Toliver","fits":["reveal"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://theinfluencerprogram.com/news/tiktok-songs/"},
-    {"platform":"instagram","title":"Time","artist":"Pink Floyd","fits":["nostalgia"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://buffer.com/resources/trending-audio-instagram/"},
-    {"platform":"instagram","title":"Human Nature","artist":"Michael Jackson","fits":["city_night"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://buffer.com/resources/trending-audio-instagram/"},
-    {"platform":"instagram","title":"Let Me Think About It (Club Mix)","artist":"Ida Corr & Fedde Le Grand","fits":["comedy","energy"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://buffer.com/resources/trending-audio-instagram/"},
-    {"platform":"instagram","title":"Underneath the Tree","artist":"Kelly Clarkson","fits":["holiday"],"observed_on":"2026-12-26","expires_on":"2026-12-29","source_url":"https://buffer.com/resources/trending-audio-instagram/"},
-    {"platform":"youtube","title":"Boom Clap","artist":"Charli xcx","fits":["celebration","reveal"],"observed_on":"2026-12-17","expires_on":"2026-12-31","source_url":"https://chartex.com/charts/youtube-shorts/weekly/united-states"},
-    {"platform":"youtube","title":"My Ordinary Life","artist":"The Living Tombstone","fits":["energy"],"observed_on":"2026-12-17","expires_on":"2026-12-31","source_url":"https://chartex.com/charts/youtube-shorts/weekly/united-states"},
-    {"platform":"youtube","title":"Jingle Bell x Brazzilian","artist":"Monkippu","fits":["holiday"],"observed_on":"2026-12-17","expires_on":"2026-12-31","source_url":"https://chartex.com/charts/youtube-shorts/weekly/united-states"}
+    {
+      "platform": "tiktok",
+      "title": "Be My Lover",
+      "artist": "La Bouche",
+      "fits": [
+        "energy"
+      ],
+      "observed_on": "2026-12-27",
+      "expires_on": "2026-12-30",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Jenny - Instrumental",
+      "artist": "Studio Killers",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-27",
+      "expires_on": "2026-12-30",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "instagram",
+      "title": "Turn The Lights Off (Album Version)",
+      "artist": "KATO, Jon",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-27",
+      "expires_on": "2026-12-30",
+      "source_url": "https://virlo.ai/data/trending-songs-on-instagram"
+    },
+    {
+      "platform": "youtube",
+      "title": "Boom Clap",
+      "artist": "Charli xcx",
+      "fits": [
+        "celebration",
+        "reveal"
+      ],
+      "observed_on": "2026-12-24",
+      "expires_on": "2026-12-29",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "My Ordinary Life",
+      "artist": "The Living Tombstone",
+      "fits": [
+        "energy"
+      ],
+      "observed_on": "2026-12-24",
+      "expires_on": "2026-12-29",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Boom Clap (sped up)",
+      "artist": "Charli xcx",
+      "fits": [
+        "celebration",
+        "reveal",
+        "energy"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Famous",
+      "artist": "Mozzy and Iamsu!",
+      "fits": [
+        "comedy"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
+    },
+    {
+      "platform": "tiktok",
+      "title": "My Starlight Angel",
+      "artist": "Martina Beckley",
+      "fits": [
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
+    },
+    {
+      "platform": "tiktok",
+      "title": "VOGUE",
+      "artist": "Don Toliver",
+      "fits": [
+        "reveal"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Time",
+      "artist": "Pink Floyd",
+      "fits": [
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Human Nature",
+      "artist": "Michael Jackson",
+      "fits": [
+        "city_night"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Let Me Think About It (Club Mix)",
+      "artist": "Ida Corr & Fedde Le Grand",
+      "fits": [
+        "comedy",
+        "energy"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "fits": [
+        "holiday"
+      ],
+      "observed_on": "2026-12-26",
+      "expires_on": "2026-12-29",
+      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
+    },
+    {
+      "platform": "youtube",
+      "title": "Jingle Bell x Brazzilian",
+      "artist": "Monkippu",
+      "fits": [
+        "holiday"
+      ],
+      "observed_on": "2026-12-17",
+      "expires_on": "2026-12-31",
+      "source_url": "https://chartex.com/charts/youtube-shorts/weekly/united-states"
+    }
   ]
 }
