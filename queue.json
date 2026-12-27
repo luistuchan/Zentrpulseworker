@@ -42718,7 +42718,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T14:18:04.774938+00:00",
+    "started_at": "2026-12-27T14:23:17.657780+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42733,35 +42733,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
-          "consecutive_service_failures": 0
+          "empty": 17,
+          "records": 12
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -42784,11 +42781,7 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 2,
-    "categories_deferred": [
-      "world_news"
-    ],
-    "finished_at": "2026-12-27T14:19:37.920606+00:00",
+    "finished_at": "2026-12-27T14:23:19.042849+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43240,6 +43233,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
