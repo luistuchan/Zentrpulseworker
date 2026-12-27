@@ -21439,7 +21439,7 @@
       "created_at": "2026-12-16T01:54:50.450706+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T19:11:21.734050+00:00",
+      "last_attempt_at": "2026-12-27T02:22:52.333868+00:00",
       "stock_reviews": {
         "92bf127e394ed94271aff349d8cf9d127f9e5493d93827d9d34eecd084af2e3d": {
           "matches": true,
@@ -21518,7 +21518,7 @@
           "reason": "The candidate shows abstract swirling orange liquid or smoke, which is not meaningfully related to the video topic."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "4ee672363ce5aa66": {
       "title": "Great Egret at NASA Kennedy",
@@ -23688,7 +23688,7 @@
       "created_at": "2026-12-21T17:56:57.995424+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T01:28:44.083822+00:00",
+      "last_attempt_at": "2026-12-27T02:22:52.191909+00:00",
       "stock_reviews": {
         "66e8b3dfa525dd07cbff969b5a85be7d2833fff44596099898a8ce770bab8248": {
           "matches": false,
@@ -23767,7 +23767,7 @@
           "reason": "The footage shows a ruined, destroyed interior, which is overly dramatic and does not fit the corporate or political setting of a congressional hearing."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "3bf8ef87c5dc20f4": {
       "title": "What is Radiation? - International Atomic Energy Agency",
@@ -24233,7 +24233,7 @@
       "created_at": "2026-12-22T00:01:09.790794+00:00",
       "attempts": 1,
       "source_pipeline_version": 6,
-      "last_attempt_at": "2026-12-26T21:37:42.251208+00:00",
+      "last_attempt_at": "2026-12-27T02:22:51.851955+00:00",
       "stock_reviews": {
         "c14ded9193c01a5ddfc2d820472a8c9b9c39623f47756fc489196bd34a97320f": {
           "matches": true,
@@ -24312,7 +24312,7 @@
           "reason": "Shows a textile or yarn manufacturing facility, which is unrelated to semiconductor production and advanced AI chips."
         }
       },
-      "blocker": "Stock footage review allowance reached for this draft; saved progress"
+      "blocker": "AI request cap reached; job saved for the next Pacific day"
     },
     "a2178def230ecb29": {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -38875,89 +38875,81 @@
     "ai": 96,
     "pixabay": 51
   },
-  "content_cycle_index": 4,
-  "content_batch": {
-    "category": "culture",
-    "completed": 1,
-    "story_keys": [
-      "meta resolves outage after instagram facebook and whatsapp go down"
-    ],
-    "media_hashes": [],
-    "source_urls": [
-      "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    ]
-  },
+  "content_cycle_index": 3,
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T02:08:37.857857+00:00",
+    "started_at": "2026-12-27T02:16:31.857832+00:00",
     "attempted_ids": [
-      "1e67a4fcb068b06f"
+      "02801f9685855e98",
+      "cba572bd16ae795d",
+      "93eeb8bc2a58d271"
     ],
-    "completed_ids": [
-      "1e67a4fcb068b06f"
-    ],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
-    "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
+    "ai_requests_by_candidate": {
+      "02801f9685855e98": 0,
+      "cba572bd16ae795d": 0,
+      "93eeb8bc2a58d271": 0
+    },
+    "attempted": 3,
+    "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
-    "local_fallback": "review_ready",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 11,
+      "queries": 24,
       "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
-      "already_tried": 0,
+      "eligible": 0,
+      "attempted": 0,
+      "already_tried": 1,
       "metadata_rejected": 0,
-      "search_records": 13,
-      "search_filtered": 12,
+      "search_records": 29,
+      "search_filtered": 28,
       "providers": {
-        "gov_library": {
-          "calls": 2,
-          "cached": 0,
-          "errors": 2,
-          "empty": 0,
-          "records": 0,
-          "last_error_type": "Wait",
-          "consecutive_service_failures": 2,
-          "circuit_skipped": 7
-        },
-        "peertube": {
-          "calls": 7,
-          "cached": 2,
-          "errors": 0,
-          "empty": 7,
-          "records": 5,
-          "consecutive_service_failures": 0
-        },
         "archive": {
-          "calls": 4,
-          "cached": 5,
+          "calls": 11,
+          "cached": 10,
           "errors": 0,
-          "empty": 4,
-          "records": 8,
+          "empty": 10,
+          "records": 22,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 9,
+          "calls": 21,
           "cached": 0,
           "errors": 0,
-          "empty": 9,
+          "empty": 21,
           "records": 0,
+          "consecutive_service_failures": 0
+        },
+        "gov_library": {
+          "calls": 3,
+          "cached": 0,
+          "errors": 2,
+          "empty": 1,
+          "records": 0,
+          "consecutive_service_failures": 2,
+          "last_error_type": "Wait",
+          "circuit_skipped": 18
+        },
+        "peertube": {
+          "calls": 15,
+          "cached": 6,
+          "errors": 0,
+          "empty": 15,
+          "records": 7,
           "consecutive_service_failures": 0
         }
       },
-      "categories_attempted": {
-        "culture": 1
-      },
+      "categories_attempted": {},
       "categories_searched": {
-        "movies": 2,
-        "culture": 2,
-        "sports": 1,
-        "president": 1,
-        "music": 1,
-        "world_news": 1,
-        "creators": 1
+        "sports": 3,
+        "president": 3,
+        "music": 3,
+        "world_news": 3,
+        "creators": 3,
+        "movies": 3,
+        "culture": 3
       },
       "categories_deferred": [
         "science"
@@ -38967,8 +38959,14 @@
       "editorial_rechecks": 0,
       "editorial_reopened": 0
     },
-    "local_editorial_category": "culture",
-    "finished_at": "2026-12-27T02:11:51.641233+00:00",
+    "ai_pause_reason": "AI request cap reached; job saved for the next Pacific day",
+    "categories_deferred": [
+      "culture",
+      "president",
+      "world_news",
+      "science"
+    ],
+    "finished_at": "2026-12-27T02:22:52.472013+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -39340,6 +39338,17 @@
         "https://www.indiewire.com/features/craft/wicker-score-recorders-otherworldly-effect-1235237844/"
       ]
     },
+    "culture": {
+      "category": "culture",
+      "completed": 1,
+      "story_keys": [
+        "meta resolves outage after instagram facebook and whatsapp go down"
+      ],
+      "media_hashes": [],
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+      ]
+    },
     "science": {
       "category": "science",
       "completed": 2,
@@ -39354,6 +39363,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
