@@ -44,6 +44,42 @@ class LiveRadarTests(unittest.TestCase):
         self.assertEqual(s['trend_source_queries'][0]['query'], 'alex rivera surprises marathon winner')
         self.assertEqual({x['category'] for x in s['trend_source_queries']}, {'creators', 'sports'})
 
+    def test_live_compilation_titles_cannot_drive_source_search(self):
+        # Actual high-view but non-specific results returned by live #428–429.
+        for title in ('Ranking the most hilarious fart moments Part 2 #trending #shorts',
+                      'When Cats Meet Dogs! Funniest Animal Reactions Ever | Must Watch',
+                      'ACTION MAN - Unexpected Funny Moment #kungfu #martialarts',
+                      'Ranking the Unexpected Gilla VR Moments'):
+            self.assertIsNone(w.trend_query_text(title, True), title)
+        self.assertEqual(w.trend_query_text('Alex Rivera surprises marathon winner #shorts', True),
+                         'alex rivera surprises marathon winner')
+
+    def test_query_upgrade_refreshes_once_then_rotates_after_six_hours(self):
+        s = state()
+        s['viral_radar'] = {'checked_at': time.time(), 'leads': []}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'OUTPUT', Path(tmp)), \
+             patch.dict(os.environ, {'RUN_VIRAL_RADAR': 'true'}), \
+             patch.object(clipper, 'youtube_trend_leads', return_value=[]) as radar:
+            w.refresh_trend_research(s, object(), [], [], api=w)
+            w.refresh_trend_research(s, object(), [], [], api=w)
+            radar.assert_called_once()
+            self.assertIn('IShowSpeed funny moment', radar.call_args.kwargs['queries'])
+            s['viral_radar']['checked_at'] -= 21601
+            w.refresh_trend_research(s, object(), [], [], api=w)
+            self.assertEqual(radar.call_count, 2)
+            self.assertIn('MrBeast unexpected moment', radar.call_args.kwargs['queries'])
+
+    def test_current_publisher_categories_survive_queue_dedup(self):
+        s = state()
+        headlines = [{'title': 'Local athlete celebrates championship victory', 'category': 'sports',
+                      'source_published_at': TODAY}, {'title': 'Actor surprises film festival audience',
+                      'category': 'movies', 'source_published_at': TODAY}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'OUTPUT', Path(tmp)), \
+             patch.dict(os.environ, {'RUN_VIRAL_RADAR': 'false'}):
+            w.refresh_trend_research(s, object(), headlines, [], api=w)
+            w.refresh_trend_research(s, object(), [], [], api=w)
+        self.assertEqual({x['category'] for x in s['trend_source_queries']}, {'sports', 'movies'})
+
     def test_production_searches_exact_trend_through_approved_providers_only(self):
         s = state()
         s['trend_source_queries'] = [{'query': 'alex rivera surprises marathon winner',

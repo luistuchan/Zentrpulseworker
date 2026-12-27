@@ -2297,6 +2297,7 @@ def report(state, warnings):
         lines.append('Viral Radar: ' + json.dumps({
             'research_leads': len(state.get('viral_radar', {}).get('leads', [])),
             'specific_source_queries': len(state.get('trend_source_queries', [])),
+            'generic_title_rejections': state.get('radar_generic_rejections', 0),
             'research_only': True}))
     if run.get('ai_requests_by_candidate'):
         lines.append('Gemini requests by candidate: ' + json.dumps(run['ai_requests_by_candidate']))
@@ -2659,11 +2660,42 @@ LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS
 # The radar is a separate metadata-only feed, not permission to download a
 # YouTube or social video. Cache three searches + one details call for six hours
 # under the existing daily YouTube allowance; RSS is free even without that key.
-RADAR_QUERIES = {
-    'creators': 'funny creator reaction unexpected moment',
-    'sports': 'athlete unexpected reaction interview',
-    'culture': 'unexpected funny real life moment',
+RADAR_QUERY_VERSION = 2
+RADAR_QUERY_GROUPS = {
+    'creators': ('IShowSpeed funny moment', 'MrBeast unexpected moment', 'creator podcast funny exchange'),
+    'sports': ('funny postgame interview', 'athlete reaction', 'athlete surprising victory'),
+    'culture': ('unexpected real life event', 'animal rescue reunion', 'funny public exchange'),
 }
+RADAR_QUERIES = {family: terms[0] for family, terms in RADAR_QUERY_GROUPS.items()}
+RADAR_QUERY_CATEGORIES = {query: family for family, terms in RADAR_QUERY_GROUPS.items() for query in terms}
+# Research results are not automatically original clips. Compilations and
+# generic catchphrases were the top live #428–429 leads; they give the source
+# search no specific event to verify.
+_RADAR_COMPILATION = re.compile(
+    r'\b(?:ranking|compilation|try not to laugh|must watch|funniest .{0,70} ever|funny moments|'
+    r'part\s*\d+|prank|vr moments|reaction compilation)\b', re.I)
+_RADAR_NOISE = {'unexpected', 'funny', 'hilarious', 'funniest', 'moment', 'moments',
+                'viral', 'trending', 'shorts', 'short', 'youtubeshorts', 'shortsfeed',
+                'shocking', 'crazy', 'reaction', 'reactions', 'ever', 'watch', 'youtube'}
+
+
+def trend_query_text(title, is_radar):
+    import public_media
+    if public_media.known_soundtrack_or_repost(title, '') or re.search(
+            r'\b(?:music video|official audio|lyrics|concert|song|trailer|full movie|gameplay|highlights compilation)\b', title, re.I):
+        return None
+    if is_radar and _RADAR_COMPILATION.search(title):
+        return None
+    cleaned = re.sub(r'#\w+', ' ', title)
+    tokens = list(dict.fromkeys(x.lower() for x in re.findall(r'[A-Za-z0-9]{3,}', cleaned)
+                               if x.lower() not in SEARCH_STOPWORDS and not x.isdigit()))
+    if is_radar:
+        # A real event/subject needs at least three identifying words beyond
+        # the SEO words that returned unrelated clips.
+        if len(set(tokens) - _RADAR_NOISE) < 3:
+            return None
+        tokens = [x for x in tokens if x not in _RADAR_NOISE]
+    return ' '.join(tokens[:5]) if len(tokens) >= 3 else None
 
 
 def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
@@ -2671,20 +2703,25 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
     import public_media
     cache = state.get('viral_radar', {})
     enabled = os.getenv('RUN_VIRAL_RADAR', '1').lower() not in ('0', 'false', 'no')
-    if enabled and (not cache or time.time() - cache.get('checked_at', 0) >= 21600):
+    if enabled and (cache.get('query_version') != RADAR_QUERY_VERSION or time.time() - cache.get('checked_at', 0) >= 21600):
+        # Keep the same free capped budget. An upgraded query set can refresh
+        # old results once, then alternate search families every six hours.
+        cycle = (int(cache.get('round', -1)) + 1) % 3 if cache.get('query_version') == RADAR_QUERY_VERSION else 0
+        selected_queries = [terms[cycle] for terms in RADAR_QUERY_GROUPS.values()]
         try:
             radar = clipper.youtube_trend_leads(budget, api=api if api is not None else __import__(__name__),
-                        queries=list(RADAR_QUERIES.values()), warnings=warnings)
+                        queries=selected_queries, warnings=warnings)
         except (Hold, Wait, ValueError, TypeError):
             radar = []
             warnings.append('Viral Radar unavailable; using current publisher metadata instead')
-        cache = {'checked_at': time.time(), 'leads': radar}
+        cache = {'checked_at': time.time(), 'leads': radar, 'query_version': RADAR_QUERY_VERSION, 'round': cycle}
         state['viral_radar'] = cache
     radar = cache.get('leads', []) if enabled else []
-    categories = {q: c for c, q in RADAR_QUERIES.items()}
+    categories = RADAR_QUERY_CATEGORIES
     # Search for the specific moment, not its general topic. Only exact,
     # independently licensed matches may become media candidates.
     candidates = []
+    rejected_generic = 0
     for lead in radar + list(headlines):
         if not isinstance(lead, dict):
             continue
@@ -2698,20 +2735,28 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
         title = str(lead.get('title') or '').removeprefix('Clip highlight: ')
         if not is_radar:
             title = title.rsplit(' - ', 1)[0]
-        if public_media.known_soundtrack_or_repost(title, '') or re.search(
-                r'(?:music video|official audio|lyrics|concert|song|trailer|full movie|gameplay|highlights compilation)', title, re.I):
+        query = trend_query_text(title, is_radar)
+        if not query:
+            rejected_generic += int(bool(is_radar))
             continue
-        words = list(dict.fromkeys(x.lower() for x in re.findall(r'[A-Za-z0-9]{3,}', title)
-                                  if x.lower() not in SEARCH_STOPWORDS and not x.isdigit()))[:5]
-        if len(words) < 3:
-            continue
-        query = ' '.join(words)
         views = max(0, int(lead.get('views', 0) or 0)) if is_radar else 0
         candidates.append({'query': query, 'category': family, 'title': title[:180],
                            'published_at': lead['source_published_at'],
                            'research_url': (lead.get('media', {}).get('source_url') if is_radar
                                             else (lead.get('source_urls') or [''])[0]),
                            'priority': views // (age + 1), 'radar': bool(is_radar)})
+    # RSS discovery excludes stories already in queue. Persist still-current
+    # event research instead of silently dropping the other categories next run.
+    # These old records are only search metadata, never rights approvals.
+    for prior in state.get('trend_source_queries', []):
+        if not isinstance(prior, dict) or prior.get('radar') or prior.get('category') not in LOCAL_FALLBACK_QUERY_GROUPS:
+            continue
+        age = public_media.date_age(prior.get('published_at'))
+        if age is None or age > 7 or prior['category'] == 'music':
+            continue
+        query = trend_query_text(str(prior.get('title') or ''), False)
+        if query:
+            candidates.append({**prior, 'query': query, 'priority': 0})
     # Rotate diversity rather than looking for nothing but creators. These
     # sources remain research-only, never a direct URL passed to a renderer.
     latest = recent_editorial_categories(state)
@@ -2725,9 +2770,10 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
         seen_categories.add(item['category'])
         seen_queries.add(item['query'])
     state['trend_source_queries'] = distinct[:8]
+    state['radar_generic_rejections'] = rejected_generic
     atomic_json(OUTPUT / 'research' / 'viral-radar.json', {
         'enabled': enabled, 'checked_at': cache.get('checked_at'), 'research_only': True,
-        'youtube_leads': radar, 'targeted_queries': distinct[:8]})
+        'youtube_leads': radar, 'generic_title_rejections': rejected_generic, 'targeted_queries': distinct[:8]})
     return radar
 
 
