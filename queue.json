@@ -42275,17 +42275,68 @@
       "created_at": "2026-12-27T11:15:53.688485+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "3ed131d2567fc026": {
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:16:44+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T11:20:34.484361+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "3ed131d2567fc026",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:21:13.929350+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "ef357d45325c0491": {
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:11:06+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T11:20:34.705068+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ef357d45325c0491",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:21:14.149931+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "f047ea4efeeaffe8": {
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T11:09:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T11:20:34.931493+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "f047ea4efeeaffe8",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T11:21:14.376732+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 4,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T11:15:53.750329+00:00",
+    "started_at": "2026-12-27T11:21:14.440383+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42300,35 +42351,32 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
-          "empty": 17,
-          "records": 12,
-          "consecutive_service_failures": 0
+          "empty": 15,
+          "records": 11
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 0,
+          "cached": 24,
           "errors": 0,
           "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {},
@@ -42351,11 +42399,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "missing_primary_footage": 2,
+    "missing_primary_footage": 3,
     "categories_deferred": [
-      "movies"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T11:17:15.786445+00:00",
+    "finished_at": "2026-12-27T11:21:15.804336+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -42807,6 +42855,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
