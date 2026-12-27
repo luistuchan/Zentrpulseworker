@@ -692,33 +692,105 @@ def caption_file(words, start, end, path, api, creator=''):
     path.write_text(header + '\n'.join(rows) + '\n')
 
 
+SUBTITLE_CHECK_VERSION = 2
+_ARABIC_LETTERS = re.compile(r'[\u0621-\u064a\u0671-\u06d3]')
+
+
+def subtitle_ocr_words(frame, api, *, psm='11'):
+    try:
+        result = subprocess.run(['tesseract', str(frame), 'stdout', '-l', 'ara+eng',
+                                 '--psm', psm, 'tsv'], capture_output=True,
+                                check=True, timeout=30)
+    except (OSError, subprocess.SubprocessError):
+        raise api.Wait('Local subtitle OCR failed; do not deliver unchecked clip') from None
+    rows = result.stdout.decode('utf-8', errors='replace').splitlines()
+    if not rows or rows[0].split('\t')[:2] != ['level', 'page_num']:
+        raise api.Wait('Local subtitle OCR returned no TSV; do not deliver unchecked clip')
+    page = None
+    words = []
+    for row in rows[1:]:
+        fields = row.split('\t', 11)
+        if len(fields) != 12:
+            continue
+        try:
+            x, y, width, height = map(int, fields[6:10])
+            confidence = float(fields[10])
+        except ValueError:
+            continue
+        if fields[0] == '1':
+            page = (width, height)
+        if fields[0] == '5' and confidence >= 45 and width > 0 and height > 0:
+            arabic = ''.join(_ARABIC_LETTERS.findall(fields[11]))
+            if len(arabic) >= 2:
+                words.append({'line': tuple(fields[1:5]), 'box': (x, y, width, height),
+                              'arabic': arabic})
+    if not page or not all(n > 0 for n in page):
+        raise api.Wait('Local subtitle OCR missing image geometry; do not deliver unchecked clip')
+    return page, words
+
+
 def check_embedded_subtitles(source, start, end, folder, api):
-    """Local visual gate for conflicting Arabic-script subtitles in English edits."""
+    """Detect actual Arabic-script overlays without treating patterned clothing as letters."""
     import shutil
     if not shutil.which('tesseract'):
         raise api.Wait('Local subtitle detector unavailable; install OCR before production')
     frame = folder / 'subtitle-check.png'
-    for fraction in (.08, .22, .36, .50, .64, .78, .92):
-        offset = start + (end-start)*fraction
-        api.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(offset), '-i', str(source),
-                 '-frames:v', '1', '-vf', 'scale=1280:-2', str(frame)], timeout=25)
-        try:
-            result = subprocess.run(['tesseract', str(frame), 'stdout', '-l', 'ara+eng',
-                                     '--psm', '11', 'tsv'], capture_output=True,
-                                    check=True, timeout=30)
-        except (OSError, subprocess.SubprocessError):
-            raise api.Wait('Local subtitle OCR failed; do not deliver unchecked clip') from None
-        for row in result.stdout.decode('utf-8', errors='replace').splitlines()[1:]:
-            fields = row.split('\t', 11)
-            if len(fields) != 12:
-                continue
-            try:
-                confidence = float(fields[10])
-            except ValueError:
-                continue
-            if confidence >= 45 and len(re.findall(r'[\u0621-\u064a\u0671-\u06d3]', fields[11])) >= 3:
-                raise api.Hold('Conflicting embedded non-English subtitles detected; select another source')
-    frame.unlink(missing_ok=True)
+    crop = folder / 'subtitle-confirm.png'
+    bright = folder / 'subtitle-bright-text.png'
+    seen = []
+    try:
+        for index, fraction in enumerate((.08, .22, .36, .50, .64, .78, .92)):
+            offset = start + (end-start)*fraction
+            api.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(offset), '-i', str(source),
+                     '-frames:v', '1', '-vf', 'scale=1280:-2', str(frame)], timeout=25)
+            # Bright, outlined captions can be invisible to ordinary OCR.
+            # A high-luminance mask with filled glyphs recovers them.
+            api.run(['ffmpeg', '-v', 'error', '-y', '-i', str(frame), '-vf',
+                     "format=gray,lut=y='if(gte(val,170),0,255)',erosion,erosion",
+                     '-frames:v', '1', str(bright)], timeout=25)
+            for ocr_frame in (frame, bright):
+                (fw, fh), words = subtitle_ocr_words(ocr_frame, api, psm='6' if ocr_frame == bright else '11')
+                if ocr_frame == bright:
+                    words = [word for word in words if word['box'][1] >= fh * .50]
+                groups = {}
+                for word in words:
+                    groups.setdefault(word['line'], []).append(word)
+                # A real multiword line is stronger evidence than one isolated OCR
+                # token on a shirt, hair, a chair, or a compression transition.
+                if any(len(line) >= 2 and sum(len(w['arabic']) for w in line) >= 5
+                       and max(w['box'][3] for w in line) >= max(10, fh*.012)
+                       for line in groups.values()):
+                    raise api.Hold('Conflicting embedded non-English subtitles detected; select another source')
+                for word in words:
+                    if len(word['arabic']) < 3:
+                        continue
+                    x, y, w, h = word['box']
+                    # A similar token in the same screen region across frames is
+                    # corroboration even if the first-pass box is small.
+                    if any(index != old_i and text == word['arabic']
+                           and abs(x-ox) <= max(w, ow, 12) and abs(y-oy) <= max(h, oh, 12)
+                           for old_i, text, (ox, oy, ow, oh) in seen):
+                        raise api.Hold('Conflicting embedded non-English subtitles detected; select another source')
+                    seen.append((index, word['arabic'], word['box']))
+                    # Independently read the localized, enlarged word. A true
+                    # visible single-word overlay still fails the gate immediately;
+                    # isolated background hallucinations need corroboration.
+                    padding = max(8, h//2)
+                    left, top = max(0, x-padding), max(0, y-padding)
+                    right, bottom = min(fw, x+w+padding), min(fh, y+h+padding)
+                    cw, ch = right-left, bottom-top
+                    if cw <= 0 or ch <= 0:
+                        raise api.Wait('Invalid OCR region; do not deliver unchecked clip')
+                    api.run(['ffmpeg', '-v', 'error', '-y', '-i', str(ocr_frame), '-vf',
+                             f'crop={cw}:{ch}:{left}:{top},scale=iw*3:ih*3',
+                             '-frames:v', '1', str(crop)], timeout=25)
+                    _, confirmed = subtitle_ocr_words(crop, api, psm='7')
+                    if any(len(w['arabic']) >= 3 for w in confirmed):
+                        raise api.Hold('Conflicting embedded non-English subtitles detected; select another source')
+    finally:
+        frame.unlink(missing_ok=True)
+        crop.unlink(missing_ok=True)
+        bright.unlink(missing_ok=True)
 
 
 def active_picture(source, start, end, width, height, api):
@@ -1094,6 +1166,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
     intro = editorial_teaser(chosen, api)
     if end - start < min(clip_target * .75, seconds):
         raise api.Hold('Highlight too short for production target; try another source')
+    entry['subtitle_checked_version'] = SUBTITLE_CHECK_VERSION
     check_embedded_subtitles(source, start, end, folder, api)
     points = track_faces(source, start, end, api)
     if not points:

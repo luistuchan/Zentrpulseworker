@@ -278,3 +278,29 @@ class LocalFallbackTests(unittest.TestCase):
             'blocker': 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff',
             'editorial_checked_version': clipper.EDITORIAL_GATE_VERSION, 'attempts': 1, 'media': media()}
         self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w), (0, 0))
+
+    def test_old_subtitle_hold_reopened_only_after_updated_ocr_confirms(self):
+        s = state()
+        candidate = media('ocr')
+        job = {'id': 'ocr', 'category': 'local_fallback', 'content_type': 'clipper', 'status': 'HOLD',
+               'title': candidate['title'], 'blocker': 'Conflicting embedded non-English subtitles detected; select another source',
+               'editorial_checked_version': clipper.EDITORIAL_GATE_VERSION, 'subtitle_checked_version': 1,
+               'attempts': 1, 'media': candidate}
+        s['jobs']['ocr'] = job
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / 'ocr'
+            folder.mkdir()
+            source = folder / 'source.mp4'
+            source.write_bytes(b'fixture')
+            sha = w.digest(source)
+            w.atomic_json(folder/'source.json', {'source_url': candidate['source_url'], 'filename': 'source.mp4', 'sha256': sha})
+            words = [{'word': 'word', 'start': i*.5, 'end': (i+1)*.5} for i in range(30)]
+            w.atomic_json(folder/'transcript.json', {'source_sha256': sha, 'language_verified': 'en', 'words': words})
+            with patch.object(w, 'WORK', root), patch.object(w, 'duration', return_value=60), \
+                 patch.object(clipper, 'editorial_highlight', return_value=(1, 27, words, 'fixture')), \
+                 patch.object(clipper, 'check_embedded_subtitles') as ocr:
+                self.assertEqual(w.recheck_cached_editorial_hold(s, 30, time.monotonic()+60, api=w), (1, 1))
+                ocr.assert_called_once()
+                self.assertEqual(job['status'], 'WAITING')
+                self.assertEqual(job['subtitle_checked_version'], clipper.SUBTITLE_CHECK_VERSION)

@@ -2632,7 +2632,7 @@ def local_fallback_eligible(media, query=''):
 
 
 def recheck_cached_editorial_hold(state, target, deadline, *, api):
-    """Reconsider at most one real cached source after the editorial gate changes.
+    """Reconsider at most one real cached source after a relevant gate changes.
 
     A stricter or improved editor may now identify a valid passage in an old
     transcript. Do not redownload held sources or reset attempts; the current
@@ -2641,11 +2641,18 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
     import clipper
     import public_media
     checked = 0
+    def old_editorial(job):
+        return (job.get('blocker') == 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff'
+                and job.get('editorial_checked_version', 0) < clipper.EDITORIAL_GATE_VERSION)
+
+    def old_subtitle(job):
+        return (job.get('blocker') == 'Conflicting embedded non-English subtitles detected; select another source'
+                and job.get('subtitle_checked_version', 0) < clipper.SUBTITLE_CHECK_VERSION)
+
     candidates = [job for job in state['jobs'].values()
                   if job.get('category') == 'local_fallback' and job.get('status') == 'HOLD'
-                  and job.get('blocker') == 'Editorial gate: no worthwhile excerpt with a grounded introduction and payoff'
-                  and job.get('editorial_checked_version', 0) < clipper.EDITORIAL_GATE_VERSION
-                  and job.get('attempts', 0) < 5]
+                  and (old_editorial(job) or old_subtitle(job)) and job.get('attempts', 0) < 5]
+    subtitle_checks = 0
     # Prefer reputable, explicitly attributed public-domain originals and
     # confident English, then recently examined sources.
     def rank(job):
@@ -2656,8 +2663,13 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
     for job in sorted(candidates, key=rank):
         if checked >= 24 or time.monotonic() >= deadline:
             break
+        subtitle_recheck = old_subtitle(job)
+        if subtitle_recheck and subtitle_checks >= 2:
+            continue
         checked += 1
         job['editorial_checked_version'] = clipper.EDITORIAL_GATE_VERSION
+        if subtitle_recheck:
+            job['subtitle_checked_version'] = clipper.SUBTITLE_CHECK_VERSION
         media = job.get('media', {})
         if not local_fallback_eligible(media, job.get('discovery_query', '')) or not clipper.editorial_allowed(job):
             continue
@@ -2672,13 +2684,20 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api):
                     or not path.is_file() or not path.resolve().is_relative_to(folder.resolve())):
                 continue
             words = clipper.normalize_asr_words(transcript.get('words', []), api.duration(path), api)
-            clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
+            start, end, _, _ = clipper.editorial_highlight(words, max(12, target - 4), api, (), None, folder, sha)
             if api.digest(path) != sha:
                 continue
-        except (Hold, Wait, ValueError, TypeError, OSError):
+            if subtitle_recheck:
+                subtitle_checks += 1
+                clipper.check_embedded_subtitles(path, start, end, folder, api)
+        except Wait:
+            if subtitle_recheck:
+                job.pop('subtitle_checked_version', None)
+            continue
+        except (Hold, ValueError, TypeError, OSError):
             continue
         job.update(status='WAITING', prior_editorial_blocker=job['blocker'],
-                   blocker='Editorial gate updated; cached English excerpt passed recheck',
+                   blocker='Updated quality gate; cached English excerpt passed recheck',
                    editorial_recheck_pending=True)
         return checked, 1
     return checked, 0
