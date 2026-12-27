@@ -36582,7 +36582,8 @@
         "language": "en",
         "probability": 0.9997
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "6e3bd29129b6383f": {
       "id": "6e3bd29129b6383f",
@@ -36859,7 +36860,8 @@
         "language": "en",
         "probability": 0.9997
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "00c9a606ac0a3cba": {
       "id": "00c9a606ac0a3cba",
@@ -37141,7 +37143,8 @@
         "language": "en",
         "probability": 0.9997
       },
-      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+      "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff",
+      "editorial_checked_version": 3
     },
     "d57475c302980043": {
       "id": "d57475c302980043",
@@ -37362,8 +37365,8 @@
       "content_type": "clipper",
       "discovery_query": "renewable energy engineering",
       "status": "HOLD",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T23:39:42.112861+00:00",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-27T00:40:25.357771+00:00",
       "created_at": "2026-12-26T23:39:42.112874+00:00",
       "media": {
         "provider": "Internet Archive",
@@ -37387,7 +37390,10 @@
         "language": "en",
         "probability": 0.9985
       },
-      "blocker": "Conflicting embedded non-English subtitles detected; select another source"
+      "blocker": "Editorial gate: prolonged small foreground and no relevant visual variation",
+      "subtitle_checked_version": 2,
+      "prior_editorial_blocker": "Conflicting embedded non-English subtitles detected; select another source",
+      "framing_checked_version": 2
     },
     "5b2ee5dce6499e99": {
       "id": "5b2ee5dce6499e99",
@@ -37923,6 +37929,110 @@
       "status": "QUEUED",
       "created_at": "2026-12-27T00:36:17.094684+00:00",
       "attempts": 0
+    },
+    "5f2974e29ac39c56": {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T16:09:00+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:39:33.375139+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5f2974e29ac39c56",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:40:19.816904+00:00",
+      "attempts": 0
+    },
+    "2d804fba50af8fe9": {
+      "title": "China warns of global economic chaos over US chip law",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-25T14:01:20+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-27T00:39:33.116573+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "2d804fba50af8fe9",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T00:40:20.005014+00:00",
+      "attempts": 0
+    },
+    "219239721e998d55": {
+      "id": "219239721e998d55",
+      "title": "Russian Exile in Rome",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "film interview",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:40:55.337139+00:00",
+      "created_at": "2026-12-27T00:40:55.337172+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/gov.archives.arc.642356/gov.archives.arc.642356.mp4",
+        "title": "Russian Exile in Rome",
+        "description": "National Archives - Russian Exile in Rome - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This film covers an interview with Russian emigres who transited Italy on their way to Israel or the West. - DVD Copied by IASL Scanner Thomas Gideon. - ARC 642356 / LI 263.315",
+        "attribution_url": "https://archive.org/details/gov.archives.arc.642356",
+        "creator": "National Archives",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "duration_seconds": 108.65,
+        "language": "English",
+        "has_audio": null,
+        "source_group": "archive:616c59fc212e7115070383bf",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.5679
+      },
+      "blocker": "Source spoken language is not confidently English; select another clip"
+    },
+    "eadafc3c8b683089": {
+      "id": "eadafc3c8b683089",
+      "title": "MarginalizedAadhaar: Anvita Abbi",
+      "category": "local_fallback",
+      "content_type": "clipper",
+      "discovery_query": "documentary interview",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T00:42:27.506735+00:00",
+      "created_at": "2026-12-27T00:42:27.506754+00:00",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/marginalized-aadhaar-anvita-abbi/A%20-%20Anvita%20-%201.ia.mp4",
+        "title": "MarginalizedAadhaar: Anvita Abbi",
+        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of noted Indian linguist Prof. Dr. Anvita Abbi, was conducted by Subhashish Panigrahi in 2019, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Prof. Abbi shares the larger challenges of access to information within many Adivasi (primarily indigenous groups) communities of India, and dives deeper into how the lack of access to critical information in native languages could push such communities into exclusion.</span>",
+        "attribution_url": "https://archive.org/details/marginalized-aadhaar-anvita-abbi",
+        "creator": "Subhashish Panigrahi",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 143.1,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:39a9e16d4c5629859e7450fa",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 3,
+      "asr_language_check": {
+        "version": 2,
+        "language": "en",
+        "probability": 0.9332
+      },
+      "subtitle_checked_version": 2,
+      "framing_checked_version": 2,
+      "video_sha256": "e0ef383a432ed3824e52f974cd9f17b9686e884da9f8e2fe485f10b072729b55",
+      "source_media_sha256": "2a800284a90ec361e8c320f5a58548f147f2fa17570df85dac3e89ebbc6eaaf2",
+      "completed_at": "2026-12-27T00:44:01.628961+00:00"
     }
   },
   "budget": {
@@ -37941,33 +38051,65 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T00:36:17.283668+00:00",
+    "started_at": "2026-12-27T00:40:20.102186+00:00",
     "attempted_ids": [
-      "10baf6f79c2edaaa"
+      "b03c8f79670d716b",
+      "219239721e998d55",
+      "eadafc3c8b683089"
     ],
     "completed_ids": [
-      "10baf6f79c2edaaa"
+      "eadafc3c8b683089"
     ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
+    "attempted": 3,
     "completed": 1,
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
+      "queries": 4,
+      "discovered": 3,
+      "eligible": 3,
+      "attempted": 3,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
+      "search_records": 3,
       "search_filtered": 0,
-      "providers": {},
-      "editorial_rechecks": 2,
+      "providers": {
+        "peertube": {
+          "calls": 4,
+          "cached": 0,
+          "errors": 0,
+          "empty": 4,
+          "records": 0
+        },
+        "archive": {
+          "calls": 4,
+          "cached": 0,
+          "errors": 0,
+          "empty": 3,
+          "records": 3
+        },
+        "nasa": {
+          "calls": 4,
+          "cached": 0,
+          "errors": 0,
+          "empty": 4,
+          "records": 0
+        },
+        "gov_library": {
+          "calls": 4,
+          "cached": 0,
+          "errors": 4,
+          "empty": 0,
+          "records": 0,
+          "last_error_type": "Wait"
+        }
+      },
+      "editorial_rechecks": 4,
       "editorial_reopened": 1
     },
-    "finished_at": "2026-12-27T00:37:06.555450+00:00",
+    "finished_at": "2026-12-27T00:44:01.633184+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -38353,23 +38495,40 @@
       ]
     }
   },
-  "local_query_cursor": 8,
+  "local_query_cursor": 12,
   "local_source_bank": [
     {
-      "query": "film interview",
+      "query": "documentary interview",
       "media": {
         "provider": "Internet Archive",
-        "source_url": "https://archive.org/download/gov.archives.arc.642356/gov.archives.arc.642356.mp4",
-        "title": "Russian Exile in Rome",
-        "description": "National Archives - Russian Exile in Rome - National Security Council. Central Intelligence Agency.\t (09/18/1947 - 12/04/1981). - This film covers an interview with Russian emigres who transited Italy on their way to Israel or the West. - DVD Copied by IASL Scanner Thomas Gideon. - ARC 642356 / LI 263.315",
-        "attribution_url": "https://archive.org/details/gov.archives.arc.642356",
-        "creator": "National Archives",
-        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-        "duration_seconds": 108.65,
-        "language": "English",
+        "source_url": "https://archive.org/download/marginalized-aadhaar-nikhil-pahwa/A%20-%20Nikhil%20-%201.ia.mp4",
+        "title": "MarginalizedAadhaar: Nikhil Pahwa",
+        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of Nikhil Pahwa, journalist and founder of Medianama, was conducted by Subhashish Panigrahi in 2019, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Pahwa shares about some of the case studies of frauds in Aadhaar implementation to discuss foundational issues of Aadhaar as an ID programme.</span>",
+        "attribution_url": "https://archive.org/details/marginalized-aadhaar-nikhil-pahwa",
+        "creator": "Subhashish Panigrahi",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 116.29,
+        "language": "eng",
         "has_audio": null,
-        "source_group": "archive:616c59fc212e7115070383bf"
+        "source_group": "archive:39a9e16d4c5629859e7450fa"
+      }
+    },
+    {
+      "query": "documentary interview",
+      "media": {
+        "provider": "Internet Archive",
+        "source_url": "https://archive.org/download/marginalized-aadhaar-shyam-divan/B%20-%20Shyam.mp4",
+        "title": "MarginalizedAadhaar: Shyam Divan",
+        "description": "<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This video interview of senior advocate Shyam Divan was conducted by Subhashish Panigrahi in 2019, and was used in the production of 2021 documentary \"</span><a href=\"https://archive.org/details/marginalized-aadhaar\" style=\"color:rgb(75,100,255);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\" rel=\"ugc nofollow\">MarginalizedAadhaar</a><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\">\". In this interview, Divan cites experience from field visits to explain about the fundamental legal issues with Aadhaar and how those issues have led to systemic exclusion of marginalised communities. Divan represented for many petitioners before the Supreme Court of India to argue on the constitutional validity of Aadhaar.</span>",
+        "attribution_url": "https://archive.org/details/marginalized-aadhaar-shyam-divan",
+        "creator": "Subhashish Panigrahi",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "duration_seconds": 23.32,
+        "language": "eng",
+        "has_audio": null,
+        "source_group": "archive:39a9e16d4c5629859e7450fa"
       }
     }
   ]
