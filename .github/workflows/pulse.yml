@@ -6,7 +6,7 @@ on:
     - cron: '17,47 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'tests/**']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'telegram_delivery.py', 'soundtrack.py', 'assets/music_trends.json', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:
@@ -85,6 +85,12 @@ jobs:
           if git ls-remote --exit-code --heads origin pulse-state >/dev/null 2>&1; then
             git fetch origin pulse-state --depth=1
             git show FETCH_HEAD:queue.json > state/queue.json
+          fi
+          if git ls-remote --exit-code --heads origin pulse-music-trends >/dev/null 2>&1; then
+            git fetch origin pulse-music-trends --depth=1
+            if git cat-file -e FETCH_HEAD:assets/music_trends.json; then
+              git show FETCH_HEAD:assets/music_trends.json > state/music_trends.json
+            fi
           fi
       - name: Restore resumable media stages
         uses: actions/cache/restore@v4

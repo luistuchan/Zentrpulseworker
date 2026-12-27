@@ -8,6 +8,7 @@ import urllib.error
 import urllib.request
 import uuid
 import worker as w
+import soundtrack
 
 # Telegram counts UTF-16 units for message/caption limits. Reserve room for hashtags.
 def text_units(text):
@@ -230,6 +231,9 @@ def deliver(state):
         # including previously generated drafts submitted via manual delivery.
         w.framing_quality(video)
         caption, replies = post_caption(review, review_path.parent / 'caption.txt')
+        music_note = soundtrack.review_note(review.get('soundtrack'))
+        if music_note:
+            replies.append(music_note)
         ledger[key] = {'status': 'UNCONFIRMED', 'video_sha256': sha, 'started_at': w.now()}
         w.atomic_json(w.STATE / 'queue.json', state)
         try:

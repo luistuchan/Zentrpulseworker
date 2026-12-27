@@ -2210,8 +2210,14 @@ def process(entry, budget, target):
         timing['applied'] = True
         atomic_json(timing_path, timing)
         result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
+    import soundtrack
+    music = soundtrack.decision(entry, api=__import__(__name__), description=plan.get('title', '') + ' ' + plan.get('description', ''))
+    music = soundtrack.mix_if_authorized(result, entry, music, api=__import__(__name__), target=target)
+    quality['soundtrack'] = music
+    if music.get('embedded') and music.get('audio_peak_db') is not None:
+        quality['audio_peak_db'] = music['audio_peak_db']
     review = {'schema_version': SCHEMA_VERSION, 'job_id': entry['id'], 'status': 'REVIEW_REQUIRED',
-              'video_sha256': digest(result), 'generated_at': now(), 'plan': plan,
+              'soundtrack': music, 'video_sha256': digest(result), 'generated_at': now(), 'plan': plan,
               'sources': [{k: v for k, v in x.items() if k != 'text'} for x in sources],
               'automated_editorial_check': critique, 'editorial_gate_version': EDITORIAL_GATE_VERSION, 'assets': assets, 'quality': quality,
               'publishing': 'disabled; no upload endpoint is called'}
@@ -2221,7 +2227,9 @@ def process(entry, budget, target):
     atomic_json(result.parent / 'review.json', review)
     (result.parent / 'caption.txt').write_text(plan['title'] + '\n\n' + plan['description'] + '\n\nSources:\n'
                                              + '\n'.join(x['url'] for x in sources)
-                                             + '\n\nFootage credits:\n' + '\n'.join(footage_credit_lines(assets)))
+                                             + '\n\nFootage credits:\n' + '\n'.join(footage_credit_lines(assets))
+                                             + ('\nMusic credit: ' + music['track']['title'] + ' — ' + music['track']['artist']
+                                                if music.get('embedded') else ''))
     entry['status'] = 'REVIEW_REQUIRED'
     entry['video_sha256'] = review['video_sha256']
     entry['completed_at'] = now()

@@ -1273,8 +1273,14 @@ def process(entry, target, *, api, feedback=(), budget=None):
     attribution = {'creator': metadata.get('creator', ''), 'url': attribution_url,
                    'license': metadata.get('license', 'user-authorized'), 'license_url': metadata.get('license_url', ''),
                    'modifications': 'Excerpted, reframed, normalized audio, transcribed captions'}
+    import soundtrack
+    music = soundtrack.decision(entry, api=api, description=intro['narration'], intro_seconds=editorial['seconds'])
+    music = soundtrack.mix_if_authorized(output, entry, music, api=api, target=target, intro_seconds=editorial['seconds'])
+    quality['soundtrack'] = music
+    if music.get('embedded') and music.get('audio_peak_db') is not None:
+        quality['audio_peak_db'] = music['audio_peak_db']
     review = {'schema_version': 3, 'job_id': entry['id'], 'content_type': 'clipper',
-        'status': 'REVIEW_REQUIRED', 'generated_at': api.now(), 'video_sha256': api.digest(output),
+        'soundtrack': music, 'status': 'REVIEW_REQUIRED', 'generated_at': api.now(), 'video_sha256': api.digest(output),
         'source_media_sha256': source_hash, 'source_range': {'start': start, 'end': end},
         'attribution': attribution, 'transcript_method': method, 'transcript_words': chosen,
         'shots': shots, 'quality': quality, 'editorial_gate_version': EDITORIAL_GATE_VERSION,
@@ -1289,6 +1295,8 @@ def process(entry, target, *, api, feedback=(), budget=None):
                       ('\nLicense: ' + attribution['license_url'] if attribution['license_url'] else '') +
                       '\nEdited highlight with reframing and captions.\n'
                       'Verify creator permission and any third-party music before publishing.\n')
+    if music.get('embedded'):
+        credit_caption += '\nMusic credit: ' + music['track']['title'] + ' — ' + music['track']['artist']
     (output.parent / 'caption.txt').write_text(credit_caption)
     api.run(['ffmpeg','-v','error','-y','-i',str(output),'-vf','thumbnail,scale=270:480',
              '-frames:v','1',str(output.parent / 'preview.jpg')])
