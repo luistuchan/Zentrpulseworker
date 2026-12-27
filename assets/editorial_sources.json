@@ -122,6 +122,181 @@
         16,
         30
       ]
+    },
+    {
+      "provider": "DVIDS verified editorial",
+      "format": "action_story",
+      "title": "The moment Artemis II astronauts were welcomed home",
+      "description": "On April 10, 2026, the Artemis II crew returned to Earth after ten days around the Moon. This original U.S. Navy camera footage shows the dive medical team opening Orion and greeting the astronauts in the Pacific Ocean off California. The welcome-home audio is from the original recording.",
+      "creator": "U.S. Navy, via DVIDS",
+      "attribution_url": "https://www.dvidshub.net/video/1002697/us-navy-dive-medical-team-open-orion-spacecraft",
+      "embed_url": "https://www.dvidshub.net/video/embed/1002697",
+      "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2604/DOD_111630747/DOD_111630747.mp4",
+      "license": "Public domain (DVIDS item rights notice; editorial review required)",
+      "license_url": "https://www.dvidshub.net/about/copyright",
+      "rights_checked_on": "2026-12-26",
+      "recorded_on": "2026-04-10",
+      "size_bytes": 85012721,
+      "duration_seconds": 69.002267,
+      "duration_window": [
+        16,
+        30
+      ],
+      "source_sha256": "e4f6d17eb58ec53c7a089d5ba5a49899024758fdf0cd1d64215a1b29f2a1d2a0",
+      "curated_category": "science",
+      "source_group": "dvids:navy-artemis-recovery",
+      "source_audio_verified": "original speech in greeting intervals; local word-timed ASR English probability 0.982; selected lines independently retranscribed; narration windows have no intelligible speech detected; raw first-party event footage, no music indicated",
+      "fact_source_url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+      "facts": {
+        "f1": "NASA confirms the four-person crew completed a ten-day mission around the Moon.",
+        "f2": "NASA confirms Orion splashed down off California in the Pacific Ocean on April 10, 2026.",
+        "f3": "The DVIDS original item identifies the U.S. Navy dive medical team making first contact with the Artemis II astronauts.",
+        "f4": "The original source contains a welcome-home greeting as the camera shows an astronaut smiling.",
+        "f5": "The original audio contains a greeting addressing Jeremy and welcoming him home.",
+        "f6": "The original source ends with audible thanks; the two final thank-you phrases were corroborated by both ASR passes."
+      },
+      "scenes": [
+        {
+          "id": "s01",
+          "narration": "These four astronauts had just completed a ten-day journey around the Moon.",
+          "start": 17.25,
+          "end": 23.0,
+          "focus": [
+            0.6,
+            0.49
+          ],
+          "tight": true,
+          "claim_id": "f1",
+          "visual": "The actual medical team opening the hatch of Orion in the Pacific Ocean."
+        },
+        {
+          "id": "s02",
+          "narration": "On April tenth, twenty twenty-six, Orion splashed down off California.",
+          "start": 41.0,
+          "end": 46.8,
+          "focus": [
+            0.54,
+            0.45
+          ],
+          "tight": true,
+          "claim_id": "f2",
+          "visual": "Actual capsule afloat with the hatch open as a diver leans inside."
+        },
+        {
+          "id": "s03",
+          "narration": "This is the Navy team’s first contact with the crew.",
+          "start": 47.0,
+          "end": 52.2,
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "tight": false,
+          "claim_id": "f3",
+          "visual": "Original camera moves through the spacecraft hatch toward the crew."
+        },
+        {
+          "id": "s04",
+          "narration": "",
+          "audio_mode": "original",
+          "start": 53.95,
+          "end": 56.25,
+          "focus": [
+            0.59,
+            0.52
+          ],
+          "tight": true,
+          "claim_id": "f4",
+          "visual": "An astronaut in an orange flight suit smiles while the original speaker greets the crew.",
+          "transcript_method": "Two ASR passes corroborated the welcome-home phrase; ambiguous preceding or trailing words are not captioned.",
+          "caption_words": [
+            {
+              "start": 54.9,
+              "end": 55.16,
+              "word": "Welcome"
+            },
+            {
+              "start": 55.16,
+              "end": 55.48,
+              "word": "home."
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "narration": "",
+          "audio_mode": "original",
+          "start": 57.2,
+          "end": 60.25,
+          "focus": [
+            0.54,
+            0.56
+          ],
+          "tight": false,
+          "claim_id": "f5",
+          "visual": "Actual body-camera footage turns toward another astronaut inside Orion during the crew greeting.",
+          "transcript_method": "Two ASR passes agreed on the name and welcome-home phrase; uncertain trailing word omitted from captions, source audio retained.",
+          "caption_words": [
+            {
+              "start": 57.6,
+              "end": 58.16,
+              "word": "Jeremy."
+            },
+            {
+              "start": 58.62,
+              "end": 59.0,
+              "word": "Absolutely"
+            },
+            {
+              "start": 59.0,
+              "end": 59.6,
+              "word": "welcome"
+            },
+            {
+              "start": 59.6,
+              "end": 59.9,
+              "word": "home."
+            }
+          ]
+        },
+        {
+          "id": "s06",
+          "narration": "",
+          "audio_mode": "original",
+          "start": 66.7,
+          "end": 68.95,
+          "focus": [
+            0.48,
+            0.48
+          ],
+          "tight": false,
+          "claim_id": "f6",
+          "visual": "Original camera view inside the capsule, with the crew’s audible final thanks.",
+          "transcript_method": "Independent short-interval ASR confirmed both thank-you phrases at high confidence.",
+          "caption_words": [
+            {
+              "start": 67.6,
+              "end": 68.0,
+              "word": "Thank"
+            },
+            {
+              "start": 68.0,
+              "end": 68.2,
+              "word": "you."
+            },
+            {
+              "start": 68.34,
+              "end": 68.48,
+              "word": "Thank"
+            },
+            {
+              "start": 68.48,
+              "end": 68.68,
+              "word": "you."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

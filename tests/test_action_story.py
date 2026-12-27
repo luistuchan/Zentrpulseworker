@@ -69,3 +69,41 @@ class VerifiedActionStoryTests(unittest.TestCase):
         wrong=copy.deepcopy(old);wrong['source_sha256']='f'*64
         s={'jobs':{'other':{**job,'media':wrong,'action_timing_reopened':False}}}
         self.assertEqual(action.requeue_corrected_timing(s,w),0)
+
+    def test_mixed_recipe_requires_real_source_audio_and_checked_caption_bounds(self):
+        from pathlib import Path
+        import json
+        records=json.loads((Path(p.__file__).parent/'assets'/'editorial_sources.json').read_text())['sources']
+        mixed=copy.deepcopy(next(r for r in records if 'original speech' in r.get('source_audio_verified','')))
+        mixed['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
+        with patch.object(p,'dvids_catalog',return_value=[mixed]):
+            self.assertEqual(action.validate_recipe(mixed,w),mixed)
+        wrong=copy.deepcopy(mixed);scene=next(s for s in wrong['scenes'] if s.get('audio_mode')=='original');scene['caption_words'][0]['start']=scene['start']-1
+        with patch.object(p,'dvids_catalog',return_value=[wrong]):
+            with self.assertRaises(w.Hold): action.validate_recipe(wrong,w)
+        speechless=copy.deepcopy(mixed);speechless['source_audio_verified']='effectively silent'
+        with patch.object(p,'dvids_catalog',return_value=[speechless]):
+            with self.assertRaises(w.Hold): action.validate_recipe(speechless,w)
+
+    def test_mixed_delivery_rejects_dubbing_an_original_speech_scene(self):
+        import json
+        records=json.loads((Path(p.__file__).parent/'assets'/'editorial_sources.json').read_text())['sources']
+        record=copy.deepcopy(next(r for r in records if 'original speech' in r.get('source_audio_verified','')))
+        record['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
+        modes=[s.get('audio_mode','narration') for s in record['scenes']]
+        durations=[s['end']-s['start'] if mode=='original' else 4 for s,mode in zip(record['scenes'],modes)]
+        total=sum(durations);n=len(modes)
+        review={'source_recipe_sha256':action.recipe_hash(record),'source_media_sha256':record['source_sha256'],
+                'editorial_gate_version':w.EDITORIAL_GATE_VERSION,'editorial_category':record['curated_category'],
+                'editorial_review':{'status':'passed','facts':record['facts']},
+                'plan':{'title':record['title'],'description':record['description'],'scenes':record['scenes']},
+                'quality':{'exact_source_footage':True,'decode':'passed','dimensions':[1080,1920],
+                           'scene_seconds':durations,'scene_framing':[{'foreground_height_fraction':.6}]*n,
+                           'source_pixel_differences':[25.]*(n-1),'duration_seconds':total,
+                           'natural_narration_seconds':total,'duration_window':record['duration_window'],
+                           'audio_modes':modes,'original_audio_seconds':sum(d for d,m in zip(durations,modes) if m=='original')},
+                'attribution':{'nonendorsement_notice':p.DVIDS_DISCLAIMER},'soundtrack':{'embedded':False}}
+        with patch.object(p,'dvids_catalog',return_value=[record]):
+            self.assertTrue(action.verify_delivery_manifest(review,w))
+            review['quality']['audio_modes']=['narration']*n
+            self.assertFalse(action.verify_delivery_manifest(review,w))

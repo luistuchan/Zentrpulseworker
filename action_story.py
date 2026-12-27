@@ -44,27 +44,43 @@ def validate_recipe(media, api):
     if (not isinstance(scenes, list) or not 5 <= len(scenes) <= 8
             or not isinstance(facts, dict) or len(facts) < 3
             or len(record.get('source_sha256', '')) != 64
-            or 'effectively silent' not in record.get('source_audio_verified', '')):
+            or not any(k in record.get('source_audio_verified','') for k in ('effectively silent','original speech'))):
         raise api.Hold('Action story is missing checked evidence, source hash or scene plan')
     last = -1.
     ids = set()
+    source_modes=[]
     for scene in scenes:
         try:
             start, end = float(scene['start']), float(scene['end'])
             focus = scene['focus']
             sid = scene['id']
-            if (not math.isfinite(start) or not math.isfinite(end) or start < last
+            mode=scene.get('audio_mode','narration')
+            source_modes.append(mode)
+            if (mode not in ('narration','original') or not math.isfinite(start) or not math.isfinite(end) or start < last
                     or not 0 <= start < end <= record['duration_seconds']
                     or not 1.5 <= end-start <= 6.5 or sid in ids
                     or scene['claim_id'] not in facts or not scene['visual'].strip()
-                    or not 4 <= len(scene['narration'].split()) <= 16
+                    or (mode=='narration' and not 4 <= len(scene['narration'].split()) <= 16)
+                    or (mode=='original' and (scene.get('narration') or not 1.3 <= end-start <= 5.5))
                     or not isinstance(focus, list) or len(focus) != 2
                     or not all(isinstance(v, (int, float)) and math.isfinite(v) and 0 <= v <= 1 for v in focus)):
                 raise ValueError()
+            if mode=='original':
+                words=scene.get('caption_words')
+                if not isinstance(words,list) or len(words)<2 or not scene.get('transcript_method'):
+                    raise ValueError()
+                previous=start
+                for word in words:
+                    a,b=float(word['start']),float(word['end'])
+                    if not start<=a<=b<=end or a<previous or not str(word['word']).strip():
+                        raise ValueError()
+                    previous=a
         except (KeyError, TypeError, ValueError, AttributeError):
             raise api.Hold('Action story scene lacks bounded matching footage and a checked factual line') from None
         last = end
         ids.add(sid)
+    if ('original' in source_modes) != ('original speech' in record.get('source_audio_verified','')):
+        raise api.Hold('Original speech review and planned audio modes disagree')
     return record
 
 
@@ -150,15 +166,22 @@ def render_verified(entry, record, source, folder, target, *, api):
         raise api.Hold('Action source hash does not match reviewed footage')
     if abs(api.duration(source)-record['duration_seconds']) > .25:
         raise api.Hold('Action source duration changed')
-    video=next((x for x in api.probe(source)['streams'] if x['codec_type']=='video'),None)
+    streams=api.probe(source)['streams']
+    video=next((x for x in streams if x['codec_type']=='video'),None)
     if not video:
         raise api.Hold('Action source has no video')
     scenes=record['scenes']
-    # Narration is appropriate because the inspected original track is silent.
-    # No stock or copyrighted soundtrack; only the original event footage.
+    # If the original contains the moment, keep the original words and sound.
+    # Narration only sets the stage where the reviewed source has no useful speech.
+    modes=[s.get('audio_mode','narration') for s in scenes]
+    if 'original' in modes and not any(x['codec_type']=='audio' for x in streams):
+        raise api.Hold('Action story missing its checked original audio')
     timings=[]
-    for scene in scenes:
-        voice,secs=api.narration(scene,folder,{})
+    for scene,mode in zip(scenes,modes):
+        if mode=='original':
+            voice,secs=None,scene['end']-scene['start']
+        else:
+            voice,secs=api.narration(scene,folder,{})
         if not 1.3 <= secs <= min(5.5,scene['end']-scene['start']):
             raise api.Hold('Action narration does not fit its reviewed source shot')
         timings.append((voice,secs))
@@ -174,9 +197,12 @@ def render_verified(entry, record, source, folder, target, *, api):
     watermark=folder/'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).resolve().parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
     parts=[];framing=[]
-    for scene,(voice,secs) in zip(scenes,timings):
+    for scene,(voice,secs),mode in zip(scenes,timings,modes):
         subs=folder/(scene['id']+'.ass'); part=folder/(scene['id']+'-action.mp4')
-        api.captions(scene['narration'],secs,subs)
+        if mode=='original':
+            clipper.caption_file(scene['caption_words'],scene['start'],scene['end'],subs,api,margin_v=345)
+        else:
+            api.captions(scene['narration'],secs,subs)
         clipper.append_nonendorsement(subs,secs,api,public_media.DVIDS_DISCLAIMER)
         # These narrow A/B source ranges have been checked to show the exact
         # rescue. Preserve the actual subject with a modest tracking-free crop.
@@ -185,12 +211,15 @@ def render_verified(entry, record, source, folder, target, *, api):
         if border:
             bw,bh,bx,by=border;vw,vh,_=api.picture_geometry(video)
             focus=(max(0.,min(1.,(focus[0]*vw-bx)/bw)),max(0.,min(1.,(focus[1]*vh-by)/bh)))
-        graph,meta=api.adaptive_framing(video,focus,border,label='v',illustrative=True)
-        graph+=(';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+        graph,meta=api.adaptive_framing(video,focus,border,label='v',illustrative=True,subject_focus=scene.get('tight') is True)
+        mark_index=1 if mode=='original' else 2
+        graph+=(f';[{mark_index}:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                 '[v][brand]overlay=72:130:repeatlast=1[marked];'
                 f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out]')
-        api.run(['ffmpeg','-v','error','-y','-ss',f"{scene['start']:.3f}",'-i',str(source),'-i',str(voice),'-i',str(watermark),'-t',f'{secs:.3f}',
-                 '-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map','1:a:0','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-ar','48000','-ac','2','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(part)],timeout=300)
+        inputs=['-i',str(watermark)] if mode=='original' else ['-i',str(voice),'-i',str(watermark)]
+        audio_map='0:a:0' if mode=='original' else '1:a:0'
+        api.run(['ffmpeg','-v','error','-y','-ss',f"{scene['start']:.3f}",'-i',str(source),*inputs,'-t',f'{secs:.3f}',
+                 '-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map',audio_map,'-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-ar','48000','-ac','2','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-movflags','+faststart',str(part)],timeout=300)
         api.framing_quality(part)
         framing.append(meta);parts.append(part)
     if sum(x['foreground_height_fraction']*n for x,(_,n) in zip(framing,timings))/target_duration < .48:
@@ -207,21 +236,23 @@ def render_verified(entry, record, source, folder, target, *, api):
         raise api.Hold('Action output duration does not match its measured narration')
     quality.update(scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
                    natural_narration_seconds=round(target_duration,3),duration_window=record['duration_window'],
-                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration; estimated word timing',audio_edit='silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
+                   audio_modes=modes,original_audio_seconds=round(sum(n for (_,n),mode in zip(timings,modes) if mode=='original'),3),
+                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
     partial.replace(out)
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':record['curated_category'],
             'video_sha256':api.digest(out),'generated_at':api.now(),'source_media_sha256':record['source_sha256'],
             'source_recipe_sha256':recipe_hash(record),'editorial_gate_version':api.EDITORIAL_GATE_VERSION,
             'editorial_review':{'method':'first-party item facts and original footage explicitly reviewed; deterministic render checks','status':'passed','facts':record['facts']},
             'plan':{'title':record['title'],'description':record['description'],'scenes':scenes},'quality':quality,
-            'soundtrack':{'mode':'none','reason':'real rescue, narration only; source track silent','embedded':False},
+            'soundtrack':{'mode':'none','reason':'preserve the original event speech and factual setup; music would obscure the moment' if 'original' in modes else 'real event, narration only; source track silent','embedded':False},
             'attribution':{'creator':record['creator'],'url':record['attribution_url'],'license':record['license'],'license_url':record['license_url'],'nonendorsement_notice':public_media.DVIDS_DISCLAIMER},
             'publishing':'disabled; human review required'}
     if not verify_delivery_manifest(review,api):
         out.unlink(missing_ok=True)
         raise api.Hold('Action delivery contract did not validate after render')
     api.atomic_json(out.parent/'review.json',review)
-    (out.parent/'caption.txt').write_text(record['title']+'\n\n'+record['description']+'\n\nCredit: '+record['creator']+'\nOriginal video: '+record['attribution_url']+'\nLicense: '+record['license_url']+'\n'+public_media.DVIDS_DISCLAIMER+'\n')
+    corroboration='\nFacts: '+record['fact_source_url'] if record.get('fact_source_url') else ''
+    (out.parent/'caption.txt').write_text(record['title']+'\n\n'+record['description']+corroboration+'\n\nCredit: '+record['creator']+'\nOriginal video: '+record['attribution_url']+'\nLicense: '+record['license_url']+'\n'+public_media.DVIDS_DISCLAIMER+'\n')
     entry.update(status='REVIEW_REQUIRED',video_sha256=review['video_sha256'],source_media_sha256=record['source_sha256'],completed_at=api.now())
     entry.pop('blocker',None)
     return out
@@ -253,6 +284,8 @@ def verify_delivery_manifest(review, api):
                     and len(diff)==len(frames)-1 and sum(x>=12 for x in diff)>=3
                     and sum(r['foreground_height_fraction']*n for r,n in zip(frames,durations))/sum(durations)>=.48
                     and review.get('attribution',{}).get('nonendorsement_notice')==public_media.DVIDS_DISCLAIMER
+                    and (quality.get('audio_modes')==[s.get('audio_mode','narration') for s in record['scenes']] if any(s.get('audio_mode')=='original' for s in record['scenes']) else all(m=='narration' for m in quality.get('audio_modes',[])))
+                    and (abs(quality.get('original_audio_seconds',0)-sum(n for n,s in zip(durations,record['scenes']) if s.get('audio_mode')=='original'))<=.05)
                     and review.get('soundtrack',{}).get('embedded') is False)
     except (TypeError,KeyError,ZeroDivisionError,ValueError):
         return False
