@@ -40213,6 +40213,216 @@
         "probability": 0.9981
       },
       "blocker": "Editorial gate: no worthwhile excerpt with a grounded introduction and payoff"
+    },
+    "9c1ed64261abd246": {
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "category": "science",
+      "source_urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+      ],
+      "content_type": "explainer",
+      "source_published_at": null,
+      "headline_score": 1,
+      "discovered_at": "2026-12-27T06:07:52.253370+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "9c1ed64261abd246",
+      "status": "QUEUED",
+      "created_at": "2026-12-27T06:08:17.050223+00:00",
+      "attempts": 0
+    },
+    "2cdaf14ac0a6cde7": {
+      "id": "2cdaf14ac0a6cde7",
+      "title": "This 1920 vaudeville film captures an acrobat’s chair backflip from a tower",
+      "category": "local_fallback",
+      "content_type": "verified_action_story",
+      "editorial_category": "culture",
+      "discovery_query": "",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T06:08:22.948240+00:00",
+      "created_at": "2026-12-27T06:08:22.948250+00:00",
+      "media": {
+        "provider": "Library of Congress verified silent archival editorial",
+        "format": "action_story",
+        "title": "This 1920 vaudeville film captures an acrobat’s chair backflip from a tower",
+        "description": "The Three Jumping Tommies were vaudeville acrobats filmed in Chicago around 1918 or 1919. In the finale, a performer sitting on a stack of four tables flips backwards in his chair and lands upright. Film released in 1920; genuine archival performance, not a recreation.",
+        "creator": "Commonwealth Pictures Corp.; Hans A. Spanuth; Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division",
+        "attribution_url": "https://www.loc.gov/item/96521477/",
+        "fact_source_url": "https://www.loc.gov/item/96521477/",
+        "archive_title": "Three jumping Tommies",
+        "parent_source": "ntscrm.02755666",
+        "copyright_registration": "LU14866",
+        "source_url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02755666/02755666.mp4",
+        "license": "Public domain (US film released and registered in 1920; silent motion picture; no soundtrack)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_checked_on": "2026-12-27",
+        "recorded_on": "1920",
+        "size_bytes": 123336401,
+        "duration_seconds": 187.756009,
+        "source_sha256": "4c3169b0da8626ef16d4ab621447c04ce5b7b7429bae6c818ae9e2a634fdd556",
+        "source_geometry": [
+          1440,
+          1080
+        ],
+        "fixed_review_roi": [
+          740,
+          920,
+          700,
+          100
+        ],
+        "source_audio_exact_zero": true,
+        "curated_category": "culture",
+        "source_group": "loc:variety-stage",
+        "has_audio": false,
+        "language": "en",
+        "source_audio_verified": "effectively silent; entire decoded original audio track is exactly zero, not merely muted",
+        "context_title": "THREE JUMPING TOMMIES · RELEASED 1920",
+        "duration_window": [
+          16,
+          27
+        ],
+        "facts": {
+          "f1": "The Three Jumping Tommies were vaudeville acrobats, filmed in Chicago probably 1918 or 1919 and released in 1920.",
+          "f2": "The filmed act features cartwheels and handsprings, then a finale on a tower made from four stacked tables.",
+          "f3": "The finale shows an acrobat in a chair at the top of four tables.",
+          "f4": "The acrobat performs a backflip from the tower without leaving the chair; the chair lands upright.",
+          "f5": "The performer gets up and the troupe bows; the original silent film is from the Library of Congress AFI/Peters collection.",
+          "f6": "The film was published in 1920."
+        },
+        "story_arc": {
+          "setup": [
+            "s01",
+            "s02"
+          ],
+          "development": [
+            "s03",
+            "s04"
+          ],
+          "resolution": [
+            "s05",
+            "s06"
+          ],
+          "visible_setup": "Original stage performance shows the acrobats’ gymnastics and handstands.",
+          "visible_development": "The camera cuts to the chair atop four tables; the acrobat flips in the chair.",
+          "visible_resolution": "The performer lands upright, stands from the chair and the act finishes with a bow."
+        },
+        "scenes": [
+          {
+            "id": "s01",
+            "start": 125.6,
+            "end": 131.0,
+            "focus": [
+              0.47,
+              0.65
+            ],
+            "narration": "These acrobats were filmed more than a hundred years ago.",
+            "claim_id": "f1",
+            "visual": "An actual acrobat immediately tumbles across the stage in the original film."
+          },
+          {
+            "id": "s02",
+            "start": 162.1,
+            "end": 167.6,
+            "focus": [
+              0.55,
+              0.6
+            ],
+            "narration": "Their act ended with something much stranger than a normal flip.",
+            "claim_id": "f2",
+            "visual": "One tumbles between two acrobats performing handstands."
+          },
+          {
+            "id": "s03",
+            "start": 168.0,
+            "end": 171.35,
+            "focus": [
+              0.78,
+              0.48
+            ],
+            "narration": "One acrobat sat above four stacked tables.",
+            "claim_id": "f3",
+            "visual": "Original camera cut reveals performer seated in a chair atop the stacked tables."
+          },
+          {
+            "id": "s04",
+            "start": 171.35,
+            "end": 174.45,
+            "focus": [
+              0.57,
+              0.5
+            ],
+            "audio_mode": "silent_visual",
+            "narration": "",
+            "claim_id": "f4",
+            "visual": "The actual chair backflip and landing, left unobscured by narration.",
+            "editorial_crop": [
+              1040,
+              1030,
+              250,
+              30
+            ],
+            "preserve_context": true
+          },
+          {
+            "id": "s05",
+            "start": 174.45,
+            "end": 179.1,
+            "focus": [
+              0.46,
+              0.6
+            ],
+            "narration": "He lands upright and stands up from the chair.",
+            "claim_id": "f5",
+            "visual": "Acrobat rises from the chair and walks away.",
+            "editorial_crop": [
+              1040,
+              1030,
+              100,
+              30
+            ],
+            "preserve_context": true
+          },
+          {
+            "id": "s06",
+            "start": 181.2,
+            "end": 185.6,
+            "focus": [
+              0.41,
+              0.66
+            ],
+            "narration": "The film was released in nineteen twenty.",
+            "claim_id": "f6",
+            "visual": "The troupe concludes the act as the smaller performer bows."
+          }
+        ],
+        "archive_contrast": 1.4,
+        "archive_mirror_url": "https://euscreen.openimages.eu/media/99578/Three_jumping_Tommies",
+        "archive_mirror_profile": "https://www.openbeelden.nl/users/loc",
+        "archive_mirror_legacy_item": "http://memory.loc.gov/cgi-bin/query/r?ammem/varstg:@field(NUMBER(4005))",
+        "archive_mirror_publication": "11 March 1920",
+        "archive_mirror_collection": "AFI/Peters (S.E.) Collection of the Library of Congress",
+        "archive_mirror_creator": "Commonwealth Pictures Corp.; Spanuth, Hans A. (producer)",
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 6,
+      "action_timing": {
+        "scene_seconds": [
+          3.364,
+          3.508,
+          3.1,
+          3.1,
+          3.004,
+          2.836
+        ],
+        "natural_narration_seconds": 18.912,
+        "accepted_seconds": [
+          16,
+          27
+        ],
+        "recipe_sha256": "cafbb6edbe050641791c489f0db0300925217e4c2c36401e02fa94bc7c000337"
+      },
+      "blocker": "Final speech integrity: missing or mismatched words at 3.36s; reject draft rather than deliver"
     }
   },
   "budget": {
@@ -40225,34 +40435,33 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T05:54:38.932243+00:00",
+    "started_at": "2026-12-27T06:08:17.151053+00:00",
     "attempted_ids": [
-      "b4796e02435a35d1",
-      "2b22358d34c01a6e"
+      "2cdaf14ac0a6cde7"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 2,
+    "attempted": 1,
     "completed": 0,
     "local_priority_reason": "AI request allowance exhausted",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 24,
-      "discovered": 3,
-      "eligible": 2,
-      "attempted": 2,
+      "discovered": 2,
+      "eligible": 1,
+      "attempted": 1,
       "already_tried": 1,
       "metadata_rejected": 0,
-      "search_records": 44,
-      "search_filtered": 41,
+      "search_records": 32,
+      "search_filtered": 31,
       "providers": {
         "archive": {
           "calls": 11,
           "cached": 13,
           "errors": 0,
-          "empty": 10,
-          "records": 33,
+          "empty": 11,
+          "records": 24,
           "consecutive_service_failures": 0
         },
         "nasa": {
@@ -40264,26 +40473,26 @@
           "consecutive_service_failures": 0
         },
         "gov_library": {
-          "calls": 11,
+          "calls": 5,
           "cached": 0,
-          "errors": 9,
-          "empty": 2,
+          "errors": 4,
+          "empty": 1,
           "records": 0,
-          "last_error_type": "Wait",
           "consecutive_service_failures": 2,
-          "circuit_skipped": 13
+          "last_error_type": "Wait",
+          "circuit_skipped": 19
         },
         "peertube": {
-          "calls": 16,
-          "cached": 8,
+          "calls": 17,
+          "cached": 7,
           "errors": 0,
-          "empty": 16,
-          "records": 11,
+          "empty": 17,
+          "records": 8,
           "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {
-        "science": 2
+        "culture": 1
       },
       "categories_searched": {
         "sports": 3,
@@ -40300,9 +40509,17 @@
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
-      "editorial_reopened": 0
+      "editorial_reopened": 0,
+      "catalog_verification": [
+        {
+          "provider": "Library of Congress verified silent archival editorial",
+          "title": "This 1920 vaudeville film captures an acrobat’s chair backflip from a tower",
+          "result": "verified",
+          "verification_path": "primary LOC catalog"
+        }
+      ]
     },
-    "finished_at": "2026-12-27T06:01:28.001892+00:00",
+    "finished_at": "2026-12-27T06:13:46.148347+00:00",
     "categories_deferred": [
       "culture",
       "president",
@@ -40749,6 +40966,6 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": []
 }
