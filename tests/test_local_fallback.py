@@ -419,6 +419,10 @@ class LocalFallbackTests(unittest.TestCase):
             self.assertIn('NonEndorsement', caption.read_text())
             self.assertIn('does not imply or constitute DoW endorsement.', caption.read_text())
 
+    def test_known_rejected_interview_series_is_not_recycled(self):
+        self.assertFalse(w.local_fallback_eligible(media(title='MarginalizedAadhaar: T Shrinivasan', description='Documentary interview')))
+        self.assertTrue(w.local_fallback_eligible(media(title='Another documentary interview', description='Documentary interview')))
+
     def test_undelivered_review_drafts_cannot_reset_category_cooldown(self):
         s = state()
         s['jobs'] = {'science':{'category':'local_fallback','editorial_category':'science','status':'REVIEW_REQUIRED',

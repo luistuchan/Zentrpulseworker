@@ -52,3 +52,25 @@ class EditorialIntroTests(unittest.TestCase):
                      '38 years I taught at Jawaharlal Naira University. The room was full of many people from different parts of the region who were studying.'):
             with self.assertRaises(Hold):
                 clipper.editorial_teaser(words(text), api)
+
+    def test_actual_386_timestamp_hook_and_unfinished_intro_rejected(self):
+        bad = ('Hi, I am Srini. I am from a small town called Kanji Pram near Chennai. I got introduced to Linux some 20 years, some 10 -15 years ago. I joined, so I got introduced to Linux operating system from 15 years ago with the help of the Chennai Linux user group Chennai. On those First day,')
+        with self.assertRaises(Hold):
+            clipper.editorial_teaser(words(bad), api)
+        for raw in ('The user group was in town some 10 -15 years ago. People talked about computers and met there with their neighbors and colleagues and friends.',
+                    'The pressure dropped from ninety to twenty in seconds. The workers checked the damaged valve and traced the leak to a cracked seal, and then they'):
+            with self.assertRaises(Hold):
+                clipper.editorial_teaser(words(raw), api)
+
+    def test_free_editor_judges_even_single_candidate(self):
+        import tempfile
+        import os
+        from pathlib import Path
+        from unittest.mock import patch, Mock
+        raw = words('The pressure dropped from ninety to twenty in seconds. The team checked the damaged valve and traced the leak to a cracked seal inside the pump assembly before replacing it.')
+        budget = SimpleNamespace(run_counts={'ai':0})
+        editor_api = SimpleNamespace(Hold=Hold, Wait=type('Wait',(Exception,),{}),load=lambda *a:{}, ai=Mock(return_value={'pick':-1}))
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{'FREE_TIER_CONFIRMED':'1','PULSE_CLIPPER_GEMINI':'1'}), patch.object(clipper,'choose_highlight',return_value=[(1,0,10,raw)]):
+            with self.assertRaises(Hold):
+                clipper.editorial_highlight(raw,10,editor_api,(),budget,Path(tmp),'sha')
+            editor_api.ai.assert_called_once()

@@ -39,7 +39,7 @@ SOURCE_PIPELINE_VERSION = 6
 STOCK_PIPELINE_VERSION = 6
 SCRIPT_PIPELINE_VERSION = 4
 NARRATION_STYLE_VERSION = 4
-EDITORIAL_GATE_VERSION = 4
+EDITORIAL_GATE_VERSION = 5
 MAX_SHOT_SECONDS = 5.5
 NARRATION_TARGET_SECONDS = 5.35
 DEFAULT_NARRATOR_VOICE = "en-US-AndrewNeural"
@@ -2598,22 +2598,22 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
 # route. Interleave one query from each rather than exhausting a science list.
 LOCAL_FALLBACK_QUERY_GROUPS = {
     'world_news': ('international affairs interview', 'world news interview', 'public affairs interview',
-                   'international press conference', 'world events discussion', 'public official interview'),
+                   'international press conference', 'eyewitness reaction interview', 'public official interview'),
     'creators': ('funny interview', 'comedian interview', 'creator interview',
-                 'creative podcast interview', 'comedy conversation', 'content creator interview'),
+                 'creator behind scenes', 'comedy conversation', 'funny podcast moment'),
     'science': ('science interview', 'inventor demonstration', 'astronaut interview',
                 'technology demonstration', 'scientist discusses', 'unexpected discovery interview'),
     'movies': ('actor interview', 'film director interview', 'filmmaker interview',
-               'movie cast interview', 'cinematographer interview', 'film production interview'),
+               'movie cast funny interview', 'actor unexpected answer', 'film production interview'),
     'culture': ('cultural interview', 'historian interview', 'museum curator interview',
-                'artist interview', 'public storytelling interview', 'architecture interview'),
+                'artist interview', 'public storytelling interview', 'festival interview reaction'),
     'sports': ('athlete interview', 'sports interview', 'coach interview',
-               'Olympic athlete interview', 'sports press conference', 'athlete funny interview'),
+               'Olympic athlete reaction', 'sports press conference', 'athlete funny interview'),
     'president': ('presidential interview', 'president press conference', 'presidential speech',
-                  'presidential address', 'president public remarks', 'presidential question answer'),
+                  'presidential address', 'president reporter question', 'presidential question answer'),
     # Speech about music only. Do not search for recordings, tracks or performances.
     'music': ('musician interview', 'songwriter interview', 'music producer interview',
-              'composer interview', 'recording engineer interview', 'music industry interview'),
+              'composer interview', 'musician funny interview', 'music industry interview'),
 }
 LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS.values()) for query in row)
 
@@ -2708,6 +2708,11 @@ def local_fallback_eligible(media, query=''):
         return False
     title = str(media.get('title') or '')
     description = str(media.get('description') or '')
+    # Multiple rejected sit-down interviews plus explicit negative audience
+    # feedback (#386) make this exact series unsuitable for unattended Pulse.
+    # This does not exclude the filmmaker or documentary interviews generally.
+    if re.match(r'^MarginalizedAadhaar\s*:', title, re.I):
+        return False
     if public_media.unknown_language_risk(title, description, media.get('language')):
         return False
     if re.search(r'\b(?:music video|official audio|live concert|song performance|instrumental track|music system)\b', title, re.I):
@@ -2883,7 +2888,7 @@ def recheck_cached_editorial_hold(state, target, deadline, *, api, excluded_cate
     return checked, 0
 
 
-def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=None):
+def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=None, budget=None):
     """Separate review-only local route; never calls Gemini or changes editorial rotation."""
     import clipper
     import public_media
@@ -3012,7 +3017,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         stats['categories_attempted'] = dict(family_attempts)
         atomic_json(STATE / 'queue.json', state)
         try:
-            clipper.process(job, target, api=api, budget=None)
+            clipper.process(job, target, api=api, budget=budget)
             folder = OUTPUT / job_id
             review = load(folder / 'review.json', {})
             if (job.get('status') != 'REVIEW_REQUIRED' or not (folder / 'video.mp4').is_file()
@@ -3162,13 +3167,13 @@ def run_production_routes(state, budget, target, production_deadline):
         state['last_run'] = new_run()
         window = max(30, (production_deadline - time.monotonic()) * .65)
         produce_local_fallback(state, target, min(production_deadline, time.monotonic() + window),
-                               max_attempts=max(1, candidate_limit() - 2))
+                               max_attempts=max(1, candidate_limit() - 2), budget=budget)
         batch = current_batch(state)
         if not state['last_run']['completed']:
             batch = produce_batch(state, budget, target, reuse_run=True, deadline=production_deadline)
     else:
         batch = produce_batch(state, budget, target, reserve_local=True, deadline=production_deadline)
-        produce_local_fallback(state, target, production_deadline)
+        produce_local_fallback(state, target, production_deadline, budget=budget)
     return batch
 
 

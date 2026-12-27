@@ -42,3 +42,17 @@ class NativeSourceFramingTests(unittest.TestCase):
             path = Path(tmp)/'caption.ass'
             clipper.caption_file([{'word': 'test', 'start': 0., 'end': 1.}], 0, 1, path, w, margin_v=560)
             self.assertIn(',110,110,560,1', path.read_text())
+
+    def test_sentence_cuts_never_count_as_visual_variation(self):
+        # Same speaker throughout, including short face-tracker ID resets.
+        shots = [{'start': i*5, 'end': (i+1)*5, 'speaker_track':i,
+                  'native_source_cut':False, 'centers':[[0,455+i,165,124],[1,456+i,165,124]]} for i in range(5)]
+        result = clipper.visual_variation(shots,25)
+        self.assertEqual(result['meaningful_visual_transitions'],0)
+        self.assertEqual(result['longest_unchanged_visual_seconds'],25)
+        with self.assertRaises(w.Hold):
+            clipper.verify_visual_variation(shots,25,[],w)
+        # A native edit or an actual source-specific B-roll interval is evidence.
+        shots[2]['native_source_cut']=True
+        self.assertEqual(clipper.visual_variation(shots,25)['meaningful_visual_transitions'],1)
+        self.assertEqual(clipper.verify_visual_variation(shots,25,[{'start':16,'end':18}],w)['longest_unchanged_visual_seconds'],10)
