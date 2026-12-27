@@ -42708,17 +42708,33 @@
       "created_at": "2026-12-27T14:18:04.704171+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "72b187684666fc70": {
+      "title": "Trump aides ramp up Cuba rhetoric as U.S. calls military movement routine - The Washington Post",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZU5zbVIyT3VrRDgwc1Z1c3c0dXN4TkEyelpIakEyUnFGZU1rQVVzUkRGU0hiUHFFY0Q3V0gta1J1VDZmTkZxM3Zxc1BZUnJabkxWOXJfSmRCZjlVY0d2OGRSTVhSNFRRQi00RnZNVU5sN096dzlNVlFXOE9sdlMxVXZXT19nWHIwRV9nWFBYQUxtZlVwOWx4S2NEcVpwQ3dJMThQQmFXMlowWHNlOEpXRW1Lb0trMUw5UXRlb2U3cV85d2FZU1FPMw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T06:24:46+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-27T14:51:13.261280+00:00",
+      "id": "72b187684666fc70",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-27T14:51:22.093705+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles"
   },
-  "content_cycle_index": 1,
+  "content_cycle_index": 7,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T14:23:17.657780+00:00",
+    "started_at": "2026-12-27T14:51:22.175851+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -42733,32 +42749,35 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 17,
-          "records": 12
+          "empty": 15,
+          "records": 11,
+          "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 0,
-          "cached": 24,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
           "empty": 24,
-          "records": 0
+          "records": 0,
+          "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
@@ -42781,7 +42800,11 @@
       "editorial_reopened": 0,
       "catalog_verification": []
     },
-    "finished_at": "2026-12-27T14:23:19.042849+00:00",
+    "missing_primary_footage": 1,
+    "categories_deferred": [
+      "president"
+    ],
+    "finished_at": "2026-12-27T14:53:09.163597+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -43233,6 +43256,6 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": []
 }
