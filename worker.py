@@ -2872,7 +2872,11 @@ def recent_editorial_categories(state, count=2):
 def editorial_cooldown(state):
     # Enforce category variety on actual delivered drafts, not test results.
     # Science and presidential content each wait until two other deliveries.
-    return {'science','president'} & set(recent_editorial_categories(state))
+    deferred={'science','president'} & set(recent_editorial_categories(state))
+    # Luis explicitly parked science while other categories need dependable footage.
+    if os.getenv('PULSE_DEFER_SCIENCE','0')=='1':
+        deferred.add('science')
+    return deferred
 
 
 STALE_FOOTAGE = 'Editorial gate: original footage is older than 90 days, archival, or undated; find a recent moment'

@@ -1,3 +1,4 @@
+import os
 import hashlib
 from datetime import datetime, timezone
 import tempfile
@@ -496,6 +497,14 @@ class LocalFallbackTests(unittest.TestCase):
             render.assert_called_once()
             self.assertEqual(len(s['last_run']['attempted_ids']),1)
             self.assertEqual(s['last_run']['local_fallback_diagnostics']['metadata_rejected'],0)
+
+    def test_explicit_science_deferral_applies_even_with_no_prior_delivery(self):
+        with patch.dict(os.environ,{'PULSE_DEFER_SCIENCE':'1'}):
+            state={'jobs':{}}
+            self.assertIn('science',w.editorial_cooldown(state))
+            self.assertNotIn('world_news',w.editorial_cooldown(state))
+        with patch.dict(os.environ,{'PULSE_DEFER_SCIENCE':'0'}):
+            self.assertNotIn('science',w.editorial_cooldown({'jobs':{}}))
 
     def test_president_cooldown_uses_actual_deliveries_and_blocks_query_alias(self):
         s=state()

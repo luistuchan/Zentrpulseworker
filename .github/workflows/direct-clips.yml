@@ -65,6 +65,7 @@ jobs:
           MAX_AI_CALLS: '96'
           MAX_AI_CALLS_PER_RUN: '32'
           MAX_CANDIDATES_PER_RUN: '5'
+          PULSE_DEFER_SCIENCE: '1'
           MAX_YOUTUBE_SEARCHES: '18'
           MAX_PEXELS_SEARCHES: '96'
           MAX_PIXABAY_SEARCHES: '72'

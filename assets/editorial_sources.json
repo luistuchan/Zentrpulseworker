@@ -972,7 +972,11 @@
         "end": 22.68
       },
       "context": "TRUMP ON U.S. AID TO ISRAEL",
-      "opening_review": {"mode": "dialogue", "context": "TRUMP ON U.S. AID TO ISRAEL", "payoff": "He says Israel no longer needs U.S. aid but gives no end date."},
+      "opening_review": {
+        "mode": "dialogue",
+        "context": "TRUMP ON U.S. AID TO ISRAEL",
+        "payoff": "He says Israel no longer needs U.S. aid but gives no end date."
+      },
       "date_context": "DEC 22 • MAR-A-LAGO",
       "end_context": "NO END DATE GIVEN",
       "facts_source": "https://www.timesofisrael.com/liveblog_entry/trump-avoids-answering-whether-military-aid-to-israel-is-ending-next-week-or-in-2028/",
@@ -1429,7 +1433,11 @@
         "end": 13.58
       },
       "context": "TRUMP ON $1.4T FARM BILL",
-      "opening_review": {"mode": "dialogue", "context": "TRUMP ON $1.4T FARM BILL", "payoff": "He jokes that he never heard the reported trillion-dollar figure."},
+      "opening_review": {
+        "mode": "dialogue",
+        "context": "TRUMP ON $1.4T FARM BILL",
+        "payoff": "He jokes that he never heard the reported trillion-dollar figure."
+      },
       "date_context": "DEC 23 • MAR-A-LAGO",
       "end_context": "A $1.4 TRILLION JOKE",
       "facts_source": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
@@ -1743,7 +1751,11 @@
       },
       "context": "NASA MOVES A 780-LB PUMP",
       "editorial_veto": "Luis rejected delivered run 458: confusing opening and boring footage; nearly 22 seconds of one indistinct dark pump angle. Do not reissue this interval.",
-      "opening_review": {"mode": "action", "context": "NASA MOVES A 780-LB PUMP", "payoff": "Later same-day footage shows the failed pump stowed."},
+      "opening_review": {
+        "mode": "action",
+        "context": "NASA MOVES A 780-LB PUMP",
+        "payoff": "Later same-day footage shows the failed pump stowed."
+      },
       "date_context": "DEC 27 • ISS SPACEWALK",
       "end_context": "LATER: PUMP SAFELY STOWED",
       "facts_source": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
@@ -2160,6 +2172,116 @@
               "pixels_b64": "OUZNTkNCQkhcODpBQEA+QEBBQUFDRERGSEZDRkxKTiBLUk5PWFhZcVNOVVNOT1BSU1NTVVdWVVJUXFtWXm9eI0RLSUpYjIA5U1lVT05QT05NTE5RUE1MTEtMVmBlXlklSU5ZfnF6Zm1lZ29dUlFRU1ZUUFBRUFBQUlxkVmBuaSBGSk9sUEVrfmdZY21mYWZtY1NQUlJPTU1WV0xMUlpgIVNUS3iFnL62VUZmiYl4cWNUSElIVWJRVkRMTVBRXW4qbHJSXlpaUEouR1htm5xsWk1QVltVV2tqc1hOUFRifSZ3pYpkYVdNP094gpPBxMSrcFNfioVxgIyAf3xbSy0wCYCPZlJgWk1GTU9lstbVs2Rpb3R2hpaBh3pjdH52RTMYZWRMSE1MSUxRVKDVz9CiP1WlcnB/k5KdhYd3cmpONh5EUlBQUlhXUEx009PVz3sfarKkprytoZVnezomUUYeBz9QU1JVYlZRT0tWbH1/Ty9gbIiXj4hrZ0YuLx0SEycIPkhFUE1RbmVOTEROTEpHV3JoXkNTUD9EMhgXExkmKw9KV2pkY3qRmHBZSlNRUEpqZl1PY4ZLMS4jITE4J0otC2OPh42dnaGbaGJscXFuX2NlVlhoWTZVPhkjOTQXMVwua4ymuJl+g2ppa2VecHVrbIVyXlNPTU1eRzo4Oi9DZSqw1qGMgmBgX2RncmNbU2Rnfndpa1lVSYakaodeWjsnGIKahIqKkJKPinuXmYV1aWlqYV1daGZTm66JmZFXMB4P"
             }
           ]
+        }
+      ]
+    },
+    {
+      "provider": "DVIDS verified editorial",
+      "format": "action_story",
+      "title": "Coast Guard lifts fisherman to safety 70 miles offshore",
+      "description": "On December 12, 2026, a Coast Guard helicopter crew airlifted an unconscious crew member from a fishing vessel about 70 miles west of Sand Key, Florida. The original video shows the basket rising toward the helicopter. The man was transferred to a Tampa hospital.",
+      "creator": "U.S. Coast Guard Southeast, via DVIDS",
+      "attribution_url": "https://www.dvidshub.net/video/1033056/coast-guard-air-station-clearwater-aircrew-conducts-medical-evacuation-crew-member-aboard-fishing-vessel-approximately-70-miles-west",
+      "embed_url": "https://www.dvidshub.net/video/embed/1033056",
+      "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112214232/DOD_112214232-1920x1080-9000k.mp4",
+      "license": "Public domain (DVIDS item rights notice; editorial review required)",
+      "license_url": "https://www.dvidshub.net/about/copyright",
+      "rights_checked_on": "2026-12-27",
+      "recorded_on": "2026-12-12",
+      "size_bytes": 58230020,
+      "duration_seconds": 52.126667,
+      "source_sha256": "4535db55e59cab449d474884d9522455daa6ddc9701193e1be543541521beecd",
+      "curated_category": "world_news",
+      "source_group": "dvids:coast-guard-southeast",
+      "source_audio_verified": "effectively silent (-91 dB peak; decoded original audio has no audible speech or music)",
+      "opening_title": "70 MILES OFFSHORE: RESCUE",
+      "facts": {
+        "f1": "An unconscious crew member was on a fishing vessel around 70 miles west of Sand Key, Florida.",
+        "f2": "A Clearwater Coast Guard helicopter crew conducted the evacuation on December 12, 2026.",
+        "f3": "The footage shows the rescue basket rising from below the helicopter toward the open door.",
+        "f4": "The actual crew guide the basket to the helicopter.",
+        "f5": "The man was transferred to a Tampa hospital for further care."
+      },
+      "story_arc": {
+        "setup": [
+          "s01"
+        ],
+        "development": [
+          "s02",
+          "s03"
+        ],
+        "resolution": [
+          "s04",
+          "s05"
+        ],
+        "visible_setup": "The actual fishing vessel seen from the rescue aircraft.",
+        "visible_development": "The rescue basket rises out over the sea and approaches the aircraft door.",
+        "visible_resolution": "The crew physically guide the basket into the aircraft; the hospital transfer is attributed."
+      },
+      "duration_window": [
+        16,
+        25
+      ],
+      "scenes": [
+        {
+          "id": "s01",
+          "start": 0.2,
+          "end": 5.4,
+          "focus": [
+            0.5,
+            0.49
+          ],
+          "claim_id": "f1",
+          "narration": "Seventy miles offshore, a fisherman was found unconscious.",
+          "visual": "Original thermal view of the actual fishing vessel."
+        },
+        {
+          "id": "s02",
+          "start": 9.0,
+          "end": 14.5,
+          "focus": [
+            0.53,
+            0.56
+          ],
+          "claim_id": "f2",
+          "narration": "A Coast Guard helicopter responded off the Florida coast.",
+          "visual": "Original view of the rescue crew looking down to the water."
+        },
+        {
+          "id": "s03",
+          "start": 19.8,
+          "end": 25.3,
+          "focus": [
+            0.53,
+            0.55
+          ],
+          "claim_id": "f3",
+          "narration": "Watch the rescue basket rise toward the hovering helicopter.",
+          "visual": "Original basket clearly ascending toward the aircraft."
+        },
+        {
+          "id": "s04",
+          "start": 30.4,
+          "end": 35.9,
+          "focus": [
+            0.48,
+            0.57
+          ],
+          "claim_id": "f4",
+          "narration": "The crew reaches out and guides the basket inside.",
+          "visual": "Actual crew receives the approaching basket."
+        },
+        {
+          "id": "s05",
+          "start": 41.5,
+          "end": 47.0,
+          "focus": [
+            0.42,
+            0.55
+          ],
+          "claim_id": "f5",
+          "narration": "He was then taken to a hospital in Tampa.",
+          "visual": "Basket at door, crew handles it; no invented hospital shot."
         }
       ]
     }

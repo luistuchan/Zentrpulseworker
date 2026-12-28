@@ -38,6 +38,10 @@ def validate_recipe(media, api):
     if record.get('editorial_veto'):
         raise api.Hold('Action story rejected in actual finished-video editorial review')
     scenes = record.get('scenes', [])
+    # Explicit opening text is factual, bounded and rendered from frame one.
+    title=record.get('opening_title')
+    if title is not None and (not isinstance(title,str) or not 4<=len(title.split())<=10 or len(title)>60 or any(c in title for c in '{}\n\r')):
+        raise api.Hold('Action opening needs a short, specific factual context title')
     arc=record.get('story_arc',{})
     phases=[arc.get(k) for k in ('setup','development','resolution')]
     if (not all(isinstance(part,list) and part for part in phases)
@@ -381,6 +385,13 @@ def render_verified(entry, record, source, folder, target, *, api):
         else:
             api.captions(scene['narration'],secs,subs)
         clipper.append_nonendorsement(subs,secs,api,disclaimer)
+        if scene['id']==scenes[0]['id'] and record.get('opening_title'):
+            title=record['opening_title']
+            if not 4<=len(title.split())<=10 or len(title)>60 or any(c in title for c in '{}\n\r'):
+                raise api.Hold('Action opening needs a short, specific factual context title')
+            with subs.open('a') as f:
+                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,'+r'{\an8\pos(540,240)\fs56\bord4}'+title+'\n')
+                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,'+r'{\an8\pos(540,315)\fs39\bord3}'+record['recorded_on']+' • ORIGINAL FOOTAGE\n')
         if silent_film and scene['id']==scenes[0]['id']:
             with subs.open('a') as f:
                 f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,{{\\an8\\pos(540,285)\\fs48\\bord3}}{record["context_title"]}\n')
@@ -428,7 +439,7 @@ def render_verified(entry, record, source, folder, target, *, api):
     if not lower <= quality['duration_seconds'] <= upper or abs(quality['duration_seconds']-target_duration)>.5:
         partial.unlink(missing_ok=True)
         raise api.Hold('Action output duration does not match its measured narration')
-    quality.update(scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
+    quality.update(opening_title=record.get('opening_title'),scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
                    natural_narration_seconds=round(target_duration,3),duration_window=record['duration_window'],
                    audio_modes=modes,original_audio_seconds=round(sum(n for (_,n),mode in zip(timings,modes) if mode=='original'),3),
                    exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual setup and intentionally silent original film action; no soundtrack' if silent_film else 'factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
@@ -478,6 +489,7 @@ def verify_delivery_manifest(review, api):
                     and review.get('editorial_category')==record['curated_category']
                     and editor.get('status')=='passed' and editor.get('facts')==record['facts']
                     and plan.get('title')==record['title'] and plan.get('description')==record['description'] and plan.get('scenes')==record['scenes']
+                    and quality.get('opening_title')==record.get('opening_title')
                     and quality.get('exact_source_footage') is True and quality.get('decode')=='passed' and quality.get('dimensions')==[1080,1920]
                     and len(durations)==len(frames)==len(record['scenes']) and all(1.3<=n<=5.5 for n in durations)
                     and quality.get('duration_window')==record['duration_window']
