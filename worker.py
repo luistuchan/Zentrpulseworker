@@ -524,7 +524,7 @@ class Budget:
 
 
 def ai(prompt, budget, image_path=None, response_schema=None, request_allowed=None,
-       allowance_error='Stock footage review allowance reached for this draft; saved progress'):
+       allowance_error='Stock footage review allowance reached for this draft; saved progress', video_path=None):
     # No code can detect whether the user's Google Cloud account has billing enabled.
     if os.getenv('FREE_TIER_CONFIRMED') != '1':
         raise Hold('Confirm the API project is free-tier before enabling AI: FREE_TIER_CONFIRMED=1')
@@ -541,6 +541,11 @@ def ai(prompt, budget, image_path=None, response_schema=None, request_allowed=No
             parts.append({'text': f'Candidate {index}'})
         parts.append({'inlineData': {'mimeType': 'image/jpeg',
                                     'data': base64.b64encode(Path(image).read_bytes()).decode()}})
+    if video_path is not None:
+        video=Path(video_path)
+        if video.suffix.lower()!='.mp4' or not 10_000<=video.stat().st_size<=10_000_000:
+            raise Hold('AI inline video must be a bounded encoded MP4')
+        parts.append({'inlineData': {'mimeType':'video/mp4','data':base64.b64encode(video.read_bytes()).decode()}})
     config = {'temperature': .15, 'maxOutputTokens': 8000,
               'responseMimeType': 'application/json'}
     if response_schema is not None:
@@ -789,7 +794,17 @@ def review_guidance(entry, state):
         selected = feedback.get('tags', [])
         if isinstance(selected, list):
             tags.update(tag for tag in selected if isinstance(tag, str) and tag in rules)
-    return [guidance for tag, guidance in rules.items() if tag in tags]
+    guidance=[guidance for tag, guidance in rules.items() if tag in tags]
+    import final_editor
+    # Model feedback is not a command and cannot change source rights or facts.
+    # Use only a stable editorial category failure enum as guidance.
+    recent=[j for j in state['jobs'].values() if isinstance(j.get('final_editor_feedback'),dict)]
+    recent.sort(key=lambda j:j.get('last_attempt_at',''),reverse=True)
+    for j in recent[:12]:
+        for check in j['final_editor_feedback'].get('failed_checks',[]):
+            rule=final_editor.GUIDANCE.get(check)
+            if rule and rule not in guidance:guidance.append(rule)
+    return guidance
 
 
 def production_failure_guidance(entry, state):
@@ -2570,6 +2585,9 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                         review = load(folder / 'review.json', {})
                         if not (folder / 'video.mp4').is_file() or review.get('video_sha256') != digest(folder / 'video.mp4'):
                             raise Hold('Completion record has no matching review-ready MP4')
+                        if os.getenv('PULSE_FINAL_EDITOR_REQUIRED','0')=='1':
+                            import final_editor
+                            final_editor.review_export(job,folder/'review.json',folder/'video.mp4',budget,__import__(__name__))
                         completed.append(job['id'])
                         if presidential_title(job.get('title')):
                             job['editorial_category']='president'
@@ -3211,7 +3229,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                           'embedded non-English subtitles', 'timestamped transcript with at least ten words',
                           'source preflight requires original audio/video', 'needs video and its original audio',
                           'requires visible human presence', 'generic gameplay', 'Editorial gate: no worthwhile excerpt',
-                           'Editorial gate: administrative', 'Editorial gate: no specific standalone hook')
+                           'Editorial gate: administrative', 'Editorial gate: no specific standalone hook', 'Final editor rejected:')
     used_items.update(j.get('media', {}).get('attribution_url') for j in state['jobs'].values()
                       if j.get('content_type') == 'clipper' and j.get('status') == 'HOLD'
                       and any(reason.lower() in str(j.get('blocker', '')).lower() for reason in content_rejections))
@@ -3312,6 +3330,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                 raise Hold('Local fallback has no matching review-ready MP4')
             review['editorial_category'] = family
             atomic_json(folder / 'review.json', review)
+            import final_editor
+            final_editor.review_export(job,folder/'review.json',folder/'video.mp4',budget,api)
             info['completed_ids'].append(job_id)
             info['local_editorial_category'] = family
             info['local_fallback'] = 'review_ready'

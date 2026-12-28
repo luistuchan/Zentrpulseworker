@@ -1,12 +1,9 @@
 name: ZENTR Pulse Production
 
 on:
-  schedule:
-    # Watchdog only: normal production is chained on completion.
-    - cron: '2,12,22,32,42,52 * * * *'
-  push:
-    branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'official_media.py', 'nasa_hls.py', 'official_range.py', 'telegram_delivery.py', 'production_notice.py', 'caption_policy.py', 'speech_integrity.py', 'exchange_story.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/official-reviewed/**', 'assets/music_trends.json', 'tests/**']
+  # PAUSED by Luis: no automatic production until every relevant category
+  # has dependable verified original footage. Preserve the manual definition,
+  # but even a stale dispatcher must not start a production job.
   workflow_dispatch:
     inputs:
       retry_job:
@@ -34,8 +31,8 @@ concurrency:
 
 jobs:
   process-videos:
-    # Explicit nonempty default prevents an unset flag from being treated as disabled.
-    if: ${{ github.event_name != 'schedule' || format('flag:{0}', vars.PULSE_AUTORUN || '1') != 'flag:0' }}
+    # User requested no further production while expanding sources.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -79,10 +76,16 @@ jobs:
       - name: Restore authoritative queue state
         run: |
           mkdir -p state
-          if git ls-remote --exit-code --heads origin pulse-state >/dev/null 2>&1; then
-            git fetch origin pulse-state --depth=1
-            git show FETCH_HEAD:queue.json > state/queue.json
-          fi
+          # A transient ls-remote failure is not proof the branch is absent.
+          # The established authoritative queue is required before any rendering.
+          for attempt in 1 2 3; do
+            if git fetch --depth=1 origin refs/heads/pulse-state; then break; fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep "$attempt"
+          done
+          git rev-parse FETCH_HEAD > state/pulse-state-base.txt
+          git show FETCH_HEAD:queue.json > state/queue.json
+          test -s state/queue.json
           if git ls-remote --exit-code --heads origin pulse-music-trends >/dev/null 2>&1; then
             git fetch origin pulse-music-trends --depth=1
             if git cat-file -e FETCH_HEAD:assets/music_trends.json; then
@@ -123,6 +126,7 @@ jobs:
           MAX_AI_CALLS_PER_RUN: '32'
           MAX_CANDIDATES_PER_RUN: '5'
           PULSE_DEFER_SCIENCE: '1'
+          PULSE_FINAL_EDITOR_REQUIRED: '1'
           MAX_YOUTUBE_SEARCHES: '18'
           MAX_PEXELS_SEARCHES: '96'
           MAX_PIXABAY_SEARCHES: '72'
@@ -140,6 +144,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || vars.TELEGRAM_CHAT_ID }}
+          PULSE_FINAL_EDITOR_REQUIRED: '1'
         if: ${{ !cancelled() }}
         run: |
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)" || { echo 'Stale production revision; refusing delivery.'; exit 1; }
@@ -167,14 +172,15 @@ jobs:
         if: always()
         run: |
           if [ ! -s state/queue.json ]; then exit 0; fi
-          if git ls-remote --exit-code --heads origin pulse-state >/dev/null 2>&1; then
-            git fetch origin pulse-state --depth=1
-            git worktree add --detach .state-persist FETCH_HEAD
-          else
-            git worktree add --detach .state-persist HEAD
-            git -C .state-persist checkout --orphan pulse-state
-            git -C .state-persist rm -rf .
-          fi
+          if [ ! -s state/pulse-state-base.txt ]; then exit 1; fi
+          for attempt in 1 2 3; do
+            if git fetch --depth=1 origin refs/heads/pulse-state; then break; fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep "$attempt"
+          done
+          # Refuse to overwrite a newer queue or duplicate a confirmed delivery.
+          test "$(git rev-parse FETCH_HEAD)" = "$(cat state/pulse-state-base.txt)" || { echo 'Authoritative queue changed; retain checkpoint artifact for safe reconciliation.'; exit 1; }
+          git worktree add --detach .state-persist FETCH_HEAD
           cp state/queue.json .state-persist/queue.json
           git -C .state-persist config user.name 'ZENTR Pulse Worker'
           git -C .state-persist config user.email 'pulse-worker@users.noreply.github.com'
@@ -253,7 +259,7 @@ jobs:
 
   continue-production:
     needs: process-videos
-    if: ${{ always() && !cancelled() }}
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:

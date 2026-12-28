@@ -1,0 +1,67 @@
+name: Recover Pulse delivery 461
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/recover-pulse-state-461.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: zentr-pulse-production
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Restore confirmed receipt, never resend
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download 52206195616 --repo "$GITHUB_REPOSITORY" --name pulse-state-461 --dir /tmp/confirmed-461
+          for attempt in 1 2 3; do
+            if git fetch --depth=1 origin refs/heads/pulse-state; then break; fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep "$attempt"
+          done
+          git worktree add --detach /tmp/state-repair FETCH_HEAD
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          current=Path('/tmp/state-repair/queue.json')
+          recovered=Path('/tmp/confirmed-461/queue.json')
+          c=json.loads(current.read_text())
+          r=json.loads(recovered.read_text())
+          sha='4a961fb508e04a609243ffca397dc052c6b1609a894cdd778d645aff343687f7'
+          job='6ba3fa4d035435e0'
+          matches=[(k,v) for k,v in r['telegram_deliveries'].items() if v.get('message_id')==239 and v.get('video_sha256')==sha and v.get('status')=='DELIVERED']
+          assert len(matches)==1 and r['jobs'][job]['video_sha256']==sha and r['jobs'][job]['status']=='REVIEW_REQUIRED'
+          key,receipt=matches[0]
+          if c['telegram_deliveries'].get(key)==receipt:
+              print('Confirmed receipt already recorded.')
+              raise SystemExit(0)
+          # A full snapshot is safe only if every current job and prior receipt
+          # is identical, and the recovered run is actually newer.
+          if (all(r['jobs'].get(k)==v for k,v in c['jobs'].items())
+              and all(r['telegram_deliveries'].get(k)==v for k,v in c['telegram_deliveries'].items())
+              and r['last_run']['started_at']>c['last_run']['started_at']):
+              current.write_bytes(recovered.read_bytes())
+          else:
+              assert key not in c['telegram_deliveries'] and (job not in c['jobs'] or c['jobs'][job].get('video_sha256')==sha)
+              c['telegram_deliveries'][key]=receipt
+              c['jobs'][job]=r['jobs'][job]
+              current.write_text(json.dumps(c,indent=2,ensure_ascii=False)+'\n')
+          print('Restored exact confirmed Telegram receipt 239, no media upload.')
+          PY
+          git -C /tmp/state-repair config user.name 'ZENTR Pulse Worker'
+          git -C /tmp/state-repair config user.email 'pulse-worker@users.noreply.github.com'
+          git -C /tmp/state-repair add queue.json
+          if ! git -C /tmp/state-repair diff --cached --quiet; then
+            git -C /tmp/state-repair commit -m 'Recover confirmed Telegram receipt 239 from run 461'
+            git -C /tmp/state-repair push origin HEAD:refs/heads/pulse-state
+          fi

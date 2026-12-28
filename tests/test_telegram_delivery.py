@@ -29,6 +29,24 @@ class TelegramDeliveryTests(unittest.TestCase):
                 self.assertEqual(tg.deliver(state), 0)
                 self.assertEqual(send.call_count, 1)
 
+    def test_required_final_video_editor_cannot_be_bypassed_by_script_checks(self):
+        import final_editor
+        from test_final_editor import result
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);video=root/'output'/'draft'/'video.mp4';video.parent.mkdir(parents=True);video.write_bytes(b'fixture')
+            sha=tg.w.digest(video)
+            review={'status':'REVIEW_REQUIRED','editorial_gate_version':tg.w.EDITORIAL_GATE_VERSION,'automated_editorial_check':{'pass':True,'issues':[]},'video_sha256':sha,'quality':{'duration_seconds':20}}
+            state={'jobs':{}}
+            with patch.dict(os.environ,{'TELEGRAM_BOT_TOKEN':'1:test','TELEGRAM_CHAT_ID':'2','PULSE_FINAL_EDITOR_REQUIRED':'1'}),patch.object(tg.w,'OUTPUT',root/'output'),patch.object(tg.w,'STATE',root/'state'),patch.object(tg.w,'framing_quality'),patch('speech_integrity.verified',return_value=True),patch.object(tg,'upload',return_value={'ok':True,'result':{'message_id':7,'video':{'width':1080,'height':1920}}}) as send:
+                tg.w.atomic_json(video.parent/'review.json',review)
+                with self.assertRaisesRegex(tg.w.Hold,'Final video/audio editor'):
+                    tg.deliver(state)
+                send.assert_not_called()
+                review['final_editor_review']={'version':final_editor.VERSION,'method':'complete encoded video and audio proxy','video_sha256':sha,'proxy_sha256':'b'*64,'pass':True,'result':result()}
+                tg.w.atomic_json(video.parent/'review.json',review)
+                self.assertEqual(tg.deliver(state),1)
+                send.assert_called_once()
+
     def test_old_review_cannot_bypass_editorial_gate(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

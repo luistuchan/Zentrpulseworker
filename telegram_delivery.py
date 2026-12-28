@@ -243,6 +243,10 @@ def deliver(state):
         if not speech_integrity.verified(review):
             problems.append('Final rendered speech integrity missing or failed; regenerate before delivery')
             continue
+        import final_editor
+        if (os.getenv('PULSE_FINAL_EDITOR_REQUIRED','0')=='1' or review.get('final_editor_required') is True) and not final_editor.verified(review):
+            problems.append('Final video/audio editor has not passed the actual encoded draft')
+            continue
         caption, replies = post_caption(review, review_path.parent / 'caption.txt')
         music_note = soundtrack.review_note(review.get('soundtrack'))
         if music_note:

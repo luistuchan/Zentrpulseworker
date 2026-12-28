@@ -13,6 +13,8 @@ concurrency:
 
 jobs:
   process-videos:
+    # User requested no new production while source coverage is incomplete.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
