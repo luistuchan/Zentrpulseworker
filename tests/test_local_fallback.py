@@ -478,3 +478,21 @@ class LocalFallbackTests(unittest.TestCase):
         self.assertEqual(s['jobs']['good']['status'],'WAITING')
         self.assertEqual(s['jobs']['good']['prior_undelivered_draft']['video_sha256'],'old-good')
         self.assertEqual(s['jobs']['uncertain']['status'],'REVIEW_REQUIRED')
+    def test_new_exact_long_staged_source_reaches_exchange_renderer(self):
+        import exchange_story
+        source = next(r for r in public_media.dvids_catalog() if r.get('official_video_id')=='OM8uxnfCqwo')
+        previous = next(r for r in public_media.dvids_catalog() if r.get('official_video_id')=='9YoC172HTyA')
+        s=state()
+        s['jobs']['prior']={'category':'local_fallback','editorial_category':'president',
+                            'status':'REVIEW_REQUIRED','media':previous,'video_sha256':'prior-hash',
+                            'completed_at':datetime.now(timezone.utc).isoformat()}
+        s['telegram_deliveries']={'prior':{'status':'DELIVERED','message_id':223,'video_sha256':'prior-hash'}}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w,'STATE',Path(tmp)), \
+             patch.object(public_media,'verified_dvids_candidates',return_value=iter([source])), \
+             patch.object(public_media,'discover',return_value=iter([])), \
+             patch.object(exchange_story,'render',side_effect=w.Hold('fixture')) as render:
+            self.assertTrue(w.local_fallback_eligible(source))
+            w.produce_local_fallback(s,30,time.monotonic()+60,api=w,max_attempts=1)
+            render.assert_called_once()
+            self.assertEqual(len(s['last_run']['attempted_ids']),1)
+            self.assertEqual(s['last_run']['local_fallback_diagnostics']['metadata_rejected'],0)

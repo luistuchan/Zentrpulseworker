@@ -2891,8 +2891,21 @@ def local_fallback_rejection_reason(media, query=''):
         return 'trend_source_not_current'
     provider = media.get('provider')
     seconds = public_media.media_seconds(media.get('duration_seconds'))
+    duration_ok = seconds is None or 20 <= seconds <= 1200
+    # For an exact verified staged range, the upstream event duration is
+    # metadata, not the render length or download size. The approved source
+    # range must still satisfy its own full recipe and independent gates.
+    if media.get('bounded_source') is True and media.get('staged_source') and public_media.verified_commons_exchange(media):
+        import official_range
+        try:
+            from types import SimpleNamespace
+            recipe = official_range.validate(media, SimpleNamespace(Hold=Hold))
+            span = recipe['source_range']['end'] - recipe['source_range']['start']
+            duration_ok = official_range.minimum_reviewed_span(recipe) <= span <= 30
+        except Hold:
+            return 'invalid_reviewed_source_range'
     if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media))
-            or (seconds is not None and not 20 <= seconds <= 1200)):
+            or not duration_ok):
         return 'language_audio_or_duration'
     license_value = media.get('license_url') or media.get('license')
     url = str(media.get('source_url') or '')
@@ -3212,8 +3225,11 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         if family in excluded_categories:
             return False
         stats['discovered'] += 1
-        if not local_fallback_eligible(media, query):
+        rejection = local_fallback_rejection_reason(media, query)
+        if rejection:
             stats['metadata_rejected'] += 1
+            reasons=stats.setdefault('metadata_rejection_reasons',{})
+            reasons[rejection]=reasons.get(rejection,0)+1
             return False
         url = media['source_url']
         if url in seen or rejected_item(media):

@@ -163,11 +163,15 @@ class ApprovedRange(unittest.TestCase):
         self.assertEqual(o.minimum_reviewed_span(self.r),16)
         self.assertLess(r['source_range']['end'],16)
         self.assertTrue(r['complete_joke'])
+        self.assertTrue(w.local_fallback_eligible(r))
+        self.assertIsNone(w.local_fallback_rejection_reason(r))
+        self.assertFalse(w.local_fallback_eligible({**r,'staged_source':{**r['staged_source'],'sha256':'0'*64}}))
         path=Path(o.__file__).resolve().parent/r['staged_source']['path']
         self.assertTrue(o.frame_proof(r,path,w)['pass'])
         unstaged={k:v for k,v in r.items() if k!='staged_source'}
         with patch.object(p,'dvids_catalog',return_value=[unstaged]):
             self.assertFalse(p.verified_commons_exchange(unstaged))
+            self.assertFalse(w.local_fallback_eligible(unstaged))
 
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
