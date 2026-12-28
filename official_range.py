@@ -98,7 +98,7 @@ def minimum_reviewed_span(r):
 def validate(media, api):
     r = next((x for x in public_media.dvids_catalog() if x.get('bounded_source') is True
               and all(media.get(k)==v for k,v in x.items())),None)
-    if not r or not public_media.verified_commons_exchange(r) or r.get('editorial_veto'):
+    if not r or not public_media.verified_editorial_exchange(r) or r.get('editorial_veto'):
         raise api.Hold('Official range requires exact reviewed catalog record')
     try:
         a,b=r['absolute_source_range']['start'],r['absolute_source_range']['end']
@@ -110,19 +110,43 @@ def validate(media, api):
         words=r['transcript_words']
         if len(words)<20 or not all(0<=w['start']<=w['end']<=span and w['word'] for w in words):
             raise ValueError()
-        if not .10<=words[0]['start']<=.35 or span-words[-1]['end']<.10:
+        nasa=public_media.verified_nasa_hls(r)
+        if not .10<=words[0]['start']<=(.70 if nasa else .35) or span-words[-1]['end']<.10:
             raise ValueError()
         if not all(len(r['story_arc'][k].split())>=5 for k in ('setup','development','resolution')):
             raise ValueError()
         shots=r['shots']
         if not 4<=len(shots)<=7 or abs(shots[0]['start'])>.001 or abs(shots[-1]['end']-span)>.001:
             raise ValueError()
+        cutaways=r.get('visual_cutaways',[])
+        if cutaways and not nasa:raise ValueError()
+        for c in cutaways:
+            ca,cb=c['absolute_source_range']['start'],c['absolute_source_range']['end']
+            if not (0<=ca<cb<=r['duration_seconds'] and 1.3<=cb-ca<=5.5 and len(c['source_segments'])<=2 and
+                    all(re.fullmatch(r'master_1080_[0-9]+[.]ts',x) for x in c['source_segments']) and
+                    len(c['frame_references'])>=2 and all(0<x['at']<cb-ca and len(base64.b64decode(x['pixels_b64'],validate=True))==576 for x in c['frame_references'])):
+                raise ValueError()
+            staged=c['staged_source']
+            if not re.fullmatch(r'assets/official-reviewed/[A-Za-z0-9_-]+[.]mp4',staged['path']) or not re.fullmatch(r'[a-f0-9]{64}',staged['sha256']) or not 32768<=staged['size_bytes']<=10_000_000:
+                raise ValueError()
         for i,s in enumerate(shots):
             w,h,x,y=s['crop']
-            if not (1.3<=s['end']-s['start']<=5.5 and 430<=w<=600 and 768<=h<=864
-                    and abs(w/h-9/16)<.005 and x>=0 and y>=0 and x+w<=1920 and y+h<=880
+            wide=nasa and s.get('mode')=='wide_context'
+            if wide:
+                # Keep both astronaut and pump visible; 60%+ foreground height.
+                crop_ok=850<=w<=1000 and 1000<=h<=1080 and h/w>=1.06
+            elif nasa:
+                crop_ok=430<=w<=608 and 768<=h<=1080 and abs(w/h-9/16)<.005
+            else:
+                crop_ok=430<=w<=600 and 768<=h<=864 and abs(w/h-9/16)<.005
+            if not (1.3<=s['end']-s['start']<=5.5 and crop_ok
+                    and x>=0 and y>=0 and x+w<=1920 and y+h<=(1080 if nasa else 880)
                     and s['subject']):
                 raise ValueError()
+            if 'cutaway' in s:
+                c=cutaways[s['cutaway']]
+                if abs(c['absolute_source_range']['end']-c['absolute_source_range']['start']-(s['end']-s['start']))>.05 or not s.get('time_label'):
+                    raise ValueError()
             if i and (abs(shots[i-1]['end']-s['start'])>.001 or s['crop']==shots[i-1]['crop']):
                 raise ValueError()
         if r.get('staged_source'):
@@ -133,7 +157,7 @@ def validate(media, api):
                 raise ValueError()
         if len(r['frame_references'])<3 or not all(0<x['at']<span and len(base64.b64decode(x['pixels_b64'],validate=True))==576 for x in r['frame_references']):
             raise ValueError()
-    except (KeyError,ValueError,TypeError):
+    except (KeyError,ValueError,TypeError,IndexError):
         raise api.Hold('Official range lacks independently reviewed complete speech and framing') from None
     return r
 
@@ -142,6 +166,9 @@ def reverify(r,api):
     validate(r,api)
     # Independent official VideoObject ID / public domain / source date / exact
     # original byte identifier must still match. No headline-only approval.
+    if public_media.verified_nasa_hls(r):
+        import nasa_hls
+        return nasa_hls.reverify(r,api)
     return any(all(x.get(k)==r[k] for k in ('official_video_id','official_url','source_url','attribution_url',
                   'recorded_on','upstream_sha1'))
                and x['source_size_bytes']==r['size_bytes']
@@ -244,6 +271,20 @@ def staged_capture(r,api):
     return path
 
 
+def verified_cutaway(c,api):
+    root=Path(__file__).resolve().parent;spec=c['staged_source'];path=root/spec['path']
+    if path.parent!=root/'assets'/'official-reviewed' or path.is_symlink() or not path.is_file() or path.stat().st_size!=spec['size_bytes'] or api.digest(path)!=spec['sha256']:
+        raise api.Hold('NASA cutaway asset absent or hash mismatch')
+    streams=api.probe(path)['streams']
+    if not any(x.get('codec_type')=='video' and (x.get('width'),x.get('height'))==(1920,1080) for x in streams) or any(x.get('codec_type')=='audio' for x in streams):
+        raise api.Hold('NASA cutaway must be exact original video only')
+    span=c['absolute_source_range']['end']-c['absolute_source_range']['start']
+    if abs(api.duration(path)-span)>.18:
+        raise api.Hold('NASA cutaway duration changed')
+    api.run(['ffmpeg','-v','error','-xerror','-i',str(path),'-map','0:v:0','-f','null','-'])
+    return path,frame_proof(c,path,api)
+
+
 def render(entry,target,*,api):
     r=validate(entry['media'],api)
     folder=api.WORK/entry['id'];folder.mkdir(parents=True,exist_ok=True)
@@ -284,6 +325,8 @@ def render_local(entry,r,source,folder,target,*,api):
         raise api.Hold('Reviewed original speech geometry or audio changed')
     with stage(api,'source frame fingerprint'):
         source_proof=frame_proof(r,source,api)
+    nasa=public_media.verified_nasa_hls(r)
+    cutaways=[verified_cutaway(c,api) for c in r.get('visual_cutaways',[])]
     watermark=folder/'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
     subs=folder/'range.ass'
@@ -296,10 +339,18 @@ def render_local(entry,r,source,folder,target,*,api):
     parts=[];pixel=[]
     for i,s in enumerate(r['shots']):
         w,h,x,y=s['crop'];part=folder/f'range-{i}.mp4'
+        video_source,start=source,s['start']
+        if 'cutaway' in s:video_source,start=cutaways[s['cutaway']][0],0
+        if s.get('mode')=='wide_context' and nasa:
+            render_filter=(f'crop={w}:{h}:{x}:{y},split=2[fg][bg];'
+                '[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=32:4[blur];'
+                '[fg]scale=1080:-2[front];[blur][front]overlay=(W-w)/2:(H-h)/2,setsar=1,fps=30')
+            filter_args=['-filter_complex_threads','2','-filter_complex',render_filter]
+        else:
+            filter_args=['-vf',f'crop={w}:{h}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1,fps=30']
         with stage(api,f'shot {i+1} encode'):
-            api.run(['ffmpeg','-v','error','-y','-ss',str(s['start']),'-i',str(source),
-                     '-t',str(s['end']-s['start']),'-an','-vf',
-                     f'crop={w}:{h}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1,fps=30',
+            api.run(['ffmpeg','-v','error','-y','-ss',str(start),'-i',str(video_source),
+                     '-t',str(s['end']-s['start']),'-an',*filter_args,
                      '-c:v','libx264','-threads:v','2','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',str(part)],timeout=180)
         with stage(api,f'shot {i+1} framing'):
             api.framing_quality(part)
@@ -329,10 +380,12 @@ def render_local(entry,r,source,folder,target,*,api):
         audio_proof=exchange_story.verified_source_audio(source,out,0,span,api,minimum_seconds=minimum_reviewed_span(r))
     q.update(source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=audio_proof,
              audio_edit='original continuous public-domain speech; no narration/music',caption_timing='reviewed word timestamps',
-             source_overlay_removed='reviewed source crops above promotional QR',brand_watermark='ZENTR logo at 30%')
+             source_overlay_removed='NASA editorial crop with credit retained' if nasa else 'reviewed source crops above promotional QR',
+             cutaway_frame_proofs=[proof for _,proof in cutaways],brand_watermark='ZENTR logo at 30%')
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':'verified_exchange',
             'bounded_source':True,'editorial_category':r['curated_category'],'video_sha256':api.digest(out),
-            'source_media_sha256':api.digest(source),'source_upstream_sha1':r['upstream_sha1'],
+            'source_media_sha256':api.digest(source),'source_upstream_sha1':r.get('upstream_sha1'),
+            'source_upstream_sha256':r.get('upstream_manifest_sha256'),
             'source_recipe_sha256':exchange_story.recipe_hash(r),'editorial_gate_version':api.EDITORIAL_GATE_VERSION,
             'generated_at':api.now(),'source_range':r['source_range'],'absolute_source_range':r['absolute_source_range'],
             'transcript_words':r['transcript_words'],'story_arc':r['story_arc'],'shots':r['shots'],
@@ -358,7 +411,8 @@ def verify(review,api):
         q=review['quality'];source=q['source_frame_proof'];audio=q['source_audio_proof'];diff=q['source_pixel_differences']
         span=r['source_range']['end']
         return bool(review['editorial_gate_version']==api.EDITORIAL_GATE_VERSION
-                    and review['source_upstream_sha1']==r['upstream_sha1']
+                    and review.get('source_upstream_sha1')==r.get('upstream_sha1')
+                    and review.get('source_upstream_sha256')==r.get('upstream_manifest_sha256')
                     and (not r.get('staged_source') or review['source_media_sha256']==r['staged_source']['sha256'])
                     and all(review[k]==r[k] for k in ('story_arc','shots','source_range','absolute_source_range','transcript_words'))
                     and review['plan']=={'title':r['title'],'description':r['description']}
@@ -368,6 +422,10 @@ def verify(review,api):
                     and source['pass'] is True and source['source_sha256']==review['source_media_sha256']
                     and len(source['mean_absolute_errors'])==len(r['frame_references'])
                     and max(source['mean_absolute_errors'])<=8
+                    and len(q.get('cutaway_frame_proofs',[]))==len(r.get('visual_cutaways',[]))
+                    and all(proof['pass'] is True and proof['source_sha256']==c['staged_source']['sha256']
+                            and len(proof['mean_absolute_errors'])==len(c['frame_references']) and max(proof['mean_absolute_errors'])<=8
+                            for proof,c in zip(q.get('cutaway_frame_proofs',[]),r.get('visual_cutaways',[])))
                     and len(diff)==len(r['shots'])-1 and sum(d>=12 for d in diff)>=2
                     and audio['pass'] is True and audio['video_sha256']==review['video_sha256']
                     and audio['source_start']==0 and audio['source_end']==span

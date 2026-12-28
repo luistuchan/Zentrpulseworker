@@ -1710,6 +1710,454 @@
         "size_bytes": 2775439
       },
       "complete_joke": true
+    },
+    {
+      "provider": "NASA+ verified mission editorial",
+      "format": "speech_exchange",
+      "bounded_source": true,
+      "title": "Astronauts move a 780-pound failed pump in space",
+      "description": "During the Dec. 27 ISS spacewalk, NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk removed a failed cooling pump. NASA commentary explains the size of the unit. Later in the same spacewalk, the failed pump was safely stowed. A third spacewalk is planned to complete the fluid connections.",
+      "creator": "NASA",
+      "official_url": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+      "official_video_id": "HTJjdMPllkQ",
+      "attribution_url": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/",
+      "source_url": "https://ntv1.akamaized.net/hls/live/2004905/spwalk122626/master_1080.m3u8",
+      "license": "Public domain (NASA original mission footage and commentary; informational editorial use, source credit, no endorsement)",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rights_checked_on": "2026-12-27",
+      "recorded_on": "2026-12-27",
+      "duration_seconds": 29042.88053,
+      "curated_category": "science",
+      "source_group": "NASA:official mission broadcast",
+      "has_audio": true,
+      "language": "en",
+      "absolute_source_range": {
+        "start": 16511.25,
+        "end": 16537.79
+      },
+      "source_range": {
+        "start": 0,
+        "end": 26.54
+      },
+      "context": "NASA MOVES A 780-LB PUMP",
+      "date_context": "DEC 27 • ISS SPACEWALK",
+      "end_context": "LATER: PUMP SAFELY STOWED",
+      "facts_source": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "story_arc": {
+        "setup": "An astronaut holds an enormous pump in orbit.",
+        "development": "Mission commentary explains the failure and hardware size.",
+        "resolution": "Later the failed pump is safely stowed."
+      },
+      "transcript_method": "Unprompted original mission commentary ASR on verified 1080p stream excerpt. First 600 ms silence and complete original words independently measured; confirmed actual name from NASA report. Direct 1080 source PCM to staged audio min .9993 across 52 active windows, no music.",
+      "transcript_words": [
+        {
+          "start": 0.6,
+          "end": 0.88,
+          "word": "And"
+        },
+        {
+          "start": 0.88,
+          "end": 1.02,
+          "word": "there"
+        },
+        {
+          "start": 1.02,
+          "end": 1.16,
+          "word": "is"
+        },
+        {
+          "start": 1.16,
+          "end": 1.26,
+          "word": "a"
+        },
+        {
+          "start": 1.26,
+          "end": 1.44,
+          "word": "great"
+        },
+        {
+          "start": 1.44,
+          "end": 1.76,
+          "word": "view"
+        },
+        {
+          "start": 1.76,
+          "end": 2.18,
+          "word": "of"
+        },
+        {
+          "start": 2.18,
+          "end": 2.52,
+          "word": "that"
+        },
+        {
+          "start": 2.52,
+          "end": 2.94,
+          "word": "full"
+        },
+        {
+          "start": 2.94,
+          "end": 3.98,
+          "word": "pump"
+        },
+        {
+          "start": 3.98,
+          "end": 4.5,
+          "word": "module"
+        },
+        {
+          "start": 4.5,
+          "end": 4.94,
+          "word": "in"
+        },
+        {
+          "start": 4.94,
+          "end": 5.06,
+          "word": "the"
+        },
+        {
+          "start": 5.06,
+          "end": 5.28,
+          "word": "hands"
+        },
+        {
+          "start": 5.28,
+          "end": 5.46,
+          "word": "of"
+        },
+        {
+          "start": 5.46,
+          "end": 5.68,
+          "word": "Anil"
+        },
+        {
+          "start": 5.68,
+          "end": 6.02,
+          "word": "Menon"
+        },
+        {
+          "start": 6.02,
+          "end": 6.18,
+          "word": "at"
+        },
+        {
+          "start": 6.18,
+          "end": 6.26,
+          "word": "the"
+        },
+        {
+          "start": 6.26,
+          "end": 6.46,
+          "word": "end"
+        },
+        {
+          "start": 6.46,
+          "end": 6.56,
+          "word": "of"
+        },
+        {
+          "start": 6.56,
+          "end": 6.72,
+          "word": "the"
+        },
+        {
+          "start": 6.72,
+          "end": 7.34,
+          "word": "robotic"
+        },
+        {
+          "start": 7.34,
+          "end": 7.68,
+          "word": "arm"
+        },
+        {
+          "start": 7.68,
+          "end": 9.16,
+          "word": "and"
+        },
+        {
+          "start": 9.16,
+          "end": 9.36,
+          "word": "again"
+        },
+        {
+          "start": 9.36,
+          "end": 9.8,
+          "word": "780"
+        },
+        {
+          "start": 9.8,
+          "end": 10.84,
+          "word": "pounds"
+        },
+        {
+          "start": 10.84,
+          "end": 11.46,
+          "word": "69"
+        },
+        {
+          "start": 11.46,
+          "end": 12.0,
+          "word": "inches"
+        },
+        {
+          "start": 12.0,
+          "end": 12.26,
+          "word": "by"
+        },
+        {
+          "start": 12.26,
+          "end": 12.62,
+          "word": "50"
+        },
+        {
+          "start": 12.62,
+          "end": 13.08,
+          "word": "by"
+        },
+        {
+          "start": 13.08,
+          "end": 13.66,
+          "word": "36"
+        },
+        {
+          "start": 13.66,
+          "end": 14.12,
+          "word": "a"
+        },
+        {
+          "start": 14.12,
+          "end": 14.5,
+          "word": "large"
+        },
+        {
+          "start": 14.5,
+          "end": 14.9,
+          "word": "piece"
+        },
+        {
+          "start": 14.9,
+          "end": 15.08,
+          "word": "of"
+        },
+        {
+          "start": 15.08,
+          "end": 15.38,
+          "word": "hardware"
+        },
+        {
+          "start": 15.38,
+          "end": 16.68,
+          "word": "that"
+        },
+        {
+          "start": 16.68,
+          "end": 16.82,
+          "word": "is"
+        },
+        {
+          "start": 16.82,
+          "end": 17.04,
+          "word": "being"
+        },
+        {
+          "start": 17.04,
+          "end": 17.54,
+          "word": "removed"
+        },
+        {
+          "start": 17.54,
+          "end": 18.2,
+          "word": "after"
+        },
+        {
+          "start": 18.2,
+          "end": 19.5,
+          "word": "this"
+        },
+        {
+          "start": 19.5,
+          "end": 19.98,
+          "word": "particular"
+        },
+        {
+          "start": 19.98,
+          "end": 20.36,
+          "word": "pump"
+        },
+        {
+          "start": 20.36,
+          "end": 20.84,
+          "word": "module"
+        },
+        {
+          "start": 20.84,
+          "end": 22.02,
+          "word": "would"
+        },
+        {
+          "start": 22.02,
+          "end": 23.48,
+          "word": "unexpectedly"
+        },
+        {
+          "start": 23.48,
+          "end": 24.08,
+          "word": "shut"
+        },
+        {
+          "start": 24.08,
+          "end": 24.38,
+          "word": "down"
+        },
+        {
+          "start": 24.38,
+          "end": 24.6,
+          "word": "on"
+        },
+        {
+          "start": 24.6,
+          "end": 24.84,
+          "word": "Monday"
+        },
+        {
+          "start": 24.84,
+          "end": 25.3,
+          "word": "December"
+        },
+        {
+          "start": 25.3,
+          "end": 26.26,
+          "word": "21st."
+        }
+      ],
+      "shots": [
+        {
+          "start": 0,
+          "end": 4.4,
+          "crop": [
+            1000,
+            1080,
+            590,
+            0
+          ],
+          "mode": "wide_context",
+          "subject": "Wide original view of astronaut and freed pump"
+        },
+        {
+          "start": 4.4,
+          "end": 8.2,
+          "crop": [
+            594,
+            1056,
+            570,
+            12
+          ],
+          "subject": "Astronaut maneuvering alongside pump"
+        },
+        {
+          "start": 8.2,
+          "end": 12.7,
+          "crop": [
+            594,
+            1056,
+            950,
+            12
+          ],
+          "subject": "Large extracted pump module"
+        },
+        {
+          "start": 12.7,
+          "end": 16.9,
+          "crop": [
+            960,
+            1080,
+            600,
+            0
+          ],
+          "mode": "wide_context",
+          "subject": "Astronaut and large module together for scale"
+        },
+        {
+          "start": 16.9,
+          "end": 21.5,
+          "crop": [
+            594,
+            1056,
+            870,
+            12
+          ],
+          "subject": "Original orbit view of the removed module"
+        },
+        {
+          "start": 21.5,
+          "end": 26.54,
+          "crop": [
+            594,
+            1056,
+            480,
+            12
+          ],
+          "cutaway": 0,
+          "time_label": "LATER: PUMP SAFELY STOWED",
+          "subject": "Later actual daylight view above Earth, pump stowed safely"
+        }
+      ],
+      "frame_references": [
+        {
+          "at": 1,
+          "pixels_b64": "QodPRXFJBwUICQoJBgkKBgUGAgMLJxQPFRk/UicZJicgQyRcdEoAAAkEBgkICAcIAwMFBwcYExcbM2ZTU0o+NhExG3CdbwoAAAcGBgkDAwYABAUEChAYICROZVZgVz8/ACcYPJSgeTkFAwUFAgcGAwACAgkPFyApMkteYF1cT0UBLy0PgZeokBQABQkGBwAABgIGDhQdKTRATlllaGhfVQcTKQBClqKSIA4ABAoAAAIDAgkSGiUxPkpXZnB5hXRrAwQeAxdjm6RaYw0AABRYAwECChMeKTdFW255kKSij3wAARQDAzJhoJttEQAImVxHDwUWHB8tO1S12dPR58ugiAABCgQAGDlmqYIQHH+Bi3EFNkY4JjFDVJXB6P3/7q2MCAMIDAEKLT1pnWWNtYCsBQ+ht7Goq7i3x7Wz4PncpI0CBQULBwAbMDtqgJ/GoB0AEX+dprTCxNHY0+/178iTeQACBQkCABMnKUFjbocyAAAehGl2fIiVp5uu///615VvAwADBAICARwiK0BMRgEAAByggoSQh42Ul9j/8e7OhHIIBQAEAgUAEB4ZKz5EFRxwa2h0YoOZm5KXifHXzaOWmAcBAAIHAgAFFBUWKy0hUY+GaiQgVHyNmJuA5JSJXWK1CgIABAQCAAAADRYcDgU2eZFeEQ8WeKOXj7NUKC0sLYgAAAEBBgEAAAUHBRIdGRAqVBkLDxdKZXVRORkgICIdPgAAAQAEBAEAAQ0KBQ8dGBQIAAcNFRMNFh0UExYXFxYV"
+        },
+        {
+          "at": 12,
+          "pixels_b64": "RIhPRXFIBwUJBwkJBgoJBgYIAwAIIQ4JDRA6TiITIiMiRCVfc0cAAAkFBwYICQcIBAYCBAURCg4TK2BRT0c6MhEyHHKfbwkAAAgHAgUEBAYCAgUGBAkOExhFYU9cUTs7ACgZPpikeTgFAgQKCgAHAwQCAgIIDRQbIz5XV1hWSkMBMzARhZuqkRQAAGBQSAQAAwMCBgsRGiMxPktcYWNbUwcWLQFGmqeUIA8AdolcAAIAAgMJDxcgLDtGVWFwf3VqAgQhBRhon6lbYAhsgn8AAAECAwkRGiY0QmBoeZukj30AAhoCBzhlop1sG4itgwAACQQKERAbKDRz0tXQ3dyujQIDEAYAKD5qrIVTr+FYAAUFEUxCJig5R2qmzur//8qSBwMLDwANMEJvn3KdwVExKgAisry2tLvNzdW2we/1uZEBBAcRBwAgMz9vgavRsrEbABeEoKm5xsbZ18z4+umqegACBA0CABYsLUdkfeu8FwAAKJNse4KHmKufvf/9+MN2AwAFCgICASEmMEVMmEYAAwApp5GQoJmcoZ3j/+nru3YFBQAIAwQAEiEbLUJNHBlzSCVqY36Hm6agl4v+y8ucqgEFAAIHAAAHFhcZLS8mT4xmMSYbYH+BmKObpMp5dUuPBgAAAwcEAAAADhggDwM2dIAuDwgScZKonoydLR0iHkUAAAECCAIAAAUIBRMeFRElSRoKCRA7SVxuTScTGRoaGQAAAQAFBQEAAQ8MBQ8eGRQKAgUJEA4DBg0UDRARERIQ"
+        },
+        {
+          "at": 23,
+          "pixels_b64": "QIJLQm5HBwQLCQkKBQkJBgcKCgIIGggCCAcwRRkLGBofPyFackcAAAgHBgcGBwcGBQUEAAAKBQcGIlhFR0AwKhAuGW2bbAgAAAgHBQMAAAIEBgIDAwIDCgo4V0NUSS8yACUWPJKedzUHAgEANDM1GwACBAUDBQkOEy5ISUxKPzsCLSoNfpSoihMAAABuUowdAAEDAwgJDxQdKDxKUlVPTAgSJwBBlKCRHw8ALJSDmggCBQcODQ4TGyYxPEtfdmliAQMaBBdgmqNYXRNho7OFAAYCCw8KDxYhLEJZXYObingAARMDAi5fn5hpGF+xwVQAAwUNCwcPFyE0m9DPztzBjwMCCQMAGTpoqIAkXJieQxAGCShUMiUqPUd8qc7t/+6dCAMGCQEKLj9smIe1tM6qaAUCPcC9u7rF2NbUrcnx1JUCBAQKBwAcMT9thcPm4E0MAgE+k6GrusjI4NLN+/nNgAADBQgCABUsL0hoh6m/OAgGAFaicIGFiZqsmsX//O+XAgAEBQICASAnMkhYWCMYCgAAULCYmaehoqOb6v7h5p0KAwADAgIAEyIdMkVQHh5ySgBDXYeHip6ppIiZ/7vCpAcDAAIGAQAGFxocMTIqUIVoARcZbZSFiJumlMKiZV1PCgUBBgMEAAABEBkhEAczZ3oOBgYMeZKRppmIdxEVFRgAAAEBBgEAAAYIBhUgGhQlRQcGCAs3PURYZUIWDREREQAAAAADBAEAAQ8MBxEeGRQHAAMIDgkAAAIHDAgKCQoK"
+        }
+      ],
+      "staged_source": {
+        "path": "assets/official-reviewed/HTJjdMPllkQ-1651125-1653779.mp4",
+        "sha256": "0a680226c5149345b03c9b83ee6341cf1e8d738cec8652c786ff97b82f6e6947",
+        "size_bytes": 8527859
+      },
+      "stream_master": "https://ntv1.akamaized.net/hls/live/2004905/spwalk122626/master.m3u8",
+      "upstream_manifest_sha256": "eddb4813311c002eb6eb87298c395339f3435e0cca1bb8e2726a3026077d7575",
+      "source_segments": [
+        "master_1080_01650.ts",
+        "master_1080_01651.ts",
+        "master_1080_01652.ts",
+        "master_1080_01653.ts"
+      ],
+      "event_title": "U.S. spacewalk 103",
+      "visual_cutaways": [
+        {
+          "absolute_source_range": {
+            "start": 19537.47,
+            "end": 19542.51
+          },
+          "source_segments": [
+            "master_1080_01952.ts",
+            "master_1080_01953.ts"
+          ],
+          "staged_source": {
+            "path": "assets/official-reviewed/HTJjdMPllkQ-1953747-1954251.mp4",
+            "sha256": "cb9cd5d97d387d708a7cf1d9147773498059187195ee3440a9bdb7b03a3f704c",
+            "size_bytes": 444699
+          },
+          "frame_references": [
+            {
+              "at": 1,
+              "pixels_b64": "OENHSkJAQUlbODpBQD9AQEBAQEJERUZGR0dDRElJTSBLVE5OWFtccVNPVlRPUFFSU1NTVFZWVFFUWltXXm5fI0VNSUtTh4I7VlxcUk5OTk5OTk5RUE1MTUxMVF5mYlskTlFaf3J4YmhrY29jVVRTWFtWUVFQTk9PUVtkVV9sbh9JS1BtUUVleWJVX29zaGtyZFBQUFRUT1FWVkxNUVVaIFRqSnWCnL62VkRhhIh+allOS0hIUl9RV0ZMTlFSXG0qYottaGFfU0ktQk5ekpVqYFRRWF1ZVmxpcllPUVNifSd2pJdrZWNUQU53hJPBw8Wuc1hhioNxf4x+f3xbTy4vCXuHXUlQU0pJTlJlstfWs2NrcnV2hpaBh3ljdH93RTQYU1xRTE5RTU5PUqDV0NCiQFakcnB/k5GchYd3cmtONh4/TlJSUF1fUUtz09TV0HwfarKkprytoZRoezomUkYeBztLTE9SUlVfTUtWa31/TzBeaoqXkIhsZ0cuLx0TEyYIQ01KWE9bfYtrT0NOTEpHV25hWkZVUj9EMhgYFBkmJw1Xd4eCh5aUrH9aSVRRUElmZ1lLYINKMC0jIDA3J0kqC195iZyoiI9/aWZrbG5rWFlfVlloWjZVPxkiOTMXMFsvi8zFoJ9yZ2VlbV5WcHJqbH91YlZPTE9xRzo1OjFCZSqxwG9WXlxYWWFfcWNbVGVnf3dpa1lUWaKmc4FfWTsoGIGSg4yNkY+Oh3aYm4V1aGhqYV1caGZQtbePnYlWMB4P"
+            },
+            {
+              "at": 3.5,
+              "pixels_b64": "OUZNTkNCQkhcODpBQEA+QEBBQUFDRERGSEZDRkxKTiBLUk5PWFhZcVNOVVNOT1BSU1NTVVdWVVJUXFtWXm9eI0RLSUpYjIA5U1lVT05QT05NTE5RUE1MTEtMVmBlXlklSU5ZfnF6Zm1lZ29dUlFRU1ZUUFBRUFBQUlxkVmBuaSBGSk9sUEVrfmdZY21mYWZtY1NQUlJPTU1WV0xMUlpgIVNUS3iFnL62VUZmiYl4cWNUSElIVWJRVkRMTVBRXW4qbHJSXlpaUEouR1htm5xsWk1QVltVV2tqc1hOUFRifSZ3pYpkYVdNP094gpPBxMSrcFNfioVxgIyAf3xbSy0wCYCPZlJgWk1GTU9lstbVs2Rpb3R2hpaBh3pjdH52RTMYZWRMSE1MSUxRVKDVz9CiP1WlcnB/k5KdhYd3cmpONh5EUlBQUlhXUEx009PVz3sfarKkprytoZVnezomUUYeBz9QU1JVYlZRT0tWbH1/Ty9gbIiXj4hrZ0YuLx0SEycIPkhFUE1RbmVOTEROTEpHV3JoXkNTUD9EMhgXExkmKw9KV2pkY3qRmHBZSlNRUEpqZl1PY4ZLMS4jITE4J0otC2OPh42dnaGbaGJscXFuX2NlVlhoWTZVPhkjOTQXMVwua4ymuJl+g2ppa2VecHVrbIVyXlNPTU1eRzo4Oi9DZSqw1qGMgmBgX2RncmNbU2Rnfndpa1lVSYakaodeWjsnGIKahIqKkJKPinuXmYV1aWlqYV1daGZTm66JmZFXMB4P"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -111,7 +111,7 @@ def date_age(value, *, today=None):
 def source_age(media, *, today=None):
     provider = media.get('provider')
     if provider in ('DVIDS verified editorial','White House verified Commons editorial',
-                     'Public domain silent film verified Commons editorial','Library of Congress verified silent archival editorial'):
+                     'Public domain silent film verified Commons editorial','Library of Congress verified silent archival editorial','NASA+ verified mission editorial'):
         value = media.get('recorded_on')
     else:
         basis = {'Internet Archive':'original_item_date', 'PeerTube':'originally_published',
@@ -255,6 +255,49 @@ def verified_commons_exchange(media):
                         else 0<media['size_bytes']<=250_000_000 and 20<=media['duration_seconds']<=1200))
     except (KeyError,TypeError,ValueError):
         return False
+
+
+NASA_HLS_PROVIDER = 'NASA+ verified mission editorial'
+
+
+def verified_nasa_hls(media):
+    # An arbitrary HLS URL or apparent NASA logo is not reuse permission.
+    if not isinstance(media,dict) or media.get('provider')!=NASA_HLS_PROVIDER or media.get('format')!='speech_exchange' or media.get('bounded_source') is not True or not media.get('staged_source'):
+        return False
+    if not any(all(media.get(k)==v for k,v in r.items()) for r in dvids_catalog() if isinstance(r,dict)):
+        return False
+    try:
+        import nasa_hls
+        official=u.urlsplit(media['official_url']);facts=u.urlsplit(media['facts_source'])
+        age=date_age(media['rights_checked_on'])
+        return bool(age is not None and age<=14 and date_age(media['recorded_on'])<=14
+            and official.scheme=='https' and official.netloc=='plus.nasa.gov' and re.fullmatch(r'/scheduled-video/[a-z0-9-]+/',official.path)
+            and facts.scheme=='https' and facts.netloc=='www.nasa.gov' and facts.path.startswith('/blogs/spacestation/')
+            and media['attribution_url']==media['official_url']
+            and nasa_hls.safe_master(media['stream_master'])
+            and media['source_url']==media['stream_master'].replace('master.m3u8','master_1080.m3u8')
+            and re.fullmatch(r'[A-Za-z0-9_-]{11}',media['official_video_id'])
+            and re.fullmatch(r'[a-f0-9]{64}',media['upstream_manifest_sha256'])
+            and 1<=len(media['source_segments'])<=4
+            and all(re.fullmatch(r'master_1080_[0-9]+[.]ts',x) for x in media['source_segments'])
+            and 0<media['duration_seconds']<=36000
+            and media['license'].startswith('Public domain (NASA original mission footage and commentary')
+            and media['license_url']==nasa_hls.GUIDELINES
+            and media['creator']=='NASA'
+            and media['curated_category']=='science')
+    except (KeyError,TypeError,ValueError):
+        return False
+
+
+def verified_editorial_exchange(media):
+    return verified_commons_exchange(media) or verified_nasa_hls(media)
+
+
+def reverify_editorial_exchange(media,api):
+    if verified_nasa_hls(media):
+        import official_range
+        return official_range.reverify(media,api)
+    return reverify_commons_exchange(media,api)
 
 
 def reverify_commons_exchange(media,api):
@@ -434,8 +477,8 @@ def verified_dvids_candidates(api, *, excluded_urls=(), diagnostics=None, recent
                 if ok:
                     yield dict(media)
                 continue
-            if verified_commons_exchange(media):
-                ok=reverify_commons_exchange(media,api)
+            if verified_editorial_exchange(media):
+                ok=reverify_editorial_exchange(media,api)
                 note(media,'verified' if ok else 'provenance mismatch')
                 if ok:
                     yield dict(media)

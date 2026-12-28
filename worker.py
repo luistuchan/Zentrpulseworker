@@ -2823,9 +2823,9 @@ def local_editorial_category(query='', media=None):
     if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
                  actual_title, re.I) or re.search(r'\b(?:earth science concepts|biology lesson|physics lesson|chemistry lesson|science education animation)\b', actual_description, re.I):
         return 'science'
-    if (media or {}).get('provider') in ('DVIDS verified editorial','Public domain silent film verified Commons editorial','White House verified Commons editorial','Library of Congress verified silent archival editorial'):
+    if (media or {}).get('provider') in ('DVIDS verified editorial','Public domain silent film verified Commons editorial','White House verified Commons editorial','Library of Congress verified silent archival editorial','NASA+ verified mission editorial'):
         import public_media
-        if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_commons_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
+        if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_editorial_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
             return media['curated_category']
     trend_family = (media or {}).get('trend_editorial_category')
     if trend_family in LOCAL_FALLBACK_QUERY_GROUPS:
@@ -2918,7 +2918,7 @@ def local_fallback_rejection_reason(media, query=''):
     # For an exact verified staged range, the upstream event duration is
     # metadata, not the render length or download size. The approved source
     # range must still satisfy its own full recipe and independent gates.
-    if media.get('bounded_source') is True and media.get('staged_source') and public_media.verified_commons_exchange(media):
+    if media.get('bounded_source') is True and media.get('staged_source') and public_media.verified_editorial_exchange(media):
         import official_range
         try:
             from types import SimpleNamespace
@@ -2935,7 +2935,7 @@ def local_fallback_rejection_reason(media, query=''):
     parsed = urllib.parse.urlsplit(url)
     if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
         return 'invalid_media_url'
-    if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')):
+    if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')) and not public_media.verified_nasa_hls(media):
         return 'not_direct_video'
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
@@ -2948,8 +2948,8 @@ def local_fallback_rejection_reason(media, query=''):
     elif provider in public_media.SILENT_FILM_PROVIDERS:
         if not public_media.verified_commons_film(media):
             return 'unverified_commons_film'
-    elif provider == public_media.COMMONS_EXCHANGE_PROVIDER:
-        if not public_media.verified_commons_exchange(media):
+    elif provider in (public_media.COMMONS_EXCHANGE_PROVIDER,public_media.NASA_HLS_PROVIDER):
+        if not public_media.verified_editorial_exchange(media):
             return 'unverified_commons_exchange'
     elif provider == public_media.DVIDS_PROVIDER:
         if not public_media.verified_dvids_source(media):
@@ -3272,7 +3272,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
             except (ValueError, TypeError):
                 pass
         action = media.get('format') == 'action_story' and (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media))
-        exchange = public_media.verified_commons_exchange(media)
+        exchange = public_media.verified_editorial_exchange(media)
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
                'content_type': 'verified_action_story' if action else 'verified_exchange' if exchange else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
                'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
@@ -3698,6 +3698,15 @@ def main():
             viral = refresh_trend_research(state, budget, leads, warnings)
             import official_media
             official_media.refresh(state, __import__(__name__), warnings)
+            import nasa_hls
+            cache=state.get('nasa_hls_inventory',{})
+            if time.time()-cache.get('checked_at',0)>=1800:
+                try:
+                    cache={'checked_at':time.time(),'sources':nasa_hls.discover(__import__(__name__))}
+                    state['nasa_hls_inventory']=cache
+                except (Hold,Wait,ValueError,TypeError):
+                    warnings.append('NASA+ direct mission source inventory unavailable')
+            atomic_json(OUTPUT/'research'/'nasa-hls-inventory.json',{'research_only':True,**cache})
             atomic_json(OUTPUT / 'research' / 'leads.json', leads + viral)
             if viral:
                 lines = ['# Viral clip discovery', '',
