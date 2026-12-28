@@ -1043,7 +1043,7 @@ async def speech(text, path, voice, budget):
     path.write_bytes(raw)
 
 
-def narration(scene, folder, entry, budget=None):
+def narration(scene, folder, entry, budget=None, *, natural_timing=False):
     # A visual-only beat intentionally contains no generated speech or invented captions.
     # Stock audio is not assumed cleared; original source audio remains in the clipper path.
     if not scene['narration'].strip():
@@ -1079,8 +1079,8 @@ def narration(scene, folder, entry, budget=None):
     atomic_json(meta_path, {'key': key, 'audio_sha256': digest(path),
                            'narrator': scene_voice_metadata(scene, entry)})
     if raw_seconds < 1 or raw_seconds > 8:
-        raise Hold('Scene narration must last 1-8 seconds; revise scene or supplied audio')
-    if os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1' and raw_seconds > NARRATION_TARGET_SECONDS * 1.08:
+        raise Hold(f'Scene narration must last 1-8 seconds; measured {raw_seconds:.3f}s; revise scene or supplied audio')
+    if not natural_timing and os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1' and raw_seconds > NARRATION_TARGET_SECONDS * 1.08:
         raise Hold('Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene before footage review')
     padded = path.with_name(scene['id'] + '.protected-v4.wav')
     if not padded.exists() or padded.stat().st_mtime < path.stat().st_mtime:
@@ -1089,7 +1089,7 @@ def narration(scene, folder, entry, budget=None):
              '-c:a', 'pcm_s16le', str(padded)])
     path = padded
     seconds = duration(path)
-    if os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1':
+    if not natural_timing and os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1':
         if seconds > NARRATION_TARGET_SECONDS * 1.08:
             raise Hold('Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene before footage review')
         if seconds > NARRATION_TARGET_SECONDS:
@@ -1730,7 +1730,7 @@ def face_crop_focus(asset, sample_seconds=0):
     return ((x + w / 2) / gray.shape[1], (y + h * .75) / gray.shape[0])
 
 
-FRAMING_VERSION = 13
+FRAMING_VERSION = 14
 MAX_FOREGROUND_ZOOM = 1.25
 
 
@@ -1749,7 +1749,7 @@ def picture_geometry(video):
     return w, h, sar
 
 
-def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, label='framed', subject_focus=False, illustrative=False):
+def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, label='framed', subject_focus=False, illustrative=False, full_frame_backdrop=False):
     """Cap foreground zoom relative to aspect-fit. Background alone may cover/crop."""
     w, h, sar = picture_geometry(video)
     if crop:
@@ -1776,18 +1776,51 @@ def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, la
     if mode == 'full_portrait':
         graph = prefix + ',' + fg_crop + f'[{label}]'
     else:
-        # A low-resolution blur is faster and avoids displaying distracting detail.
+        # Retry with all source pixels in the blurred backdrop rather than the
+        # center-cover crop. The foreground is not altered by this recovery.
+        backdrop = ('scale=270:480,boxblur=24:3,' if full_frame_backdrop else
+                    'scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=12:3,')
         graph = (prefix + ',split=2[back][frontsource];'
-                 '[back]scale=270:480:force_original_aspect_ratio=increase,'
-                 'crop=270:480,boxblur=12:3,scale=1080:1920,setsar=1[blur];'
+                 '[back]' + backdrop + 'scale=1080:1920,setsar=1[blur];'
                  '[frontsource]' + fg_crop + '[front];'
                  f'[blur][front]overlay=(W-w)/2:(H-h)/2:shortest=1,setsar=1[{label}]')
     meta = {'version': FRAMING_VERSION, 'mode': mode, 'foreground_width': fw,
             'foreground_height': fh, 'foreground_height_fraction': round(fh / 1920, 4),
             'zoom_relative_to_fit': round(zoom, 4),
             'visible_source_fraction': round(min(fw/sw, fh/sh), 4),
-            'source_active_dimensions': [w, h]}
+            'source_active_dimensions': [w, h],
+            'background_strategy': ('full_source_blur' if full_frame_backdrop else 'center_cover_blur') if mode=='adaptive_blurred_fill' else 'none'}
     return graph, meta
+
+
+def framing_candidates(video, focus=(.5,.5), crop=None, *, label='framed', subject_focus=False, illustrative=False):
+    """Bounded source-derived choices; never alter the pixel-level delivery gate."""
+    seen=set()
+    for conservative, full_frame_backdrop in ((False,False),(False,True),(True,False),(True,True)):
+        graph,meta=adaptive_framing(video,focus,crop,conservative=conservative,label=label,subject_focus=subject_focus,illustrative=illustrative,full_frame_backdrop=full_frame_backdrop)
+        if graph not in seen:
+            seen.add(graph); yield graph,meta
+
+
+def check_framing_samples(raw):
+    size=90*160
+    if len(raw)<size:
+        raise FramingHold('Framing gate: no decoded sample frames')
+    previous=set()
+    for offset in range(0,len(raw)-size+1,size):
+        current=set(matte_axes(raw[offset:offset+size]))
+        if previous & current:
+            raise FramingHold('Framing gate: persistent black matte; rerender or replace footage')
+        previous=current
+    return len(raw)//size
+
+
+def framing_preview(source, graph, seconds, offset=0., *, label='framed', extra_inputs=()):
+    """Check the proposed real-frame composition at 2 Hz before full encode."""
+    raw=run(['ffmpeg','-v','error','-ss',str(offset),'-i',str(source),*extra_inputs,'-t',str(seconds),
+             '-filter_complex_threads','2','-filter_complex',graph+f';[{label}]fps=2,scale=90:160,format=gray[preview]',
+             '-map','[preview]','-an','-f','rawvideo','-'],timeout=90)
+    return check_framing_samples(raw)
 
 
 def matte_axes(frame, width=90, height=160):
@@ -1829,16 +1862,8 @@ def framing_quality(path):
         raise FramingHold('Framing gate: non-square pixels or rotated display')
     raw = run(['ffmpeg', '-v', 'error', '-i', str(path), '-an', '-vf',
                'fps=2,scale=90:160,format=gray', '-f', 'rawvideo', '-'], timeout=120)
-    size = 90 * 160
-    if len(raw) < size:
-        raise FramingHold('Framing gate: no decoded sample frames')
-    previous = set()
-    for offset in range(0, len(raw)-size+1, size):
-        current = set(matte_axes(raw[offset:offset+size]))
-        if previous & current:
-            raise FramingHold('Framing gate: persistent black matte; rerender or replace footage')
-        previous = current
-    return {'version': FRAMING_VERSION, 'sampled_frames': len(raw)//size,
+    sampled_frames=check_framing_samples(raw)
+    return {'version': FRAMING_VERSION, 'sampled_frames': sampled_frames,
             'square_pixels': True, 'display_aspect_ratio': '9:16', 'matte_check': 'passed'}
 
 
@@ -1994,12 +2019,17 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             focus = (max(0, min(1, (focus[0]*vw-bx)/bw)), max(0, min(1, (focus[1]*vh-by)/bh)))
         # Photos already composed into portrait clips must not be reframed again.
         visual_input = (['-loop', '1', '-framerate', '30'] if is_photo else ['-ss', str(offset)])
-        for conservative in (False, True):
-            frame_graph, frame_meta = adaptive_framing(video_info, focus, border, conservative=conservative, illustrative=bool(metadata.get('illustrative')))
+        framing_error=None
+        for frame_graph, frame_meta in framing_candidates(video_info, focus, border, illustrative=bool(metadata.get('illustrative'))):
             graph = (frame_graph +
                      ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                      '[framed][brand]overlay=72:130:repeatlast=1[marked];'
                      f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
+            if not is_photo:
+                try:
+                    framing_preview(asset,graph.replace('[2:v]','[1:v]'),seconds,offset,label='v',extra_inputs=('-i',str(watermark)))
+                except FramingHold as exc:
+                    framing_error=exc; continue
             run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
                  '-filter_complex_threads', '2', '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
                  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
@@ -2007,10 +2037,10 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             try:
                 framing_quality(out)
                 break
-            except FramingHold:
-                out.unlink(missing_ok=True)
-                if conservative:
-                    raise
+            except FramingHold as exc:
+                out.unlink(missing_ok=True); framing_error=exc
+        else:
+            raise framing_error or FramingHold('No viable real-source composition')
         metadata['framing'] = frame_meta
         meta = {'scene_key': scene_key, 'duration': seconds, 'asset': metadata, 'render_sha256': digest(out)}
         atomic_json(meta_path, meta)

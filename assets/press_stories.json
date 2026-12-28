@@ -669,9 +669,13 @@
           0.5,
           0.5
         ],
-        "narration": "New Year's Eve starts with this giant number seven.",
+        "narration": "New Year's Eve starts with this giant seven.",
         "visual": "Workers gather around the illuminated number seven before raising it.",
-        "claim_id": "seven"
+        "claim_id": "seven",
+        "timing_variants": {
+          "short": "Meet the giant New Year's Eve seven.",
+          "long": "New Year's Eve starts with this giant number seven."
+        }
       },
       {
         "id": "hoist",
@@ -685,7 +689,11 @@
         ],
         "narration": "A crane lifts the giant numeral high above Times Square.",
         "visual": "The crew looks up and the number passes above a billboard.",
-        "claim_id": "hoist"
+        "claim_id": "hoist",
+        "timing_variants": {
+          "short": "A crane lifts it high above Times Square.",
+          "long": "A crane lifts the huge illuminated number seven high above Times Square."
+        }
       },
       {
         "id": "install",
@@ -699,7 +707,11 @@
         ],
         "narration": "On the roof, workers guide it into its final position.",
         "visual": "Workers handle the numeral on the rooftop among the other figures.",
-        "claim_id": "install"
+        "claim_id": "install",
+        "timing_variants": {
+          "short": "Workers guide it into position on the roof.",
+          "long": "Up on the roof, the workers carefully guide it into its final position."
+        }
       },
       {
         "id": "payoff",
@@ -713,7 +725,11 @@
         ],
         "narration": "At midnight, all four will light up beneath the ball.",
         "visual": "The four 2027 digits sit together below the famous ball.",
-        "claim_id": "payoff"
+        "claim_id": "payoff",
+        "timing_variants": {
+          "short": "All four light up at midnight beneath the ball.",
+          "long": "At midnight, all four giant numbers will light up beneath the famous ball."
+        }
       }
     ],
     "facts": {
@@ -799,36 +815,36 @@
         "source_audio": "single video track only; no audio bytes"
       },
       {
-        "id": "galaxy",
-        "url": "https://vibralizer.com/assets/loops/0.7.3/galaxy-1600.h264.mp4?v=ae56cd4a",
-        "asset_title": "Galaxy",
-        "sha256": "313632b3d051cd71df934ac653637fd52ee58f4a8502dd974323cd3ebbc464cc",
-        "metadata_sha256": "d316be68593e07c055ed8612fb3a21c62716bb78f47853778ec3e66ac62e295f",
-        "etag": "\"108b8ad-662dc62ee41d4\"",
-        "size_bytes": 17348781,
-        "last_modified": "Thu, 17 Dec 2026 23:02:32 GMT",
-        "duration_seconds": 8,
+        "id": "kaleidoscope",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/kaleidoscope-1600.h264.mp4?v=ae56cd4a",
+        "etag": "\"52b66d-66368e392e479\"",
+        "size_bytes": 5420653,
+        "last_modified": "Thu, 24 Dec 2026 22:40:06 GMT",
         "geometry": [
           1600,
           900
         ],
-        "source_audio": "single video track only; no audio bytes"
+        "duration_seconds": 8,
+        "asset_title": "Kaleidoscope",
+        "source_audio": "single video track only; no audio bytes",
+        "metadata_sha256": "ada7e41fd316aa14e29c06eae095fd004d776b0e85a6d317937f939bce8ebd5b",
+        "sha256": "34ce892944800e39621f4d3801cf44aab6b8fad37b975ea0b3e71a469e616830"
       },
       {
-        "id": "fire",
-        "url": "https://vibralizer.com/assets/loops/0.7.3/fire-1600.h264.mp4?v=ae56cd4a",
-        "asset_title": "Fire",
-        "sha256": "8b4376336dc7a59ce0397de48b6fc3e5ee9b4fe8ecead6c624fc2b103b4bee25",
-        "metadata_sha256": "ea7d50dd5b707d8aad05f2686b7d3932bcb7e67d93f81995e932ceb4dc454eba",
-        "etag": "\"2f9ec3-66368e392c5a7\"",
-        "size_bytes": 3120835,
-        "last_modified": "Thu, 24 Dec 2026 22:40:06 GMT",
-        "duration_seconds": 8,
+        "id": "corona",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/corona-1600.h264.mp4?v=ae56cd4a",
+        "etag": "\"6b0294-662dc62eda862\"",
+        "size_bytes": 7013012,
+        "last_modified": "Thu, 17 Dec 2026 23:02:32 GMT",
         "geometry": [
           1600,
           900
         ],
-        "source_audio": "single video track only; no audio bytes"
+        "duration_seconds": 8,
+        "asset_title": "Corona",
+        "source_audio": "single video track only; no audio bytes",
+        "metadata_sha256": "cd66359373b8ea6548902346381cb0ab4f449f12a14092967167964b0db3c548",
+        "sha256": "ad5060169042698dcb6585e3e19e7047ece368f70905843a5cbf2cb5e43f7238"
       }
     ],
     "scenes": [
@@ -844,7 +860,10 @@
         "narration": "She lost part of her hearing, so she helped make sound visible.",
         "visual": "An official waveform demo visibly reshapes sound into shifting lobes.",
         "claim_id": "waveform",
-        "required_visible_through": 2.65
+        "required_visible_through": 2.65,
+        "timing_variants": {
+          "short": "She lost some hearing and helped make sound visible."
+        }
       },
       {
         "id": "spectrogram",
@@ -858,11 +877,14 @@
         "narration": "Kate Snyder studied birdsong using spectrograms, which turn sound frequencies into pictures.",
         "visual": "Actual spectrogram has moving time/frequency lines and harmonic structure.",
         "claim_id": "spectrogram",
-        "required_visible_through": 2.8
+        "required_visible_through": 2.8,
+        "timing_variants": {
+          "short": "Kate Snyder studied birdsong by turning sound frequencies into pictures."
+        }
       },
       {
-        "id": "galaxy",
-        "asset_id": "galaxy",
+        "id": "kaleidoscope",
+        "asset_id": "kaleidoscope",
         "start": 0.5,
         "end": 6,
         "focus": [
@@ -870,13 +892,16 @@
           0.5
         ],
         "narration": "She and developer Nick Pettit built Vibralizer, letting music drive live visuals.",
-        "visual": "Actual Galaxy mode turns the input into changing rings and particles.",
-        "claim_id": "galaxy",
-        "required_visible_through": 2.8
+        "visual": "Actual Kaleidoscope mode reshapes real-time input into morphing symmetrical colored patterns.",
+        "claim_id": "kaleidoscope",
+        "required_visible_through": 2.8,
+        "timing_variants": {
+          "short": "She and Nick Pettit built Vibralizer, turning music into visuals."
+        }
       },
       {
-        "id": "fire",
-        "asset_id": "fire",
+        "id": "corona",
+        "asset_id": "corona",
         "start": 2.5,
         "end": 8,
         "focus": [
@@ -884,16 +909,19 @@
           0.5
         ],
         "narration": "This December it reached iPhones, where its microphone turns sound into moving art.",
-        "visual": "Actual Fire mode changes the flame-height silhouette with sound; software demo, not concert footage.",
-        "claim_id": "fire",
-        "required_visible_through": 5.2
+        "visual": "Actual Corona mode shifts luminous rings and arcs driven by live sound; official software demo, not concert footage.",
+        "claim_id": "corona",
+        "required_visible_through": 5.2,
+        "timing_variants": {
+          "short": "It reached iPhones this December, turning microphone sound into moving art."
+        }
       }
     ],
     "facts": {
       "waveform": "Founder Kate Snyder lost a significant part of her hearing in her late twenties; visualization became personal.",
       "spectrogram": "Snyder used spectrograms while studying birdsong during her PhD.",
-      "galaxy": "The two founders handcraft visual modes driven by real-time audio analysis.",
-      "fire": "The iPhone and iPad release appeared December 9 and was announced December 10; mobile microphone supplies the sound visualized."
+      "kaleidoscope": "The two founders handcraft visual modes driven by real-time audio analysis.",
+      "corona": "The iPhone and iPad release appeared December 9 and was announced December 10; mobile microphone supplies the sound visualized."
     },
     "story_arc": {
       "setup": [
@@ -901,10 +929,10 @@
       ],
       "development": [
         "spectrogram",
-        "galaxy"
+        "kaleidoscope"
       ],
       "resolution": [
-        "fire"
+        "corona"
       ]
     },
     "rights_evidence": {
@@ -915,6 +943,6 @@
       "mobile_release": "https://vibralizer.com/blog/2026/12/10/vibralizer-is-now-on-iphone-and-ipad/",
       "date_basis": "Version 0.7.3 release date December 14, generated current-version demo files Last-Modified December 17 and 24; not unknown-age montage."
     },
-    "source_sha256": "87d4d86f4026cf07165ee68d0d7036d0b34faba8a7bbf2ccb22f66430165541f"
+    "source_sha256": "0df938f6a8cd9520a2d067eea21162a839a19b61afbfd3467b3c98ccb4f88592"
   }
 ]

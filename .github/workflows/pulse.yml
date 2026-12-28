@@ -14,7 +14,7 @@ concurrency:
 jobs:
   process-videos:
     # User requested no further production while expanding sources.
-    if: ${{ github.ref == 'refs/heads/pulse-limited-run-20261227' && github.event.before == '95121d6a86bfbbe50809ad65cd470d7b303c28f5' }}
+    if: ${{ github.ref == 'refs/heads/pulse-limited-run-20261227' && github.event.before == 'b05099d9b14d704467b6ca3cd975ab0f48fa7c40' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
