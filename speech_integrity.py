@@ -122,12 +122,24 @@ def bounded_tail_matches(review, check, expected):
         target = ' '.join(w['word'] for w in words[-4:])
         bounds = (max(0., words[-4]['start']-.10), review['source_range']['end'])
         observed = compare(expected, check['heard'], partial=True, strict_edges=True)
+        heard_tokens=tokens(tail['heard'])
+        tail_exact=heard_tokens==tokens(target)
+        # The deliberate 100ms lead-in can overlap the preceding *known*
+        # source word (e.g. "down on Monday December 21st"). Accept it only
+        # if the exact previous word is in the catalog and its actual
+        # timing overlaps this isolated window. No arbitrary extra speech,
+        # missing terminal word, or relaxed ordinal approximation is allowed.
+        if len(words)>=5:
+            previous=words[-5]
+            if previous['start']-.10<=bounds[0]<=previous['end']:
+                tail_exact=tail_exact or heard_tokens==tokens(previous['word']+' '+target)
         return bool(review.get('bounded_source') is True and proof['pass'] is True
                     and proof['video_sha256']==review['video_sha256']
                     and observed['opening'] and observed['matched_fraction']>=.85
+                    and not observed.get('extra_opening') and not observed.get('extra_ending')
                     and tail['expected']==target and tail['heard']
                     and abs(tail['start']-bounds[0])<.001 and abs(tail['end']-bounds[1])<.001
-                    and compare(target,tail['heard'],partial=False)['pass'])
+                    and tail_exact)
     except (KeyError,TypeError,ValueError):
         return False
 

@@ -75,6 +75,13 @@ def requeue_opaque_failure(state,api):
             if blocker=='Official range source duration probe: Local media command failed: ffprobe: invalid input'
             else 'official_range_luma_repair'
             if blocker=='Official range differs from reviewed event frames' and media.get('staged_source')
+            # Exact artifact #457 had the preserved final ordinal independently
+            # recognized; the 100ms tail guard included the known prior word.
+            # Revalidate only this actual reviewed mission, never generic speech holds.
+            else 'official_range_verified_tail_repair'
+            if (blocker=='Final speech integrity: missing or mismatched words at 0.00s; reject draft rather than deliver'
+                and media.get('official_video_id')=='HTJjdMPllkQ'
+                and media.get('staged_source',{}).get('sha256')=='0a680226c5149345b03c9b83ee6341cf1e8d738cec8652c786ff97b82f6e6947')
             else None)
         if not marker or job.get(marker):
             continue

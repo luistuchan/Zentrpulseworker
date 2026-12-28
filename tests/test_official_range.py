@@ -179,4 +179,29 @@ class ApprovedRange(unittest.TestCase):
             def run(self,*a,**kw):return bytes(1920*1080)
         with self.assertRaises(w.Hold):o.frame_proof(self.r,'unrelated.mp4',API())
 
+
+    def test_nasa_tail_exact_predecessor_only_when_guard_overlaps(self):
+        r=next(x for x in p.dvids_catalog() if x.get('official_video_id')=='HTJjdMPllkQ')
+        words=r['transcript_words'];expected=' '.join(x['word'] for x in words)
+        heard=expected.replace('Anil Menon','a nil menin').replace('21st.','21.')
+        check=speech.compare(expected,heard,partial=True,strict_edges=True)
+        self.assertFalse(check['pass'])
+        self.assertTrue(check['opening'])
+        check['tail_proof']={'expected':' '.join(x['word'] for x in words[-4:]),'heard':'Down on Monday December 21st.',
+                             'start':words[-4]['start']-.10,'end':r['source_range']['end']}
+        review={**r,'video_sha256':'video','quality':{'source_audio_proof':{'pass':True,'video_sha256':'video'}}}
+        self.assertTrue(speech.bounded_tail_matches(review,check,expected))
+        for bad in ('Something on Monday December 21st.','Down on Monday December 21.', 'Down on Monday December 21st. more'):
+            check['tail_proof']['heard']=bad
+            self.assertFalse(speech.bounded_tail_matches(review,check,expected))
+        check['tail_proof']['heard']='Down on Monday December 21st.'
+        review['quality']['source_audio_proof']['pass']=False
+        self.assertFalse(speech.bounded_tail_matches(review,check,expected))
+        job={'media':r,'status':'HOLD','content_type':'verified_exchange','attempts':1,
+             'blocker':'Final speech integrity: missing or mismatched words at 0.00s; reject draft rather than deliver'}
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),1)
+        self.assertTrue(job['official_range_verified_tail_repair'])
+        job['status']='HOLD'
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),0)
+
 if __name__=='__main__':unittest.main()
