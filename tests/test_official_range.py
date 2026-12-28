@@ -153,6 +153,22 @@ class ApprovedRange(unittest.TestCase):
         job['attempts']=5;job['official_range_luma_repair']=False
         self.assertEqual(o.requeue_opaque_failure(state,w),0)
 
+    def test_long_original_only_eligible_when_staged_exact_reviewed_range(self):
+        records=[r for r in p.dvids_catalog() if r.get('official_video_id')=='OM8uxnfCqwo']
+        self.assertEqual(len(records),1)
+        r=records[0]
+        self.assertTrue(p.verified_commons_exchange(r))
+        self.assertEqual(o.validate(r,w),r)
+        self.assertEqual(o.minimum_reviewed_span(r),13)
+        self.assertEqual(o.minimum_reviewed_span(self.r),16)
+        self.assertLess(r['source_range']['end'],16)
+        self.assertTrue(r['complete_joke'])
+        path=Path(o.__file__).resolve().parent/r['staged_source']['path']
+        self.assertTrue(o.frame_proof(r,path,w)['pass'])
+        unstaged={k:v for k,v in r.items() if k!='staged_source'}
+        with patch.object(p,'dvids_catalog',return_value=[unstaged]):
+            self.assertFalse(p.verified_commons_exchange(unstaged))
+
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
             Hold=w.Hold

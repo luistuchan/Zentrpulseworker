@@ -179,7 +179,179 @@ def refresh(state, api, warnings):
     leads = [x for x in cache['items'] if public_media.date_age(x.get('recorded_on')) is not None
              and public_media.date_age(x['recorded_on'])<=30
              and x['official_video_id'] not in used and x['source_url'] not in used_urls]
+    # Cache independent text hints on the same bounded 30-minute cycle.
+    if time.time()-cache.get('transcript_checked_at',0)>=1800:
+        cache['transcript_proposals']=research_transcripts(leads,api)
+        cache['transcript_checked_at']=time.time()
+    ids={x['official_video_id'] for x in leads}
+    text_proposals=[x for x in cache.get('transcript_proposals',[]) if x['official_video_id'] in ids]
+    api.atomic_json(api.OUTPUT/'research'/'official-transcript-proposals.json',
+                    {'checked_at':cache.get('transcript_checked_at'),'research_only':True,'sources':text_proposals})
     api.atomic_json(api.OUTPUT/'research'/'official-media-inventory.json',
                     {'checked_at':cache['checked_at'],'review_pending':len(leads),'sources':leads})
     print('Official original footage inventory: '+json.dumps({'review_pending':len(leads),'research_only':True}))
     return leads
+
+# Public, dated transcript index. Do not access the provider's private API or
+# stream its media; only public HTML is used to propose research intervals.
+TRANSCRIPT_ARCHIVE = 'https://trump-archive.com'
+ARCHIVE_ITEM = re.compile(r'/item/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}')
+ARCHIVE_VIDEO_TITLES = re.compile(r'^(?:Speech|Remarks|Press Conference|Roundtable|Exchange|Q&A):', re.I)
+ARCHIVE_STOP = set('donald trump president official white house said says signing participates participated time event mar lago florida december january february march april may june july august september october november video speech remarks calls held holds media watch www youtube com https'.split())
+
+
+class ArchiveLinks(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.link = None
+        self.words = []
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            href = dict(attrs).get('href', '')
+            self.link = href if ARCHIVE_ITEM.fullmatch(href) else None
+            self.words = []
+
+    def handle_data(self, data):
+        if self.link:
+            self.words.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self.link:
+            self.links.append((self.link, ' '.join(' '.join(self.words).split())))
+            self.link = None
+            self.words = []
+
+
+def archive_tokens(text):
+    return {re.sub(r'(?:ing|s)$', '', w) for w in re.findall(r'[a-z]{4,}', text.lower())
+            if w not in ARCHIVE_STOP}
+
+
+def archive_match(event, raw):
+    """Unique dated public transcript title linked to the exact original ID."""
+    parser = ArchiveLinks()
+    parser.feed(raw.decode(errors='replace') if isinstance(raw, bytes) else raw)
+    ident = event['official_video_id']
+    # A dated public post can resolve vague official titles such as Signing Time.
+    # Require an exact public YouTube ID, not substring matches or another ID.
+    post_terms = set()
+    for _, text in parser.links:
+        if re.search(r'(?:youtube[.]com/watch\?v=|youtu[.]be/)'+re.escape(ident)+r'(?![A-Za-z0-9_-])', text):
+            post_terms |= archive_tokens(text.split('https://', 1)[0])
+    terms = archive_tokens(event['title']) | post_terms
+    if len(terms)<2:
+        return None
+    scored = []
+    d=datetime.fromisoformat(event['recorded_on'][:10])
+    dated=d.strftime('%B')+' '+str(d.day)+', '+str(d.year)
+    for link, title in parser.links:
+        if not ARCHIVE_VIDEO_TITLES.match(title) or 'no transcript' in title.lower() or not title.endswith(dated):
+            continue
+        shared = terms & archive_tokens(title)
+        if len(shared)>=2:
+            scored.append((len(shared), link, title))
+    scored = sorted(set(scored), reverse=True)
+    # Ambiguous archive records never become evidence.
+    if not scored or (len(scored)>1 and scored[0][0]==scored[1][0]):
+        return None
+    return {'url':TRANSCRIPT_ARCHIVE+scored[0][1], 'title':scored[0][2], 'matched_terms':scored[0][0],
+            'exact_video_id_post': bool(post_terms)}
+
+
+class ArchiveTranscript(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.field = None
+        self.buffer = []
+        self.time = None
+        self.title = None
+        self.rows = []
+
+    def handle_starttag(self, tag, attrs):
+        cls = dict(attrs).get('class', '').split()
+        if tag == 'h1':
+            self.field = 'title'
+            self.buffer = []
+        elif 'transcript-ts' in cls:
+            self.field = 'time'
+            self.buffer = []
+        elif 'transcript-text' in cls:
+            self.field = 'text'
+            self.buffer = []
+
+    def handle_data(self, data):
+        if self.field:
+            self.buffer.append(data)
+
+    def handle_endtag(self, tag):
+        if (self.field, tag) not in {('title','h1'), ('time','span'), ('text','p')}:
+            return
+        value = ' '.join(' '.join(self.buffer).split())
+        if self.field=='title':
+            self.title = value
+        elif self.field=='time':
+            self.time = value
+        elif self.time:
+            self.rows.append((self.time, value))
+            self.time = None
+        self.field = None
+
+
+def archive_proposals(event, match, raw):
+    """Rank only bounded timing hints, not actual original-media timecodes."""
+    parser=ArchiveTranscript()
+    parser.feed(raw.decode(errors='replace') if isinstance(raw,bytes) else raw)
+    if not parser.title or parser.title.strip()!=match['title'].strip():
+        return []
+    out=[]
+    for ts, body in parser.rows:
+        m=re.match(r'(\d\d):(\d\d):(\d\d)-(\d\d):(\d\d):(\d\d)\s',ts)
+        if not m:
+            continue
+        nums=list(map(int,m.groups()))
+        a,b=nums[0]*3600+nums[1]*60+nums[2],nums[3]*3600+nums[4]*60+nums[5]
+        if not (0<=a<b<=event['duration_seconds'] and 13<=b-a<=35 and len(body.split())>=15):
+            continue
+        # A transcript marker suggests a possible payoff. It is not evidence
+        # that the visible audience reacts or that the clip actually lands.
+        if re.search(r'\[(?:laughter|laughing)\]',body,re.I):
+            reason,rank='laughter marker; test complete humorous setup and punchline',3
+        elif re.search(r'\b(?:breaking news|pleased to announce|just agreed|signed into law|we have agreed|announcing)\b',body,re.I):
+            reason,rank='specific announcement; test a self-contained current news excerpt',2
+        else:
+            continue
+        out.append({'source_video_id':event['official_video_id'],'transcript_url':match['url'],
+                    'archive_start':a,'archive_end':b,'reason':reason,'rank':rank,
+                    'status':'RESEARCH_PENDING','research_only':True,
+                    'timing_warning':'Archive time may differ from original; align actual speech before capture.'})
+    return sorted(out,key=lambda x:(-x['rank'],x['archive_start']))[:3]
+
+
+def research_transcripts(leads, api):
+    """Only public day/item HTML, capped; never treats metadata as footage."""
+    results=[]
+    dates={}
+    attempted_items=set()
+    for event in leads[:6]:
+        try:
+            day=event['recorded_on'][:10]
+            if day not in dates:
+                if len(dates)>=3:continue
+                url=TRANSCRIPT_ARCHIVE+'/day/'+day
+                raw,final,_=api.http(url,limit=1_000_000,retries=0)
+                dates[day]=raw if final==url else b''
+            match=archive_match(event,dates[day])
+            if not match:continue
+            if match['url'] in attempted_items:continue
+            if len(attempted_items)>=2:break
+            attempted_items.add(match['url'])
+            raw,final,_=api.http(match['url'],limit=1_000_000,retries=0)
+            if final!=match['url']:continue
+            proposals=archive_proposals(event,match,raw)
+            if proposals:
+                results.append({'official_video_id':event['official_video_id'],'match':match,'proposals':proposals})
+        except (api.Hold,api.Wait,KeyError,ValueError,TypeError):
+            continue
+    return results

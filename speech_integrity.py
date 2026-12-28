@@ -33,7 +33,7 @@ def tokens(text):
         out.extend(_number(int(token)) if token.isdigit() and len(token)<5 else [token])
     return out
 
-def compare(expected, heard, *, partial=False):
+def compare(expected, heard, *, partial=False, strict_edges=False):
     """An omitted opening/closing word fails even if overall coverage is high."""
     a, b = tokens(expected), tokens(heard)
     if not a or not b:
@@ -44,12 +44,20 @@ def compare(expected, heard, *, partial=False):
     edge = min(2, len(a))
     opening = all(i in mapped for i in range(edge))
     ending = all(i in mapped for i in range(len(a)-edge,len(a)))
+    extra_opening = strict_edges and 0 in mapped and mapped[0]!=0
+    extra_ending = strict_edges and len(a)-1 in mapped and mapped[len(a)-1]!=len(b)-1
+    if strict_edges:
+        # Reviewed original intervals must not contain uncaptioned fragments
+        # from preceding/following sentences, even when all intended words exist.
+        opening = opening and mapped.get(0)==0
+        ending = ending and mapped.get(len(a)-1)==len(b)-1
     # Known original captions may intentionally omit ambiguous words; narration
     # must contain every intended token, in order, with no inserted words.
     exact = a == b
     ok = opening and ending and (fraction >= .85 if partial else exact)
     return {'pass': ok, 'matched_fraction': round(fraction,3), 'opening': opening,
-            'ending': ending, 'expected': expected, 'heard': heard}
+            'ending': ending, 'expected': expected, 'heard': heard,
+            'extra_opening':bool(extra_opening),'extra_ending':bool(extra_ending)}
 
 def expected_sections(review):
     q=review.get('quality',{})
@@ -113,7 +121,7 @@ def bounded_tail_matches(review, check, expected):
         words = review['transcript_words']
         target = ' '.join(w['word'] for w in words[-4:])
         bounds = (max(0., words[-4]['start']-.10), review['source_range']['end'])
-        observed = compare(expected, check['heard'], partial=True)
+        observed = compare(expected, check['heard'], partial=True, strict_edges=True)
         return bool(review.get('bounded_source') is True and proof['pass'] is True
                     and proof['video_sha256']==review['video_sha256']
                     and observed['opening'] and observed['matched_fraction']>=.85
@@ -136,17 +144,21 @@ def ensure(review, path, api):
     for start,end,expected,partial in sections:
         # Assign decoded audio by word midpoint, not by the intended captions.
         observed=' '.join(w for lo,hi,w in heard if start <= (lo+hi)/2 < end)
-        check=compare(expected,observed,partial=partial)
-        if not check['pass']:
+        strict=review.get('bounded_source') is True
+        check=compare(expected,observed,partial=partial,strict_edges=strict)
+        # Do not let a second ASR pass silently erase a detected adjacent
+        # fragment from otherwise strongly matched reviewed speech.
+        edge_fragment=strict and check['matched_fraction']>=.85 and (check.get('extra_opening') or check.get('extra_ending'))
+        if not check['pass'] and not edge_fragment:
             try:
                 isolated=transcribe(path,api,max(0.,start-.04),end+.08)
                 alternate=' '.join(w for _,_,w in isolated)
-                isolated_check=compare(expected,alternate,partial=partial)
+                isolated_check=compare(expected,alternate,partial=partial,strict_edges=strict)
                 if isolated_check['pass'] or isolated_check['matched_fraction']>check['matched_fraction']:
                     check=isolated_check
             except Exception:
                 pass
-        if (not check['pass'] and partial and review.get('bounded_source') is True
+        if (not check['pass'] and not edge_fragment and partial and review.get('bounded_source') is True
                 and check['opening'] and check['matched_fraction']>=.85 and not check['ending']):
             try:
                 tail_words=review['transcript_words'][-4:]
@@ -179,7 +191,7 @@ def verified(review):
                 and report.get('video_sha256')==review['video_sha256']
                 and len(checks)==len(sections)>0
                 and all(c.get('pass') is True and c.get('opening') is True and c.get('ending') is True
-                        and c.get('expected')==s[2] and (compare(s[2],c.get('heard',''),partial=s[3])['pass']
+                        and c.get('expected')==s[2] and (compare(s[2],c.get('heard',''),partial=s[3],strict_edges=review.get('bounded_source') is True)['pass']
                                                             or bounded_tail_matches(review,c,s[2]))
                         and abs(c['start']-s[0])<.002 and abs(c['end']-s[1])<.002
                         for c,s in zip(checks,sections)))

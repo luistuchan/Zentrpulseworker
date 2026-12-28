@@ -87,6 +87,13 @@ def requeue_opaque_failure(state,api):
     return count
 
 
+def minimum_reviewed_span(r):
+    # A complete independently reviewed joke may be shorter than an exchange.
+    # Keep natural speech and the complete payoff rather than adding filler.
+    # Only exact staged catalog recipes qualify; all other cases stay at 16s.
+    return 13 if r.get('complete_joke') is True and r.get('staged_source') else 16
+
+
 def validate(media, api):
     r = next((x for x in public_media.dvids_catalog() if x.get('bounded_source') is True
               and all(media.get(k)==v for k,v in x.items())),None)
@@ -95,7 +102,8 @@ def validate(media, api):
     try:
         a,b=r['absolute_source_range']['start'],r['absolute_source_range']['end']
         span=r['source_range']['end']
-        if not (0<=a<b<=r['duration_seconds'] and 16<=span<=30 and abs(b-a-span)<.01
+        min_span=minimum_reviewed_span(r)
+        if not (0<=a<b<=r['duration_seconds'] and min_span<=span<=30 and abs(b-a-span)<.01
                 and r['source_range']['start']==0):
             raise ValueError()
         words=r['transcript_words']
@@ -266,7 +274,7 @@ def render_local(entry,r,source,folder,target,*,api):
     r=validate(r,api);span=r['source_range']['end']
     with stage(api,'source duration probe'):
         duration=api.duration(source)
-    if not 16<=span<=min(30,target*1.25) or abs(duration-span)>.25:
+    if not minimum_reviewed_span(r)<=span<=min(30,target*1.25) or abs(duration-span)>.25:
         raise api.Hold('Official range has wrong length')
     with stage(api,'source stream probe'):
         raw=api.probe(source)['streams']
@@ -317,7 +325,7 @@ def render_local(entry,r,source,folder,target,*,api):
         raise api.Hold('Official range output duration changed')
     partial.replace(out)
     with stage(api,'continuous original audio waveform'):
-        audio_proof=exchange_story.verified_source_audio(source,out,0,span,api)
+        audio_proof=exchange_story.verified_source_audio(source,out,0,span,api,minimum_seconds=minimum_reviewed_span(r))
     q.update(source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=audio_proof,
              audio_edit='original continuous public-domain speech; no narration/music',caption_timing='reviewed word timestamps',
              source_overlay_removed='reviewed source crops above promotional QR',brand_watermark='ZENTR logo at 30%')
@@ -362,7 +370,8 @@ def verify(review,api):
                     and len(diff)==len(r['shots'])-1 and sum(d>=12 for d in diff)>=2
                     and audio['pass'] is True and audio['video_sha256']==review['video_sha256']
                     and audio['source_start']==0 and audio['source_end']==span
-                    and audio['windows']>=32 and audio['active_windows']>=20 and audio['minimum_similarity']>=.90
+                    and audio['windows']>=math.ceil(minimum_reviewed_span(r)*2)
+                    and audio['active_windows']>=math.ceil(minimum_reviewed_span(r)*1.25) and audio['minimum_similarity']>=.90
                     and not review['soundtrack']['embedded'] and speech_integrity.verified(review))
     except (StopIteration,KeyError,TypeError,ValueError,api.Hold):
         return False

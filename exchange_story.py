@@ -43,10 +43,10 @@ def validate(media,api):
         raise api.Hold('Exchange lacks complete continuous dialogue, genuine reaction changes or checked overlay-free crop') from None
     return record
 
-def audio_similarity(source, rendered):
+def audio_similarity(source, rendered, *, minimum_seconds=16):
     """Compare every half-second of actual PCM; don't replace poorly recognized words."""
     import numpy as np
-    if abs(len(source)-len(rendered))>1600 or len(source)<16000*16:
+    if abs(len(source)-len(rendered))>1600 or len(source)<16000*minimum_seconds:
         return {'pass':False}
     count=0; scores=[]
     for offset in range(0,min(len(source),len(rendered)),8000):
@@ -59,18 +59,18 @@ def audio_similarity(source, rendered):
             continue
         denominator=float(np.linalg.norm(a)*np.linalg.norm(b))
         scores.append(float(np.dot(a,b))/max(1e-10,denominator))
-    return {'pass':count>=32 and len(scores)>=20 and min(scores,default=0)>=.90,
+    return {'pass':count>=math.ceil(minimum_seconds*2) and len(scores)>=math.ceil(minimum_seconds*1.25) and min(scores,default=0)>=.90,
             'windows':count,'active_windows':len(scores),'minimum_similarity':round(min(scores,default=0),4),
             'sample_difference':len(rendered)-len(source)}
 
 
-def verified_source_audio(source,out,start,end,api):
+def verified_source_audio(source,out,start,end,api,*,minimum_seconds=16):
     import numpy as np
     def pcm(args):
         return np.frombuffer(api.run(['ffmpeg','-v','error',*args,'-vn','-ac','1','-ar','16000','-f','f32le','-']),dtype='<f4')
     a=pcm(['-ss',f'{start:.3f}','-i',str(source),'-t',f'{end-start:.3f}'])
     b=pcm(['-i',str(out)])
-    proof=audio_similarity(a,b)
+    proof=audio_similarity(a,b,minimum_seconds=minimum_seconds)
     if not proof['pass']:
         raise api.Hold('Exchange final audio does not match the uninterrupted original source waveform')
     return {**proof,'video_sha256':api.digest(out),'source_start':start,'source_end':end}

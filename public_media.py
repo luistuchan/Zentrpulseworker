@@ -242,14 +242,17 @@ def verified_commons_exchange(media):
                     and page.path.startswith('/wiki/File:') and official.netloc=='www.whitehouse.gov'
                     and official.path.startswith('/videos/') and src.netloc=='upload.wikimedia.org'
                     and re.fullmatch(r'/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+\.webm',src.path)
-                    and page.path.removeprefix('/wiki/File:')==src.path.rsplit('/',1)[-1]
+                    and u.unquote(page.path.removeprefix('/wiki/File:'))==u.unquote(src.path.rsplit('/',1)[-1])
                     and not any(x.query or x.fragment for x in (page,official,src))
                     and re.fullmatch(r'[A-Za-z0-9_-]{11}',media['official_video_id'])
                     and ((media.get('bounded_source') is True and re.fullmatch(r'[a-z0-9]{20,45}',media['upstream_sha1']))
                          or (not media.get('bounded_source') and re.fullmatch(r'[a-f0-9]{64}',media['source_sha256'])))
                     and media['license'].startswith('Public domain (official U.S. Executive Office of the President footage')
                     and media['license_url']=='https://creativecommons.org/publicdomain/mark/1.0/'
-                    and 0<=age<=14 and 0<media['size_bytes']<=250_000_000 and 20<=media['duration_seconds']<=1200)
+                    and 0<=age<=14 and (
+                        0<media['size_bytes']<=2_000_000_000 and 20<=media['duration_seconds']<=7200
+                        if media.get('bounded_source') is True and media.get('staged_source')
+                        else 0<media['size_bytes']<=250_000_000 and 20<=media['duration_seconds']<=1200))
     except (KeyError,TypeError,ValueError):
         return False
 

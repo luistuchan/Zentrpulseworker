@@ -70,4 +70,24 @@ class OfficialMedia(unittest.TestCase):
                 self.assertEqual(o.refresh(state,api,[]),[])
             self.assertEqual(set(state['jobs']),{'used'})
 
+    def test_dated_archive_match_is_research_only_and_preserves_offset_warning(self):
+        event=o.match_file(o.official_events(html(),today=TODAY)[0],{'imageinfo':[INFO]},today=TODAY)
+        item='/item/89b36ba9-73d0-40c8-9c80-427646f0f676'
+        title='Speech: Donald Trump Signs the Farm Bill at a Mar-a-Lago Media Event - December 23, 2026'
+        day=f'<a href="{item}">{title}</a><a href="/item/b2de7323-d728-4f63-9696-24f05dbb427c">President Donald Trump signs the Farm Bill: https://www.youtube.com/watch?v={ID}</a>'
+        match=o.archive_match(event,day)
+        self.assertTrue(match['exact_video_id_post'])
+        raw=f'<h1>{title}</h1><div><span class="transcript-ts">00:02:29-00:02:52 (23 sec)</span><p class="transcript-text">A complete brief funny event with clear setup and enough words to make this a searchable candidate. [Laughter] And a further final statement.</p></div>'
+        hints=o.archive_proposals(event,match,raw)
+        self.assertEqual(hints[0]['archive_start'],149)
+        self.assertEqual(hints[0]['archive_end'],172)
+        self.assertTrue(hints[0]['research_only'])
+        self.assertNotIn('transcript_words',hints[0])
+        self.assertIn('align actual speech',hints[0]['timing_warning'])
+        self.assertEqual(o.archive_proposals(event,match,raw.replace(title,'Different title')),[])
+        self.assertIsNone(o.archive_match(event,day.replace(ID,'AAAAAAAAAAA')))
+        self.assertIsNone(o.archive_match(event,day.replace('December 23, 2026','December 22, 2026')))
+        ambiguous=day+f'<a href="/item/11111111-2222-3333-4444-555555555555">{title}</a>'
+        self.assertIsNone(o.archive_match(event,ambiguous))
+
 if __name__=='__main__':unittest.main()

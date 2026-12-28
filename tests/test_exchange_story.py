@@ -52,3 +52,13 @@ class ExchangeStoryTests(unittest.TestCase):
         review['quality']['speech_integrity']={'version':si.VERSION,'video_sha256':'proof','pass':True,'sections':[proof]}
         self.assertTrue(e.verify_delivery_manifest(review,w))
         review['video_sha256']='changed';self.assertFalse(e.verify_delivery_manifest(review,w))
+    def test_short_complete_interval_preserves_every_audio_window(self):
+        import numpy as np
+        rng=np.random.default_rng(4)
+        source=rng.uniform(-.2,.2,int(13.58*16000)).astype('f4')
+        self.assertFalse(e.audio_similarity(source,source)['pass'])
+        proof=e.audio_similarity(source,source,minimum_seconds=13)
+        self.assertTrue(proof['pass'])
+        self.assertEqual(proof['windows'],28)
+        damaged=source.copy();damaged[:8000]=0
+        self.assertFalse(e.audio_similarity(source,damaged,minimum_seconds=13)['pass'])

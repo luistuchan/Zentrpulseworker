@@ -20,3 +20,11 @@ class SpeechIntegrityTests(unittest.TestCase):
         self.assertTrue(s.verified(review))
         review['video_sha256']='different'
         self.assertFalse(s.verified(review))
+
+    def test_reviewed_source_rejects_extra_boundary_fragment(self):
+        expected='And we are delivering the farm bill.'
+        self.assertTrue(s.compare(expected,expected,partial=True,strict_edges=True)['pass'])
+        for heard in ['that, '+expected,expected+' so']:
+            r=s.compare(expected,heard,partial=True,strict_edges=True)
+            self.assertEqual(r['matched_fraction'],1.)
+            self.assertFalse(r['pass'])

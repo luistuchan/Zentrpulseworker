@@ -1396,6 +1396,320 @@
         "sha256": "c11d7108a09acdbb7f72d6f50707b48557fa448c61926ae3dc4ca4d04090f151",
         "size_bytes": 2001162
       }
+    },
+    {
+      "provider": "White House verified Commons editorial",
+      "format": "speech_exchange",
+      "bounded_source": true,
+      "title": "Trump jokes about the $1.4 trillion farm bill",
+      "description": "At the December 23 farm bill signing in Mar-a-Lago, Trump jokes that he might not have approved the bill if he had heard the $1.4 trillion estimate first. This is the original speech, not a recreation. No music or AI narration.",
+      "creator": "The White House, via Wikimedia Commons",
+      "official_url": "https://www.whitehouse.gov/videos/president-trump-participates-in-signing-time-dec-23-2026/",
+      "official_video_id": "OM8uxnfCqwo",
+      "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_Signing_Time,_Dec._23,_2026.webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/President_Trump_Participates_in_Signing_Time%2C_Dec._23%2C_2026.webm",
+      "license": "Public domain (official U.S. Executive Office of the President footage; exact original ID and reviewed speech interval)",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rights_checked_on": "2026-12-27",
+      "recorded_on": "2026-12-23",
+      "size_bytes": 639379701,
+      "duration_seconds": 2882.148,
+      "upstream_sha1": "932e64ca0a9eccf40a57f3bd8c864fc030a42abd",
+      "curated_category": "president",
+      "source_group": "white-house:original",
+      "has_audio": true,
+      "language": "en",
+      "absolute_source_range": {
+        "start": 299.32,
+        "end": 312.9
+      },
+      "source_range": {
+        "start": 0,
+        "end": 13.58
+      },
+      "context": "TRUMP ON $1.4T FARM BILL",
+      "date_context": "DEC 23 • MAR-A-LAGO",
+      "end_context": "A $1.4 TRILLION JOKE",
+      "facts_source": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
+      "story_arc": {
+        "setup": "Trump says a network reported the bill price.",
+        "development": "He reacts with surprise at the estimate.",
+        "resolution": "He jokes he might not have approved it."
+      },
+      "transcript_method": "Unprompted actual-source ASR; independent dated transcript matched with source offset; exact source PCM compared against independently captured audio; no adjacent sentence fragments or soundtrack.",
+      "transcript_words": [
+        {
+          "start": 0.22,
+          "end": 0.7,
+          "word": "I"
+        },
+        {
+          "start": 0.7,
+          "end": 0.86,
+          "word": "was"
+        },
+        {
+          "start": 0.86,
+          "end": 1.02,
+          "word": "just"
+        },
+        {
+          "start": 1.02,
+          "end": 1.38,
+          "word": "looking"
+        },
+        {
+          "start": 1.38,
+          "end": 1.66,
+          "word": "at"
+        },
+        {
+          "start": 1.66,
+          "end": 2.34,
+          "word": "one"
+        },
+        {
+          "start": 2.34,
+          "end": 2.46,
+          "word": "of"
+        },
+        {
+          "start": 2.46,
+          "end": 2.62,
+          "word": "the"
+        },
+        {
+          "start": 2.62,
+          "end": 2.98,
+          "word": "networks,"
+        },
+        {
+          "start": 3.18,
+          "end": 3.34,
+          "word": "and"
+        },
+        {
+          "start": 3.34,
+          "end": 3.48,
+          "word": "they"
+        },
+        {
+          "start": 3.48,
+          "end": 3.68,
+          "word": "said"
+        },
+        {
+          "start": 3.68,
+          "end": 3.96,
+          "word": "it's"
+        },
+        {
+          "start": 3.96,
+          "end": 4.0,
+          "word": "a"
+        },
+        {
+          "start": 4.0,
+          "end": 4.82,
+          "word": "$1.4"
+        },
+        {
+          "start": 4.82,
+          "end": 5.32,
+          "word": "trillion"
+        },
+        {
+          "start": 5.32,
+          "end": 5.94,
+          "word": "bill."
+        },
+        {
+          "start": 6.4,
+          "end": 6.68,
+          "word": "I"
+        },
+        {
+          "start": 6.68,
+          "end": 6.8,
+          "word": "never"
+        },
+        {
+          "start": 6.8,
+          "end": 7.04,
+          "word": "heard"
+        },
+        {
+          "start": 7.04,
+          "end": 7.26,
+          "word": "that."
+        },
+        {
+          "start": 7.42,
+          "end": 7.44,
+          "word": "If"
+        },
+        {
+          "start": 7.44,
+          "end": 7.52,
+          "word": "I"
+        },
+        {
+          "start": 7.52,
+          "end": 7.64,
+          "word": "heard"
+        },
+        {
+          "start": 7.64,
+          "end": 7.84,
+          "word": "that,"
+        },
+        {
+          "start": 7.9,
+          "end": 7.98,
+          "word": "I"
+        },
+        {
+          "start": 7.98,
+          "end": 8.16,
+          "word": "probably"
+        },
+        {
+          "start": 8.16,
+          "end": 8.7,
+          "word": "wouldn't"
+        },
+        {
+          "start": 8.7,
+          "end": 8.76,
+          "word": "have"
+        },
+        {
+          "start": 8.76,
+          "end": 9.0,
+          "word": "approved"
+        },
+        {
+          "start": 9.0,
+          "end": 9.32,
+          "word": "it."
+        },
+        {
+          "start": 9.42,
+          "end": 9.58,
+          "word": "That's"
+        },
+        {
+          "start": 9.58,
+          "end": 9.68,
+          "word": "a"
+        },
+        {
+          "start": 9.68,
+          "end": 9.86,
+          "word": "lot."
+        },
+        {
+          "start": 10.54,
+          "end": 10.78,
+          "word": "But"
+        },
+        {
+          "start": 10.78,
+          "end": 11.54,
+          "word": "$1.4"
+        },
+        {
+          "start": 11.54,
+          "end": 12.04,
+          "word": "trillion,"
+        },
+        {
+          "start": 12.6,
+          "end": 12.74,
+          "word": "who"
+        },
+        {
+          "start": 12.74,
+          "end": 12.9,
+          "word": "would"
+        },
+        {
+          "start": 12.9,
+          "end": 12.98,
+          "word": "have"
+        },
+        {
+          "start": 12.98,
+          "end": 13.24,
+          "word": "thought?"
+        }
+      ],
+      "shots": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "crop": [
+            486,
+            864,
+            735,
+            10
+          ],
+          "subject": "Trump sets up the network report"
+        },
+        {
+          "start": 3.25,
+          "end": 6.6,
+          "crop": [
+            450,
+            800,
+            757,
+            70
+          ],
+          "subject": "Trump reacts to the price"
+        },
+        {
+          "start": 6.6,
+          "end": 9.3,
+          "crop": [
+            432,
+            768,
+            772,
+            100
+          ],
+          "subject": "Trump delivers the joke"
+        },
+        {
+          "start": 9.3,
+          "end": 13.58,
+          "crop": [
+            486,
+            864,
+            735,
+            10
+          ],
+          "subject": "Trump closes the joke"
+        }
+      ],
+      "frame_references": [
+        {
+          "at": 1,
+          "pixels_b64": "TkU+RkxwSjdBS0hDPUkwMURRWHBGSjQxO01MbZlpYbg6ODY+P3NJJis8QEJENi45TkE9WUpQOTlMZUyJmHKQqCsrNjo4c081MT05OTgyW7XWmEBDPk4+SllbgJ6qsYYxKyw1MT1VRzAzNzg2MjCVzdjVT0hLT0RESkt1sLq+sD0sOz0mQV5EOT0/Qk9IO2Sui6NvQk9PQ0hKSkyZt7jDgzJRRyVWd2FAQ0NPXGNnUWeLrWhAREhGSkdKPYSrtLq4S0k4NFGPqhQaGhoaHSEmS3eIUko+LE9QRVQ8aKOwuLxbJDA1UWBWDxAUExMZIiBJQzk1JSgtO0NFaFhbn6u2uzMZMDVyZH4VHCEjISohElGERy8fGSY/OlF5d3ScqbO6GxskPYqUrCEtKykhHiAePXdDIRkWIEtaaX6Jj5uisLgbGxg6qnZXMzcoJyQsMTAwUkUaGRIXPGx9fJGbn6ibsRYXEkLHkbpNKyIiJy4wMS1OVBkaEREWXo6QlKCtt4mNHCAYVbOIxkAjKiEsJiowL0BRGxoQEBYxhX2Urri6rYocHhJUk0pVNRYkMTQxNTk7O0UyLiopLC17gqa4uLu7syEjMYKmeI6HT2F7e3t7enx8ent7enp4gHd/laizs7C1REWH18Tix8rM3dHGyM7DyMDJzsPA0MDDwOj//+aQj2JMSmWIhoqAfHyBgH9/g4WEh4KFf31+foJ+fYONm5eKL01SRkKBpEwkJDpJSkRvjm2XaYdVRkdETikfJCUuRjAd"
+        },
+        {
+          "at": 6,
+          "pixels_b64": "Tkc6RVNwSjk8SUJHRT0yOFFMSlRDQjEwPE1PgK11ZbY8OTc/PHBKLjg8PkE/MDYtSUM/T0ZNNjlNWlWhn3WQpiwrNjk4cUsxOD45OTU1PIDAxWY9Q1M+T1xglrWtr4MxKyw2LzxTRzM1OT01MDREuc7mnkZNUEVBT1GGt7m8rTwrPDkmQVtDOz4/SlVDQ0GQnZeiT1BOPkFNTFOotrjAgDNTQCVVdWRJTUxVYGRnXlV2lY5IQ0tHSEdPQpu0t7m1SEk3NFCPqRwkIyIgICElPGuKakQ7LFZTRFs9hLK2uLpaIi81T15XFBYVFBUZISA+PkZKIictPENEalFqrrO4uDQVLzVvY4YgHiIiHyshE0CATjggGSdAO1Z6dH6psbi4GxolPIiUpyMtLCkgHiAeN3ZHJBsWIVNScX+Lm6qwuLgbGxg5qW9UNDgpJiIrMC8tVkgbGRIYQGd/e5ObprKishYXEkDFi7tNKyMhJCwuMCtOVhoaEREYYoyPnaavs4mNHB8WVK2Gvz4jKiEqIykvLURTGxoRDxYwgoCesre4q4ocHhFTjkhSNxojMTIvNDg5PEUxLikoLCp5iq2ytbm5ryEjMYCid5CHVWF6enl5eXp6eHh4eHh3f3Z/lKezsq+zQ0SH18PjxsrM3dHGyM/DyL/JzsPA0MDDwOj//+eQkW9LSmeJhomBf36AgH5/g4SEh4KFfn1+foJ+fYONm5eOO0xRSkODoFM4NT5HSEJti2qTZ4RTRUVDTCgfJCg0UTsp"
+        },
+        {
+          "at": 12,
+          "pixels_b64": "SEJARExsRjg+SUNEQTMwNUZFSVlCRzUtOFJVga1zYLc3Mjg/PGtFLjU7QEBBNDQvRD48T0RJODpUXE6enXKNqSsrNjw4cEYzNz06OTMxNW67yXg9QFFAUmhglbKurYQyKiwyLzlPRDE0Oj4zMDQypNDjv0lKTD9BU0uFu7zArjsrOTwlPU5ANjk7SUxCQjZ7jYmwVU5LO0FLTkunurvCgDNPQiZWbVpARkVRXmNnX1BwlJhPRElDT0hRPZG5uru3SUc1NE6qqhQdHR0eICIlOWmOekc9K1JUQ1Q8cbi5u7xUISw1TWRSDxETERIVHCAqNkeFMzk1O0M/YlZfrLi7uy8XLT1ibYsWGx8gGCUeGDFrWHAgIy45PE1xc3alt7u7GhojTIG1lB4rKiccHB0dLmdhWCIgHkFSb3eHlqe2vbkbGhZRoFlMKjgoJCEnKS0pT0orHiAaRWODd4+ZpreltBQVD166ib4vLCIhKCkoLSlJVB8eHxkwfomMlpumtoiNGh4Tc4OsnCUjKyUrKCEpKz1SHB0bFSh6inmWqrO5qoYcGxBsYkVSIxktOTUzLjM1O0csLComMW2NgKWxtrm5ryEhL4iNdKltUmF3d3Z2dnh3dXZ2dXV1dXeAl6mzsa6yQESH1MXjxsnM3dDGyM7CyMDIzsPA0MDAvuj//+ePkW1ISWSOhIaAfn6Bf35/g4SEh4GFfnx+fn17fYONnJeOO0hMPGKOnkAvMTxERT9rimeRY4NQQUJAPiAgJio3Uzsn"
+        }
+      ],
+      "staged_source": {
+        "path": "assets/official-reviewed/OM8uxnfCqwo-29932-31290.mp4",
+        "sha256": "f1f20164e2cd1cf3e5308c8b6f1fc3c8f775034071a6ad7771bd79fe313aeb5e",
+        "size_bytes": 2775439
+      },
+      "complete_joke": true
     }
   ]
 }
