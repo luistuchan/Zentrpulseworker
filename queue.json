@@ -44503,44 +44503,595 @@
       "created_at": "2026-12-27T23:31:07.928160+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "5ef0f6066389af9f": {
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T23:30:10+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-28T00:01:04.638508+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "5ef0f6066389af9f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:01:59.388198+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "b890fbed53ec25f5": {
+      "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says - USA Today",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T23:51:00+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-28T00:01:50.525016+00:00",
+      "id": "b890fbed53ec25f5",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:01:59.699891+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "18f5d7279152c2bc": {
+      "title": "Trump says he won't sign chip export control bill, but will allow it to become law - Gulf News",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVlqdklScWlpZWxNeXZMSEgxNko1VVZlcU5tN0ZpS0xzcXVQMzJhXzRfNUpsWHVOdkVGVFpCZDFiV3hudVZQVjNhSkgwQ1BGNVVUVWs4YVRaMG5mWERTTDROT2thaDR3TUxhalZ6VEpNSFBlVjZqQ2lOSllRWDhvMHZ3Tl90Z2NnbnBfXzd3SXBuQWRiOHpQbDN6QVN4TzFvNkFHMHkwNWRybzc1ajFFdWEwUGM5clViN2RoaVpRWWVSMk9UMEc40gHaAUFVX3lxTFBieHZ6RkdYN3JjbW4yb0ZUcXdnSjJqcXdiNWl1TlpfY0pxOU9BVUJjd1dma0xsVTVIMm5Va1lGS2FlcjZwdlRKUkdLdDNCdEZnYzNnQURtaHg0ZzhnNlhVcDhXYVBpdUxkMG85c05Ndmoxem5qSXpVVFIxUjhiTzQ2cGhULXdlMnF4cXdvU2luSEgweE91UzNLTGVDbS1iek9Ramp3dGJkdnYyMUlySUl6TUVTNFhpUk9Gb2ZKTjEtUWRFMDZQVF9KZ29oNkJjYmtrSm4waFAtd2VR?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T23:11:21+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-28T00:01:56.649135+00:00",
+      "id": "18f5d7279152c2bc",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:02:00.088761+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "c568a0feead80e0a": {
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T23:11:19+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-28T00:01:04.960443+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c568a0feead80e0a",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:02:00.408134+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "8d48657ccf6b9efc": {
+      "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T22:15:12+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-28T00:01:50.215019+00:00",
+      "id": "8d48657ccf6b9efc",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:02:00.859814+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "1b4da4f85044176f": {
+      "id": "1b4da4f85044176f",
+      "title": "Trump says Israel no longer needs U.S. aid, gives no end date",
+      "category": "local_fallback",
+      "content_type": "verified_exchange",
+      "editorial_category": "president",
+      "discovery_query": "",
+      "status": "HOLD",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-28T00:02:01.317974+00:00",
+      "created_at": "2026-12-28T00:02:01.317985+00:00",
+      "media": {
+        "provider": "White House verified Commons editorial",
+        "format": "speech_exchange",
+        "bounded_source": true,
+        "title": "Trump says Israel no longer needs U.S. aid, gives no end date",
+        "description": "At a Dec. 22 meeting with Israeli Prime Minister Gadi Eisenkot, Trump was asked about the timeline for U.S. aid. His actual reply says Israel no longer needs U.S. assistance but does not specify an end date. No AI voice, no music.",
+        "creator": "The White House, via Wikimedia Commons",
+        "official_url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-working-visit-with-the-prime-minister-of-the-state-of-israel/",
+        "official_video_id": "9YoC172HTyA",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/President_Trump_Participates_in_a_Working_Visit_with_the_Prime_Minister_of_the_State_of_Israel.webm",
+        "license": "Public domain (official U.S. Executive Office of the President footage; exact original ID and reviewed speech interval)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_checked_on": "2026-12-27",
+        "recorded_on": "2026-12-22",
+        "size_bytes": 221055015,
+        "duration_seconds": 790.468,
+        "upstream_sha1": "0fc5c410e161baed3e20dd8bbff28438a91e4d60",
+        "curated_category": "president",
+        "source_group": "white-house:original",
+        "has_audio": true,
+        "language": "en",
+        "absolute_source_range": {
+          "start": 439.97,
+          "end": 462.65
+        },
+        "source_range": {
+          "start": 0.0,
+          "end": 22.68
+        },
+        "context": "TRUMP ON U.S. AID TO ISRAEL",
+        "date_context": "DEC 22 • MAR-A-LAGO",
+        "end_context": "NO END DATE GIVEN",
+        "facts_source": "https://www.timesofisrael.com/liveblog_entry/trump-avoids-answering-whether-military-aid-to-israel-is-ending-next-week-or-in-2028/",
+        "story_arc": {
+          "setup": "Trump answers a question about US aid to Israel.",
+          "development": "He says he discussed the aid with both Israeli leaders.",
+          "resolution": "He says it is no longer needed without giving an end date."
+        },
+        "transcript_method": "Reviewed actual audio, local unprompted ASR with original speech word timings, confirmed by dated transcript; opening and closing words independently recognized, actual source waveform preserved.",
+        "transcript_words": [
+          {
+            "start": 0.21,
+            "end": 0.41,
+            "word": "We"
+          },
+          {
+            "start": 0.41,
+            "end": 0.71,
+            "word": "pay"
+          },
+          {
+            "start": 0.71,
+            "end": 1.61,
+            "word": "Israel"
+          },
+          {
+            "start": 1.61,
+            "end": 1.95,
+            "word": "for"
+          },
+          {
+            "start": 1.95,
+            "end": 2.15,
+            "word": "many"
+          },
+          {
+            "start": 2.15,
+            "end": 2.49,
+            "word": "years"
+          },
+          {
+            "start": 2.49,
+            "end": 3.31,
+            "word": "a"
+          },
+          {
+            "start": 3.31,
+            "end": 3.45,
+            "word": "lot"
+          },
+          {
+            "start": 3.45,
+            "end": 3.55,
+            "word": "of"
+          },
+          {
+            "start": 3.55,
+            "end": 3.85,
+            "word": "money."
+          },
+          {
+            "start": 4.57,
+            "end": 4.81,
+            "word": "And"
+          },
+          {
+            "start": 4.81,
+            "end": 5.61,
+            "word": "I"
+          },
+          {
+            "start": 5.61,
+            "end": 5.83,
+            "word": "discussed"
+          },
+          {
+            "start": 5.83,
+            "end": 6.21,
+            "word": "it"
+          },
+          {
+            "start": 6.21,
+            "end": 6.33,
+            "word": "with"
+          },
+          {
+            "start": 6.33,
+            "end": 6.63,
+            "word": "Bibi"
+          },
+          {
+            "start": 6.63,
+            "end": 6.87,
+            "word": "and"
+          },
+          {
+            "start": 6.87,
+            "end": 7.01,
+            "word": "we"
+          },
+          {
+            "start": 7.01,
+            "end": 7.41,
+            "word": "discussed"
+          },
+          {
+            "start": 7.41,
+            "end": 7.79,
+            "word": "it"
+          },
+          {
+            "start": 7.79,
+            "end": 7.99,
+            "word": "with"
+          },
+          {
+            "start": 7.99,
+            "end": 8.23,
+            "word": "the"
+          },
+          {
+            "start": 8.23,
+            "end": 8.65,
+            "word": "Prime"
+          },
+          {
+            "start": 8.65,
+            "end": 9.01,
+            "word": "Minister."
+          },
+          {
+            "start": 9.99,
+            "end": 10.59,
+            "word": "And"
+          },
+          {
+            "start": 10.59,
+            "end": 11.33,
+            "word": "they"
+          },
+          {
+            "start": 11.33,
+            "end": 11.49,
+            "word": "don't"
+          },
+          {
+            "start": 11.49,
+            "end": 11.81,
+            "word": "expect"
+          },
+          {
+            "start": 11.81,
+            "end": 12.03,
+            "word": "to"
+          },
+          {
+            "start": 12.03,
+            "end": 12.17,
+            "word": "get"
+          },
+          {
+            "start": 12.17,
+            "end": 12.39,
+            "word": "that"
+          },
+          {
+            "start": 12.39,
+            "end": 12.71,
+            "word": "money"
+          },
+          {
+            "start": 12.71,
+            "end": 13.01,
+            "word": "anymore."
+          },
+          {
+            "start": 13.79,
+            "end": 14.31,
+            "word": "And"
+          },
+          {
+            "start": 14.31,
+            "end": 14.43,
+            "word": "they"
+          },
+          {
+            "start": 14.43,
+            "end": 14.85,
+            "word": "don't"
+          },
+          {
+            "start": 14.85,
+            "end": 15.01,
+            "word": "need"
+          },
+          {
+            "start": 15.01,
+            "end": 15.15,
+            "word": "it"
+          },
+          {
+            "start": 15.15,
+            "end": 15.53,
+            "word": "anymore."
+          },
+          {
+            "start": 15.69,
+            "end": 15.73,
+            "word": "It's"
+          },
+          {
+            "start": 15.73,
+            "end": 15.75,
+            "word": "a"
+          },
+          {
+            "start": 15.75,
+            "end": 15.89,
+            "word": "very"
+          },
+          {
+            "start": 15.89,
+            "end": 16.31,
+            "word": "successful"
+          },
+          {
+            "start": 16.31,
+            "end": 16.83,
+            "word": "country."
+          },
+          {
+            "start": 17.09,
+            "end": 17.17,
+            "word": "So"
+          },
+          {
+            "start": 17.17,
+            "end": 17.31,
+            "word": "they"
+          },
+          {
+            "start": 17.31,
+            "end": 17.47,
+            "word": "won't"
+          },
+          {
+            "start": 17.47,
+            "end": 17.69,
+            "word": "need"
+          },
+          {
+            "start": 17.69,
+            "end": 18.39,
+            "word": "money"
+          },
+          {
+            "start": 18.39,
+            "end": 18.65,
+            "word": "from"
+          },
+          {
+            "start": 18.65,
+            "end": 18.79,
+            "word": "the"
+          },
+          {
+            "start": 18.79,
+            "end": 18.91,
+            "word": "United"
+          },
+          {
+            "start": 18.91,
+            "end": 19.41,
+            "word": "States"
+          },
+          {
+            "start": 19.41,
+            "end": 19.81,
+            "word": "anymore."
+          },
+          {
+            "start": 20.53,
+            "end": 20.73,
+            "word": "And"
+          },
+          {
+            "start": 20.73,
+            "end": 20.85,
+            "word": "they"
+          },
+          {
+            "start": 20.85,
+            "end": 21.15,
+            "word": "don't"
+          },
+          {
+            "start": 21.15,
+            "end": 21.23,
+            "word": "expect"
+          },
+          {
+            "start": 21.23,
+            "end": 21.45,
+            "word": "it."
+          },
+          {
+            "start": 21.65,
+            "end": 21.75,
+            "word": "They"
+          },
+          {
+            "start": 21.75,
+            "end": 21.93,
+            "word": "don't"
+          },
+          {
+            "start": 21.93,
+            "end": 22.19,
+            "word": "expect"
+          },
+          {
+            "start": 22.19,
+            "end": 22.49,
+            "word": "it."
+          }
+        ],
+        "shots": [
+          {
+            "start": 0.0,
+            "end": 4.35,
+            "crop": [
+              486,
+              864,
+              1138,
+              14
+            ],
+            "subject": "Trump states the longstanding aid"
+          },
+          {
+            "start": 4.35,
+            "end": 7.79,
+            "crop": [
+              450,
+              800,
+              1150,
+              60
+            ],
+            "subject": "Trump references Netanyahu"
+          },
+          {
+            "start": 7.79,
+            "end": 9.65,
+            "crop": [
+              486,
+              864,
+              230,
+              14
+            ],
+            "subject": "Eisenkot listens as Trump names the prime minister"
+          },
+          {
+            "start": 9.65,
+            "end": 13.51,
+            "crop": [
+              486,
+              864,
+              1138,
+              14
+            ],
+            "subject": "Trump states his claim on aid"
+          },
+          {
+            "start": 13.51,
+            "end": 17.09,
+            "crop": [
+              432,
+              768,
+              1160,
+              82
+            ],
+            "subject": "Trump gives his reason"
+          },
+          {
+            "start": 17.09,
+            "end": 20.48,
+            "crop": [
+              486,
+              864,
+              1138,
+              14
+            ],
+            "subject": "Trump says aid is not needed"
+          },
+          {
+            "start": 20.48,
+            "end": 22.68,
+            "crop": [
+              450,
+              800,
+              1150,
+              60
+            ],
+            "subject": "Trump completes his answer"
+          }
+        ],
+        "frame_references": [
+          {
+            "at": 1,
+            "pixels_b64": "vLmdTUx/srDq8O7Bsra1urKtyodHS5mx3/HcypKXm5nAm6pyWpGrt+yl1cyssbG3ra6rtl6LvqzbrqHBkJicm7+rcaxvwK6inKKSoa6vrrOtr7B9uXm9ppOqrqKVl5mdvbKeiJyBp5uP4rKksbKvtayuvp+RqomomLzEopKgr6W9gqd5pIaBj5eSmKCdnpihlJ2KpIuilp+fmZu+i5agnZmha65uZlGGhILJ2IuOjo6LirWFdjF0qVFVueiIlaKdj5SSb081QHhjVt3Tjo+PopiNebA4K3G4Riy34Xt6g36TY5ZuNzg3RVQ3wNSGhLPk25p1ZTEkSpQ/H57glZSaotDAa6o/MTE+OSWUxZKUtLfDtsNqHjpwjTQgjNbMzMvT6PKfcXAtNjo2L2CZb35/Z3BzboImWXl8Qh+bxMPDwcTb39Z0SyNMhGxRWItZOlJYWlNAgzMmFRkoJGiwr7Gxs9PWzrhiQjlIQi85bndgg2ihrXJ6MSVJPCRMUoO/vruzirnPyXlLNiw3NSpPaVtwY4yGYm4oHFROF0R+boqEhXksK2yQVkFCHk4vLlBPRlNPX2BQaiQWbV8POYt5d3l6fiUmaLSQb4Rdd153g3p2fHV9f3+QbVmWhlFsj5yZjYl/N0GH1cbiyMnM3dDGyM/DyMHJz8HAz77Bwez//+mRl3tAR26Of4WEfHyDgH+BgoB/f4GCgX5+goGAgYaSnpebcDhEdmpSUmpTSU5UXGZhXFdfY2FpWlBpY1RUYGloc3Fb"
+          },
+          {
+            "at": 9,
+            "pixels_b64": "trqUS1J5sKzc+O7BsrW1uLSuxXlJQoi0zfvqx5WYoJW4q7VvSm+rr+jN4NmssbG3sKy5ulFnoqvb1rDWlZacmLmrdqtit62tvZSYsKuvrrWurayKrHrOqqWbmqGVkZaZuLuYipuKtpqPzbybsrCxtLCsx5GempGnobTZpZ+bq6O7mK96p3+NmIyopZWmq6SrpKiWsISamaOymaCnkJKjoKCcb6p2kVmFl5Gi1JCPjJCKi6qCl06DnnOLo+uWlaSej6CMgnE5QH1tWNDhlJCQlI6Mj7FCJ3K/QDC664t+j46NbZxrPjo6TmU5vN6RhpjIyJdvfEIpUaVDI5znjnuFibKlZ6tANDA5QSaR15eOtNnct7FoIyVOjzkadt/CwcLI5vKde3gwMzc4JWCqi5WafoaQmY4mVY2TTB6IzMrLycvg6NtyZio7bFJSTo9gP1BaV1E5hkErJCw1HGu3srKxss3Ryq9POTlpY0I/dXVTbmZ9k2h3OicwLiY5To68wcDArNPe2o5cNC4rKy5Jdl1/Zp2heHY9GUtTHD5vZJ2XlZEwPXSgaDpEHEA8IkhTSlVSZmVSZSoPWmUUJ4t5enl6fiYnVaiUbIRbemRpg3x3fXt+gX2UcVKLklNklpyWjIh+Kj+J08bixsnN3dDHx8/EyL/HzsHAz8DBwOv//+mSmHxFR2yPf4KDfHp/gH+BgoGAgIKBgX9/gX9+g4iSn5ecckEycG9XS2tIOkNSV2JiWlRYX2BqXU9lZVNWWmRqdG9k"
+          },
+          {
+            "at": 19,
+            "pixels_b64": "qr25bE9Vlq+27fjgtrS1t7iwtbNSSlKtreX84q+OmZipvKuuUFGKrbzvyu2+rbGztq2xxpBCda6x8sPOv46YmKm/jo+KermstLuKr66tr7C0q7WNrnqnyKWwl5eni5WYqrq5dqx2sKWZld2WrK6wsbSqtr14vICkr47csK6Ro6WqvJKudql2k6SSu5efraqqr6SumqmGopWzm6qfn4mhqJSngoyQkHRvhp2DxbGNjo+QipiUl31qlpCRj8HRiKCfiZOqcZxMPVaLUonpwIqRkZCKi62DMjaelyde4c52j5WGi3KfS0A5O2JIZ+G9hImnyKyIaIImOIabKDzTyHF+gai3f4iIMDMzPzc+zbuNktLhz6uVPh4pYoEjJbbUtbi64OvlbpdKMDQ7LTGSp5CglYOSn6hdInWUgis0usvOzcvZ5OizZVQjVFtWQHWISkldVlpBWHoqODZCKS2jt7e1tL/RzMt/RCpVbF46V4FeVHBhhXtebSYmKCEqPGytvb69lsfh3cF3RTAvJC4wbGZwe3etnml0HiZgNh9hVI+noaE3OVOUlEVHLSNNJjFQUUtYWmxhWFUPKGs/DVWFeXx6fSIqOpOod39tZXhdeH19d4J8goGHkVZlnnNRgaeWi4h7MkKH1MXjxcrM3dDHyM/Ex8DGzcK/z8DBwuv//+mRl31HSmiOgYKCgXp9fX+BgoCBgIOCgIB/gIF8gIiSn5ecc002SHJoR11iODtLU11kXVdTXWBkaFNUa1NSVl5sdXBl"
+          }
+        ],
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 7,
+      "blocker": "Local media command failed; check dependencies or asset integrity"
     }
   },
   "budget": {
     "day": "2026-12-27",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 8
+    "youtube": 12
   },
-  "content_cycle_index": 7,
+  "content_cycle_index": 1,
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-27T23:31:07.998485+00:00",
-    "attempted_ids": [],
+    "started_at": "2026-12-28T00:02:00.945749+00:00",
+    "attempted_ids": [
+      "1b4da4f85044176f"
+    ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
+    "attempted": 1,
     "completed": 0,
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 27,
-      "discovered": 0,
-      "eligible": 0,
-      "attempted": 0,
+      "discovered": 1,
+      "eligible": 1,
+      "attempted": 1,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 20,
-          "cached": 7,
+          "calls": 27,
+          "cached": 0,
           "errors": 0,
-          "empty": 20,
-          "records": 12,
+          "empty": 18,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
@@ -44560,16 +45111,18 @@
           "consecutive_service_failures": 0
         }
       },
-      "categories_attempted": {},
+      "categories_attempted": {
+        "president": 1
+      },
       "categories_searched": {
-        "culture": 4,
-        "movies": 4,
         "creators": 4,
+        "world_news": 4,
+        "president": 4,
         "sports": 3,
-        "president": 3,
         "music": 3,
-        "world_news": 3,
-        "science": 3
+        "science": 3,
+        "movies": 3,
+        "culture": 3
       },
       "categories_deferred": [],
       "action_timing_reopened": 0,
@@ -44578,16 +45131,22 @@
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": [],
+      "catalog_verification": [
+        {
+          "provider": "White House verified Commons editorial",
+          "title": "Trump says Israel no longer needs U.S. aid, gives no end date",
+          "result": "verified"
+        }
+      ],
       "trend_queries": 3,
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "missing_primary_footage": 4,
+    "finished_at": "2026-12-28T00:03:24.189776+00:00",
+    "missing_primary_footage": 5,
     "categories_deferred": [
-      "president"
+      "world_news"
     ],
-    "finished_at": "2026-12-27T23:32:11.039839+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -45039,620 +45598,588 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
-    "checked_at": 1798393089.0147457,
+    "checked_at": 1798416118.5856607,
     "leads": [
       {
-        "title": "Clip highlight: IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖",
+        "title": "Clip highlight: Ranking Funniest Gift Opening Moments 😭🎁",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "YQSRRqK-Uco",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "qSQV6F3uiUk",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014358+00:00",
-        "source_published_at": "2026-12-10T09:35:24Z",
-        "views": 33707812,
+        "discovered_at": "2026-12-28T00:01:58.585232+00:00",
+        "source_published_at": "2026-12-23T00:15:24Z",
+        "views": 60681,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=YQSRRqK-Uco",
-          "creator": "Speedyshorts",
+          "source_url": "https://www.youtube.com/watch?v=qSQV6F3uiUk",
+          "creator": "TierHeads",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Ranking IShowSpeed FUNNY MOMENTS! 😂 #ishowspeed #viral #funny",
+        "title": "Clip highlight: Ranking the Funniest Unexpected Moment😂😭 #unexpected #fuuny",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "hRy3DzMOBU0",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "ibmnuPcnHIU",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014363+00:00",
-        "source_published_at": "2026-12-04T15:27:13Z",
-        "views": 10883910,
+        "discovered_at": "2026-12-28T00:01:58.585238+00:00",
+        "source_published_at": "2026-12-24T16:00:12Z",
+        "views": 10989,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=hRy3DzMOBU0",
-          "creator": "StrX",
+          "source_url": "https://www.youtube.com/watch?v=ibmnuPcnHIU",
+          "creator": "GenClips",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: IShowSpeed Accidentally Got Married in China 💍😭",
+        "title": "Clip highlight: THE SMARTEST PLAYER IN BEAST GAMES SEASON 3 | @MrBeast",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "Q2Cd-i6GThg",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "ptoHUrSIg0c",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014366+00:00",
-        "source_published_at": "2026-12-18T21:27:42Z",
-        "views": 11450214,
+        "discovered_at": "2026-12-28T00:01:58.585241+00:00",
+        "source_published_at": "2026-12-19T16:51:35Z",
+        "views": 10267,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=Q2Cd-i6GThg",
-          "creator": "Velo Verse ",
+          "source_url": "https://www.youtube.com/watch?v=ptoHUrSIg0c",
+          "creator": "clipscoree",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Bro Learned His Lesson VERY Well 😂#ishowspeed #edit",
+        "title": "Clip highlight: MrBeast के साथ ऐसा Moment कभी नहीं देखा होगा! 😱🔥 #Shorts#carryminati#mrbeast#viral#beastgames#like",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "oT2x4YPAhto",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "HzlFBYhnOHQ",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014368+00:00",
-        "source_published_at": "2026-12-22T11:00:19Z",
-        "views": 9347341,
+        "discovered_at": "2026-12-28T00:01:58.585244+00:00",
+        "source_published_at": "2026-12-21T11:14:41Z",
+        "views": 7145,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=oT2x4YPAhto",
-          "creator": "speed zone 313",
+          "source_url": "https://www.youtube.com/watch?v=HzlFBYhnOHQ",
+          "creator": "Desi crew ai",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: irl stream in China 🇨🇳 SHENZHEN (English Subtitles)",
+        "title": "Clip highlight: BEAST GAMES SESSION 3 🔥 EPISODE 01 | MrBeast | $5,000,000 Challenge",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "iqaqNA77Vj0",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "qmRPq3LuCMo",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014372+00:00",
-        "source_published_at": "2026-12-10T11:00:14Z",
-        "views": 8600968,
+        "discovered_at": "2026-12-28T00:01:58.585253+00:00",
+        "source_published_at": "2026-12-19T00:32:03Z",
+        "views": 2222,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=iqaqNA77Vj0",
-          "creator": "IShowSpeed",
+          "source_url": "https://www.youtube.com/watch?v=qmRPq3LuCMo",
+          "creator": "AR ASHIK VLOGS",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: IShowSpeed Dances with His Chinese Fan Boy 🇨🇳😂 | Epic Dance Moments!",
+        "title": "Clip highlight: Ranking MrBeast’s 5 Funniest Unwanted Guests 😂",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "Jv6IEcXxXcg",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "rcUgWFC7FIg",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014376+00:00",
-        "source_published_at": "2026-12-21T10:29:35Z",
-        "views": 7234440,
+        "discovered_at": "2026-12-28T00:01:58.585256+00:00",
+        "source_published_at": "2026-12-27T02:07:22Z",
+        "views": 1719,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=Jv6IEcXxXcg",
-          "creator": "SHANTGYT",
+          "source_url": "https://www.youtube.com/watch?v=rcUgWFC7FIg",
+          "creator": "LPMX",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Mateo Deserved So Much Better 💔 #ishowspeed #caseoh #jupiter #edit",
+        "title": "Clip highlight: MrBeast's FUNNIEST Unexpected Moment 😂🔥 #shorts#ViralShorts",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "E-2ziwe0cKY",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "Okl1MK1-MvI",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014379+00:00",
-        "source_published_at": "2026-11-28T19:30:51Z",
-        "views": 5658420,
+        "discovered_at": "2026-12-28T00:01:58.585258+00:00",
+        "source_published_at": "2026-12-19T18:30:27Z",
+        "views": 1440,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=E-2ziwe0cKY",
-          "creator": "Ironaldox",
+          "source_url": "https://www.youtube.com/watch?v=Okl1MK1-MvI",
+          "creator": "VYNOX",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: IShowSpeed Ki China Mein Ho Gayi Shaadi 😱💍 | Speed China Viral Moment",
+        "title": "Clip highlight: MrBeast Meets Mike Tyson! 😱",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "9JO1cPZkBbI",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "Vpwbvljdbss",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014382+00:00",
-        "source_published_at": "2026-12-10T16:09:49Z",
-        "views": 5021144,
+        "discovered_at": "2026-12-28T00:01:58.585261+00:00",
+        "source_published_at": "2026-12-22T12:13:45Z",
+        "views": 1537,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=9JO1cPZkBbI",
-          "creator": "Adv. Kunal Mangwani",
+          "source_url": "https://www.youtube.com/watch?v=Vpwbvljdbss",
+          "creator": "BeastZone Shorts",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: IShowSpeed Tried a Honey Pack… Then Things Got Wild With Kai 😭 #usa",
+        "title": "Clip highlight: Will a Zebra Subscribe to Me? 🦓😱 | MrBeast #mrbeast #shortsfeed #youtubeshorts #shorts",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "nPa9hWr3fkI",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "gQvQ1lP-vko",
+        "discovery_query": "MrBeast unexpected moment",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014385+00:00",
-        "source_published_at": "2026-12-11T15:37:12Z",
-        "views": 5440160,
+        "discovered_at": "2026-12-28T00:01:58.585263+00:00",
+        "source_published_at": "2026-12-20T14:55:18Z",
+        "views": 2903,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=nPa9hWr3fkI",
-          "creator": "Revz Edits",
+          "source_url": "https://www.youtube.com/watch?v=gQvQ1lP-vko",
+          "creator": "Al umar",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: ranking funny ishowspeed and jamal moments 😭 #speed #ishowspeed #funny",
+        "title": "Clip highlight: Wemby FURIOUS he got BLINDSIDED👀",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "hl2cWca2kMM",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "EPzPUeS8-vg",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014387+00:00",
-        "source_published_at": "2026-11-29T17:50:31Z",
-        "views": 3647271,
+        "discovered_at": "2026-12-28T00:01:58.585266+00:00",
+        "source_published_at": "2026-12-21T02:24:37Z",
+        "views": 4707346,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=hl2cWca2kMM",
-          "creator": "TopRankingMoments",
+          "source_url": "https://www.youtube.com/watch?v=EPzPUeS8-vg",
+          "creator": "House of Highlights",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Speed Tried Mewing for the First Time 💀#ishowspeed #edit",
+        "title": "Clip highlight: CRISTIANO RONALDO BROUGHT OUT A 10TH PRIME TO WIN THE SUPER CUP 🤯🐐🏆🔥🚨",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "Ctap9GqNp0c",
-        "discovery_query": "IShowSpeed funny moment",
+        "source_video_id": "qH4DHpawJpg",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014389+00:00",
-        "source_published_at": "2026-12-18T11:00:32Z",
-        "views": 4620000,
+        "discovered_at": "2026-12-28T00:01:58.585269+00:00",
+        "source_published_at": "2026-12-23T18:11:21Z",
+        "views": 2154172,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=Ctap9GqNp0c",
-          "creator": "speed zone 313",
+          "source_url": "https://www.youtube.com/watch?v=qH4DHpawJpg",
+          "creator": "Guap Motion",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Is this the highest IQ play in NBA history? #basketball #stephencurry 🎯",
+        "title": "Clip highlight: \"HE'S PULLED IT OUT OF THE HAT\" - NZ STUN AUSTRALIA #AUSvNZ",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "3orndjLxtMY",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "2GJuk5lHslk",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014392+00:00",
-        "source_published_at": "2026-12-17T20:30:08Z",
-        "views": 1008751,
+        "discovered_at": "2026-12-28T00:01:58.585277+00:00",
+        "source_published_at": "2026-12-21T08:31:03Z",
+        "views": 2628746,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=3orndjLxtMY",
-          "creator": "The Outlier ",
+          "source_url": "https://www.youtube.com/watch?v=2GJuk5lHslk",
+          "creator": "Fox Cricket",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: “Refs tried their best” - Patrick Mahomes Postgame Interview - Patriots vs Chiefs",
+        "title": "Clip highlight: Even The Commentator Was Shocked 😳🎙️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "C2ksGns8rc8",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "TYieeBhO864",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014394+00:00",
-        "source_published_at": "2026-12-22T05:04:24Z",
-        "views": 924769,
+        "discovered_at": "2026-12-28T00:01:58.585280+00:00",
+        "source_published_at": "2026-12-10T12:59:46Z",
+        "views": 2493551,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=C2ksGns8rc8",
-          "creator": "DangerousAI",
+          "source_url": "https://www.youtube.com/watch?v=TYieeBhO864",
+          "creator": "Premier League",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: 🗣️ “I’ve never had more fun coaching a football team” #giants #nfl #newyorkgiants #johnharbaugh",
+        "title": "Clip highlight: Volleyball out ball reaction 😳🔥 #volleyball #volleyballworld #viral #viralvideo #haikyuu",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "R6N737h5hMw",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "epgoXK0JZ9k",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014397+00:00",
-        "source_published_at": "2026-11-30T00:43:14Z",
-        "views": 384563,
+        "discovered_at": "2026-12-28T00:01:58.585283+00:00",
+        "source_published_at": "2026-12-24T00:49:00Z",
+        "views": 2672883,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=R6N737h5hMw",
-          "creator": "New York Giants",
+          "source_url": "https://www.youtube.com/watch?v=epgoXK0JZ9k",
+          "creator": "GOLDEN VOLLEY ",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Kirby talkin' that talk 😤 #cfb #georgia",
+        "title": "Clip highlight: #ishan kishan's reaction when back to pavilion at barabati match",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "l9P-fa1aKNI",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "oWcM3lR-FJk",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014399+00:00",
-        "source_published_at": "2026-12-06T02:03:58Z",
-        "views": 332557,
+        "discovered_at": "2026-12-28T00:01:58.585286+00:00",
+        "source_published_at": "2026-12-24T18:52:01Z",
+        "views": 1787860,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=l9P-fa1aKNI",
-          "creator": "CBS Sports College Football",
+          "source_url": "https://www.youtube.com/watch?v=oWcM3lR-FJk",
+          "creator": "EXCLUSIVE ODISHA",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Pelicans teammates crash MPJ’s post game interview 😂",
+        "title": "Clip highlight: Commentator reaction to Barcola's winner!",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "MVsP9cdO7os",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "bfDaIHFwS6s",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014402+00:00",
-        "source_published_at": "2026-12-14T04:49:18Z",
-        "views": 121069,
+        "discovered_at": "2026-12-28T00:01:58.585288+00:00",
+        "source_published_at": "2026-12-03T17:38:09Z",
+        "views": 1473964,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=MVsP9cdO7os",
-          "creator": "NBA",
+          "source_url": "https://www.youtube.com/watch?v=bfDaIHFwS6s",
+          "creator": "Liverpool FC",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Luka Dončić: FUNNY EDITION #nba #basketball #lakers #lukadoncic #losangeles #funny #timberwolves",
+        "title": "Clip highlight: Power of Calisthenics Part 51🥶☠️ #calisthenics #motivation #bodyweight #reaction #sigma #s2",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "bUUEED7Hjr8",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "Z0EoKsjdCXg",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014404+00:00",
-        "source_published_at": "2026-12-18T19:35:26Z",
-        "views": 83357,
+        "discovered_at": "2026-12-28T00:01:58.585291+00:00",
+        "source_published_at": "2026-12-21T12:44:22Z",
+        "views": 1144515,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=bUUEED7Hjr8",
-          "creator": "Bleacher Talk with Emma Gerges",
+          "source_url": "https://www.youtube.com/watch?v=Z0EoKsjdCXg",
+          "creator": "FIT_BOY 07",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Harper Murray Opens Nebraska Volleyball Trading Cards and Shares Fun Facts on Teammates 👀 #Huskers",
+        "title": "Clip highlight: Joe Rogan’s reaction to this insane knockout #ufcshorts",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "4xtX6Rpu14Y",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "I8Qin88I2wk",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014407+00:00",
-        "source_published_at": "2026-12-11T23:48:47Z",
-        "views": 52428,
+        "discovered_at": "2026-12-28T00:01:58.585294+00:00",
+        "source_published_at": "2026-12-22T17:00:14Z",
+        "views": 1323128,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=4xtX6Rpu14Y",
-          "creator": "Hail Varsity",
+          "source_url": "https://www.youtube.com/watch?v=I8Qin88I2wk",
+          "creator": "UFC",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: 😂 Joyce Edwards NOT HAPPY Tessa Johnson used middle name | South Carolina women's college basketball",
+        "title": "Clip highlight: Tom Brady’s noises are the best! #shorts #nfl #tombrady",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "XWuF1tT3m8Y",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "jIFnZLNkt1k",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014409+00:00",
-        "source_published_at": "2026-12-21T16:00:21Z",
-        "views": 104168,
+        "discovered_at": "2026-12-28T00:01:58.585297+00:00",
+        "source_published_at": "2026-11-28T00:44:23Z",
+        "views": 1007975,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=XWuF1tT3m8Y",
-          "creator": "Women Hooping",
+          "source_url": "https://www.youtube.com/watch?v=jIFnZLNkt1k",
+          "creator": "HangTime 60 Second Shorts ",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Mike McCarthy having a little fun after his mixup on Monday (via X/Marcus_Mosher & AshleyWenskTV)",
+        "title": "Clip highlight: Top 5 Sports Reaction Speeds that are Scientifically Impossible #fencing #sports #usa #viral",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "WpxGFy0E6jI",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "bsMcCRFPXQk",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014412+00:00",
-        "source_published_at": "2026-12-24T01:18:33Z",
-        "views": 94397,
+        "discovered_at": "2026-12-28T00:01:58.585300+00:00",
+        "source_published_at": "2026-12-17T18:06:05Z",
+        "views": 909158,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=WpxGFy0E6jI",
-          "creator": "NFL on FOX",
+          "source_url": "https://www.youtube.com/watch?v=bsMcCRFPXQk",
+          "creator": "Goal Cruze",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: MSU is smarter than UofM??? #funny #michigan #msu #interview # #college",
+        "title": "Clip highlight: Thomas Frank LOVED Palace's Goals Against Man Utd 👏",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "lSxlke6vzv4",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "-xKSWOoLvNE",
+        "discovery_query": "athlete reaction",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014414+00:00",
-        "source_published_at": "2026-12-02T18:55:26Z",
-        "views": 35480,
+        "discovered_at": "2026-12-28T00:01:58.585303+00:00",
+        "source_published_at": "2026-12-13T23:00:41Z",
+        "views": 1179560,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=lSxlke6vzv4",
-          "creator": "Ben Silvestro",
+          "source_url": "https://www.youtube.com/watch?v=-xKSWOoLvNE",
+          "creator": "Premier League",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: An entertaining postgame interview (via X/CHGO_Bears and CBS) #nfl #football #funny #bears",
+        "title": "Clip highlight: Soldier Surprises His Dog After 7 Months — And Their Reunion Is Pure Love ❤️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "HTfB-yVt9m8",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "34dMbENbN5g",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014416+00:00",
-        "source_published_at": "2026-12-14T22:51:45Z",
-        "views": 29659,
+        "discovered_at": "2026-12-28T00:01:58.585305+00:00",
+        "source_published_at": "2026-12-16T19:00:30Z",
+        "views": 2516399,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=HTfB-yVt9m8",
-          "creator": "NFL on FOX",
+          "source_url": "https://www.youtube.com/watch?v=34dMbENbN5g",
+          "creator": "We Love Animals",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Jayson Tatum Tells HILARIOUS Mike Conley Story 😂 | Celtics vs Wizards Postgame",
+        "title": "Clip highlight: His Dog Couldn't Believe It When He Walked In… The Cutest Reunion Ever! 🥹🐾",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "HTfUIEkHCqI",
-        "discovery_query": "funny postgame interview",
+        "source_video_id": "0ph9HvIa_7o",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014419+00:00",
-        "source_published_at": "2026-12-17T04:29:35Z",
-        "views": 24652,
+        "discovered_at": "2026-12-28T00:01:58.585308+00:00",
+        "source_published_at": "2026-12-12T14:00:01Z",
+        "views": 3306188,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=HTfUIEkHCqI",
-          "creator": "Celtics Press Conferences on CLNS",
-          "license": "creativeCommon"
-        }
-      },
-      {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "E1BiR0GNBq8",
-        "discovery_query": "unexpected real life event",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014421+00:00",
-        "source_published_at": "2026-12-22T16:00:34Z",
-        "views": 304941,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=E1BiR0GNBq8",
-          "creator": "ACTION MAN",
+          "source_url": "https://www.youtube.com/watch?v=0ph9HvIa_7o",
+          "creator": "We Love Animals",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment",
+        "title": "Clip highlight: She Brought Her Baby to Meet the Man Who Raised Her 🐘",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "MX_uXwT9LLc",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "bSuRZ4cGIbc",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014424+00:00",
-        "source_published_at": "2026-12-23T10:30:25Z",
-        "views": 107852,
+        "discovered_at": "2026-12-28T00:01:58.585311+00:00",
+        "source_published_at": "2026-12-04T11:50:21Z",
+        "views": 3190029,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=MX_uXwT9LLc",
-          "creator": "ACTION MAN",
+          "source_url": "https://www.youtube.com/watch?v=bSuRZ4cGIbc",
+          "creator": "Intelligence of Nature",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #actionman #kungfu #funny",
+        "title": "Clip highlight: Stranded Baby Moose Gets the Reunion It Desperately Needed 🥺 #babymoose #animalrescue #forestl",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "vRoG-96IWZo",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "2_RZ9Xz2pok",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014426+00:00",
-        "source_published_at": "2026-12-25T23:30:31Z",
-        "views": 89709,
+        "discovered_at": "2026-12-28T00:01:58.585314+00:00",
+        "source_published_at": "2026-12-23T06:51:22Z",
+        "views": 2048592,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=vRoG-96IWZo",
-          "creator": "ACTION MAN",
+          "source_url": "https://www.youtube.com/watch?v=2_RZ9Xz2pok",
+          "creator": "Kelly Burns",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Exciting days for the Kamar family; a major renovation and unexpected events!",
+        "title": "Clip highlight: 🐶 Emotional reunion at the shelter",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "WHMc6viV9EY",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "6BDGmMKvRGM",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014428+00:00",
-        "source_published_at": "2026-12-11T13:30:20Z",
-        "views": 41933,
+        "discovered_at": "2026-12-28T00:01:58.585316+00:00",
+        "source_published_at": "2026-12-10T14:09:03Z",
+        "views": 2367161,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=WHMc6viV9EY",
-          "creator": "kamar original",
+          "source_url": "https://www.youtube.com/watch?v=6BDGmMKvRGM",
+          "creator": "Paws Find Home",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: From heavy rain to a big surprise! Unexpected events with the arrival of a new member,",
+        "title": "Clip highlight: Soldier Surprises His Dog After 7 Months — And Their Reunion Is Pure Love ❤️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "7JdBYNdSB2I",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "Pzj-pVNaPbU",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014431+00:00",
-        "source_published_at": "2026-12-19T13:30:22Z",
-        "views": 38677,
+        "discovered_at": "2026-12-28T00:01:58.585319+00:00",
+        "source_published_at": "2026-12-15T17:00:22Z",
+        "views": 2079848,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=7JdBYNdSB2I",
-          "creator": "kamar original",
+          "source_url": "https://www.youtube.com/watch?v=Pzj-pVNaPbU",
+          "creator": "We Love Animals",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #actionman #kungfu #cool",
+        "title": "Clip highlight: Three Years Stolen, One Tearful Reunion: Dog Finally Back Home 🐶🤗❤️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "iZHHpSjbkfY",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "gwi8pCvf6u8",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014433+00:00",
-        "source_published_at": "2026-12-27T02:30:24Z",
-        "views": 39695,
+        "discovered_at": "2026-12-28T00:01:58.585322+00:00",
+        "source_published_at": "2026-12-19T04:03:51Z",
+        "views": 1734865,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=iZHHpSjbkfY",
-          "creator": "ACTION MAN",
+          "source_url": "https://www.youtube.com/watch?v=gwi8pCvf6u8",
+          "creator": "NAHID HASAN",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: ACTION MAN - Unexpected Funny Moment #Shorts",
+        "title": "Clip highlight: These Animals Don't Forget Their Owners After Years | Animal Reunion | Episode 5",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "sZ7291uaNXA",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "w-RkaPPMJJk",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014436+00:00",
-        "source_published_at": "2026-12-27T12:00:24Z",
-        "views": 7687,
+        "discovered_at": "2026-12-28T00:01:58.585324+00:00",
+        "source_published_at": "2026-12-20T19:57:16Z",
+        "views": 1485411,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=sZ7291uaNXA",
-          "creator": "ACTION MAN",
+          "source_url": "https://www.youtube.com/watch?v=w-RkaPPMJJk",
+          "creator": "HOME_FRONT_REUNION",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: Humne Ye Nahi Socha Tha Ki Event Aisa Hoga! 😱 | Unexpected Twist | #familyvlog",
+        "title": "Clip highlight: This Beluga Returned to the Girl Who Raised Her! ❤️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "XAhbDJU5KTI",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "RU3xsR37zys",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014438+00:00",
-        "source_published_at": "2026-12-11T12:23:02Z",
-        "views": 1576,
+        "discovered_at": "2026-12-28T00:01:58.585327+00:00",
+        "source_published_at": "2026-12-20T22:30:31Z",
+        "views": 957068,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=XAhbDJU5KTI",
-          "creator": "Travel With Gurjit Vlogs",
+          "source_url": "https://www.youtube.com/watch?v=RU3xsR37zys",
+          "creator": "Fuzzy Logic",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: یه اتفاق غیرمنتظره در راهته! سرنوشتت قراره عوض بشه",
+        "title": "Clip highlight: A Beautiful Reunion That Proves Animals Never Forget ❤️🐼🥹",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "wW2Al4R4pNU",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "spP8_EMOugg",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014440+00:00",
-        "source_published_at": "2026-12-03T08:41:08Z",
-        "views": 2314,
+        "discovered_at": "2026-12-28T00:01:58.585329+00:00",
+        "source_published_at": "2026-12-06T14:28:24Z",
+        "views": 1090881,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=wW2Al4R4pNU",
-          "creator": "فال قهوه وتاروت باشیوا",
+          "source_url": "https://www.youtube.com/watch?v=spP8_EMOugg",
+          "creator": "Dreamlit Moon Stories",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: КАКИЕ НЕОЖИДАННЫЕ СОБЫТИЯ ВОРВУТСЯВ ВАШУ ЖИЗНЬ?",
+        "title": "Clip highlight: Heartfelt reunion at the dog shelter 🐶❤️",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "5yC-I65TT-c",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "rXgqa7brev0",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014443+00:00",
-        "source_published_at": "2026-12-19T14:14:05Z",
-        "views": 2181,
+        "discovered_at": "2026-12-28T00:01:58.585332+00:00",
+        "source_published_at": "2026-12-14T12:24:36Z",
+        "views": 789044,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=5yC-I65TT-c",
-          "creator": "НАТАША🌞ТАРО",
+          "source_url": "https://www.youtube.com/watch?v=rXgqa7brev0",
+          "creator": "Shelter to Family",
           "license": "standardYouTube"
         }
       },
       {
-        "title": "Clip highlight: How To Face Unexpected Events In Life #shorts #unexpectedmoments #waytoenlightenment",
+        "title": "Clip highlight: 🐕 Surprise reunion with a gentle giant",
         "category": "clipper",
         "content_type": "clipper",
-        "source_video_id": "wzOnWQsa34s",
-        "discovery_query": "unexpected real life event",
+        "source_video_id": "Lr37UqhqaAU",
+        "discovery_query": "animal rescue reunion",
         "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014445+00:00",
-        "source_published_at": "2026-12-06T20:00:12Z",
-        "views": 2847,
+        "discovered_at": "2026-12-28T00:01:58.585334+00:00",
+        "source_published_at": "2026-12-08T12:43:02Z",
+        "views": 590224,
         "media": {
-          "source_url": "https://www.youtube.com/watch?v=wzOnWQsa34s",
-          "creator": "Way To Enlightenment",
-          "license": "standardYouTube"
-        }
-      },
-      {
-        "title": "Clip highlight: 🧠 3 unexpected life events associated with mania in bipolar disorder. Getting promoted.",
-        "category": "clipper",
-        "content_type": "clipper",
-        "source_video_id": "d4ApKpuuPA0",
-        "discovery_query": "unexpected real life event",
-        "discovery_only": true,
-        "discovered_at": "2026-12-27T17:38:09.014447+00:00",
-        "source_published_at": "2026-12-13T12:44:20Z",
-        "views": 1243,
-        "media": {
-          "source_url": "https://www.youtube.com/watch?v=d4ApKpuuPA0",
-          "creator": "Winnie the Mastiff Pooh ",
+          "source_url": "https://www.youtube.com/watch?v=Lr37UqhqaAU",
+          "creator": "Heart of Rescue",
           "license": "standardYouTube"
         }
       }
     ],
     "query_version": 2,
-    "round": 0
+    "round": 1
   },
   "trend_source_queries": [
     {
-      "query": "bro learned his lesson very",
-      "category": "creators",
-      "title": "Bro Learned His Lesson VERY Well 😂#ishowspeed #edit",
-      "published_at": "2026-12-22T11:00:19Z",
-      "research_url": "https://www.youtube.com/watch?v=oT2x4YPAhto",
-      "priority": 1557890,
-      "radar": true
-    },
-    {
-      "query": "refs tried their best patrick",
+      "query": "wemby furious got blindsided",
       "category": "sports",
-      "title": "“Refs tried their best” - Patrick Mahomes Postgame Interview - Patriots vs Chiefs",
-      "published_at": "2026-12-22T05:04:24Z",
-      "research_url": "https://www.youtube.com/watch?v=C2ksGns8rc8",
-      "priority": 154128,
+      "title": "Wemby FURIOUS he got BLINDSIDED👀",
+      "published_at": "2026-12-21T02:24:37Z",
+      "research_url": "https://www.youtube.com/watch?v=EPzPUeS8-vg",
+      "priority": 588418,
       "radar": true
     },
     {
-      "query": "military build near cuba republicans",
-      "category": "president",
-      "title": "Military build-up near Cuba, as Republicans plead with Trump not to start another war",
-      "published_at": "2026-12-27T15:57:51+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcnhiZTFTSWtMalI2OXlmS21RTUg0UGNMWXNueXdHSVFfaEp1N1hxcUFaSlp2Zmd2T2wySWltSHJYQzhldGtSUmp1ZHcwME1vT0dkazVpYkY0TVZOZ1Y0bjFqcVM4QmMzalVGUVFITnlYRHhUMGlMVk5YMndaQzg2TUNvemFzdkpvSkFoSzhpbmh6Q2FxejV2MU4xZ3JiY1V4UHNvdGFUOFExM3VzTWcyODNTWGMtVHkwdXB6OERGX3NLdEF2cUFnR3g5bjZQcHBFYTdtUmJYdXNKQQ?oc=5",
-      "priority": 0,
-      "radar": false
+      "query": "mrbeast meets mike tyson",
+      "category": "creators",
+      "title": "MrBeast Meets Mike Tyson! 😱",
+      "published_at": "2026-12-22T12:13:45Z",
+      "research_url": "https://www.youtube.com/watch?v=Vpwbvljdbss",
+      "priority": 219,
+      "radar": true
     },
     {
-      "query": "gaza doctor hussam abu safia",
+      "query": "deadly riots rock bangladesh ahead",
       "category": "world_news",
-      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "published_at": "2026-12-27T22:41:07+00:00",
-      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "published_at": "2026-12-27T23:30:10+00:00",
+      "research_url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
     {
-      "query": "heartwarming police snow surprise",
-      "category": "culture",
-      "title": "heartwarming police snow surprise 🫢#snow#surprise#police",
-      "published_at": "2026-12-22T20:17:28+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0x2eWpMX01BUWVxek02aVBpS3VrTzhCTnQ1RExzMjZGXzlLMEV1MnpteWduaEtHUWFlSVlkVXIzNGp0bldaV1B6bVkzSExISGhuN3ZfWHZibWVlSlZsMERBVmtZQ2RuaGJzLXd3aTYxRjZOTVltalFIeDJyNTJuaFhPcGpzNFp1Yi1BZ0FQcVk1UEN2cUJLSURZZWtrSFZTcERXWFVhSGNhd2p5Vlk0VkNHVU45ci1LN0k0UlRSMDJ4UQ?oc=5",
+      "query": "cuba tensions latest chance free",
+      "category": "president",
+      "title": "US-Cuba tensions latest: 'We have a chance to free Cuba', Trump says",
+      "published_at": "2026-12-27T23:51:00+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZCVmNlVERDN2JNQktUWmZDVGEtY2Q0a2tMYmFnZHBCZnlfOW1oUDRuM0t6QjFuUEJTQ05idXJsbGIxaXUzY3ZGSUFXMW1pV1ExWlFsRnV0MkhyY1ktbjJxV2xwZDlTbFVHQkJVOHhXQ25PRnVRdUl2WjdiM2gtcmZncG9VMWMwellkZGhTYmtUb2gtSEc0S1hTMk85X0FDenc?oc=5",
       "priority": 0,
       "radar": false
+    },
+    {
+      "query": "stranded baby moose gets reunion",
+      "category": "culture",
+      "title": "Stranded Baby Moose Gets the Reunion It Desperately Needed 🥺 #babymoose #animalrescue #forestl",
+      "published_at": "2026-12-23T06:51:22Z",
+      "research_url": "https://www.youtube.com/watch?v=2_RZ9Xz2pok",
+      "priority": 341432,
+      "radar": true
     },
     {
       "query": "box office artificial generates third",
@@ -45664,11 +46191,11 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 7,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
-    "checked_at": 1798414266.5085788,
+    "checked_at": 1798416119.0734591,
     "items": [
       {
         "official_video_id": "GlD2m7b3IU0",
