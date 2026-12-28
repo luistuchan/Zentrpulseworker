@@ -132,10 +132,31 @@ class ApprovedRange(unittest.TestCase):
             self.assertEqual(o.render(job,30,api=w),'review')
             fetch.assert_not_called()
 
+    def test_real_staged_reference_is_portable(self):
+        # Exercise actual reviewed source, not a mocked frame buffer.
+        from hashlib import sha256
+        path=Path(o.__file__).resolve().parent/self.r['staged_source']['path']
+        self.assertEqual(sha256(path.read_bytes()).hexdigest(),self.r['staged_source']['sha256'])
+        proof=o.frame_proof(self.r,path,w)
+        self.assertTrue(proof['pass'])
+        self.assertEqual(len(proof['mean_absolute_errors']),3)
+        self.assertLessEqual(max(proof['mean_absolute_errors']),8)
+
+    def test_exact_staged_luma_repair_has_one_remaining_retry(self):
+        job={'media':self.r,'status':'HOLD','content_type':'verified_exchange','attempts':4,
+             'blocker':'Official range differs from reviewed event frames'}
+        state={'jobs':{'x':job}}
+        self.assertEqual(o.requeue_opaque_failure(state,w),1)
+        self.assertTrue(job['official_range_luma_repair'])
+        job['status']='HOLD'
+        self.assertEqual(o.requeue_opaque_failure(state,w),0)
+        job['attempts']=5;job['official_range_luma_repair']=False
+        self.assertEqual(o.requeue_opaque_failure(state,w),0)
+
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
             Hold=w.Hold
-            def run(self,*a,**kw):return bytes(576)
+            def run(self,*a,**kw):return bytes(1920*1080)
         with self.assertRaises(w.Hold):o.frame_proof(self.r,'unrelated.mp4',API())
 
 if __name__=='__main__':unittest.main()

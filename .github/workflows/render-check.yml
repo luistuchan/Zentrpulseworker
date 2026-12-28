@@ -39,7 +39,7 @@ jobs:
           path: renderer-diagnostic/
           if-no-files-found: error
       - name: Notify Telegram of verification result
-        if: always()
+        if: always() && github.ref == 'refs/heads/main'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || vars.TELEGRAM_CHAT_ID }}

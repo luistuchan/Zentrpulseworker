@@ -72,6 +72,8 @@ def requeue_opaque_failure(state,api):
             if blocker=='Local media command failed; check dependencies or asset integrity'
             else 'official_range_capture_repair'
             if blocker=='Official range source duration probe: Local media command failed: ffprobe: invalid input'
+            else 'official_range_luma_repair'
+            if blocker=='Official range differs from reviewed event frames' and media.get('staged_source')
             else None)
         if not marker or job.get(marker):
             continue
@@ -191,14 +193,26 @@ def fetch(r,path,api):
 
 
 def frame_proof(r,source,api):
+    # FFmpeg 8 on ubuntu-latest may emit limited-range grayscale, while
+    # FFmpeg 7 emitted full-range grayscale with the same scale filter.
+    # Compare the native luma plane using fixed 60x60 area averages and
+    # explicit studio-to-full conversion; preserve independent refs and
+    # the exact same maximum mean absolute error (8).
+    import numpy as np
     scores=[]
     for ref in r['frame_references']:
-        actual=api.run(['ffmpeg','-v','error','-ss',str(ref['at']),'-i',str(source),'-frames:v','1',
-                        '-vf','scale=32:18,format=gray','-threads:v','1','-f','rawvideo','-'])
+        raw=api.run(['ffmpeg','-v','error','-ss',str(ref['at']),'-i',str(source),'-frames:v','1',
+                     '-vf','extractplanes=y','-threads:v','1','-f','rawvideo','-'])
         expected=base64.b64decode(ref['pixels_b64'])
-        if len(actual)!=len(expected):
+        if len(raw)!=1920*1080 or len(expected)!=576:
             raise api.Hold('Official range could not decode reference frame')
-        scores.append(round(sum(abs(a-b) for a,b in zip(actual,expected))/len(expected),3))
+        # The independently reviewed catalog is 1920x1080, limited-range
+        # BT.709. No scaler or platform color-range inference is involved.
+        y=np.frombuffer(raw,dtype=np.uint8).reshape(18,60,32,60).mean(axis=(1,3))
+        actual=np.clip(np.rint((y-16)*255/219),0,255).astype(np.uint8).ravel()
+        want=np.frombuffer(expected,dtype=np.uint8)
+        scores.append(round(float(np.mean(np.abs(actual.astype(float)-want))),3))
+    print('Official range frame proof: '+json.dumps(scores),flush=True)
     if max(scores)>8:
         raise api.Hold('Official range differs from reviewed event frames')
     return {'pass':True,'mean_absolute_errors':scores,'source_sha256':api.digest(source)}
