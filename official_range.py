@@ -8,6 +8,8 @@ import base64
 import hashlib
 import json
 import math
+import os
+from contextlib import contextmanager
 from pathlib import Path
 import re
 import subprocess
@@ -17,6 +19,45 @@ import exchange_story
 import official_media
 import public_media
 import speech_integrity
+
+
+@contextmanager
+def stage(api, name):
+    print('Official range stage: '+name,flush=True)
+    previous=os.environ.get('PULSE_RANGE_DIAGNOSTICS')
+    os.environ['PULSE_RANGE_DIAGNOSTICS']='1'
+    try:
+        yield
+    except api.Hold as exc:
+        # Preserve exact quality vetoes. Label only opaque local command
+        # failures so the next repair has actual stage evidence.
+        if str(exc).startswith('Local media command failed'):
+            raise api.Hold(f'Official range {name}: {exc}') from None
+        raise
+    finally:
+        if previous is None:
+            os.environ.pop('PULSE_RANGE_DIAGNOSTICS',None)
+        else:
+            os.environ['PULSE_RANGE_DIAGNOSTICS']=previous
+
+
+def requeue_opaque_failure(state,api):
+    count=0
+    for job in state.get('jobs',{}).values():
+        media=job.get('media',{})
+        if (job.get('status')!='HOLD' or job.get('content_type')!='verified_exchange'
+                or media.get('bounded_source') is not True
+                or job.get('blocker')!='Local media command failed; check dependencies or asset integrity'
+                or job.get('official_range_diagnostic_retry') or job.get('attempts',0)>=5
+                or not public_media.fresh_source(media)):
+            continue
+        try:
+            validate(media,api)
+        except api.Hold:
+            continue
+        job.update(status='WAITING',official_range_diagnostic_retry=True,editorial_recheck_pending=True)
+        count+=1
+    return count
 
 
 def validate(media, api):
@@ -75,7 +116,7 @@ def fetch(r,path,api):
     start=r['absolute_source_range']['start']
     try:
         subprocess.run(['ffmpeg','-v','error','-rw_timeout','20000000','-ss',str(start),'-i',r['source_url'],
-                        '-t',str(r['source_range']['end']),'-map','0:v:0','-map','0:a:0','-c:v','libx264',
+                        '-t',str(r['source_range']['end']),'-map','0:v:0','-map','0:a:0','-c:v','libx264','-threads:v','2',
                         '-preset','veryfast','-crf','18','-c:a','pcm_s16le','-y',str(path)],
                        check=True,capture_output=True,timeout=180)
     except (OSError,subprocess.SubprocessError) as exc:
@@ -87,7 +128,7 @@ def frame_proof(r,source,api):
     scores=[]
     for ref in r['frame_references']:
         actual=api.run(['ffmpeg','-v','error','-ss',str(ref['at']),'-i',str(source),'-frames:v','1',
-                        '-vf','scale=32:18,format=gray','-f','rawvideo','-'])
+                        '-vf','scale=32:18,format=gray','-threads:v','1','-f','rawvideo','-'])
         expected=base64.b64decode(ref['pixels_b64'])
         if len(actual)!=len(expected):
             raise api.Hold('Official range could not decode reference frame')
@@ -102,18 +143,24 @@ def render(entry,target,*,api):
     folder=api.WORK/entry['id'];folder.mkdir(parents=True,exist_ok=True)
     source=folder/'official-range.mkv'
     if not source.is_file():
-        fetch(r,source,api)
+        with stage(api,'bounded source retrieval'):
+            fetch(r,source,api)
     return render_local(entry,r,source,folder,target,api=api)
 
 
 def render_local(entry,r,source,folder,target,*,api):
     r=validate(r,api);span=r['source_range']['end']
-    if not 16<=span<=min(30,target*1.25) or abs(api.duration(source)-span)>.25:
+    with stage(api,'source duration probe'):
+        duration=api.duration(source)
+    if not 16<=span<=min(30,target*1.25) or abs(duration-span)>.25:
         raise api.Hold('Official range has wrong length')
-    raw=api.probe(source)['streams'];v=next((x for x in raw if x['codec_type']=='video'),{})
+    with stage(api,'source stream probe'):
+        raw=api.probe(source)['streams']
+    v=next((x for x in raw if x['codec_type']=='video'),{})
     if (v.get('width'),v.get('height'))!=(1920,1080) or not any(x['codec_type']=='audio' for x in raw):
         raise api.Hold('Reviewed original speech geometry or audio changed')
-    source_proof=frame_proof(r,source,api)
+    with stage(api,'source frame fingerprint'):
+        source_proof=frame_proof(r,source,api)
     watermark=folder/'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
     subs=folder/'range.ass'
@@ -126,12 +173,15 @@ def render_local(entry,r,source,folder,target,*,api):
     parts=[];pixel=[]
     for i,s in enumerate(r['shots']):
         w,h,x,y=s['crop'];part=folder/f'range-{i}.mp4'
-        api.run(['ffmpeg','-v','error','-y','-ss',str(s['start']),'-i',str(source),
-                 '-t',str(s['end']-s['start']),'-an','-vf',
-                 f'crop={w}:{h}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1,fps=30',
-                 '-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',str(part)],timeout=180)
-        api.framing_quality(part)
-        pixels=api.run(['ffmpeg','-v','error','-ss','0.5','-i',str(part),'-frames:v','1','-vf','scale=48:84,format=gray','-f','rawvideo','-'])
+        with stage(api,f'shot {i+1} encode'):
+            api.run(['ffmpeg','-v','error','-y','-ss',str(s['start']),'-i',str(source),
+                     '-t',str(s['end']-s['start']),'-an','-vf',
+                     f'crop={w}:{h}:{x}:{y},scale=1080:1920:flags=lanczos,setsar=1,fps=30',
+                     '-c:v','libx264','-threads:v','2','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',str(part)],timeout=180)
+        with stage(api,f'shot {i+1} framing'):
+            api.framing_quality(part)
+        with stage(api,f'shot {i+1} reaction fingerprint'):
+            pixels=api.run(['ffmpeg','-v','error','-ss','0.5','-i',str(part),'-frames:v','1','-vf','scale=48:84,format=gray','-threads:v','1','-f','rawvideo','-'])
         pixel.append(pixels);parts.append(part)
     diffs=[round(sum(abs(a-b) for a,b in zip(x,y))/len(x),2) for x,y in zip(pixel,pixel[1:])]
     if len(diffs)!=len(parts)-1 or sum(d>=12 for d in diffs)<2:
@@ -141,16 +191,20 @@ def render_local(entry,r,source,folder,target,*,api):
     partial=out.with_name('video.partial.mp4')
     graph=('[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[logo];'
             '[0:v][logo]overlay=72:130:repeatlast=1[brand];[brand]subtitles='+subs.as_posix()+'[out]')
-    api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(listing),'-i',str(source),
-             '-i',str(watermark),'-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map','1:a:0',
-             '-t',str(span),'-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p',
-             '-c:a','aac','-b:a','160k','-ar','48000','-ac','2','-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11',
-             '-movflags','+faststart',str(partial)],timeout=300)
-    q=api.media_quality(partial,span)
+    with stage(api,'final composite encode'):
+        api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(listing),'-i',str(source),
+                 '-i',str(watermark),'-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map','1:a:0',
+                 '-t',str(span),'-c:v','libx264','-threads:v','2','-preset','veryfast','-crf','21','-pix_fmt','yuv420p',
+                 '-c:a','aac','-b:a','160k','-ar','48000','-ac','2','-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11',
+                 '-movflags','+faststart',str(partial)],timeout=300)
+    with stage(api,'final geometry and decode'):
+        q=api.media_quality(partial,span)
     if abs(q['duration_seconds']-span)>.18:
         raise api.Hold('Official range output duration changed')
     partial.replace(out)
-    q.update(source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=exchange_story.verified_source_audio(source,out,0,span,api),
+    with stage(api,'continuous original audio waveform'):
+        audio_proof=exchange_story.verified_source_audio(source,out,0,span,api)
+    q.update(source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=audio_proof,
              audio_edit='original continuous public-domain speech; no narration/music',caption_timing='reviewed word timestamps',
              source_overlay_removed='reviewed source crops above promotional QR',brand_watermark='ZENTR logo at 30%')
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':'verified_exchange',
@@ -163,7 +217,8 @@ def render_local(entry,r,source,folder,target,*,api):
             'soundtrack':{'mode':'none','embedded':False,'reason':'keep the original speech'},
             'attribution':{'creator':r['creator'],'url':r['attribution_url'],'license':r['license'],'license_url':r['license_url'],'official_url':r['official_url']},
             'publishing':'disabled; human review required'}
-    speech_integrity.ensure(review,out,api)
+    with stage(api,'final encoded speech verification'):
+        speech_integrity.ensure(review,out,api)
     if not verify(review,api):
         raise api.Hold('Bounded official source delivery proof failed')
     api.atomic_json(out.parent/'review.json',review)

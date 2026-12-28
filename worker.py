@@ -921,7 +921,27 @@ def generate_plan(entry, sources, target, budget, folder):
 def run(command, timeout=240):
     try:
         return subprocess.run(command, check=True, capture_output=True, timeout=timeout).stdout
-    except (OSError, subprocess.SubprocessError):
+    except (OSError, subprocess.SubprocessError) as exc:
+        if os.getenv('PULSE_RANGE_DIAGNOSTICS') == '1':
+            # Expose a bounded reason classification, never raw commands, URLs,
+            # tokens, private filesystem paths or third-party response bodies.
+            detail = (getattr(exc,'stderr',b'') or b'')
+            if isinstance(detail,bytes):
+                detail=detail.decode(errors='replace')
+            categories = (
+                ('encoder thread initialization',r'ff_frame_thread_encoder_init|thread.*initiali[sz]|error while opening encoder'),
+                ('resource exhaustion',r'resource temporarily unavailable|cannot allocate memory|out of memory'),
+                ('disk full',r'no space left on device'),
+                ('filter graph error',r'error reinitializing filters|failed to configure output pad|error initializing complex filters|no such filter|unable to parse'),
+                ('invalid input',r'invalid data found|moov atom not found|end of file|invalid argument'),
+                ('missing asset',r'no such file or directory|could not open|error opening input'),
+                ('rate limited',r'429|too many requests'),
+            )
+            reason=next((label for label,pattern in categories if re.search(pattern,detail,re.I)),None)
+            if not reason:
+                reason='timed out' if isinstance(exc,subprocess.TimeoutExpired) else 'nonzero command exit'
+            executable=Path(command[0]).name
+            raise Hold(f'Local media command failed: {executable}: {reason}') from None
         raise Hold('Local media command failed; check dependencies or asset integrity') from None
 
 
@@ -3131,6 +3151,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     import action_story
     # Retire stale pending sources before any recovery can spend an attempt.
     retire_stale_sources(state)
+    import official_range
+    stats['official_range_diagnostic_reopened'] = official_range.requeue_opaque_failure(state,api)
     stats['action_timing_reopened'] = action_story.requeue_corrected_timing(state,api)
     stats['action_speech_reopened'] = action_story.requeue_corrected_speech(state,api)
     stats['undelivered_rechecks'], stats['undelivered_reopened'] = recheck_undelivered_local_drafts(

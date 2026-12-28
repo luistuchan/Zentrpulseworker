@@ -1,4 +1,6 @@
 import copy
+import os
+import subprocess
 from unittest.mock import patch
 import unittest
 import official_range as o
@@ -42,6 +44,29 @@ class ApprovedRange(unittest.TestCase):
         check['tail_proof']['heard']='They don’t expect it.'
         review['quality']['source_audio_proof']['pass']=False
         self.assertFalse(speech.bounded_tail_matches(review,check,expected))
+
+    def test_opaque_runner_hold_reopens_only_once(self):
+        job={'media':self.r,'status':'HOLD','content_type':'verified_exchange','attempts':1,
+             'blocker':'Local media command failed; check dependencies or asset integrity'}
+        state={'jobs':{'x':job}}
+        self.assertEqual(o.requeue_opaque_failure(state,w),1)
+        self.assertEqual(job['status'],'WAITING')
+        job['status']='HOLD'
+        self.assertEqual(o.requeue_opaque_failure(state,w),0)
+        other={**job,'media':{**self.r,'official_video_id':'fake'},'official_range_diagnostic_retry':False}
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'bad':other}},w),0)
+
+    def test_stage_diagnostics_report_safe_error_class_not_stderr(self):
+        old=os.environ.get('PULSE_RANGE_DIAGNOSTICS')
+        e=subprocess.CalledProcessError(1,['ffmpeg'],stderr=b'ff_frame_thread_encoder_init failed https://example.org/SECRET')
+        with patch.object(w.subprocess,'run',side_effect=e):
+            with self.assertRaises(w.Hold) as caught:
+                with o.stage(w,'shot 2 encode'):
+                    w.run(['ffmpeg'])
+        self.assertIn('shot 2 encode',str(caught.exception))
+        self.assertIn('encoder thread initialization',str(caught.exception))
+        self.assertNotIn('SECRET',str(caught.exception))
+        self.assertEqual(os.environ.get('PULSE_RANGE_DIAGNOSTICS'),old)
 
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
