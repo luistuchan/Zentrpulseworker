@@ -738,5 +738,183 @@
       "scope": "Times Square New Year’s Eve news coverage only"
     },
     "source_sha256": "011331515e63b2c4ebf8c10b468e967aca8cad99fc891194e30ffd501765cc0c"
+  },
+  {
+    "provider": "Verified first-party press kit",
+    "format": "press_story",
+    "curated_category": "music",
+    "source_group": "vibralizer-current-release-dec2026",
+    "source_url": "https://vibralizer.com/assets/loops/0.7.3/waveform-1600.h264.mp4?v=ae56cd4a",
+    "attribution_url": "https://vibralizer.com/press/",
+    "license_url": "https://vibralizer.com/press/",
+    "metadata_url": "https://vibralizer.com/",
+    "license": "Official publisher permission: videos featuring Vibralizer on any platform including monetized",
+    "creator": "Vibralizer LLC (Kate Snyder and Nick Pettit)",
+    "title": "She lost part of her hearing, so she helped make sound visible",
+    "description": "Kate Snyder studied how birdsong evolves and later lost a significant part of her hearing. She and Nick Pettit built a music visualizer that transforms real-time sound into visuals. It reached iPhone and iPad in December 2026. Shown: actual official app demo modes from the current release, not her personal or concert footage.",
+    "recorded_on": "2026-12-14",
+    "source_date_basis": "conservative earliest demonstrable version 0.7.3 release; exact asset modification dates December 17–24",
+    "duration_seconds": 32,
+    "has_audio": false,
+    "language": "en",
+    "opening_title": "SHE LOST HEARING. THEN MADE SOUND VISIBLE.",
+    "context_label": "VIBRALIZER • OFFICIAL APP DEMO",
+    "duration_window": [
+      13,
+      22
+    ],
+    "staged_visual_source": true,
+    "visualizer_source": true,
+    "assets": [
+      {
+        "id": "waveform",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/waveform-1600.h264.mp4?v=ae56cd4a",
+        "asset_title": "Waveform",
+        "sha256": "e954df49f1d6fd38bd45c83c649df1698b4662fed78b5b5b7fb7aa53259bce20",
+        "metadata_sha256": "c35393fe49774380157d0bfd33bf4d77558ee16c391b6152542f2e40d0fc7f73",
+        "etag": "\"30cf35-66368e393034b\"",
+        "size_bytes": 3198773,
+        "last_modified": "Thu, 24 Dec 2026 22:40:06 GMT",
+        "duration_seconds": 8,
+        "geometry": [
+          1600,
+          900
+        ],
+        "source_audio": "single video track only; no audio bytes"
+      },
+      {
+        "id": "spectrogram",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/spectrogram-1600.h264.mp4?v=ae56cd4a",
+        "asset_title": "Spectrogram",
+        "sha256": "10c496ee7f178c5b9588e5f573f31499ec521340df898e528692863b1267d389",
+        "metadata_sha256": "5265c99001dcea19705a510a489e180bcf60733a89e3a05a3cacf0e2fc04bf95",
+        "etag": "\"2485fd-662dc62ef1954\"",
+        "size_bytes": 2393597,
+        "last_modified": "Thu, 17 Dec 2026 23:02:32 GMT",
+        "duration_seconds": 8,
+        "geometry": [
+          1600,
+          900
+        ],
+        "source_audio": "single video track only; no audio bytes"
+      },
+      {
+        "id": "galaxy",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/galaxy-1600.h264.mp4?v=ae56cd4a",
+        "asset_title": "Galaxy",
+        "sha256": "313632b3d051cd71df934ac653637fd52ee58f4a8502dd974323cd3ebbc464cc",
+        "metadata_sha256": "d316be68593e07c055ed8612fb3a21c62716bb78f47853778ec3e66ac62e295f",
+        "etag": "\"108b8ad-662dc62ee41d4\"",
+        "size_bytes": 17348781,
+        "last_modified": "Thu, 17 Dec 2026 23:02:32 GMT",
+        "duration_seconds": 8,
+        "geometry": [
+          1600,
+          900
+        ],
+        "source_audio": "single video track only; no audio bytes"
+      },
+      {
+        "id": "fire",
+        "url": "https://vibralizer.com/assets/loops/0.7.3/fire-1600.h264.mp4?v=ae56cd4a",
+        "asset_title": "Fire",
+        "sha256": "8b4376336dc7a59ce0397de48b6fc3e5ee9b4fe8ecead6c624fc2b103b4bee25",
+        "metadata_sha256": "ea7d50dd5b707d8aad05f2686b7d3932bcb7e67d93f81995e932ceb4dc454eba",
+        "etag": "\"2f9ec3-66368e392c5a7\"",
+        "size_bytes": 3120835,
+        "last_modified": "Thu, 24 Dec 2026 22:40:06 GMT",
+        "duration_seconds": 8,
+        "geometry": [
+          1600,
+          900
+        ],
+        "source_audio": "single video track only; no audio bytes"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "waveform",
+        "asset_id": "waveform",
+        "start": 0.25,
+        "end": 5.75,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "She lost part of her hearing, so she helped make sound visible.",
+        "visual": "An official waveform demo visibly reshapes sound into shifting lobes.",
+        "claim_id": "waveform",
+        "required_visible_through": 2.65
+      },
+      {
+        "id": "spectrogram",
+        "asset_id": "spectrogram",
+        "start": 0.5,
+        "end": 6,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "Kate Snyder studied birdsong using spectrograms, which turn sound frequencies into pictures.",
+        "visual": "Actual spectrogram has moving time/frequency lines and harmonic structure.",
+        "claim_id": "spectrogram",
+        "required_visible_through": 2.8
+      },
+      {
+        "id": "galaxy",
+        "asset_id": "galaxy",
+        "start": 0.5,
+        "end": 6,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "She and developer Nick Pettit built Vibralizer, letting music drive live visuals.",
+        "visual": "Actual Galaxy mode turns the input into changing rings and particles.",
+        "claim_id": "galaxy",
+        "required_visible_through": 2.8
+      },
+      {
+        "id": "fire",
+        "asset_id": "fire",
+        "start": 2.5,
+        "end": 8,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "This December it reached iPhones, where its microphone turns sound into moving art.",
+        "visual": "Actual Fire mode changes the flame-height silhouette with sound; software demo, not concert footage.",
+        "claim_id": "fire",
+        "required_visible_through": 5.2
+      }
+    ],
+    "facts": {
+      "waveform": "Founder Kate Snyder lost a significant part of her hearing in her late twenties; visualization became personal.",
+      "spectrogram": "Snyder used spectrograms while studying birdsong during her PhD.",
+      "galaxy": "The two founders handcraft visual modes driven by real-time audio analysis.",
+      "fire": "The iPhone and iPad release appeared December 9 and was announced December 10; mobile microphone supplies the sound visualized."
+    },
+    "story_arc": {
+      "setup": [
+        "waveform"
+      ],
+      "development": [
+        "spectrogram",
+        "galaxy"
+      ],
+      "resolution": [
+        "fire"
+      ]
+    },
+    "rights_evidence": {
+      "policy": "You are welcome to publish videos, streams, screenshots, and articles featuring Vibralizer on any platform, monetized ones included.",
+      "press": "https://vibralizer.com/press/",
+      "version_release": "https://vibralizer.com/blog/2026/12/14/new-record-videos-in-vibralizer/",
+      "story": "https://vibralizer.com/blog/2026/12/19/best-music-visualizer-2026/",
+      "mobile_release": "https://vibralizer.com/blog/2026/12/10/vibralizer-is-now-on-iphone-and-ipad/",
+      "date_basis": "Version 0.7.3 release date December 14, generated current-version demo files Last-Modified December 17 and 24; not unknown-age montage."
+    },
+    "source_sha256": "87d4d86f4026cf07165ee68d0d7036d0b34faba8a7bbf2ccb22f66430165541f"
   }
 ]

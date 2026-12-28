@@ -18,6 +18,9 @@ def staged(r):
     return r.get('staged_visual_source') is True
 
 def validate_staged(r):
+    if r.get('visualizer_source') is True:
+        import vibralizer_source
+        return vibralizer_source.validate(r)
     import publisher_press
     require(r['attribution_url']==publisher_press.BROLL and r['license_url']==publisher_press.PRESS and r['metadata_url']==publisher_press.BROLL)
     require(r['context_label'].endswith('ACTUAL EVENT FOOTAGE') and publisher_press.safe_direct_mov(r['source_url']))
@@ -30,6 +33,9 @@ def validate_staged(r):
     require(all(a['sha256']==bundle_hash(a['ranges']) for a in r['assets']))
 
 def staged_proof_valid(r,a,p):
+    if r.get('visualizer_source') is True:
+        import vibralizer_source
+        return vibralizer_source.proof_valid(a,p)
     return (p.get('source_total_bytes')==r['source_total_bytes'] and p.get('source_etag')==r['source_etag'] and p.get('source_metadata_sha256')==r['source_metadata_sha256']
             and p.get('source_start')==a['absolute_start'] and p.get('source_end')==a['absolute_end'] and p.get('video_sample_byte_ranges')==a['ranges'] and p.get('audio_bytes_fetched') is False and p.get('video_only') is True
             and abs(p.get('output_duration_seconds',0)-a['duration_seconds'])<=.14 and re.fullmatch('[a-f0-9]{64}',str(p.get('output_sha256',''))) is not None)
@@ -96,6 +102,10 @@ def confirm(record,api):
         if not isinstance(result,(tuple,list)) or len(result)!=3 or not isinstance(result[0],bytes):
             raise api.Hold('Malformed publisher response')
         return result
+    if r.get('visualizer_source') is True:
+        import vibralizer_source
+        try: return vibralizer_source.confirm(r,api)
+        except (ValueError,TypeError,UnicodeError,OSError) as exc: raise api.Hold('Verified music visualizer source or rights changed') from exc
     if staged(r):
         import publisher_press
         raw,end,_=response(publisher_press.PRESS,1_000_000)
@@ -156,6 +166,16 @@ def checked_asset(asset,path,api,*,proof=None,record=None):
 def render(entry,target,*,api,budget=None):
     r=confirm(entry['media'],api); folder=api.WORK/entry['id']; folder.mkdir(parents=True,exist_ok=True)
     files={};proofs={}
+    if r.get('visualizer_source') is True:
+        import vibralizer_source
+        try:
+            for a in r['assets']:
+                path=folder/(a['id']+'-video-only-source.mp4')
+                proofs[a['id']]=vibralizer_source.stage(a,path,api)
+                if not staged_proof_valid(r,a,proofs[a['id']]): raise api.Hold('Exact reviewed music visualizer bytes changed')
+                files[a['id']]=path
+        except (ValueError,TypeError,OSError) as exc: raise api.Hold('Verified music visualizer source unavailable: '+type(exc).__name__) from exc
+        return render_verified(entry,r,files,folder,target,api=api,budget=budget,proofs=proofs)
     if staged(r):
         import video_track_ranges as ranges
         try:

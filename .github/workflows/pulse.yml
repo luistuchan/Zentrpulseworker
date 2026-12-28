@@ -1,26 +1,8 @@
-name: ZENTR Pulse Production
+name: ZENTR Pulse Limited Culture and Music Test
 
 on:
-  # PAUSED by Luis: no automatic production until every relevant category
-  # has dependable verified original footage. Preserve the manual definition,
-  # but even a stale dispatcher must not start a production job.
-  workflow_dispatch:
-    inputs:
-      retry_job:
-        description: 'Optional: exact held job ID to retry after correcting queue.json'
-        required: false
-        type: string
-      gameplay_url:
-        description: 'Optional public direct video file URL for a single gameplay draft'
-        type: string
-      gameplay_title:
-        description: 'Title for the supplied gameplay draft'
-        type: string
-      gameplay_rights:
-        description: 'I own the footage or have permission to reuse it'
-        type: boolean
-        default: false
-
+  push:
+    branches: [pulse-limited-run-20261227]
 # Never run this secret-bearing workflow on pull_request or untrusted code.
 permissions:
   contents: write
@@ -32,12 +14,12 @@ concurrency:
 jobs:
   process-videos:
     # User requested no further production while expanding sources.
-    if: ${{ false }}
+    if: ${{ github.ref == 'refs/heads/pulse-limited-run-20261227' && github.event.before == '95121d6a86bfbbe50809ad65cd470d7b303c28f5' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
       - name: Confirm public repository before scheduled production
-        if: ${{ github.event_name == 'schedule' }}
+        if: ${{ true }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -92,12 +74,6 @@ jobs:
               git show FETCH_HEAD:assets/music_trends.json > state/music_trends.json
             fi
           fi
-      - name: Restore resumable media stages
-        uses: actions/cache/restore@v4
-        with:
-          path: .work
-          key: pulse-media-v3-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: pulse-media-v3-
       - name: Check configuration
         id: configuration
         env:
@@ -138,8 +114,8 @@ jobs:
         run: |
           mkdir -p state
           date -u +%Y-%m-%dT%H:%M:%S%z > state/production-start.txt
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)" || { echo 'Stale production revision; watchdog will use current main.'; exit 1; }
-          python worker.py --discover --retry "$RETRY_JOB"
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-limited-run-20261227 | cut -f1)" || { echo 'Stale production revision; watchdog will use current main.'; exit 1; }
+          python scripts/limited_category_run.py
       - name: Send playable MP4 through Telegram review bot
         id: delivery
         env:
@@ -148,7 +124,7 @@ jobs:
           PULSE_FINAL_EDITOR_REQUIRED: '1'
         if: ${{ !cancelled() }}
         run: |
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)" || { echo 'Stale production revision; refusing delivery.'; exit 1; }
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-limited-run-20261227 | cut -f1)" || { echo 'Stale production revision; refusing delivery.'; exit 1; }
           if ! compgen -G 'output/*/review.json' > /dev/null; then
             echo 'No finished drafts to deliver.'
             exit 0
@@ -190,12 +166,6 @@ jobs:
             git -C .state-persist commit -m 'Checkpoint Pulse production queue'
             git -C .state-persist push origin HEAD:refs/heads/pulse-state
           fi
-      - name: Save resumable media stages
-        if: always()
-        uses: actions/cache/save@v4
-        with:
-          path: .work
-          key: pulse-media-v3-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Show production status
         if: always()
         run: |
@@ -228,7 +198,7 @@ jobs:
           RUN_NUMBER: ${{ github.run_number }}
           RUN_ATTEMPT: ${{ github.run_attempt }}
           RUN_LINK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          AUTORUN: ${{ vars.PULSE_AUTORUN || '1' }}
+          AUTORUN: '0'
           STEP_TESTS: ${{ steps.tests.outcome }}
           STEP_CONFIGURATION: ${{ steps.configuration.outcome }}
           STEP_PRODUCTION: ${{ steps.production.outcome }}
@@ -271,7 +241,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PREVIOUS_RESULT: ${{ needs.process-videos.result }}
-          AUTORUN: ${{ vars.PULSE_AUTORUN || '1' }}
+          AUTORUN: '0'
           GAMEPLAY_URL: ${{ inputs.gameplay_url }}
         run: |
           set -euo pipefail
