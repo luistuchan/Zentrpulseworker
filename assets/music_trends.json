@@ -1,5 +1,5 @@
 {
-  "note": "Text-only trend candidates from dated public secondary sources (Tokchart US TikTok chart, Virlo sampled Reels chart, and Chartex's reporting of the YouTube US Shorts chart). Prior still-current candidates retained until their original expiry. Fit labels are editorial suggestions, not platform claims. No audio downloaded, no license or commercial-use promise.",
+  "note": "Text-only trend candidates, verified Dec 28 using dated public secondary sources (Tokchart US TikTok, Sourcevine worldwide TikTok chart, FypSpy sampled Reels, Full Playlist and Chartex US Shorts chart reporting). Fit labels are editorial suggestions, not licensing, popularity guarantees or proof of commercial availability. Prior still-current candidates retain original expiry. No audio downloaded.",
   "tracks": [
     {
       "platform": "tiktok",
@@ -8,9 +8,68 @@
       "fits": [
         "energy"
       ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "I'm with You",
+      "artist": "Avril Lavigne",
+      "fits": [
+        "comedy",
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://sourcevine.io/tools/tiktok-trending-songs/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Back In Black",
+      "artist": "AC/DC",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "December, 1963 (Oh, What a Night)",
+      "artist": "Frankie Valli & The Four Seasons",
+      "fits": [
+        "celebration",
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "No Scrubs",
+      "artist": "TLC",
+      "fits": [
+        "comedy",
+        "nostalgia"
+      ],
       "observed_on": "2026-12-27",
       "expires_on": "2026-12-30",
-      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+      "source_url": "https://fullplaylist.com/en/youtube/charts/shorts-semana/us"
+    },
+    {
+      "platform": "youtube",
+      "title": "Come & Go",
+      "artist": "Juice WRLD, Marshmello",
+      "fits": [
+        "energy"
+      ],
+      "observed_on": "2026-12-25",
+      "expires_on": "2026-12-29",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
     },
     {
       "platform": "tiktok",
