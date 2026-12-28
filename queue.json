@@ -45157,9 +45157,10 @@
       "discovered_at": "2026-12-28T00:37:09.629157+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "231d3f86c3c8dd85",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-28T00:38:00.832122+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     },
     "a3da502f4216d4c0": {
       "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
@@ -45173,9 +45174,10 @@
       "discovered_at": "2026-12-28T00:37:09.993573+00:00",
       "discovery_quality": "publisher_feed_v1",
       "id": "a3da502f4216d4c0",
-      "status": "QUEUED",
+      "status": "SOURCE_PENDING",
       "created_at": "2026-12-28T00:38:01.197236+00:00",
-      "attempts": 0
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -45183,55 +45185,86 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 12
   },
-  "content_cycle_index": 0,
-  "content_batch": {
-    "category": "world_news",
-    "completed": 0,
-    "story_keys": [],
-    "media_hashes": [],
-    "source_urls": []
-  },
+  "content_cycle_index": 1,
+  "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T00:38:01.282609+00:00",
-    "attempted_ids": [
-      "1b4da4f85044176f"
-    ],
-    "completed_ids": [
-      "1b4da4f85044176f"
-    ],
+    "started_at": "2026-12-28T00:42:34.442639+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "review_ready",
+    "attempted": 0,
+    "completed": 0,
+    "missing_primary_footage": 2,
+    "categories_deferred": [
+      "world_news"
+    ],
+    "finished_at": "2026-12-28T00:42:34.593983+00:00",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
+      "queries": 27,
+      "discovered": 0,
+      "eligible": 0,
+      "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
-      "search_rejection_reasons": {},
-      "providers": {},
-      "categories_attempted": {
-        "president": 1
+      "search_records": 14,
+      "search_filtered": 14,
+      "search_rejection_reasons": {
+        "trend_source_not_current": 2,
+        "query_metadata_mismatch": 12
       },
-      "categories_searched": {},
+      "providers": {
+        "peertube": {
+          "calls": 26,
+          "cached": 1,
+          "errors": 0,
+          "empty": 19,
+          "records": 14,
+          "consecutive_service_failures": 0
+        },
+        "archive": {
+          "calls": 26,
+          "cached": 1,
+          "errors": 0,
+          "empty": 27,
+          "records": 0,
+          "consecutive_service_failures": 0
+        },
+        "nasa": {
+          "calls": 26,
+          "cached": 1,
+          "errors": 0,
+          "empty": 27,
+          "records": 0,
+          "consecutive_service_failures": 0
+        }
+      },
+      "categories_attempted": {},
+      "categories_searched": {
+        "culture": 4,
+        "president": 4,
+        "sports": 4,
+        "music": 3,
+        "world_news": 3,
+        "creators": 3,
+        "science": 3,
+        "movies": 3
+      },
       "categories_deferred": [],
-      "official_range_diagnostic_reopened": 1,
+      "official_range_diagnostic_reopened": 0,
       "action_timing_reopened": 0,
       "action_speech_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": []
+      "catalog_verification": [],
+      "trend_queries": 3,
+      "trend_records": 2,
+      "trend_eligible": 0
     },
-    "local_editorial_category": "president",
-    "finished_at": "2026-12-28T00:38:44.359820+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -45694,7 +45727,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798416118.5856607,
@@ -46260,11 +46293,11 @@
       "radar": false
     },
     {
-      "query": "trump says chips export control",
-      "category": "president",
-      "title": "Trump says chips export control bill can become law, but he won't sign it",
-      "published_at": "2026-12-27T22:40:33+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWc3bHZBSEtLUmxRT2Jkd3QwVTNpX25xNmd6akVaTXE1SUY3QTFwRDU0N3U1QjU2UnhHdW0tM0x2QnZTWkhPVjRoczI1ZUJ2cGJMcnhGZFNrMEJzbzAzLUJ5bzBmb0l3ckVwSGVXemZEUW9sS0prOGxlSzRFbmt5Uw?oc=5",
+      "query": "box office artificial generates third",
+      "category": "movies",
+      "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+      "published_at": "2026-12-27T18:09:12+00:00",
+      "research_url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
       "priority": 0,
       "radar": false
     },
@@ -46278,16 +46311,16 @@
       "radar": true
     },
     {
-      "query": "box office artificial generates third",
-      "category": "movies",
-      "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
-      "published_at": "2026-12-27T18:09:12+00:00",
-      "research_url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
+      "query": "trump says chips export control",
+      "category": "president",
+      "title": "Trump says chips export control bill can become law, but he won't sign it",
+      "published_at": "2026-12-27T22:40:33+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWc3bHZBSEtLUmxRT2Jkd3QwVTNpX25xNmd6akVaTXE1SUY3QTFwRDU0N3U1QjU2UnhHdW0tM0x2QnZTWkhPVjRoczI1ZUJ2cGJMcnhGZFNrMEJzbzAzLUJ5bzBmb0l3ckVwSGVXemZEUW9sS0prOGxlSzRFbmt5Uw?oc=5",
       "priority": 0,
       "radar": false
     }
   ],
-  "trend_query_cursor": 4,
+  "trend_query_cursor": 7,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
