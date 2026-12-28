@@ -45617,9 +45617,9 @@
       "content_type": "verified_exchange",
       "editorial_category": "science",
       "discovery_query": "",
-      "status": "HOLD",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-28T01:23:07.958531+00:00",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-28T01:37:35.563873+00:00",
       "created_at": "2026-12-28T01:23:07.958539+00:00",
       "media": {
         "provider": "NASA+ verified mission editorial",
@@ -46072,7 +46072,9 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "editorial_checked_version": 7,
-      "blocker": "Final speech integrity: missing or mismatched words at 0.00s; reject draft rather than deliver"
+      "official_range_verified_tail_repair": true,
+      "video_sha256": "2502e69e9a23c428336d7aa93b814e7621c70ed9dfa56c56205207ecdef73a11",
+      "completed_at": "2026-12-28T01:38:37.674692+00:00"
     }
   },
   "budget": {
@@ -46084,93 +46086,47 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T01:23:07.568334+00:00",
+    "started_at": "2026-12-28T01:37:35.550581+00:00",
     "attempted_ids": [
       "2a52dd1b4d58efcb"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "2a52dd1b4d58efcb"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
     "attempted": 1,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 27,
+      "queries": 0,
       "discovered": 1,
       "eligible": 1,
       "attempted": 1,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 12,
-      "search_filtered": 12,
-      "search_rejection_reasons": {
-        "trend_source_not_current": 1,
-        "query_metadata_mismatch": 11
-      },
-      "providers": {
-        "peertube": {
-          "calls": 24,
-          "cached": 0,
-          "errors": 0,
-          "empty": 14,
-          "records": 12,
-          "consecutive_service_failures": 0
-        },
-        "archive": {
-          "calls": 24,
-          "cached": 0,
-          "errors": 0,
-          "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
-        },
-        "nasa": {
-          "calls": 24,
-          "cached": 0,
-          "errors": 0,
-          "empty": 24,
-          "records": 0,
-          "consecutive_service_failures": 0
-        }
-      },
+      "search_records": 0,
+      "search_filtered": 0,
+      "search_rejection_reasons": {},
+      "providers": {},
       "categories_attempted": {
         "science": 1
       },
-      "categories_searched": {
-        "world_news": 4,
-        "movies": 4,
-        "sports": 4,
-        "music": 3,
-        "creators": 3,
-        "science": 3,
-        "culture": 3
-      },
+      "categories_searched": {},
       "categories_deferred": [
         "president"
       ],
-      "official_range_diagnostic_reopened": 0,
+      "official_range_diagnostic_reopened": 1,
       "action_timing_reopened": 0,
       "action_speech_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": [
-        {
-          "provider": "NASA+ verified mission editorial",
-          "title": "Astronauts move a 780-pound failed pump in space",
-          "result": "verified"
-        }
-      ],
-      "trend_queries": 3,
-      "trend_records": 1,
-      "trend_eligible": 0
+      "catalog_verification": []
     },
-    "finished_at": "2026-12-28T01:24:59.161358+00:00",
-    "missing_primary_footage": 3,
-    "categories_deferred": [
-      "world_news"
-    ],
+    "local_editorial_category": "science",
+    "finished_at": "2026-12-28T01:38:37.682816+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -46603,6 +46559,23 @@
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
       "caption_replies": []
+    },
+    "b1b5d9c51bfc3244d918aed796b901813c693469a60d750598b66ee9cbcdb830": {
+      "status": "DELIVERED",
+      "video_sha256": "2502e69e9a23c428336d7aa93b814e7621c70ed9dfa56c56205207ecdef73a11",
+      "started_at": "2026-12-28T01:38:40.293326+00:00",
+      "message_id": 233,
+      "completed_at": "2026-12-28T01:38:43.564182+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": [
+        {
+          "text": "Source and context for your review (not the public caption):\nAstronauts move a 780-pound failed pump in space\n\nDuring the Dec. 27 ISS spacewalk, NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk removed a failed cooling pump. NASA commentary explains the size of the unit. Later in the same spacewalk, the failed pump was safely stowed. A third spacewalk is planned to complete the fluid connections.\n\nSource: https://plus.nasa.gov/scheduled-video/u-s-spacewalk-103/\nContext: https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/\nCredit: NASA",
+          "status": "DELIVERED",
+          "message_id": 234
+        }
+      ]
     }
   },
   "deferred_content_batches": {
