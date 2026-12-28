@@ -18,7 +18,7 @@ GUIDANCE={
     'ending_payoff':'End with the complete original response, visible outcome, reaction or factual resolution.',
     'pacing':'Remove dead air, repetitive imagery and extra explanation; make each beat earn its time.',
     'audio_delivery':'Use clear, natural conversational speech and preserve original voices where they carry the moment.',
-    'viewer_interest':'Prefer current genuinely surprising or funny moments; skip routine recaps or technical filler.',
+    'viewer_interest':'Prefer current genuinely surprising or funny moments with a meaningful reason, change or consequence; skip shallow recaps or technical filler.',
 }
 
 
@@ -112,6 +112,9 @@ def review_export(job,review_path,video,budget,api):
                 'pacing (no excessive repeated footage, slow filler, long unexplained silence or rushed cut); '
                 'audio_delivery (intelligible, natural and complete delivery; narration should not sound mechanical, clipped or rushed; original speech stays audible); '
                 'viewer_interest (something surprising, funny, important or emotionally interesting to a short-form viewer rather than routine or trivia). '
+                'Require depth: the next beat reveals the reason, what changed, or an unexpected consequence and the ending answers the opening. '
+                'For music a story about a creative choice, process or relevant industry issue is meaningful; merely replaying a song is not. '
+                'Apply this same depth and payoff test across sports, creators, movies, culture, news and science. '
                 'For each false check include a specific observed timestamp, problem and concrete repair. If unsure mark false rather than claiming proof. '
                 'Do not demand fast cuts when a funny or compelling continuous speaker moment works. Do not change a working caption design. '
                 'One concise improvement is required even if every check passes. Return the structured result. Duration seconds: '+str(round(secs,3)))

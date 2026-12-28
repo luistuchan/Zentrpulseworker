@@ -191,5 +191,552 @@
       "metadata_asset_heading": "### B-roll"
     },
     "source_sha256": "e8045560c88b165aebece69e4fc61ad63175cd29463b88e443981c4f38114d69"
+  },
+  {
+    "provider": "Verified first-party press kit",
+    "format": "press_story",
+    "staged_visual_source": true,
+    "curated_category": "culture",
+    "source_group": "times-square-2027-numeral-installation",
+    "source_url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Numeral%20Installation_B-Roll(1).mov",
+    "source_total_bytes": 187230532,
+    "source_etag": "\"5adca65f45dffe1b06dace0962d4fa28\"",
+    "source_metadata_sha256": "115adb1a407c52c3893a13688dc8286ff96bf1d2fa7d690e92d08ceb4ba4e482",
+    "attribution_url": "https://onetimessquare.com/new-years-eve-ball/press/b-roll",
+    "license_url": "https://onetimessquare.com/new-years-eve-ball/press",
+    "metadata_url": "https://onetimessquare.com/new-years-eve-ball/press/b-roll",
+    "license": "Publisher grants use for news coverage of Times Square New Year’s Eve",
+    "creator": "One Times Square",
+    "title": "How Times Square raises the giant 2027 numbers",
+    "description": "Behind the scenes in December 2026: a crew hoists the giant number seven atop One Times Square. The four numerals will light up at midnight when the New Year’s Eve ball descends. Original publisher event footage; news coverage.",
+    "recorded_on": "2026-12-17",
+    "source_date_basis": "conservative earliest event date: numerals arrived December 17; publisher-listed installation B-roll December 27, 2026",
+    "publisher_item_date": "2026-12-27",
+    "publisher_asset_title": "TS2027 Numeral Installation B Roll",
+    "duration_seconds": 101.634866667,
+    "has_audio": false,
+    "language": "en",
+    "opening_title": "HOW TIMES SQUARE LIFTS THE GIANT 7",
+    "context_label": "DECEMBER 2026 • ACTUAL EVENT FOOTAGE",
+    "duration_window": [
+      14,
+      20
+    ],
+    "assets": [
+      {
+        "id": "seven",
+        "url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Numeral%20Installation_B-Roll(1).mov",
+        "asset_title": "seven",
+        "sha256": "a2ce00d501031fa83539a62bebe3ba534315ef27fdbb96fef94e4b9559c370ca",
+        "ranges": [
+          {
+            "start": 29427046,
+            "end_exclusive": 30136506,
+            "sha256": "4f3ab92c1b53755920b7951fcb0cd93d7bd8e6dc7fd8f74a6bf1c9b8f713a546"
+          },
+          {
+            "start": 30150656,
+            "end_exclusive": 31129135,
+            "sha256": "8a28f438e0440cf86bf65f1ecb70aac0516d244d0065b5cafb45964094ba967c"
+          },
+          {
+            "start": 31137792,
+            "end_exclusive": 32098482,
+            "sha256": "ca28cd04635ad595fb475496151e54cc932a1253b8790591c9765597ca6cb2df"
+          },
+          {
+            "start": 32104448,
+            "end_exclusive": 32936229,
+            "sha256": "0b7a2d0d9d350fc7d0698c6b13efa24224e87edf17720009fce86231e620cd02"
+          },
+          {
+            "start": 32940032,
+            "end_exclusive": 33175943,
+            "sha256": "f4004ab0904299832194ba71b0131162eb1bd6a7cc58eaa0ab8a27a8e84eb1e4"
+          },
+          {
+            "start": 33185792,
+            "end_exclusive": 34140775,
+            "sha256": "2ad90a4d7a6ed2e72c2ac68cb6b226485a8eec939e19826cab3b4ca7a8543da7"
+          },
+          {
+            "start": 34148352,
+            "end_exclusive": 35022352,
+            "sha256": "e3aadf19f684185d68d6d83aa379d15ed6b8260988d3c996b8dc32fac3f0ce63"
+          },
+          {
+            "start": 35033088,
+            "end_exclusive": 36040907,
+            "sha256": "dd427a22c8ba98428b48e3e3dd0aa6790bfbef7c5bd028a3f5ac0ca90ffbc0e4"
+          },
+          {
+            "start": 36048896,
+            "end_exclusive": 36837754,
+            "sha256": "b6899d4c870581579633df5266e07856e92b89d12283e63b60ee27029e09b3b1"
+          },
+          {
+            "start": 36847616,
+            "end_exclusive": 37841675,
+            "sha256": "065e4cdd36fd0ccd2f96ea366b11fa4f4bcffe75de9d7a0e18bbc96a61c2ddf2"
+          },
+          {
+            "start": 37842944,
+            "end_exclusive": 37905575,
+            "sha256": "d97653e5ee7a70685b8d92b4bc9d6cb4319ff810865d7202b710a749c0ba68a1"
+          },
+          {
+            "start": 37912576,
+            "end_exclusive": 38677328,
+            "sha256": "5b982107e8538319b53aae5d98cb8ba91fe275414babe7d6d19f48e2249a38f3"
+          },
+          {
+            "start": 38686720,
+            "end_exclusive": 39537708,
+            "sha256": "dc391134bfb94e8ec200c2b0cfcdb9452360bc2922f5bdde56b2da3fca0ec52e"
+          },
+          {
+            "start": 39538688,
+            "end_exclusive": 39922374,
+            "sha256": "d296023fa1a78c76cf160192f44c9151d89f842dbed6f89e9a20e3dd8a8ee37e"
+          },
+          {
+            "start": 39931904,
+            "end_exclusive": 40879490,
+            "sha256": "43f4bedc997f2229bc8dd9c4db95e78fa727135a6535451db9e3c3a0ffa41251"
+          },
+          {
+            "start": 40886272,
+            "end_exclusive": 41865301,
+            "sha256": "d2a47b3c70ef5e5bf4d3a5a6ed85f192bb59fbc69d955ee3e2d270a5df665dd5"
+          },
+          {
+            "start": 41877504,
+            "end_exclusive": 41927221,
+            "sha256": "235565b2a5db2cc61f9a52d477ed887403f423152d9ad29fad922bbda2833ea3"
+          }
+        ],
+        "absolute_start": 16,
+        "absolute_end": 20,
+        "duration_seconds": 4.004,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "video samples only; no audio bytes fetched"
+      },
+      {
+        "id": "hoist",
+        "url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Numeral%20Installation_B-Roll(1).mov",
+        "asset_title": "hoist",
+        "sha256": "b22db6d3e22d3e286aa364ffdb9d09660f9016ccd86b29132ec545b9f7d0d1dd",
+        "ranges": [
+          {
+            "start": 56994702,
+            "end_exclusive": 57847139,
+            "sha256": "eb83a86567d41a7b0f7510e4c6d95c8634b8b1b7a8ad007a842c2c1bf5eb7cc0"
+          },
+          {
+            "start": 57856000,
+            "end_exclusive": 58690497,
+            "sha256": "d9077aabed7327e5c118c4d6bc6c79063a4fe4940e080d799c606deeb806e195"
+          },
+          {
+            "start": 58691584,
+            "end_exclusive": 59046663,
+            "sha256": "fbe0a6061276536de84b47bcc74caaab4c3aa1b8e0e101383cc448772f7cb491"
+          },
+          {
+            "start": 59060224,
+            "end_exclusive": 60059815,
+            "sha256": "6bfa7616c2d6ca3ffe06fb2cca95d8a6f3e8d96d59892647391eb17a21e18239"
+          },
+          {
+            "start": 60063744,
+            "end_exclusive": 60117856,
+            "sha256": "4cf6bea1c33cc6f0443c7b8a3a2adb37fb5c7b5e26129fe2c8217003bffdf615"
+          },
+          {
+            "start": 60133376,
+            "end_exclusive": 60622593,
+            "sha256": "4f7978ab38ce12432a16954fd621e86a14faa1a1b145aba95daa9b8ba02a78fd"
+          },
+          {
+            "start": 60641280,
+            "end_exclusive": 61530027,
+            "sha256": "67319e8f4a2021af13e86aef77611d5e4e54b74dffce5243277b8cad474beaaa"
+          },
+          {
+            "start": 61538304,
+            "end_exclusive": 62534563,
+            "sha256": "b302ef20f67c8e903265e5779b4284c76b50052302997e2d0124cba8bf2e07df"
+          },
+          {
+            "start": 62541824,
+            "end_exclusive": 63578653,
+            "sha256": "3f91e4997fa980e28f6e545fb34e9e06d0ca9b97339794617b114ee5e4dfeb1d"
+          },
+          {
+            "start": 63582208,
+            "end_exclusive": 63654210,
+            "sha256": "f1a072b22e2a8fcd8e685b0cda8ecffedff95287a2fdaf8a865f5a4916c2c0c1"
+          },
+          {
+            "start": 63664128,
+            "end_exclusive": 64498438,
+            "sha256": "e9de67589e2cfc189c4b480921076f6d3e9044df11a03d36940cb7e3b9ef9204"
+          },
+          {
+            "start": 64507904,
+            "end_exclusive": 65488299,
+            "sha256": "cc76ce74419a6509290952780c2214a5764f6044214b4f12e352a4f1eba89680"
+          },
+          {
+            "start": 65490944,
+            "end_exclusive": 66187419,
+            "sha256": "9e7054a1b517b4dc4e5105a1394c2da498a6234469dc2aaf60ef953508945e82"
+          },
+          {
+            "start": 66195456,
+            "end_exclusive": 67126698,
+            "sha256": "e847bb65bd8e837303e6c5a114f8fb13558e10a092bf8ac7efb603c0253e000e"
+          },
+          {
+            "start": 67137536,
+            "end_exclusive": 67991762,
+            "sha256": "41d5733577578b90c8f0a59510282f9420c45c16db53cf2efb8ef95c87de383c"
+          },
+          {
+            "start": 68001792,
+            "end_exclusive": 68989387,
+            "sha256": "c2cefd15a01c4367c0d4ec196cca8ff5ffb119118d909b2548eba5c2afe54999"
+          },
+          {
+            "start": 68997120,
+            "end_exclusive": 69846419,
+            "sha256": "499c5519b25f8173d92cf8c0bc7baa563801b2bfef7f02add48a21f5b7999f61"
+          },
+          {
+            "start": 69861376,
+            "end_exclusive": 70774609,
+            "sha256": "d508fa30af6c546928ab144979ca98d1c0011b9144d2b9e5eae604327eb908e5"
+          },
+          {
+            "start": 70782976,
+            "end_exclusive": 71600290,
+            "sha256": "7cf3e1f4e09c40cecb03b71a9589064dcaa044f8b817729ba80d4d02db0fda84"
+          },
+          {
+            "start": 71610368,
+            "end_exclusive": 71887912,
+            "sha256": "0e8d630845a2f59342a1d5701243a60f96b2108f148b14aefbd3a7f3abdf31c0"
+          }
+        ],
+        "absolute_start": 30,
+        "absolute_end": 35,
+        "duration_seconds": 4.971633,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "video samples only; no audio bytes fetched"
+      },
+      {
+        "id": "install",
+        "url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Numeral%20Installation_B-Roll(1).mov",
+        "asset_title": "install",
+        "sha256": "a04ed1cb2293ae65b0d806644acaee4fb39bcc4b6d2882014c2e5b5882c3dcec",
+        "ranges": [
+          {
+            "start": 126161427,
+            "end_exclusive": 126805086,
+            "sha256": "a3ceb4c9da6ea19a2dcf5d6ef80c3faf2e2d68195c8ae6c22ce6f104996efd5f"
+          },
+          {
+            "start": 126812160,
+            "end_exclusive": 127761562,
+            "sha256": "a7f59c6f2f160a82d934fea0a09d39fd31d378bf8755536902665044f1119561"
+          },
+          {
+            "start": 127770624,
+            "end_exclusive": 128654968,
+            "sha256": "9a8d1561faf9f347dea2395c225b526ec813c9af48be869e340cea7cb865dde6"
+          },
+          {
+            "start": 128667648,
+            "end_exclusive": 129711232,
+            "sha256": "dc2b8c2130a7a42578396f9bc535c0aea56f1264f021acf55fc781d911759518"
+          },
+          {
+            "start": 129720320,
+            "end_exclusive": 130739212,
+            "sha256": "badb08cb425e3b624c27c27c1e7509f0143f4f35079d975d2088fddb5e8315cb"
+          },
+          {
+            "start": 130748416,
+            "end_exclusive": 131625709,
+            "sha256": "4729450cff65d315261225950cb93694cffb585e65e32075854b5ce862d4c15f"
+          },
+          {
+            "start": 131633152,
+            "end_exclusive": 132540666,
+            "sha256": "2414ea45b9ea1097aa93ab37284fc818c44e44046c284c1d9c1734b5cf0babf9"
+          },
+          {
+            "start": 132550656,
+            "end_exclusive": 133412796,
+            "sha256": "22ba8872c1e5c233fc31add715c6eaca4f5149f9ba37a6e6290eabe5c8a4d07f"
+          },
+          {
+            "start": 133423104,
+            "end_exclusive": 134461792,
+            "sha256": "275ff91791b0ae1c69bec753df7093dcd18f8811abda14f570dddace83f56e6f"
+          },
+          {
+            "start": 134467584,
+            "end_exclusive": 135498756,
+            "sha256": "c93bd6d1a7a01229d4a71cfc99babe5dcb7dc50c8a4bdf527db59975fe4a0611"
+          },
+          {
+            "start": 135507968,
+            "end_exclusive": 136519586,
+            "sha256": "7049c9a46017db892072465c9b4e6f94ac421d81cd953e1f88b3862080870d5d"
+          },
+          {
+            "start": 136519680,
+            "end_exclusive": 136856403,
+            "sha256": "a333c209a5966c8a96e8daf37ee2da9ddd4447369cc54d206b8cd1c3ecec129d"
+          },
+          {
+            "start": 136863744,
+            "end_exclusive": 137893876,
+            "sha256": "b6bea49fd6728ae59b4442ae38c36b7324d0d090e92ee19a3b1fc738540a0ad6"
+          },
+          {
+            "start": 137904128,
+            "end_exclusive": 138824290,
+            "sha256": "e5d212aac5383c499153a1e686f2b369eb934d4c427cde36d04b76b44770837a"
+          },
+          {
+            "start": 138838016,
+            "end_exclusive": 139880699,
+            "sha256": "f48e56cc61ab22f2da5da9a8fe988ad27326bec5cfff41a6687b25643b0c9995"
+          },
+          {
+            "start": 139890688,
+            "end_exclusive": 140798412,
+            "sha256": "163b9f4211992fee2bc7e94b83478c61fd396daa5505b78c0cf30d5ea5daa93b"
+          },
+          {
+            "start": 140808192,
+            "end_exclusive": 140884310,
+            "sha256": "a097bf48e3991d5aa66ac11f37d4b2ed347b9074f28daa328f7fd55c097ff46d"
+          }
+        ],
+        "absolute_start": 65,
+        "absolute_end": 70,
+        "duration_seconds": 4.971633,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "video samples only; no audio bytes fetched"
+      },
+      {
+        "id": "payoff",
+        "url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Numeral%20Installation_B-Roll(1).mov",
+        "asset_title": "payoff",
+        "sha256": "615a31323cf18add099442b8a23d4d4f7026de8709c8263f1139739b64d4fb95",
+        "ranges": [
+          {
+            "start": 165550382,
+            "end_exclusive": 166236790,
+            "sha256": "ba3f6232ed2bf27a0dc0ff18fdfecec5dc396a0157499db10b0e00792185a092"
+          },
+          {
+            "start": 166244352,
+            "end_exclusive": 167275604,
+            "sha256": "5bed5aa5a79c398017fbc2c42d65211b3137dfcc771f6c673fc1bd5d1b6cddfd"
+          },
+          {
+            "start": 167284736,
+            "end_exclusive": 168150933,
+            "sha256": "0d34eb76f962542f916660d645a782dcc9b9e0b3210f0470a4d53e03566f034e"
+          },
+          {
+            "start": 168165376,
+            "end_exclusive": 169010947,
+            "sha256": "64c8f47a10556b9864287b913905aca8372818a4ec64262fe33ae80b300cdf69"
+          },
+          {
+            "start": 169013248,
+            "end_exclusive": 169442982,
+            "sha256": "228a4243549e3c855fb1ec632306a473f4010a3f4b544db443efc4590b11d8d4"
+          },
+          {
+            "start": 169451520,
+            "end_exclusive": 170326183,
+            "sha256": "0137114dd62b72a584164cf33011a5d35c2968c0dc19e45de85cd57aac293db6"
+          },
+          {
+            "start": 170336256,
+            "end_exclusive": 171294036,
+            "sha256": "af7d323b2d566b86572c35de7b5570f0d0bddb052da5ac55a6b231407b866f7f"
+          },
+          {
+            "start": 171302912,
+            "end_exclusive": 172217541,
+            "sha256": "6dbfcfd0f4a34bff6dc5e9fc96f568e22cc6eada8788d48b1f38c4eba402f810"
+          },
+          {
+            "start": 172224512,
+            "end_exclusive": 173220743,
+            "sha256": "e4328f9034cdb2b7981a579a2f19740ccd4820bdd18ed12929cf836d15cbe492"
+          },
+          {
+            "start": 173228032,
+            "end_exclusive": 174262988,
+            "sha256": "b7a8f4179cda0c2f16a085e9506d9d1a4f51b3d2fe026ac4de41f987ffd4bc70"
+          },
+          {
+            "start": 174272512,
+            "end_exclusive": 175211627,
+            "sha256": "5da4722af89bf68f200fcdfb52492db1e3ee08f513c1a580c3e234f7337c00b6"
+          },
+          {
+            "start": 175214592,
+            "end_exclusive": 175528008,
+            "sha256": "a04c7ac63e2fe3f689bc81a39128617a2bc1a547d50c78490408e631fcfd940e"
+          },
+          {
+            "start": 175538176,
+            "end_exclusive": 176467421,
+            "sha256": "980394850630e54775b20df205d6c4b4695d11e2cbf51c35c904b410db392053"
+          },
+          {
+            "start": 176467968,
+            "end_exclusive": 176704387,
+            "sha256": "b86a68b657e7209d48a1e3329df1ba263ec008db9dac5211ab9ad0c075c6ad52"
+          },
+          {
+            "start": 176713728,
+            "end_exclusive": 177655804,
+            "sha256": "73c97c706b33548941ea7b1f5e146414b2e9dc214d1e3de38a5297bbbf042a3f"
+          },
+          {
+            "start": 177668096,
+            "end_exclusive": 178699856,
+            "sha256": "92bad3b6ad7df4e0dde5094db54f4dad986be34c29e63e680b59c73538cecc2f"
+          },
+          {
+            "start": 178708480,
+            "end_exclusive": 179640416,
+            "sha256": "73d5eef237bfd19eb5a09e091a5c55b38a96098deb2befc5ddd9fa9111721898"
+          },
+          {
+            "start": 179650560,
+            "end_exclusive": 180676755,
+            "sha256": "4ab0e9d5736738da6fbf708e9fbeeeb335359ed944d6e710af0bcde467b52b97"
+          },
+          {
+            "start": 180678656,
+            "end_exclusive": 180739489,
+            "sha256": "89254fbfce7d6fdc7384e66d50869ddc095fc23ae19c87937bf3a43cce6f7cee"
+          },
+          {
+            "start": 180748288,
+            "end_exclusive": 180757897,
+            "sha256": "205b7476b607a1c89afb6c5a9c5e47b39ab3f9e7308b950e034394291d568264"
+          }
+        ],
+        "absolute_start": 85,
+        "absolute_end": 90,
+        "duration_seconds": 4.971633,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "video samples only; no audio bytes fetched"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "seven",
+        "asset_id": "seven",
+        "start": 0,
+        "end": 4.0,
+        "required_visible_through": 2.9,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "New Year's Eve starts with this giant number seven.",
+        "visual": "Workers gather around the illuminated number seven before raising it.",
+        "claim_id": "seven"
+      },
+      {
+        "id": "hoist",
+        "asset_id": "hoist",
+        "start": 0,
+        "end": 4.971633,
+        "required_visible_through": 3.6,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "A crane lifts the giant numeral high above Times Square.",
+        "visual": "The crew looks up and the number passes above a billboard.",
+        "claim_id": "hoist"
+      },
+      {
+        "id": "install",
+        "asset_id": "install",
+        "start": 0,
+        "end": 4.971633,
+        "required_visible_through": 3.8,
+        "focus": [
+          0.58,
+          0.5
+        ],
+        "narration": "On the roof, workers guide it into its final position.",
+        "visual": "Workers handle the numeral on the rooftop among the other figures.",
+        "claim_id": "install"
+      },
+      {
+        "id": "payoff",
+        "asset_id": "payoff",
+        "start": 0,
+        "end": 4.971633,
+        "required_visible_through": 2.7,
+        "focus": [
+          0.51,
+          0.5
+        ],
+        "narration": "At midnight, all four will light up beneath the ball.",
+        "visual": "The four 2027 digits sit together below the famous ball.",
+        "claim_id": "payoff"
+      }
+    ],
+    "facts": {
+      "seven": "Workers gather around the illuminated number seven before raising it.",
+      "hoist": "The crew looks up and the number passes above a billboard.",
+      "install": "Workers handle the numeral on the rooftop among the other figures.",
+      "payoff": "The four 2027 digits sit together below the famous ball."
+    },
+    "story_arc": {
+      "setup": [
+        "seven"
+      ],
+      "development": [
+        "hoist",
+        "install"
+      ],
+      "resolution": [
+        "payoff"
+      ]
+    },
+    "rights_evidence": {
+      "scope": "Times Square New Year’s Eve news coverage only"
+    },
+    "source_sha256": "011331515e63b2c4ebf8c10b468e967aca8cad99fc891194e30ffd501765cc0c"
   }
 ]

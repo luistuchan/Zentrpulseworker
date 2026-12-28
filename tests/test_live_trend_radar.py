@@ -68,7 +68,18 @@ class LiveRadarTests(unittest.TestCase):
             s['viral_radar']['checked_at'] -= 21601
             w.refresh_trend_research(s, object(), [], [], api=w)
             self.assertEqual(radar.call_count, 2)
-            self.assertIn('MrBeast unexpected moment', radar.call_args.kwargs['queries'])
+            self.assertIn('songwriter interview creative process', radar.call_args.kwargs['queries'])
+
+    def test_radar_rotates_all_priority_categories_without_increasing_search_budget(self):
+        rounds = [w.radar_queries_for_round(i, defer_science=True) for i in range(3)]
+        self.assertTrue(all(len(q)==3 for q in rounds))
+        self.assertEqual({w.RADAR_QUERY_CATEGORIES[q] for queries in rounds for q in queries},
+                         set(w.LOCAL_FALLBACK_QUERY_GROUPS)-{'science'})
+        self.assertIsNotNone(w.trend_query_text('Courtney Patton explains AI voice theft', True, 'music'))
+        self.assertIsNone(w.trend_query_text('Artist latest music video', True, 'music'))
+        self.assertIsNone(w.trend_query_text('Artist new song release', True, 'music'))
+        self.assertIsNone(w.trend_query_text('Artist exciting new album release', True, 'music'))
+        self.assertIsNotNone(w.trend_query_text('Artist explains why she wrote the song', True, 'music'))
 
     def test_current_publisher_categories_survive_queue_dedup(self):
         s = state()
@@ -123,6 +134,7 @@ class LiveRadarTests(unittest.TestCase):
                  patch.object(w, 'OUTPUT', root/'output'), patch.object(w, 'WORK', root/'work'), \
                  patch.object(w, 'discover', return_value=([], [])), \
                  patch.object(official_media, 'discover', return_value=[]) as official, \
+                 patch('publisher_press.discover', return_value={'sources':[],'blockers':[],'research_only':True,'render_eligible_count':0}), \
                  patch.object(clipper, 'youtube_trend_leads', return_value=[current]) as radar, \
                  patch.object(w, 'run_production_routes', side_effect=production), \
                  patch.dict(sys.modules, {w.__name__: w}), \

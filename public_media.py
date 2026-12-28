@@ -813,6 +813,12 @@ def peertube(query, api, *, recent_only=False):
 
 
 def discover(query, api, *, providers=None, deadline=None, diagnostics=None, recent_only=False):
+    # Official sports footage inventory is separate from generic search candidates.
+    # It cannot spend a render attempt or bypass a reviewed catalog recipe.
+    if recent_only and diagnostics is not None and 'dvids_sports' not in diagnostics:
+        import dvids_sports
+        if dvids_sports.SPORT.search(str(query)) or re.search(r'\b(?:athlete|sports|postgame|coach)\b',str(query),re.I):
+            diagnostics['dvids_sports'] = dvids_sports.scan(api, deadline=deadline)
     # Cache successful searches and empty results to avoid repeated free requests.
     for provider in providers if providers is not None else (peertube, archive, pixabay_video, nasa, gov_library):
         if deadline is not None and time.monotonic() >= deadline:

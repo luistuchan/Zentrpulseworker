@@ -917,10 +917,14 @@ def generate_plan(entry, sources, target, budget, folder):
                'Decide whether each scene needs a voice based on what viewers see and need to understand. '
                'Use narration="" when speech adds nothing; no required amount of speech or silence.')
     prompt += '\nCANDIDATE DATA:\n' + json.dumps(data)
-    prompt += ('\nChoose footage that is easy to locate BEFORE drafting: common physical objects or '
-               'distinct real-world actions with readily available stock. Avoid abstract concepts, '
-               'specific historical footage and vague scenery. Keep each scene short. '
-               'Plan the visual payoff first; then write only the short hook and essential spoken context.')
+    if primary_footage_required(entry):
+        prompt += ('\nFind the real event or creator footage BEFORE drafting. Do not replace it with stock. '
+                   'Open with a concrete interesting question, surprising consequence, or payoff tease supported by the source. '
+                   'Develop it with a reason, mechanism, decision, or meaningful turn; end by resolving that specific hook. '
+                   'Music stories are about the artist, creative choices or present-day industry issues, not reposted songs. '
+                   'Reject if the available evidence cannot support that depth and actual footage.')
+    else:
+        prompt += ('\nChoose relevant footage before drafting. Plan the visual payoff first, then write only the specific hook and essential context.')
     prior_error = entry.get('recovery_reason')
     if prior_error:
         prompt += '\nCorrect this previous production failure: ' + str(prior_error)[:500] + '\nKeep each shot under 5 seconds and verify every evidence quote verbatim.'
@@ -2745,8 +2749,8 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
 LOCAL_FALLBACK_QUERY_GROUPS = {
     'world_news': ('international affairs interview', 'world news interview', 'public affairs interview',
                    'international press conference', 'eyewitness reaction interview', 'public official interview'),
-    'creators': ('funny interview', 'comedian interview', 'creator interview',
-                 'creator reaction', 'comedy conversation', 'funny podcast moment'),
+    'creators': ('streamer interview', 'streamer surprising reaction', 'creator interview',
+                 'creator reaction', 'streamer funny exchange', 'streamer explains unexpected moment'),
     'science': ('science interview', 'inventor demonstration', 'astronaut interview',
                 'technology demonstration', 'scientist discusses', 'unexpected discovery interview'),
     'movies': ('actor interview', 'film director interview', 'filmmaker interview',
@@ -2759,20 +2763,31 @@ LOCAL_FALLBACK_QUERY_GROUPS = {
                   'president funny exchange', 'president reporter question', 'presidential question answer'),
     # Speech about music only. Do not search for recordings, tracks or performances.
     'music': ('musician interview', 'songwriter interview', 'music producer interview',
-              'composer interview', 'musician funny interview', 'music industry interview'),
+              'composer interview', 'artist explains songwriting process interview', 'music industry voice rights interview'),
 }
 LOCAL_FALLBACK_QUERIES = tuple(query for row in zip(*LOCAL_FALLBACK_QUERY_GROUPS.values()) for query in row)
+# Older cached candidates remain subject to the same strict relevance checks.
+STRICT_FALLBACK_QUERIES = set(LOCAL_FALLBACK_QUERIES) | {'funny interview', 'comedian interview', 'comedy conversation', 'funny podcast moment', 'musician funny interview', 'music industry interview'}
 
 
 # The radar is a separate metadata-only feed, not permission to download a
 # YouTube or social video. Cache three searches + one details call for six hours
 # under the existing daily YouTube allowance; RSS is free even without that key.
-RADAR_QUERY_VERSION = 2
+RADAR_QUERY_VERSION = 3
 RADAR_QUERY_GROUPS = {
     'creators': ('IShowSpeed funny moment', 'MrBeast unexpected moment', 'creator podcast funny exchange'),
     'sports': ('funny postgame interview', 'athlete reaction', 'athlete surprising victory'),
     'culture': ('unexpected real life event', 'animal rescue reunion', 'funny public exchange'),
+    'movies': ('new film director reveals behind the scenes interview', 'actor explains unexpected film scene interview', 'filmmaker explains creative choice interview'),
+    'music': ('songwriter interview creative process', 'artist interview AI voice rights', 'music producer explains creative choice interview'),
+    'world_news': ('eyewitness explains current event', 'surprising world news outcome interview', 'international news interview'),
+    'president': ('presidential unexpected question answer', 'presidential press conference exchange', 'president explains decision'),
+    'science': ('scientist explains unexpected result interview', 'new discovery demonstration', 'scientist explains experiment result'),
 }
+def radar_queries_for_round(cycle, defer_science=False):
+    families = [family for family in RADAR_QUERY_GROUPS if family != 'science' or not defer_science]
+    return [RADAR_QUERY_GROUPS[families[i % len(families)]][(i // len(families)) % 3]
+            for i in range(3*cycle, 3*cycle+3)]
 RADAR_QUERIES = {family: terms[0] for family, terms in RADAR_QUERY_GROUPS.items()}
 RADAR_QUERY_CATEGORIES = {query: family for family, terms in RADAR_QUERY_GROUPS.items() for query in terms}
 # Research results are not automatically original clips. Compilations and
@@ -2786,10 +2801,16 @@ _RADAR_NOISE = {'unexpected', 'funny', 'hilarious', 'funniest', 'moment', 'momen
                 'shocking', 'crazy', 'reaction', 'reactions', 'ever', 'watch', 'youtube'}
 
 
-def trend_query_text(title, is_radar):
+def trend_query_text(title, is_radar, category=None):
     import public_media
     if public_media.known_soundtrack_or_repost(title, '') or re.search(
-            r'\b(?:music video|official audio|lyrics|concert|song|trailer|full movie|gameplay|highlights compilation)\b', title, re.I):
+            r'\b(?:music video|official audio|lyrics|concert|trailer|full movie|gameplay|highlights compilation)\b', title, re.I):
+        return None
+    if category == 'music':
+        # Discover spoken stories, not the recorded song or performance.
+        if not re.search(r'\b(?:interview|explains?|describes?|discusses?|reveals?|why|songwriter|producer|creative process|voice rights|voice theft|royalties|testimony|testifies|behind the scenes)\b', title, re.I):
+            return None
+    elif re.search(r'\bsong\b', title, re.I):
         return None
     if is_radar and _RADAR_COMPILATION.search(title):
         return None
@@ -2813,8 +2834,8 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
     if enabled and (cache.get('query_version') != RADAR_QUERY_VERSION or time.time() - cache.get('checked_at', 0) >= 21600):
         # Keep the same free capped budget. An upgraded query set can refresh
         # old results once, then alternate search families every six hours.
-        cycle = (int(cache.get('round', -1)) + 1) % 3 if cache.get('query_version') == RADAR_QUERY_VERSION else 0
-        selected_queries = [terms[cycle] for terms in RADAR_QUERY_GROUPS.values()]
+        cycle = int(cache.get('round', -1)) + 1 if cache.get('query_version') == RADAR_QUERY_VERSION else 0
+        selected_queries = radar_queries_for_round(cycle, defer_science=os.getenv('PULSE_DEFER_SCIENCE','0')=='1')
         try:
             radar = clipper.youtube_trend_leads(budget, api=api if api is not None else __import__(__name__),
                         queries=selected_queries, warnings=warnings)
@@ -2837,12 +2858,12 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
             continue
         is_radar = lead.get('discovery_only') is True and lead.get('source_video_id')
         family = categories.get(lead.get('discovery_query')) if is_radar else lead.get('category')
-        if family not in LOCAL_FALLBACK_QUERY_GROUPS or family == 'music':
-            continue  # never use song titles to look for recordings
+        if family not in LOCAL_FALLBACK_QUERY_GROUPS or (family == 'science' and os.getenv('PULSE_DEFER_SCIENCE','0')=='1'):
+            continue
         title = str(lead.get('title') or '').removeprefix('Clip highlight: ')
         if not is_radar:
             title = title.rsplit(' - ', 1)[0]
-        query = trend_query_text(title, is_radar)
+        query = trend_query_text(title, is_radar, family)
         if not query:
             rejected_generic += int(bool(is_radar))
             continue
@@ -2856,12 +2877,12 @@ def refresh_trend_research(state, budget, headlines, warnings, *, api=None):
     # event research instead of silently dropping the other categories next run.
     # These old records are only search metadata, never rights approvals.
     for prior in state.get('trend_source_queries', []):
-        if not isinstance(prior, dict) or prior.get('radar') or prior.get('category') not in LOCAL_FALLBACK_QUERY_GROUPS:
+        if not isinstance(prior, dict) or prior.get('category') not in LOCAL_FALLBACK_QUERY_GROUPS:
             continue
         age = public_media.date_age(prior.get('published_at'))
-        if age is None or age > 7 or prior['category'] == 'music':
+        if age is None or age > 7 or (prior['category']=='science' and os.getenv('PULSE_DEFER_SCIENCE','0')=='1'):
             continue
-        query = trend_query_text(str(prior.get('title') or ''), False)
+        query = trend_query_text(str(prior.get('title') or ''), bool(prior.get('radar')), prior['category'])
         if query:
             candidates.append({**prior, 'query': query, 'priority': 0})
     # Rotate diversity rather than looking for nothing but creators. These
@@ -3011,7 +3032,7 @@ def local_fallback_rejection_reason(media, query=''):
             duration_ok = official_range.minimum_reviewed_span(recipe) <= span <= 30
         except Hold:
             return 'invalid_reviewed_source_range'
-    if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media))
+    if (public_media.language_state(media.get('language')) == 'other' or (media.get('has_audio') is False and not public_media.verified_commons_film(media) and not (provider==press_story.PROVIDER and press_story.eligible(media) and press_story.staged(media)))
             or not duration_ok):
         return 'language_audio_or_duration'
     license_value = media.get('license_url') or media.get('license')
@@ -3019,7 +3040,7 @@ def local_fallback_rejection_reason(media, query=''):
     parsed = urllib.parse.urlsplit(url)
     if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
         return 'invalid_media_url'
-    if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')) and not public_media.verified_nasa_hls(media):
+    if not parsed.path.lower().endswith(('.mp4', '.webm', '.mkv')) and not public_media.verified_nasa_hls(media) and not (provider==press_story.PROVIDER and press_story.eligible(media) and press_story.staged(media)):
         return 'not_direct_video'
     if provider in ('PeerTube', 'Internet Archive'):
         if not public_media.permitted_license(license_value):
@@ -3078,7 +3099,7 @@ def local_fallback_rejection_reason(media, query=''):
     # preserve their existing verification path. An exact metadata match cannot
     # replace the actual editorial gate.
     query_match = (public_media.editorial_query_relevant(query, title, description)
-                   if query in LOCAL_FALLBACK_QUERIES or (query and media.get('trend_editorial_category')) else (not query or public_media.relevant(query, title + ' ' + description)))
+                   if query in STRICT_FALLBACK_QUERIES or (query and media.get('trend_editorial_category')) else (not query or public_media.relevant(query, title + ' ' + description)))
     if not title or not query_match:
         return 'query_metadata_mismatch'
     if re.search(r'\b(gaming|gameplay|prank|reaction compilation|reaction video|reupload|true crime)\b', title, re.I):
@@ -3795,6 +3816,8 @@ def main():
             viral = refresh_trend_research(state, budget, leads, warnings)
             import official_media
             official_media.refresh(state, __import__(__name__), warnings)
+            import publisher_press
+            publisher_press.refresh(state, __import__(__name__), warnings)
             import nasa_hls
             cache=state.get('nasa_hls_inventory',{})
             if time.time()-cache.get('checked_at',0)>=1800:
