@@ -45554,18 +45554,13 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T01:01:26.553696+00:00",
+    "started_at": "2026-12-28T01:07:34.320331+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
     "attempted": 0,
     "completed": 0,
-    "missing_primary_footage": 2,
-    "categories_deferred": [
-      "world_news"
-    ],
-    "finished_at": "2026-12-28T01:01:26.754149+00:00",
     "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
       "queries": 27,
@@ -45574,50 +45569,50 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 14,
-      "search_filtered": 14,
+      "search_records": 11,
+      "search_filtered": 11,
       "search_rejection_reasons": {
-        "trend_source_not_current": 2,
-        "query_metadata_mismatch": 12
+        "query_metadata_mismatch": 11
       },
       "providers": {
         "peertube": {
-          "calls": 19,
-          "cached": 8,
+          "calls": 15,
+          "cached": 9,
           "errors": 0,
-          "empty": 19,
-          "records": 14,
+          "empty": 15,
+          "records": 11,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 27,
+          "empty": 24,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 26,
-          "cached": 1,
+          "calls": 24,
+          "cached": 0,
           "errors": 0,
-          "empty": 27,
+          "empty": 24,
           "records": 0,
           "consecutive_service_failures": 0
         }
       },
       "categories_attempted": {},
       "categories_searched": {
+        "creators": 4,
+        "world_news": 4,
         "movies": 4,
-        "president": 4,
-        "sports": 4,
+        "sports": 3,
         "music": 3,
-        "world_news": 3,
-        "creators": 3,
         "science": 3,
         "culture": 3
       },
-      "categories_deferred": [],
+      "categories_deferred": [
+        "president"
+      ],
       "official_range_diagnostic_reopened": 0,
       "action_timing_reopened": 0,
       "action_speech_reopened": 0,
@@ -45627,9 +45622,10 @@
       "editorial_reopened": 0,
       "catalog_verification": [],
       "trend_queries": 3,
-      "trend_records": 2,
+      "trend_records": 0,
       "trend_eligible": 0
     },
+    "finished_at": "2026-12-28T01:08:50.937409+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -46103,7 +46099,7 @@
       ]
     }
   },
-  "local_query_cursor": 21,
+  "local_query_cursor": 45,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798416118.5856607,
@@ -46696,7 +46692,7 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 7,
+  "trend_query_cursor": 5,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
