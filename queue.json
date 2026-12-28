@@ -46075,6 +46075,22 @@
       "official_range_verified_tail_repair": true,
       "video_sha256": "2502e69e9a23c428336d7aa93b814e7621c70ed9dfa56c56205207ecdef73a11",
       "completed_at": "2026-12-28T01:38:37.674692+00:00"
+    },
+    "b7f907b2cf32417f": {
+      "title": "It’s no wonder Canadian snowbirds aren’t coming to the U.S. | Letters - Tampa Bay Times",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMW9vSUlZUmZTeWpFNU5peTBxMHhKY0JodVdGbnA2YmNSUTBGMzg4MmZDcHhIaWdtLUp4WS1wTVpYbjdRY1Y1WWJaYWVEZGQ0ejBFWmFiTFpuMmdXZXJYVnNvVWU0TWxSX1RXeEI4RzNtemk5cVZHS0lJMFd1Z3V5UjkzTFBXMEVNeGdRZGprTDdHVGxvLWpFSHdtbWJuM2JabXNIa09B?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T13:15:18+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-28T01:42:06.440121+00:00",
+      "id": "b7f907b2cf32417f",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T01:42:06.679579+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -46086,47 +46102,80 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T01:37:35.550581+00:00",
-    "attempted_ids": [
-      "2a52dd1b4d58efcb"
-    ],
-    "completed_ids": [
-      "2a52dd1b4d58efcb"
-    ],
+    "started_at": "2026-12-28T01:42:06.754616+00:00",
+    "attempted_ids": [],
+    "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 1,
-    "completed": 1,
-    "local_fallback": "review_ready",
+    "attempted": 0,
+    "completed": 0,
+    "missing_primary_footage": 1,
+    "finished_at": "2026-12-28T01:42:06.872375+00:00",
+    "local_fallback": "no_review_ready_source",
     "local_fallback_diagnostics": {
-      "queries": 0,
-      "discovered": 1,
-      "eligible": 1,
-      "attempted": 1,
+      "queries": 27,
+      "discovered": 0,
+      "eligible": 0,
+      "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 0,
-      "search_filtered": 0,
-      "search_rejection_reasons": {},
-      "providers": {},
-      "categories_attempted": {
-        "science": 1
+      "search_records": 13,
+      "search_filtered": 13,
+      "search_rejection_reasons": {
+        "trend_source_not_current": 1,
+        "query_metadata_mismatch": 12
       },
-      "categories_searched": {},
+      "providers": {
+        "peertube": {
+          "calls": 13,
+          "cached": 8,
+          "errors": 0,
+          "empty": 13,
+          "records": 13,
+          "consecutive_service_failures": 0
+        },
+        "archive": {
+          "calls": 21,
+          "cached": 0,
+          "errors": 0,
+          "empty": 21,
+          "records": 0,
+          "consecutive_service_failures": 0
+        },
+        "nasa": {
+          "calls": 21,
+          "cached": 0,
+          "errors": 0,
+          "empty": 21,
+          "records": 0,
+          "consecutive_service_failures": 0
+        }
+      },
+      "categories_attempted": {},
+      "categories_searched": {
+        "culture": 4,
+        "creators": 4,
+        "world_news": 4,
+        "sports": 3,
+        "music": 3,
+        "movies": 3
+      },
       "categories_deferred": [
-        "president"
+        "president",
+        "science"
       ],
-      "official_range_diagnostic_reopened": 1,
+      "official_range_diagnostic_reopened": 0,
       "action_timing_reopened": 0,
       "action_speech_reopened": 0,
       "undelivered_rechecks": 0,
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": []
+      "catalog_verification": [],
+      "trend_queries": 3,
+      "trend_records": 1,
+      "trend_eligible": 0
     },
-    "local_editorial_category": "science",
-    "finished_at": "2026-12-28T01:38:37.682816+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -46617,7 +46666,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798416118.5856607,
@@ -47201,16 +47250,16 @@
       "radar": false
     },
     {
-      "query": "asked iran direct talks official",
+      "query": "wonder canadian snowbirds aren coming",
       "category": "president",
-      "title": "US asked Iran for direct talks, official says",
-      "published_at": "2026-12-27T23:32:00+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTmk3UGR6c3VydXY5WE9QbVFqYjdLZXVFYWp1YkZmY1R3MDBEejFQVm14V1Rpdm1nQTAtZkp4NFBSUmZRaFVKckpfWlpUazVQaFpMM29ucm1KTnFPTmNWWnpnS1MxQU5NYks1cFRsUzU1WWRXQmp3LWZOM1F1WVlLT1FLb1JhZEU?oc=5",
+      "title": "It’s no wonder Canadian snowbirds aren’t coming to the U.S. | Letters",
+      "published_at": "2026-12-27T13:15:18+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMW9vSUlZUmZTeWpFNU5peTBxMHhKY0JodVdGbnA2YmNSUTBGMzg4MmZDcHhIaWdtLUp4WS1wTVpYbjdRY1Y1WWJaYWVEZGQ0ejBFWmFiTFpuMmdXZXJYVnNvVWU0TWxSX1RXeEI4RzNtemk5cVZHS0lJMFd1Z3V5UjkzTFBXMEVNeGdRZGprTDdHVGxvLWpFSHdtbWJuM2JabXNIa09B?oc=5",
       "priority": 0,
       "radar": false
     }
   ],
-  "trend_query_cursor": 6,
+  "trend_query_cursor": 4,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
