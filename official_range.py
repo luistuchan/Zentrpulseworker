@@ -102,6 +102,56 @@ def minimum_reviewed_span(r):
     return 13 if r.get('complete_joke') is True and r.get('staged_source') else 16
 
 
+def opening_review(r,api):
+    # A title and a crop are not proof of a hook. A speech-first excerpt
+    # needs independently reviewed plain context and a complete payoff.
+    # Unclear scenic/technical commentary belongs in a separately authored
+    # story with a contextual spoken intro, not this continuous-audio lane.
+    opening=r.get('opening_review',{})
+    context=opening.get('context','')
+    payoff=opening.get('payoff','')
+    if (opening.get('mode') not in ('dialogue','action')
+            or context!=r.get('context') or not 4<=len(context.split())<=11
+            or len(context)>66 or not 7<=len(payoff.split())<=24
+            or any(c in context+payoff for c in '{}\n\r')
+            or re.match(r'^(?:watch this|you won.t believe|have you ever wondered|what happens next)\b',context,re.I)):
+        raise api.Hold('Editorial gate: no specific self-contained opening context and payoff')
+    # A scenic excerpt cannot lean on an unexplained running commentary.
+    if opening['mode']=='action':
+        first=' '.join(w['word'] for w in r['transcript_words'][:8])
+        if re.match(r'^(?:and|but|so|there|this|that|it|he|she|they|again|uh|um)\b',first,re.I):
+            raise api.Hold('Editorial gate: visual action needs a plain-language narrated setup before original commentary')
+    return opening
+
+
+def native_action_progress(source, shots, cutaways, api):
+    """Measure uncropped underlying imagery, never artificial crop/zoom changes."""
+    frames=[]
+    duration=float(shots[-1]['end'])
+    samples=[min(i*2.,duration-.15) for i in range(math.ceil(duration/2))]
+    for t in samples:
+        shot=next(s for s in shots if s['start']<=t<s['end'])
+        path=source
+        offset=t
+        if 'cutaway' in shot:
+            path=cutaways[shot['cutaway']][0]
+            offset=t-shot['start']
+        frame=api.run(['ffmpeg','-v','error','-ss',f'{offset:.3f}','-i',str(path),
+                       '-frames:v','1','-vf','scale=96:54,format=gray','-threads:v','1','-f','rawvideo','-'],timeout=30)
+        if len(frame)!=96*54:
+            raise api.Hold('Editorial gate: native visual progress could not be measured')
+        frames.append(frame)
+    diffs=[round(sum(abs(a-b) for a,b in zip(x,y))/len(x),2)
+           for x,y in zip(frames,frames[1:])]
+    times=[0.]+[t for t,d in zip(samples[1:],diffs) if d>=12.]+[duration]
+    longest=round(max(b-a for a,b in zip(times,times[1:])),3)
+    result={'native_luma_differences':diffs,'sample_times':samples,'longest_unchanged_seconds':longest,
+            'pass':longest<=8. and sum(d>=12. for d in diffs)>=2}
+    if not result['pass']:
+        raise api.Hold('Editorial gate: visually stagnant original footage; crop changes do not count as action')
+    return result
+
+
 def validate(media, api):
     r = next((x for x in public_media.dvids_catalog() if x.get('bounded_source') is True
               and all(media.get(k)==v for k,v in x.items())),None)
@@ -118,6 +168,7 @@ def validate(media, api):
         if len(words)<20 or not all(0<=w['start']<=w['end']<=span and w['word'] for w in words):
             raise ValueError()
         nasa=public_media.verified_nasa_hls(r)
+        opening_review(r,api)
         if not .10<=words[0]['start']<=(.70 if nasa else .35) or span-words[-1]['end']<.10:
             raise ValueError()
         if not all(len(r['story_arc'][k].split())>=5 for k in ('setup','development','resolution')):
@@ -334,6 +385,8 @@ def render_local(entry,r,source,folder,target,*,api):
         source_proof=frame_proof(r,source,api)
     nasa=public_media.verified_nasa_hls(r)
     cutaways=[verified_cutaway(c,api) for c in r.get('visual_cutaways',[])]
+    opening=opening_review(r,api)
+    progress=native_action_progress(source,r['shots'],cutaways,api) if opening['mode']=='action' else None
     watermark=folder/'pulse-watermark.png'
     watermark.write_bytes(base64.b64decode((Path(__file__).parent/'assets'/'pulse-watermark.png.b64').read_text().strip(),validate=True))
     subs=folder/'range.ass'
@@ -385,7 +438,7 @@ def render_local(entry,r,source,folder,target,*,api):
     partial.replace(out)
     with stage(api,'continuous original audio waveform'):
         audio_proof=exchange_story.verified_source_audio(source,out,0,span,api,minimum_seconds=minimum_reviewed_span(r))
-    q.update(source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=audio_proof,
+    q.update(opening_review=opening,native_action_progress=progress,source_frame_proof=source_proof,source_pixel_differences=diffs,source_audio_proof=audio_proof,
              audio_edit='original continuous public-domain speech; no narration/music',caption_timing='reviewed word timestamps',
              source_overlay_removed='NASA editorial crop with credit retained' if nasa else 'reviewed source crops above promotional QR',
              cutaway_frame_proofs=[proof for _,proof in cutaways],brand_watermark='ZENTR logo at 30%')
@@ -433,6 +486,8 @@ def verify(review,api):
                     and all(proof['pass'] is True and proof['source_sha256']==c['staged_source']['sha256']
                             and len(proof['mean_absolute_errors'])==len(c['frame_references']) and max(proof['mean_absolute_errors'])<=8
                             for proof,c in zip(q.get('cutaway_frame_proofs',[]),r.get('visual_cutaways',[])))
+                    and q.get('opening_review')==opening_review(r,api)
+                    and (r['opening_review']['mode']=='dialogue' or (q.get('native_action_progress',{}).get('pass') is True and q['native_action_progress']['longest_unchanged_seconds']<=8 and sum(d>=12 for d in q['native_action_progress']['native_luma_differences'])>=2))
                     and len(diff)==len(r['shots'])-1 and sum(d>=12 for d in diff)>=2
                     and audio['pass'] is True and audio['video_sha256']==review['video_sha256']
                     and audio['source_start']==0 and audio['source_end']==span

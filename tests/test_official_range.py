@@ -199,9 +199,25 @@ class ApprovedRange(unittest.TestCase):
         self.assertFalse(speech.bounded_tail_matches(review,check,expected))
         job={'media':r,'status':'HOLD','content_type':'verified_exchange','attempts':1,
              'blocker':'Final speech integrity: missing or mismatched words at 0.00s; reject draft rather than deliver'}
-        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),1)
-        self.assertTrue(job['official_range_verified_tail_repair'])
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),0)
+        self.assertFalse(job.get('official_range_verified_tail_repair'))
         job['status']='HOLD'
         self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),0)
+
+    def test_rejected_nasa_actual_native_action_has_no_progress(self):
+        r=next(x for x in p.dvids_catalog() if x.get('official_video_id')=='HTJjdMPllkQ')
+        self.assertTrue(r['editorial_veto'])
+        source=Path(o.__file__).resolve().parent/r['staged_source']['path']
+        cutaways=[(Path(o.__file__).resolve().parent/c['staged_source']['path'],{}) for c in r['visual_cutaways']]
+        with self.assertRaisesRegex(w.Hold,'visually stagnant'):
+            o.native_action_progress(source,r['shots'],cutaways,w)
+        with self.assertRaisesRegex(w.Hold,'plain-language narrated setup'):
+            o.opening_review(r,w)
+        self.assertFalse(w.local_fallback_eligible(r))
+
+    def test_hook_gates_fail_generic_or_missing_context(self):
+        self.assertEqual(o.opening_review(self.r,w)['mode'],'dialogue')
+        for bad in ({},dict(self.r['opening_review'],context='WATCH THIS NOW!'),dict(self.r['opening_review'],payoff='He talks.')):
+            with self.assertRaises(w.Hold):o.opening_review({**self.r,'opening_review':bad},w)
 
 if __name__=='__main__':unittest.main()

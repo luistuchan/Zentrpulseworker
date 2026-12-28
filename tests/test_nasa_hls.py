@@ -15,9 +15,9 @@ class NasaHlsTests(unittest.TestCase):
         x=self.record
         self.assertTrue(p.verified_nasa_hls(x))
         self.assertTrue(p.fresh_source(x))
-        self.assertTrue(w.local_fallback_eligible(x))
+        self.assertFalse(w.local_fallback_eligible(x))
         self.assertEqual(w.local_editorial_category('',x),'science')
-        self.assertEqual(r.validate(x,w),x)
+        with self.assertRaises(w.Hold):r.validate(x,w)
         self.assertFalse(p.verified_nasa_hls({**x,'source_url':'https://example.com/unknown.m3u8'}))
         self.assertFalse(p.verified_nasa_hls({k:v for k,v in x.items() if k!='staged_source'}))
         self.assertFalse(p.verified_nasa_hls({**x,'upstream_manifest_sha256':'0'*64}))

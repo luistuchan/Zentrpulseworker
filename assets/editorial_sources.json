@@ -972,6 +972,7 @@
         "end": 22.68
       },
       "context": "TRUMP ON U.S. AID TO ISRAEL",
+      "opening_review": {"mode": "dialogue", "context": "TRUMP ON U.S. AID TO ISRAEL", "payoff": "He says Israel no longer needs U.S. aid but gives no end date."},
       "date_context": "DEC 22 • MAR-A-LAGO",
       "end_context": "NO END DATE GIVEN",
       "facts_source": "https://www.timesofisrael.com/liveblog_entry/trump-avoids-answering-whether-military-aid-to-israel-is-ending-next-week-or-in-2028/",
@@ -1428,6 +1429,7 @@
         "end": 13.58
       },
       "context": "TRUMP ON $1.4T FARM BILL",
+      "opening_review": {"mode": "dialogue", "context": "TRUMP ON $1.4T FARM BILL", "payoff": "He jokes that he never heard the reported trillion-dollar figure."},
       "date_context": "DEC 23 • MAR-A-LAGO",
       "end_context": "A $1.4 TRILLION JOKE",
       "facts_source": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
@@ -1740,6 +1742,8 @@
         "end": 26.54
       },
       "context": "NASA MOVES A 780-LB PUMP",
+      "editorial_veto": "Luis rejected delivered run 458: confusing opening and boring footage; nearly 22 seconds of one indistinct dark pump angle. Do not reissue this interval.",
+      "opening_review": {"mode": "action", "context": "NASA MOVES A 780-LB PUMP", "payoff": "Later same-day footage shows the failed pump stowed."},
       "date_context": "DEC 27 • ISS SPACEWALK",
       "end_context": "LATER: PUMP SAFELY STOWED",
       "facts_source": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
