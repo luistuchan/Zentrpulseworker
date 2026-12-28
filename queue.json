@@ -45178,6 +45178,369 @@
       "created_at": "2026-12-28T00:38:01.197236+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "c1c0a2ed9dff9f10": {
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-28T00:37:14+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-28T00:56:38.541134+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "c1c0a2ed9dff9f10",
+      "status": "QUEUED",
+      "created_at": "2026-12-28T00:57:08.741428+00:00",
+      "attempts": 0
+    },
+    "57ff0035f2457a21": {
+      "title": "After France, who will shape the Sahel?",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-28T00:33:07+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-28T00:56:38.649496+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "57ff0035f2457a21",
+      "status": "QUEUED",
+      "created_at": "2026-12-28T00:57:08.849204+00:00",
+      "attempts": 0
+    },
+    "3f9c46f49755486c": {
+      "id": "3f9c46f49755486c",
+      "title": "Trump jokes about the $1.4 trillion farm bill",
+      "category": "local_fallback",
+      "content_type": "verified_exchange",
+      "editorial_category": "president",
+      "discovery_query": "",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-28T00:57:09.241133+00:00",
+      "created_at": "2026-12-28T00:57:09.241139+00:00",
+      "media": {
+        "provider": "White House verified Commons editorial",
+        "format": "speech_exchange",
+        "bounded_source": true,
+        "title": "Trump jokes about the $1.4 trillion farm bill",
+        "description": "At the December 23 farm bill signing in Mar-a-Lago, Trump jokes that he might not have approved the bill if he had heard the $1.4 trillion estimate first. This is the original speech, not a recreation. No music or AI narration.",
+        "creator": "The White House, via Wikimedia Commons",
+        "official_url": "https://www.whitehouse.gov/videos/president-trump-participates-in-signing-time-dec-23-2026/",
+        "official_video_id": "OM8uxnfCqwo",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_Signing_Time,_Dec._23,_2026.webm",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/President_Trump_Participates_in_Signing_Time%2C_Dec._23%2C_2026.webm",
+        "license": "Public domain (official U.S. Executive Office of the President footage; exact original ID and reviewed speech interval)",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "rights_checked_on": "2026-12-27",
+        "recorded_on": "2026-12-23",
+        "size_bytes": 639379701,
+        "duration_seconds": 2882.148,
+        "upstream_sha1": "932e64ca0a9eccf40a57f3bd8c864fc030a42abd",
+        "curated_category": "president",
+        "source_group": "white-house:original",
+        "has_audio": true,
+        "language": "en",
+        "absolute_source_range": {
+          "start": 299.32,
+          "end": 312.9
+        },
+        "source_range": {
+          "start": 0,
+          "end": 13.58
+        },
+        "context": "TRUMP ON $1.4T FARM BILL",
+        "date_context": "DEC 23 • MAR-A-LAGO",
+        "end_context": "A $1.4 TRILLION JOKE",
+        "facts_source": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
+        "story_arc": {
+          "setup": "Trump says a network reported the bill price.",
+          "development": "He reacts with surprise at the estimate.",
+          "resolution": "He jokes he might not have approved it."
+        },
+        "transcript_method": "Unprompted actual-source ASR; independent dated transcript matched with source offset; exact source PCM compared against independently captured audio; no adjacent sentence fragments or soundtrack.",
+        "transcript_words": [
+          {
+            "start": 0.22,
+            "end": 0.7,
+            "word": "I"
+          },
+          {
+            "start": 0.7,
+            "end": 0.86,
+            "word": "was"
+          },
+          {
+            "start": 0.86,
+            "end": 1.02,
+            "word": "just"
+          },
+          {
+            "start": 1.02,
+            "end": 1.38,
+            "word": "looking"
+          },
+          {
+            "start": 1.38,
+            "end": 1.66,
+            "word": "at"
+          },
+          {
+            "start": 1.66,
+            "end": 2.34,
+            "word": "one"
+          },
+          {
+            "start": 2.34,
+            "end": 2.46,
+            "word": "of"
+          },
+          {
+            "start": 2.46,
+            "end": 2.62,
+            "word": "the"
+          },
+          {
+            "start": 2.62,
+            "end": 2.98,
+            "word": "networks,"
+          },
+          {
+            "start": 3.18,
+            "end": 3.34,
+            "word": "and"
+          },
+          {
+            "start": 3.34,
+            "end": 3.48,
+            "word": "they"
+          },
+          {
+            "start": 3.48,
+            "end": 3.68,
+            "word": "said"
+          },
+          {
+            "start": 3.68,
+            "end": 3.96,
+            "word": "it's"
+          },
+          {
+            "start": 3.96,
+            "end": 4.0,
+            "word": "a"
+          },
+          {
+            "start": 4.0,
+            "end": 4.82,
+            "word": "$1.4"
+          },
+          {
+            "start": 4.82,
+            "end": 5.32,
+            "word": "trillion"
+          },
+          {
+            "start": 5.32,
+            "end": 5.94,
+            "word": "bill."
+          },
+          {
+            "start": 6.4,
+            "end": 6.68,
+            "word": "I"
+          },
+          {
+            "start": 6.68,
+            "end": 6.8,
+            "word": "never"
+          },
+          {
+            "start": 6.8,
+            "end": 7.04,
+            "word": "heard"
+          },
+          {
+            "start": 7.04,
+            "end": 7.26,
+            "word": "that."
+          },
+          {
+            "start": 7.42,
+            "end": 7.44,
+            "word": "If"
+          },
+          {
+            "start": 7.44,
+            "end": 7.52,
+            "word": "I"
+          },
+          {
+            "start": 7.52,
+            "end": 7.64,
+            "word": "heard"
+          },
+          {
+            "start": 7.64,
+            "end": 7.84,
+            "word": "that,"
+          },
+          {
+            "start": 7.9,
+            "end": 7.98,
+            "word": "I"
+          },
+          {
+            "start": 7.98,
+            "end": 8.16,
+            "word": "probably"
+          },
+          {
+            "start": 8.16,
+            "end": 8.7,
+            "word": "wouldn't"
+          },
+          {
+            "start": 8.7,
+            "end": 8.76,
+            "word": "have"
+          },
+          {
+            "start": 8.76,
+            "end": 9.0,
+            "word": "approved"
+          },
+          {
+            "start": 9.0,
+            "end": 9.32,
+            "word": "it."
+          },
+          {
+            "start": 9.42,
+            "end": 9.58,
+            "word": "That's"
+          },
+          {
+            "start": 9.58,
+            "end": 9.68,
+            "word": "a"
+          },
+          {
+            "start": 9.68,
+            "end": 9.86,
+            "word": "lot."
+          },
+          {
+            "start": 10.54,
+            "end": 10.78,
+            "word": "But"
+          },
+          {
+            "start": 10.78,
+            "end": 11.54,
+            "word": "$1.4"
+          },
+          {
+            "start": 11.54,
+            "end": 12.04,
+            "word": "trillion,"
+          },
+          {
+            "start": 12.6,
+            "end": 12.74,
+            "word": "who"
+          },
+          {
+            "start": 12.74,
+            "end": 12.9,
+            "word": "would"
+          },
+          {
+            "start": 12.9,
+            "end": 12.98,
+            "word": "have"
+          },
+          {
+            "start": 12.98,
+            "end": 13.24,
+            "word": "thought?"
+          }
+        ],
+        "shots": [
+          {
+            "start": 0,
+            "end": 3.25,
+            "crop": [
+              486,
+              864,
+              735,
+              10
+            ],
+            "subject": "Trump sets up the network report"
+          },
+          {
+            "start": 3.25,
+            "end": 6.6,
+            "crop": [
+              450,
+              800,
+              757,
+              70
+            ],
+            "subject": "Trump reacts to the price"
+          },
+          {
+            "start": 6.6,
+            "end": 9.3,
+            "crop": [
+              432,
+              768,
+              772,
+              100
+            ],
+            "subject": "Trump delivers the joke"
+          },
+          {
+            "start": 9.3,
+            "end": 13.58,
+            "crop": [
+              486,
+              864,
+              735,
+              10
+            ],
+            "subject": "Trump closes the joke"
+          }
+        ],
+        "frame_references": [
+          {
+            "at": 1,
+            "pixels_b64": "TkU+RkxwSjdBS0hDPUkwMURRWHBGSjQxO01MbZlpYbg6ODY+P3NJJis8QEJENi45TkE9WUpQOTlMZUyJmHKQqCsrNjo4c081MT05OTgyW7XWmEBDPk4+SllbgJ6qsYYxKyw1MT1VRzAzNzg2MjCVzdjVT0hLT0RESkt1sLq+sD0sOz0mQV5EOT0/Qk9IO2Sui6NvQk9PQ0hKSkyZt7jDgzJRRyVWd2FAQ0NPXGNnUWeLrWhAREhGSkdKPYSrtLq4S0k4NFGPqhQaGhoaHSEmS3eIUko+LE9QRVQ8aKOwuLxbJDA1UWBWDxAUExMZIiBJQzk1JSgtO0NFaFhbn6u2uzMZMDVyZH4VHCEjISohElGERy8fGSY/OlF5d3ScqbO6GxskPYqUrCEtKykhHiAePXdDIRkWIEtaaX6Jj5uisLgbGxg6qnZXMzcoJyQsMTAwUkUaGRIXPGx9fJGbn6ibsRYXEkLHkbpNKyIiJy4wMS1OVBkaEREWXo6QlKCtt4mNHCAYVbOIxkAjKiEsJiowL0BRGxoQEBYxhX2Urri6rYocHhJUk0pVNRYkMTQxNTk7O0UyLiopLC17gqa4uLu7syEjMYKmeI6HT2F7e3t7enx8ent7enp4gHd/laizs7C1REWH18Tix8rM3dHGyM7DyMDJzsPA0MDDwOj//+aQj2JMSmWIhoqAfHyBgH9/g4WEh4KFf31+foJ+fYONm5eKL01SRkKBpEwkJDpJSkRvjm2XaYdVRkdETikfJCUuRjAd"
+          },
+          {
+            "at": 6,
+            "pixels_b64": "Tkc6RVNwSjk8SUJHRT0yOFFMSlRDQjEwPE1PgK11ZbY8OTc/PHBKLjg8PkE/MDYtSUM/T0ZNNjlNWlWhn3WQpiwrNjk4cUsxOD45OTU1PIDAxWY9Q1M+T1xglrWtr4MxKyw2LzxTRzM1OT01MDREuc7mnkZNUEVBT1GGt7m8rTwrPDkmQVtDOz4/SlVDQ0GQnZeiT1BOPkFNTFOotrjAgDNTQCVVdWRJTUxVYGRnXlV2lY5IQ0tHSEdPQpu0t7m1SEk3NFCPqRwkIyIgICElPGuKakQ7LFZTRFs9hLK2uLpaIi81T15XFBYVFBUZISA+PkZKIictPENEalFqrrO4uDQVLzVvY4YgHiIiHyshE0CATjggGSdAO1Z6dH6psbi4GxolPIiUpyMtLCkgHiAeN3ZHJBsWIVNScX+Lm6qwuLgbGxg5qW9UNDgpJiIrMC8tVkgbGRIYQGd/e5ObprKishYXEkDFi7tNKyMhJCwuMCtOVhoaEREYYoyPnaavs4mNHB8WVK2Gvz4jKiEqIykvLURTGxoRDxYwgoCesre4q4ocHhFTjkhSNxojMTIvNDg5PEUxLikoLCp5iq2ytbm5ryEjMYCid5CHVWF6enl5eXp6eHh4eHh3f3Z/lKezsq+zQ0SH18PjxsrM3dHGyM/DyL/JzsPA0MDDwOj//+eQkW9LSmeJhomBf36AgH5/g4SEh4KFfn1+foJ+fYONm5eOO0xRSkODoFM4NT5HSEJti2qTZ4RTRUVDTCgfJCg0UTsp"
+          },
+          {
+            "at": 12,
+            "pixels_b64": "SEJARExsRjg+SUNEQTMwNUZFSVlCRzUtOFJVga1zYLc3Mjg/PGtFLjU7QEBBNDQvRD48T0RJODpUXE6enXKNqSsrNjw4cEYzNz06OTMxNW67yXg9QFFAUmhglbKurYQyKiwyLzlPRDE0Oj4zMDQypNDjv0lKTD9BU0uFu7zArjsrOTwlPU5ANjk7SUxCQjZ7jYmwVU5LO0FLTkunurvCgDNPQiZWbVpARkVRXmNnX1BwlJhPRElDT0hRPZG5uru3SUc1NE6qqhQdHR0eICIlOWmOekc9K1JUQ1Q8cbi5u7xUISw1TWRSDxETERIVHCAqNkeFMzk1O0M/YlZfrLi7uy8XLT1ibYsWGx8gGCUeGDFrWHAgIy45PE1xc3alt7u7GhojTIG1lB4rKiccHB0dLmdhWCIgHkFSb3eHlqe2vbkbGhZRoFlMKjgoJCEnKS0pT0orHiAaRWODd4+ZpreltBQVD166ib4vLCIhKCkoLSlJVB8eHxkwfomMlpumtoiNGh4Tc4OsnCUjKyUrKCEpKz1SHB0bFSh6inmWqrO5qoYcGxBsYkVSIxktOTUzLjM1O0csLComMW2NgKWxtrm5ryEhL4iNdKltUmF3d3Z2dnh3dXZ2dXV1dXeAl6mzsa6yQESH1MXjxsnM3dDGyM7CyMDIzsPA0MDAvuj//+ePkW1ISWSOhIaAfn6Bf35/g4SEh4GFfnx+fn17fYONnJeOO0hMPGKOnkAvMTxERT9rimeRY4NQQUJAPiAgJio3Uzsn"
+          }
+        ],
+        "staged_source": {
+          "path": "assets/official-reviewed/OM8uxnfCqwo-29932-31290.mp4",
+          "sha256": "f1f20164e2cd1cf3e5308c8b6f1fc3c8f775034071a6ad7771bd79fe313aeb5e",
+          "size_bytes": 2775439
+        },
+        "complete_joke": true,
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 7,
+      "video_sha256": "b02a430d719ec57c5d2a2db4d83aa100ade1a7d897e2e4478079b9cca8eb2617",
+      "completed_at": "2026-12-28T00:57:25.934149+00:00"
     }
   },
   "budget": {
@@ -45185,68 +45548,43 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 12
   },
-  "content_cycle_index": 1,
-  "content_batch": null,
+  "content_cycle_index": 0,
+  "content_batch": {
+    "category": "world_news",
+    "completed": 0,
+    "story_keys": [],
+    "media_hashes": [],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T00:49:55.191257+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
+    "started_at": "2026-12-28T00:57:08.907488+00:00",
+    "attempted_ids": [
+      "3f9c46f49755486c"
+    ],
+    "completed_ids": [
+      "3f9c46f49755486c"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 27,
+      "queries": 0,
       "discovered": 1,
-      "eligible": 0,
-      "attempted": 0,
+      "eligible": 1,
+      "attempted": 1,
       "already_tried": 0,
-      "metadata_rejected": 1,
-      "search_records": 13,
-      "search_filtered": 13,
-      "search_rejection_reasons": {
-        "trend_source_not_current": 2,
-        "query_metadata_mismatch": 11
+      "metadata_rejected": 0,
+      "search_records": 0,
+      "search_filtered": 0,
+      "search_rejection_reasons": {},
+      "providers": {},
+      "categories_attempted": {
+        "president": 1
       },
-      "providers": {
-        "peertube": {
-          "calls": 27,
-          "cached": 0,
-          "errors": 0,
-          "empty": 17,
-          "records": 13,
-          "consecutive_service_failures": 0
-        },
-        "archive": {
-          "calls": 27,
-          "cached": 0,
-          "errors": 0,
-          "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
-        },
-        "nasa": {
-          "calls": 27,
-          "cached": 0,
-          "errors": 0,
-          "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
-        }
-      },
-      "categories_attempted": {},
-      "categories_searched": {
-        "creators": 4,
-        "world_news": 4,
-        "movies": 4,
-        "sports": 3,
-        "president": 3,
-        "music": 3,
-        "science": 3,
-        "culture": 3
-      },
+      "categories_searched": {},
       "categories_deferred": [],
       "official_range_diagnostic_reopened": 0,
       "action_timing_reopened": 0,
@@ -45261,12 +45599,10 @@
           "title": "Trump jokes about the $1.4 trillion farm bill",
           "result": "verified"
         }
-      ],
-      "trend_queries": 3,
-      "trend_records": 2,
-      "trend_eligible": 0
+      ]
     },
-    "finished_at": "2026-12-28T00:51:13.338477+00:00",
+    "local_editorial_category": "president",
+    "finished_at": "2026-12-28T00:57:25.937060+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -45684,6 +46020,17 @@
       "started_at": "2026-12-28T00:38:47.318415+00:00",
       "message_id": 223,
       "completed_at": "2026-12-28T00:38:52.547657+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
+    },
+    "d14111196721b4cc067c903a8281c3142bd1483c8aa01619f6b7b339f4f7d0a8": {
+      "status": "DELIVERED",
+      "video_sha256": "b02a430d719ec57c5d2a2db4d83aa100ade1a7d897e2e4478079b9cca8eb2617",
+      "started_at": "2026-12-28T00:57:27.533251+00:00",
+      "message_id": 226,
+      "completed_at": "2026-12-28T00:57:30.682530+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
@@ -46286,11 +46633,11 @@
       "radar": true
     },
     {
-      "query": "trump fuel embargo devastating healthcare",
+      "query": "serbia saicic set win presidential",
       "category": "world_news",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "published_at": "2026-12-28T00:17:14+00:00",
-      "research_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "published_at": "2026-12-28T00:37:14+00:00",
+      "research_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
