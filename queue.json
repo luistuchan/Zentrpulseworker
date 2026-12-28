@@ -45543,6 +45543,22 @@
       "editorial_checked_version": 7,
       "video_sha256": "b02a430d719ec57c5d2a2db4d83aa100ade1a7d897e2e4478079b9cca8eb2617",
       "completed_at": "2026-12-28T00:57:25.934149+00:00"
+    },
+    "0e4c0902667ada16": {
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary? - BBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQ0otOHlieXRpcy14aWtwX2dTazhCbmJDazIzamV4YS1uUnJuOF9Bams1RGxPckVGRjNvX1gwQ2l0V201RmdpUTZkVFBPejRhTWxEc1h0eWZTNUU?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-28T01:01:56+00:00",
+      "headline_score": 1,
+      "discovered_at": "2026-12-28T01:13:51.207350+00:00",
+      "id": "0e4c0902667ada16",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T01:13:57.475237+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -45554,7 +45570,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T01:07:34.320331+00:00",
+    "started_at": "2026-12-28T01:13:57.543820+00:00",
     "attempted_ids": [],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
@@ -45569,31 +45585,31 @@
       "attempted": 0,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 15,
-          "cached": 9,
+          "calls": 8,
+          "cached": 16,
           "errors": 0,
-          "empty": 15,
-          "records": 11,
+          "empty": 17,
+          "records": 12,
           "consecutive_service_failures": 0
         },
         "archive": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 1,
+          "cached": 23,
           "errors": 0,
           "empty": 24,
           "records": 0,
           "consecutive_service_failures": 0
         },
         "nasa": {
-          "calls": 24,
-          "cached": 0,
+          "calls": 1,
+          "cached": 23,
           "errors": 0,
           "empty": 24,
           "records": 0,
@@ -45602,13 +45618,13 @@
       },
       "categories_attempted": {},
       "categories_searched": {
+        "sports": 4,
+        "culture": 4,
         "creators": 4,
-        "world_news": 4,
-        "movies": 4,
-        "sports": 3,
         "music": 3,
+        "world_news": 3,
         "science": 3,
-        "culture": 3
+        "movies": 3
       },
       "categories_deferred": [
         "president"
@@ -45625,7 +45641,8 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "finished_at": "2026-12-28T01:08:50.937409+00:00",
+    "missing_primary_footage": 1,
+    "finished_at": "2026-12-28T01:14:22.896253+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -46099,7 +46116,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798416118.5856607,
@@ -46683,20 +46700,20 @@
       "radar": false
     },
     {
-      "query": "trump says chips export control",
+      "query": "quiz year part long katie",
       "category": "president",
-      "title": "Trump says chips export control bill can become law, but he won't sign it",
-      "published_at": "2026-12-27T22:40:33+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWc3bHZBSEtLUmxRT2Jkd3QwVTNpX25xNmd6akVaTXE1SUY3QTFwRDU0N3U1QjU2UnhHdW0tM0x2QnZTWkhPVjRoczI1ZUJ2cGJMcnhGZFNrMEJzbzAzLUJ5bzBmb0l3ckVwSGVXemZEUW9sS0prOGxlSzRFbmt5Uw?oc=5",
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+      "published_at": "2026-12-28T01:01:56+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQ0otOHlieXRpcy14aWtwX2dTazhCbmJDazIzamV4YS1uUnJuOF9Bams1RGxPckVGRjNvX1gwQ2l0V201RmdpUTZkVFBPejRhTWxEc1h0eWZTNUU?oc=5",
       "priority": 0,
       "radar": false
     }
   ],
-  "trend_query_cursor": 5,
+  "trend_query_cursor": 3,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
-    "checked_at": 1798418280.5429718,
+    "checked_at": 1798420435.2076423,
     "items": [
       {
         "official_video_id": "GlD2m7b3IU0",
@@ -46807,52 +46824,7 @@
         "curated_category": "president"
       }
     ],
-    "transcript_proposals": [
-      {
-        "official_video_id": "OM8uxnfCqwo",
-        "match": {
-          "url": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
-          "title": "Speech: Donald Trump Signs the Farm Bill at a Mar-a-Lago Media Event - December 23, 2026",
-          "matched_terms": 2,
-          "exact_video_id_post": true
-        },
-        "proposals": [
-          {
-            "source_video_id": "OM8uxnfCqwo",
-            "transcript_url": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
-            "archive_start": 149,
-            "archive_end": 172,
-            "reason": "laughter marker; test complete humorous setup and punchline",
-            "rank": 3,
-            "status": "RESEARCH_PENDING",
-            "research_only": true,
-            "timing_warning": "Archive time may differ from original; align actual speech before capture."
-          },
-          {
-            "source_video_id": "OM8uxnfCqwo",
-            "transcript_url": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
-            "archive_start": 2398,
-            "archive_end": 2411,
-            "reason": "laughter marker; test complete humorous setup and punchline",
-            "rank": 3,
-            "status": "RESEARCH_PENDING",
-            "research_only": true,
-            "timing_warning": "Archive time may differ from original; align actual speech before capture."
-          },
-          {
-            "source_video_id": "OM8uxnfCqwo",
-            "transcript_url": "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676",
-            "archive_start": 2467,
-            "archive_end": 2483,
-            "reason": "laughter marker; test complete humorous setup and punchline",
-            "rank": 3,
-            "status": "RESEARCH_PENDING",
-            "research_only": true,
-            "timing_warning": "Archive time may differ from original; align actual speech before capture."
-          }
-        ]
-      }
-    ],
-    "transcript_checked_at": 1798418995.1238375
+    "transcript_proposals": [],
+    "transcript_checked_at": 1798420437.1943495
   }
 }
