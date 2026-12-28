@@ -6,7 +6,7 @@ on:
     - cron: '2,12,22,32,42,52 * * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'official_media.py', 'official_range.py', 'telegram_delivery.py', 'speech_integrity.py', 'exchange_story.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/official-reviewed/**', 'assets/music_trends.json', 'tests/**']
+    paths: ['.github/workflows/pulse.yml', 'worker.py', 'clipper.py', 'public_media.py', 'official_media.py', 'official_range.py', 'telegram_delivery.py', 'production_notice.py', 'caption_policy.py', 'speech_integrity.py', 'exchange_story.py', 'soundtrack.py', 'action_story.py', 'scripts/ensure-media-tools.sh', 'assets/editorial_sources.json', 'assets/official-reviewed/**', 'assets/music_trends.json', 'tests/**']
   workflow_dispatch:
     inputs:
       retry_job:
@@ -74,6 +74,7 @@ jobs:
         timeout-minutes: 5
         run: python -m pip install --timeout 20 --retries 2 -r requirements.txt
       - name: Test worker before using credentials
+        id: tests
         run: python -m unittest discover -s tests -v
       - name: Restore authoritative queue state
         run: |
@@ -95,6 +96,7 @@ jobs:
           key: pulse-media-v3-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: pulse-media-v3-
       - name: Check configuration
+        id: configuration
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -103,6 +105,7 @@ jobs:
           FREE_TIER_CONFIRMED: ${{ vars.FREE_TIER_CONFIRMED || '0' }}
         run: python worker.py --doctor
       - name: Produce video drafts
+        id: production
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -127,9 +130,12 @@ jobs:
           PULSE_GAMEPLAY_RIGHTS: ${{ inputs.gameplay_rights }}
           RETRY_JOB: ${{ inputs.retry_job }}
         run: |
+          mkdir -p state
+          date -u +%Y-%m-%dT%H:%M:%S%z > state/production-start.txt
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)" || { echo 'Stale production revision; watchdog will use current main.'; exit 1; }
           python worker.py --discover --retry "$RETRY_JOB"
       - name: Send playable MP4 through Telegram review bot
+        id: delivery
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || vars.TELEGRAM_CHAT_ID }}
@@ -206,6 +212,43 @@ jobs:
           path: state/queue.json
           if-no-files-found: ignore
           retention-days: 30
+      - name: Notify every failed production run
+        if: ${{ failure() && !cancelled() }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || vars.TELEGRAM_CHAT_ID }}
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          RUN_LINK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          AUTORUN: ${{ vars.PULSE_AUTORUN || '1' }}
+          STEP_TESTS: ${{ steps.tests.outcome }}
+          STEP_CONFIGURATION: ${{ steps.configuration.outcome }}
+          STEP_PRODUCTION: ${{ steps.production.outcome }}
+          STEP_DELIVERY: ${{ steps.delivery.outcome }}
+        run: |
+          if [ -f production_notice.py ]; then
+            python3 production_notice.py
+          else
+            # Checkout itself failed. The runner's standard library can still
+            # attempt the verified bot notice without repository code.
+            python3 - <<'PYTHON'
+          import json,os,re,urllib.request
+          try:
+              token=os.environ['TELEGRAM_BOT_TOKEN']
+              with urllib.request.urlopen(f'https://api.telegram.org/bot{token}/getMe',timeout=15) as r:
+                  bot=json.load(r)['result']
+              if not any('zentrdisplay' in re.sub(r'[^a-z0-9]','',str(bot.get(k,'')).lower()) for k in ('username','first_name')):
+                  raise RuntimeError()
+              message='❌ ZENTR Pulse production #'+os.environ['RUN_NUMBER']+' FAILED before checkout/setup.\n'+os.environ['RUN_LINK']
+              request=urllib.request.Request(f'https://api.telegram.org/bot{token}/sendMessage',data=json.dumps({'chat_id':os.environ['TELEGRAM_CHAT_ID'],'text':message,'disable_web_page_preview':True}).encode(),headers={'Content-Type':'application/json'})
+              with urllib.request.urlopen(request,timeout=15) as r:
+                  result=json.load(r)
+              if not result.get('ok') or not result.get('result',{}).get('message_id'):
+                  raise RuntimeError()
+          except Exception:
+              raise SystemExit('Telegram production failure notice could not be confirmed.') from None
+          PYTHON
+          fi
 
   continue-production:
     needs: process-videos
