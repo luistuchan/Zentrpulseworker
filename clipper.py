@@ -1344,9 +1344,9 @@ def verified_original_opening(review, api):
         return False
 
 
-def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None, disclaimer=''):
+def prepend_editorial_intro(source, start, end, intro, folder, output, api, target, *, opening_shot=None, disclaimer='', budget=None):
     """Narrate over real source imagery, followed by the unmodified excerpt audio."""
-    voice, seconds = api.narration({'id': 'clip-intro-v1', 'narration': intro['narration']}, folder, {})
+    voice, seconds = api.narration({'id': 'clip-intro-v1', 'narration': intro['narration']}, folder, {}, budget)
     if not 1.5 <= seconds <= min(6.0,float(intro.get("max_seconds",6.0))):
         raise api.Hold('Editorial gate: narrated introduction exceeds the short opening budget')
     subs = folder / 'clip-intro-v1.ass'
@@ -1386,7 +1386,7 @@ def prepend_editorial_intro(source, start, end, intro, folder, output, api, targ
     verified = api.media_quality(partial, target)
     partial.replace(output)
     return verified, {**intro, 'seconds': seconds, 'source_audio_starts_at': seconds,
-                      'framing': framing, 'voice': os.getenv('PULSE_NARRATOR_VOICE', getattr(api, 'DEFAULT_NARRATOR_VOICE', 'en-US-AndrewNeural')), 'status': 'passed'}
+                      'framing': framing, 'voice': api.DEFAULT_NARRATOR_VOICE, 'narrator': api.narrator_settings(), 'status': 'passed'}
 
 
 def editorial_highlight(words, target, api, feedback, budget, folder, source_hash, *, entertainment_first=False):
@@ -1506,7 +1506,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
             # No repeated TTS setup: the actual voice already hooks the viewer.
             final_quality = api.media_quality(output, target)
         else:
-            final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer)
+            final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer, budget=budget)
     except Exception:
         output.unlink(missing_ok=True)
         raise

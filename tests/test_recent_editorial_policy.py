@@ -46,7 +46,7 @@ class RecentEditorialPolicyTests(unittest.TestCase):
                 'content_type':'verified_action_story','status':'WAITING','attempts':1,'media':r}
         s['local_source_bank']=[{'media':r,'query':''} for r in old]
         with tempfile.TemporaryDirectory() as folder, patch.object(w,'STATE',Path(folder)), \
-             patch.object(p,'dvids_catalog',return_value=old), patch.object(p,'discover',return_value=iter([])), \
+             patch.object(p,'dvids_catalog',return_value=old), patch('press_story.catalog',return_value=[]), patch.object(p,'discover',return_value=iter([])), \
              patch.object(w,'http') as http, patch('action_story.render') as render:
             w.produce_local_fallback(s,30,time.monotonic()+30,api=w)
             http.assert_not_called()

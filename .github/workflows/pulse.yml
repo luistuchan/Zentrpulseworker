@@ -116,7 +116,8 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           FREE_TIER_CONFIRMED: ${{ vars.FREE_TIER_CONFIRMED || '0' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
-          PULSE_NARRATOR_VOICE: ${{ vars.PULSE_NARRATOR_VOICE || 'en-US-AndrewNeural' }}
+          MAX_TTS_CALLS: '20'
+          MAX_TTS_CALLS_PER_RUN: '10'
           PULSE_CLIPPER_GEMINI: ${{ vars.PULSE_CLIPPER_GEMINI || '1' }}
           RUN_VIRAL_RADAR: ${{ vars.RUN_VIRAL_RADAR || '1' }}
           ZENTR_VISUAL_QUALITY_GATE: '1'

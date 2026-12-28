@@ -1,0 +1,195 @@
+"""Exact, publisher-reviewed multi-asset stories; no generic press-kit downloads."""
+import base64
+import hashlib
+import html
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+import action_story
+
+PROVIDER = 'Verified first-party press kit'
+CONTENT_TYPE = 'verified_press_story'
+CATALOG = Path(__file__).resolve().parent/'assets'/'press_stories.json'
+# Add new hosts only following the same independent rights and asset review.
+PUBLISHERS = {'https://altvideo.net/press': ('https://altvideo.net/press.md', 'press.altvideo.net', '/b-roll/')}
+def catalog():
+    return json.loads(CATALOG.read_text())
+
+def bundle_hash(assets):
+    return hashlib.sha256(json.dumps(assets,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+
+def record_for(media):
+    return next((r for r in catalog() if all(media.get(k)==v for k,v in r.items())),None)
+
+def require(condition):
+    if not condition:
+        raise ValueError('Recipe condition not met')
+
+def verify_recipe(media, api):
+    r=record_for(media)
+    if not r or r['provider']!=PROVIDER or r.get('editorial_veto'):
+        raise api.Hold('Press story requires exact independently reviewed publisher recipe')
+    md,host,prefix=PUBLISHERS[r['attribution_url']]
+    assets=r['assets']; by_id={a['id']:a for a in assets}
+    try:
+        require(r['metadata_url']==md and r['source_url']==assets[0]['url'])
+        require(r['source_sha256']==bundle_hash(assets) and len(assets)==len(by_id)==len(r['scenes']))
+        require(4<=len(assets)<=8 and r['curated_category'] in ('culture','movies','sports','creators','music','world_news'))
+        require(r['context_label'].endswith('ACTUAL APP FOOTAGE') and r['opening_title'])
+        require([i for phase in ('setup','development','resolution') for i in r['story_arc'][phase]]==[s['id'] for s in r['scenes']])
+        for a in assets:
+            u=urlsplit(a['url'])
+            require(u.scheme=='https' and u.netloc==host and not u.query and not u.fragment)
+            require(re.fullmatch(re.escape(prefix)+r'[a-z0-9-]+-1080p\.mp4',u.path) and 'love-zoy' not in u.path)
+            require(re.fullmatch('[a-f0-9]{64}',a['sha256']) and 0<a['size_bytes']<=25_000_000)
+            require(a['geometry']==[1920,1080] and a['source_audio']=='developer-owned game sound; no music')
+        require(len({a['url'] for a in assets})==len(assets))
+        require(len({a['sha256'] for a in assets})==len(assets))
+        require(sorted(s['asset_id'] for s in r['scenes'])==sorted(by_id))
+        for s in r['scenes']:
+            require(0<=s['start']<s['end']<=by_id[s['asset_id']]['duration_seconds'])
+            require(s['start']<s['required_visible_through']<=s['end'])
+            require(s['end']-s['start']>=3 and 4<=len(s['narration'].split())<=14)
+            require(s['claim_id'] in r['facts'] and len(s['focus'])==2 and all(0<=v<=1 for v in s['focus']))
+        for label in (r['opening_title'],r['context_label']):
+            require(len(label)<=60 and not any(c in label for c in '{}\\\n\r'))
+    except (KeyError,TypeError,ValueError,AssertionError) as exc:
+        raise api.Hold('Invalid exact press kit source or scene recipe') from exc
+    return r
+
+def eligible(media):
+    from types import SimpleNamespace
+    class Rejection(Exception): pass
+    try:
+        return bool(verify_recipe(media,SimpleNamespace(Hold=Rejection)))
+    except (Rejection,KeyError):
+        return False
+
+def confirm(record,api):
+    r=verify_recipe(record,api); e=r['rights_evidence']
+    def response(url,limit):
+        result=api.http(url,limit=limit,retries=0)
+        if not isinstance(result,(tuple,list)) or len(result)!=3 or not isinstance(result[0],bytes):
+            raise api.Hold('Malformed publisher response')
+        return result
+    md,end,mime=response(r['metadata_url'],300000)
+    if end!=r['metadata_url']: raise api.Hold('Publisher metadata URL redirected')
+    raw,end,mime=response(r['attribution_url'],2000000)
+    if end!=r['attribution_url']: raise api.Hold('Publisher press page redirected')
+    try:
+        page=' '.join(html.unescape(re.sub(r'<[^>]*>',' ',raw.decode())).split())
+        md=md.decode()
+    except UnicodeError:
+        raise api.Hold('Publisher response is not readable text') from None
+    if not all(e[k] in md for k in ('metadata_title','policy','broll_heading','publisher','release')) or e['policy'] not in page or e['recording_statement'] not in page or 'the game’s own sound, no music bed' not in page:
+        raise api.Hold('Publisher title, rights, original recording date or music-free policy changed')
+    broll=md.split(e['broll_heading'],1)[1].split('### ',1)[0]
+    for a in r['assets']:
+        if not any(line.startswith('- '+a['asset_title']+' (') and a['url'] in line for line in broll.splitlines()):
+            raise api.Hold('Exact reviewed asset removed or renamed by publisher')
+    return r
+
+def candidates(api,excluded_urls=(), diagnostics=None):
+    import public_media
+    for r in catalog():
+        if r['source_url'] in excluded_urls or not public_media.fresh_source(r) or public_media.source_age(r)>public_media.PREFERRED_CONTENT_AGE_DAYS: continue
+        try:
+            verified=confirm(r,api)
+            if diagnostics is not None: diagnostics.append({'provider':PROVIDER,'title':r['title'],'result':'verified'})
+            yield verified
+        except (api.Wait,api.Hold) as exc:
+            if diagnostics is not None:
+                diagnostics.append({'provider':PROVIDER,'title':r['title'],'result':'rejected: '+str(exc)})
+
+def checked_asset(asset,path,api):
+    if not path.is_file() or path.stat().st_size!=asset['size_bytes'] or api.digest(path)!=asset['sha256']:
+        raise api.Hold('Press source bytes differ from independently reviewed asset')
+    streams=api.probe(path)['streams']; v=[s for s in streams if s['codec_type']=='video']; a=[s for s in streams if s['codec_type']=='audio']
+    if len(v)!=1 or len(a)!=1 or [v[0]['width'],v[0]['height']]!=asset['geometry'] or abs(api.duration(path)-asset['duration_seconds'])>.25:
+        raise api.Hold('Press source duration, geometry or original audio changed')
+    return v[0]
+
+def render(entry,target,*,api,budget=None):
+    r=confirm(entry['media'],api); folder=api.WORK/entry['id']; folder.mkdir(parents=True,exist_ok=True)
+    files={}
+    for a in r['assets']:
+        path=folder/(a['id']+'-press-source.mp4')
+        if not path.is_file():
+            raw,end,mime=api.http(a['url'],limit=a['size_bytes'],retries=0)
+            if end!=a['url'] or not (mime.startswith('video/') or 'octet-stream' in mime) or len(raw)!=a['size_bytes'] or hashlib.sha256(raw).hexdigest()!=a['sha256']:
+                raise api.Hold('Publisher footage no longer matches reviewed bytes')
+            path.write_bytes(raw)
+        files[a['id']]=path
+    return render_verified(entry,r,files,folder,target,api=api,budget=budget)
+
+def render_verified(entry,r,files,folder,target,*,api,budget=None):
+    r=verify_recipe(r,api); source_video={a['id']:checked_asset(a,Path(files[a['id']]),api) for a in r['assets']}
+    logo=folder/'press-watermark.png'; logo.write_bytes(base64.b64decode((CATALOG.parent/'pulse-watermark.png.b64').read_text().strip(),validate=True))
+    seconds=[]; framing=[]; frames=[]; parts=[]; source_motion={}
+    for scene in r['scenes']:
+        sid=scene['id']; source=Path(files[scene['asset_id']]); voice,span=api.narration(scene,folder,{},budget)
+        if not max(1.3,scene['required_visible_through']-scene['start'])<=span<=min(5.5,scene['end']-scene['start']): raise api.Hold('Press narration exceeds reviewed scene bounds')
+        seconds.append(round(span,3))
+        samples=[action_story.signature(source,scene['start']+t,api) for t in (.1,span/2,span-.1)]
+        frames.append(samples[1]); source_motion[sid]=[round(sum(abs(a-b) for a,b in zip(x,y))/len(x),2) for x,y in zip(samples,samples[1:])]
+        subs=folder/(sid+'.ass');api.captions(scene['narration'],span,subs)
+        # Permanent simulation label; factual hook from first frame.
+        with subs.open('a') as f:
+            f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(span)},Default,,0,0,0,,'+r'{\an8\pos(540,315)\fs39\bord3}'+r['context_label']+'\n')
+            if sid==r['scenes'][0]['id']:
+                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3,span))},Default,,0,0,0,,'+r'{\an8\pos(540,240)\fs50\bord4}'+r['opening_title']+'\n')
+        graph,meta=api.adaptive_framing(source_video[scene['asset_id']],scene['focus'],label='v',illustrative=True)
+        graph+=(';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
+                '[v][brand]overlay=72:130:repeatlast=1[marked];'
+                f'[marked]fps=30,setsar=1,subtitles={subs.as_posix()},format=yuv420p[out];'
+                '[0:a]volume=0.08[environment];[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[voice];'
+                '[voice][environment]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95:latency=1[audio]')
+        part=folder/(sid+'-press.mp4')
+        api.run(['ffmpeg','-v','error','-y','-ss',str(scene['start']),'-i',str(source),'-i',str(voice),'-i',str(logo),'-t',str(span),
+                 '-filter_complex_threads','2','-filter_complex',graph,'-map','[out]','-map','[audio]','-c:v','libx264','-preset','veryfast','-crf','21','-c:a','aac','-ar','48000','-ac','2','-movflags','+faststart',str(part)],timeout=300)
+        api.framing_quality(part);parts.append(part);framing.append(meta)
+    diff=action_story.variation(frames,api)
+    duration=sum(seconds); lower,upper=r['duration_window']
+    if not lower<=duration<=min(upper,target*1.25) or not phase_timing(r,seconds) or sum(max(d)>=7 for d in source_motion.values())<3:
+        raise api.Hold('Press story lacks intended pacing or actual moving source footage')
+    concat=folder/'press-concat.txt';concat.write_text(''.join(f"file '{p.resolve()}'\n" for p in parts))
+    out=api.OUTPUT/entry['id']/'video.mp4';out.parent.mkdir(parents=True,exist_ok=True);partial=out.with_name('video.partial.mp4')
+    api.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(concat),'-c','copy','-movflags','+faststart',str(partial)])
+    q=api.media_quality(partial,duration)
+    q.update(scene_seconds=seconds,scene_framing=framing,source_pixel_differences=diff,source_motion=source_motion,exact_source_footage=True,context_label=r['context_label'],opening_title=r['opening_title'],assets=r['assets'],audio_edit='publisher game sounds under narration; no music',narrator_voice=api.DEFAULT_NARRATOR_VOICE,narrator=api.narrator_settings())
+    review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':r['curated_category'],'video_sha256':api.digest(partial),'generated_at':api.now(),'source_media_sha256':r['source_sha256'],'source_recipe_sha256':action_story.recipe_hash(r),'editorial_gate_version':api.EDITORIAL_GATE_VERSION,
+            'plan':{'title':r['title'],'description':r['description'],'scenes':r['scenes']},'quality':q,'editorial_review':{'status':'passed','facts':r['facts'],'method':'independently reviewed publisher source and exact source motion'},
+            'soundtrack':{'mode':'none','embedded':False},'attribution':{'creator':r['creator'],'url':r['attribution_url'],'license':r['license'],'license_url':r['license_url']},'publishing':'disabled; human review required'}
+    if not verify_delivery_manifest(review,api): raise api.Hold('Press story delivery contract did not validate')
+    import speech_integrity
+    speech_integrity.ensure(review,partial,api)
+    partial.replace(out);api.atomic_json(out.parent/'review.json',review)
+    (out.parent/'caption.txt').write_text(r['title']+'\n\n'+r['description']+'\n\nCredit: '+r['creator']+'\nSource and reuse policy: '+r['attribution_url']+'\n')
+    entry.update(status='REVIEW_REQUIRED',video_sha256=review['video_sha256'],source_media_sha256=r['source_sha256'],completed_at=api.now());entry.pop('blocker',None)
+    return out
+
+def phase_timing(r,seconds):
+    length=sum(seconds)
+    setup,development,resolution=(sum(n for n,s in zip(seconds,r['scenes']) if s['id'] in r['story_arc'][phase]) for phase in ('setup','development','resolution'))
+    return setup<=length*.40 and development>=length*.25 and resolution>=max(2.7,length*.15)
+
+def verify_delivery_manifest(review,api):
+    r=next((r for r in catalog() if action_story.recipe_hash(r)==review.get('source_recipe_sha256')),None)
+    if not r:return False
+    from public_media import fresh_source, source_age, PREFERRED_CONTENT_AGE_DAYS
+    if not fresh_source(r) or source_age(r)>PREFERRED_CONTENT_AGE_DAYS: return False
+    try:
+        verify_recipe(r,api);q=review['quality']; p=review['plan']; d=q['scene_seconds'];f=q['scene_framing'];diff=q['source_pixel_differences']; motion=q['source_motion'];a=review['attribution']
+        return bool(review['editorial_gate_version']==api.EDITORIAL_GATE_VERSION and review['source_media_sha256']==r['source_sha256'] and review['editorial_category']==r['curated_category']
+            and p=={'title':r['title'],'description':r['description'],'scenes':r['scenes']} and review['editorial_review']['facts']==r['facts'] and review['editorial_review']['status']=='passed'
+            and q['assets']==r['assets'] and q['exact_source_footage'] is True and q['opening_title']==r['opening_title'] and q['context_label']==r['context_label']
+            and q['decode']=='passed' and q['dimensions']==[1080,1920] and q['audio'] is True
+            and len(d)==len(f)==len(r['scenes']) and phase_timing(r,d) and all(max(1.3,s['required_visible_through']-s['start'])<=n<=min(5.5,s['end']-s['start']) for n,s in zip(d,r['scenes']))
+            and r['duration_window'][0]<=sum(d)<=r['duration_window'][1] and abs(q['duration_seconds']-sum(d))<=.5
+            and sum(x['foreground_height_fraction']*n for x,n in zip(f,d))/sum(d)>=.48
+            and len(diff)==len(d)-1 and sum(x>=12 for x in diff)>=3 and set(motion)=={s['id'] for s in r['scenes']}
+            and all(len(v)==2 and all(0<=n<=255 for n in v) for v in motion.values()) and sum(max(v)>=7 for v in motion.values())>=3
+            and a=={'creator':r['creator'],'url':r['attribution_url'],'license':r['license'],'license_url':r['license_url']}
+            and review['soundtrack']=={'mode':'none','embedded':False})
+    except (api.Hold,TypeError,ValueError,KeyError,ZeroDivisionError): return False

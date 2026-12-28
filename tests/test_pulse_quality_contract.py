@@ -20,7 +20,7 @@ class PulseQualityContractTests(unittest.TestCase):
 
     def test_long_narration_rejected_before_stock_selection(self):
         with tempfile.TemporaryDirectory() as folder:
-            async def synth(text, path, voice):
+            async def synth(text, path, voice, budget):
                 self.assertEqual(voice, w.DEFAULT_NARRATOR_VOICE)
                 path.write_bytes(b'audio')
             with patch.object(w, 'speech', side_effect=synth), patch.object(w, 'duration', return_value=6.7), patch.dict(os.environ, {'ZENTR_VISUAL_QUALITY_GATE': '1'}):
@@ -29,7 +29,7 @@ class PulseQualityContractTests(unittest.TestCase):
 
     def test_silent_beat_and_voice_contract(self):
         self.assertLessEqual(w.VISUAL_ONLY_SECONDS, 2)
-        self.assertEqual(w.DEFAULT_NARRATOR_VOICE, 'en-US-AndrewNeural')
+        self.assertEqual(w.DEFAULT_NARRATOR_VOICE, 'Puck')
 
     def test_framing_expands_only_with_context_or_stable_speaker(self):
         source = {'width': 1920, 'height': 1080}

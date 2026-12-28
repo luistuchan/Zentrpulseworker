@@ -218,6 +218,11 @@ def deliver(state):
             if not action_story.verify_delivery_manifest(review, w):
                 problems.append('Action draft is missing the exact independently checked source recipe or visual quality evidence')
                 continue
+        elif review.get('content_type') == 'verified_press_story':
+            import press_story
+            if not press_story.verify_delivery_manifest(review,w):
+                problems.append('Publisher draft missing exact multi-asset source, rights or visual proof')
+                continue
         elif review.get('content_type') == 'verified_exchange':
             import exchange_story
             if not exchange_story.verify_delivery_manifest(review,w):

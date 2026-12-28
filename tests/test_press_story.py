@@ -1,0 +1,47 @@
+import copy
+import unittest
+from unittest.mock import patch
+from datetime import date
+import press_story as p
+import public_media
+from test_worker import w
+
+class PressStoryTests(unittest.TestCase):
+    def setUp(self):
+        self.r=p.catalog()[0]
+    def test_exact_asset_rights_and_category(self):
+        self.assertTrue(p.eligible(self.r))
+        self.assertEqual(w.local_editorial_category('',self.r),'culture')
+        self.assertTrue(public_media.fresh_source(self.r,today=date(2026,12,27)))
+        self.assertFalse(public_media.fresh_source(self.r,today=date(2027,4,1)))
+        for key,val in [('title','Different film'),('curated_category','movies'),('source_sha256','0'*64),('recorded_on','2026-12-27')]:
+            self.assertFalse(p.eligible({**self.r,key:val}))
+        wrong=copy.deepcopy(self.r);wrong['assets'][2]['url']='https://evil.example/b-roll/movie.mp4'
+        self.assertFalse(p.eligible(wrong))
+
+    def test_confirm_exact_publisher_rights_and_assets(self):
+        e=self.r['rights_evidence']
+        md='\n'.join([e['metadata_title'],e['publisher'],e['release'],e['policy'],e['broll_heading']]+['- '+a['asset_title']+' (1920): '+a['url'] for a in self.r['assets']])
+        page=e['policy']+' the game’s own sound, no music bed. '+e['recording_statement']
+        def handler(url,**_):return (md.encode() if url.endswith('.md') else page.encode(),url,'text/plain')
+        with patch.object(w,'http',side_effect=handler):
+            self.assertEqual(p.confirm(self.r,w),self.r)
+            md=md.replace(self.r['assets'][0]['url'],'https://evil.example/a.mp4')
+            with self.assertRaises(w.Hold):p.confirm(self.r,w)
+            md=md.replace('https://evil.example/a.mp4',self.r['assets'][0]['url']).replace(e['policy'],'No editing allowed')
+            with self.assertRaises(w.Hold):p.confirm(self.r,w)
+
+    def test_malformed_source_response_is_held_not_crashed(self):
+        with patch.object(w,'http',return_value=()):
+            with self.assertRaisesRegex(w.Hold,'Malformed publisher response'):
+                p.confirm(self.r,w)
+
+    def test_delivery_bound_to_exact_assets_and_editorial_proof(self):
+        r=self.r; q={'scene_seconds':[4]*5,'scene_framing':[{'foreground_height_fraction':.5}]*5,'source_pixel_differences':[22]*4,'source_motion':{s['id']:[12,12] for s in r['scenes']},'decode':'passed','audio':True,'dimensions':[1080,1920],'duration_seconds':20,'assets':r['assets'],'exact_source_footage':True,'opening_title':r['opening_title'],'context_label':r['context_label']}
+        review={'editorial_gate_version':w.EDITORIAL_GATE_VERSION,'source_media_sha256':r['source_sha256'],'source_recipe_sha256':p.action_story.recipe_hash(r),'editorial_category':'culture','plan':{'title':r['title'],'description':r['description'],'scenes':r['scenes']},'quality':q,'editorial_review':{'facts':r['facts'],'status':'passed'},'soundtrack':{'mode':'none','embedded':False},'attribution':{'creator':r['creator'],'url':r['attribution_url'],'license':r['license'],'license_url':r['license_url']}}
+        self.assertTrue(p.verify_delivery_manifest(review,w))
+        for key,val in [('source_pixel_differences',[0]*4),('assets',[]),('context_label','real store'),('source_motion',{})]:
+            changed=copy.deepcopy(review); changed['quality'][key]=val
+            self.assertFalse(p.verify_delivery_manifest(changed,w))
+        changed=copy.deepcopy(review);changed['soundtrack']['embedded']=True
+        self.assertFalse(p.verify_delivery_manifest(changed,w))

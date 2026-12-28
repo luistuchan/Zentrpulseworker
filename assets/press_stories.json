@@ -1,0 +1,195 @@
+[
+  {
+    "provider": "Verified first-party press kit",
+    "format": "press_story",
+    "curated_category": "culture",
+    "source_group": "alt-video-dec18-2026-press-kit",
+    "source_url": "https://press.altvideo.net/b-roll/alt-video-in-through-the-doors-1080p.mp4",
+    "attribution_url": "https://altvideo.net/press",
+    "license_url": "https://altvideo.net/press#video-policy",
+    "metadata_url": "https://altvideo.net/press.md",
+    "license": "Publisher video and streaming policy: edit and monetize",
+    "creator": "WestonBDev (WESTONB.DEV LLC)",
+    "title": "Your movies become a virtual video rental store",
+    "description": "Alt Video lets you walk through a simulated video store stocked with your own movie collection. The developer released it for iPhone and iPad on December 18, 2026. This is recorded app footage, not an actual physical store.",
+    "recorded_on": "2026-12-18",
+    "duration_seconds": 28.397333,
+    "has_audio": true,
+    "language": "en",
+    "opening_title": "YOUR MOVIES, A VIRTUAL VIDEO STORE",
+    "context_label": "ALT VIDEO • ACTUAL APP FOOTAGE",
+    "duration_window": [
+      16,
+      25
+    ],
+    "assets": [
+      {
+        "id": "doors",
+        "url": "https://press.altvideo.net/b-roll/alt-video-in-through-the-doors-1080p.mp4",
+        "asset_title": "In through the doors",
+        "sha256": "34d1efd2c4ac1face3cffcdf80b9ee2e0ee1400f710c1daf4a6257f702956e2a",
+        "size_bytes": 11367801,
+        "duration_seconds": 5.0,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "developer-owned game sound; no music"
+      },
+      {
+        "id": "case",
+        "url": "https://press.altvideo.net/b-roll/alt-video-a-case-off-the-wall-and-turned-over-get-a-life-1080p.mp4",
+        "asset_title": "A case off the wall, turned over",
+        "sha256": "695d6d8910add5552a1bf5f12178c561791e4af1effa7306687e8a6dc463e39c",
+        "size_bytes": 5326003,
+        "duration_seconds": 6.997333,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "developer-owned game sound; no music"
+      },
+      {
+        "id": "clerk",
+        "url": "https://press.altvideo.net/b-roll/alt-video-up-to-the-counter-amy-looks-up-1080p.mp4",
+        "asset_title": "Up to the counter: Amy looks up",
+        "sha256": "dfb229e17935ab5486aa0e46dd5c365f225dcd667e61a4e40e679147b8003823",
+        "size_bytes": 8037246,
+        "duration_seconds": 4.4,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "developer-owned game sound; no music"
+      },
+      {
+        "id": "snow",
+        "url": "https://press.altvideo.net/b-roll/alt-video-the-storefront-in-snow-1080p.mp4",
+        "asset_title": "The storefront in snow",
+        "sha256": "1546943c5172bf1de40f53a11d20e546a6a15da7aa38e4991c8b27242757c08a",
+        "size_bytes": 8502758,
+        "duration_seconds": 6.0,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "developer-owned game sound; no music"
+      },
+      {
+        "id": "cat",
+        "url": "https://press.altvideo.net/b-roll/alt-video-petting-the-shop-cat-1080p.mp4",
+        "asset_title": "Petting the shop cat",
+        "sha256": "5bb1280ba7ff2e29d4401dd375815de7b7a57f8e6ac56c27117a4ab3db1cd29d",
+        "size_bytes": 6587474,
+        "duration_seconds": 6.0,
+        "geometry": [
+          1920,
+          1080
+        ],
+        "source_audio": "developer-owned game sound; no music"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "doors",
+        "asset_id": "doors",
+        "start": 0.05,
+        "end": 4.9,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "This new app turns your movies into a virtual store.",
+        "visual": "Walk through the shop entrance.",
+        "claim_id": "doors",
+        "required_visible_through": 2.8
+      },
+      {
+        "id": "case",
+        "asset_id": "case",
+        "start": 1.25,
+        "end": 6.8,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "Flip each virtual movie case over to read your own rating and review.",
+        "visual": "The held case rotates from the cover to the back.",
+        "claim_id": "case",
+        "required_visible_through": 4.1
+      },
+      {
+        "id": "clerk",
+        "asset_id": "clerk",
+        "start": 0,
+        "end": 4.35,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "The virtual clerk can recommend movies from your collection.",
+        "visual": "Clerk comes into view and looks up at the player.",
+        "claim_id": "clerk",
+        "required_visible_through": 2.9
+      },
+      {
+        "id": "snow",
+        "asset_id": "snow",
+        "start": 0.1,
+        "end": 5.8,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "The developer even decorated the store for the holidays.",
+        "visual": "Snow and seasonal decor visible on the storefront.",
+        "claim_id": "snow",
+        "required_visible_through": 2.1
+      },
+      {
+        "id": "cat",
+        "asset_id": "cat",
+        "start": 0.05,
+        "end": 5.95,
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "narration": "And yes, you can actually pet the shop cat.",
+        "visual": "Player pets the cat, triggering onscreen heart animation.",
+        "claim_id": "cat",
+        "required_visible_through": 2.7
+      }
+    ],
+    "facts": {
+      "doors": "Walk through the shop entrance.",
+      "case": "The held case rotates from the cover to the back.",
+      "clerk": "Clerk comes into view and looks up at the player.",
+      "snow": "Snow and seasonal decor visible on the storefront.",
+      "cat": "Player pets the cat, triggering onscreen heart animation."
+    },
+    "story_arc": {
+      "setup": [
+        "doors"
+      ],
+      "development": [
+        "case",
+        "clerk",
+        "snow"
+      ],
+      "resolution": [
+        "cat"
+      ]
+    },
+    "rights_evidence": {
+      "metadata_title": "# Alt Video — Press Kit & Fact Sheet",
+      "policy": "Stream it, record it, cut it up and monetize it. You don’t need to ask, and we won’t claim your videos.",
+      "broll_heading": "### B-roll (4K, the game’s own sound, no music or text)",
+      "recording_statement": "Filmed on December 18, 2026, with snow outside and the store dressed for the holidays.",
+      "publisher": "Developer & Publisher: WestonBDev (WESTONB.DEV LLC)",
+      "release": "On the App Store since December 18, 2026",
+      "metadata_asset_heading": "### B-roll"
+    },
+    "source_sha256": "e8045560c88b165aebece69e4fc61ad63175cd29463b88e443981c4f38114d69"
+  }
+]

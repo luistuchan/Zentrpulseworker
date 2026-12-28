@@ -111,7 +111,7 @@ def date_age(value, *, today=None):
 def source_age(media, *, today=None):
     provider = media.get('provider')
     if provider in ('DVIDS verified editorial','White House verified Commons editorial',
-                     'Public domain silent film verified Commons editorial','Library of Congress verified silent archival editorial','NASA+ verified mission editorial'):
+                     'Public domain silent film verified Commons editorial','Library of Congress verified silent archival editorial','NASA+ verified mission editorial','Verified first-party press kit'):
         value = media.get('recorded_on')
     else:
         basis = {'Internet Archive':'original_item_date', 'PeerTube':'originally_published',

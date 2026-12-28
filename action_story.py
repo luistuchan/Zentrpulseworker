@@ -290,11 +290,11 @@ def get_source(record, folder, api):
     return path
 
 
-def render(entry, target, *, api):
+def render(entry, target, *, api, budget=None):
     record = validate_recipe(entry.get('media', {}),api)
     folder=api.WORK/entry['id']; folder.mkdir(parents=True,exist_ok=True)
     source = get_source(record,folder,api)
-    return render_verified(entry, record, source, folder, target, api=api)
+    return render_verified(entry, record, source, folder, target, api=api, budget=budget)
 
 
 def scene_audio_filter(mode):
@@ -303,7 +303,7 @@ def scene_audio_filter(mode):
     return 'anull' if mode=='silent_visual' else 'loudnorm=I=-16:TP=-1.5:LRA=11'
 
 
-def render_verified(entry, record, source, folder, target, *, api):
+def render_verified(entry, record, source, folder, target, *, api, budget=None):
     """Common renderer, usable for an offline smoke test of the exact source."""
     record = validate_recipe(record,api)
     if api.digest(source) != record['source_sha256']:
@@ -343,7 +343,7 @@ def render_verified(entry, record, source, folder, target, *, api):
             api.run(['ffmpeg','-v','error','-y','-f','lavfi','-i','anullsrc=r=48000:cl=mono',
                      '-t',f'{secs:.3f}','-c:a','pcm_s16le',str(voice)])
         else:
-            voice,secs=api.narration(scene,folder,{})
+            voice,secs=api.narration(scene,folder,{},budget)
         if not 1.3 <= secs <= min(5.5,scene['end']-scene['start']):
             raise api.Hold('Action narration does not fit its reviewed source shot')
         timings.append((voice,secs))
@@ -442,7 +442,8 @@ def render_verified(entry, record, source, folder, target, *, api):
     quality.update(opening_title=record.get('opening_title'),scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
                    natural_narration_seconds=round(target_duration,3),duration_window=record['duration_window'],
                    audio_modes=modes,original_audio_seconds=round(sum(n for (_,n),mode in zip(timings,modes) if mode=='original'),3),
-                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual setup and intentionally silent original film action; no soundtrack' if silent_film else 'factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=os.getenv('PULSE_NARRATOR_VOICE',api.DEFAULT_NARRATOR_VOICE))
+                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual setup and intentionally silent original film action; no soundtrack' if silent_film else 'factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=api.DEFAULT_NARRATOR_VOICE if 'narration' in modes else None,
+                   narrator=api.narrator_settings() if 'narration' in modes else {'provider':'none','voice':None})
     partial.replace(out)
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':record['curated_category'],
             'video_sha256':api.digest(out),'generated_at':api.now(),'source_media_sha256':record['source_sha256'],

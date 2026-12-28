@@ -12,6 +12,7 @@ from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
 import hashlib
+import io
 import html
 from html.parser import HTMLParser
 import ipaddress
@@ -28,6 +29,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import wave
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / 'state'
@@ -42,7 +44,13 @@ NARRATION_STYLE_VERSION = 7
 EDITORIAL_GATE_VERSION = 7
 MAX_SHOT_SECONDS = 5.5
 NARRATION_TARGET_SECONDS = 5.35
-DEFAULT_NARRATOR_VOICE = "en-US-AndrewNeural"
+DEFAULT_NARRATOR_VOICE = "Puck"
+NARRATOR_PROVIDER = "Google Gemini"
+NARRATOR_MODEL = "gemini-3.8-flash-lite-tts"
+NARRATOR_SPEECH_STYLE = ("Natural conversational short-form narrator, grounded and engaging. "
+                        "Speak like a real person telling a friend what happened. Subtle tension before "
+                        "the payoff, clear diction, relaxed pacing, no announcer voice.")
+NARRATOR_AUDIO_VERSION = 4
 VISUAL_ONLY_SECONDS = 2.0
 EXACT_FOOTAGE_REPLAN_VERSION = 2
 CATEGORIES = {
@@ -511,8 +519,14 @@ class Budget:
 
     def take(self, name, amount=1):
         cap = int(os.getenv({'ai': 'MAX_AI_CALLS', 'youtube': 'MAX_YOUTUBE_SEARCHES',
-                             'pexels': 'MAX_PEXELS_SEARCHES', 'pixabay': 'MAX_PIXABAY_SEARCHES'}[name],
-                            {'ai': '96', 'youtube': '18', 'pexels': '96', 'pixabay': '72'}[name]))
+                             'pexels': 'MAX_PEXELS_SEARCHES', 'pixabay': 'MAX_PIXABAY_SEARCHES',
+                             'tts': 'MAX_TTS_CALLS'}[name],
+                            {'ai': '96', 'youtube': '18', 'pexels': '96', 'pixabay': '72', 'tts': '20'}[name]))
+        if name == 'tts':
+            # Hard ceiling even if an environment setting is accidentally increased.
+            cap = max(0, min(cap, 20))
+            if self.run_counts[name] + amount > max(0, min(10, int(os.getenv('MAX_TTS_CALLS_PER_RUN', '10')))):
+                return False
         if self.counts.get(name, 0) + amount > cap:
             return False
         if name == 'ai' and self.run_counts[name] + amount > int(os.getenv('MAX_AI_CALLS_PER_RUN', '32')):
@@ -730,7 +744,7 @@ def primary_footage_required(entry):
     quote_led = re.search(r'\b(?:boss|ceo|chief executive|president|prime minister|governor|minister)'
                           r'\s+(?:calls out|says|warns|slams|blasts|admits|reveals|responds|reacts)\b',
                           str(entry.get('title') or ''), re.I)
-    return (entry.get('content_type') not in ('clipper','verified_action_story','verified_exchange')
+    return (entry.get('content_type') not in ('clipper','verified_action_story','verified_exchange','verified_press_story')
             and (automatic_story(entry) or entry.get('category') in {'creators', 'movies', 'sports', 'music'}
                  or entry.get('content_type') == 'clip_commentary' or bool(quote_led)))
 
@@ -971,27 +985,61 @@ def duration(path):
     return value
 
 
-async def speech(text, path, voice):
-    import asyncio
+def narrator_settings():
+    return {'provider': NARRATOR_PROVIDER, 'model': NARRATOR_MODEL,
+            'voice': DEFAULT_NARRATOR_VOICE, 'style': NARRATOR_SPEECH_STYLE,
+            'audio_version': NARRATOR_AUDIO_VERSION}
+
+
+def scene_voice_metadata(scene, entry):
+    if not scene.get('narration', '').strip():
+        return {'provider': 'none', 'voice': None}
+    if entry.get('audio', {}).get(scene['id']):
+        return {'provider': 'user-supplied audio', 'voice': None}
+    return narrator_settings()
+
+
+async def speech(text, path, voice, budget):
+    # Production uses the exact selected audition provider, model and voice.
+    # No automatic provider/model/voice fallback, no paid fallback and no retry.
+    if voice != DEFAULT_NARRATOR_VOICE:
+        raise Hold('Unapproved narrator voice; no substitute attempted')
+    if os.getenv('FREE_TIER_CONFIRMED') != '1':
+        raise Hold('Narration requires confirmed free-tier Gemini access')
+    # The direct-only workflow exposes the same secret through a TTS-only
+    # alias so this change cannot accidentally enable its text/vision routes.
+    key = (os.getenv('GEMINI_TTS_API_KEY') or os.getenv('GEMINI_API_KEY', '')).strip()
+    if not key:
+        raise Hold('Narration Gemini API key missing')
+    if budget is None or not budget.take('tts'):
+        raise Wait('Free narration request allowance reached or unavailable; saved progress for a later run')
+    payload = {
+        'model': NARRATOR_MODEL,
+        'input': [{'type': 'user_input', 'content': [{
+            'type': 'text', 'text': text,
+            'annotations': [{'type': 'speech_metadata', 'style': NARRATOR_SPEECH_STYLE}],
+        }]}],
+        'response_format': {'type': 'audio'},
+        'generation_config': {'speech_config': [{'voice': voice}]},
+    }
+    response = json_http('https://generativelanguage.googleapis.com/v1beta/interactions',
+                         payload=payload, headers={'x-goog-api-key': key}, retries=0)
     try:
-        import edge_tts
-    except ImportError:
-        raise Hold('edge-tts dependency unavailable; install requirements.txt') from None
-    for attempt in range(3):
-        try:
-            path.unlink(missing_ok=True)
-            await edge_tts.Communicate(text, voice, rate='+0%', pitch='+0Hz').save(str(path))
-            if path.is_file() and path.stat().st_size > 1024:
-                return
-        except Exception:
-            pass
-        path.unlink(missing_ok=True)
-        if attempt < 2:
-            await asyncio.sleep(attempt + 1)
-    raise Wait('Free narration service unavailable after three attempts; retry next run')
+        audio = [item for step in response.get('steps', []) if step.get('type') == 'model_output'
+                 for item in step.get('content', []) if item.get('type') == 'audio']
+        raw = base64.b64decode(audio[-1]['data'], validate=True)
+        with wave.open(io.BytesIO(raw), 'rb') as wav:
+            seconds = wav.getnframes() / wav.getframerate()
+            if not .5 <= seconds <= 30 or wav.getnchannels() not in (1, 2):
+                raise ValueError('invalid audio length or channels')
+            if not wav.readframes(wav.getnframes()).strip(b'\x00'):
+                raise ValueError('silent audio')
+    except (AttributeError, IndexError, KeyError, TypeError, ValueError, EOFError, wave.Error):
+        raise Wait('Gemini Puck returned missing or invalid WAV; no substitute attempted') from None
+    path.write_bytes(raw)
 
 
-def narration(scene, folder, entry):
+def narration(scene, folder, entry, budget=None):
     # A visual-only beat intentionally contains no generated speech or invented captions.
     # Stock audio is not assumed cleared; original source audio remains in the clipper path.
     if not scene['narration'].strip():
@@ -1001,30 +1049,36 @@ def narration(scene, folder, entry):
                  'anullsrc=r=48000:cl=stereo', '-t', str(VISUAL_ONLY_SECONDS),
                  '-c:a', 'pcm_s16le', str(path)])
         return path, duration(path)
-    path = folder / (scene['id'] + '.mp3')
+    path = folder / (scene['id'] + '.narrator-v4.wav')
     meta_path = folder / (scene['id'] + '.audio.json')
     supplied = entry.get('audio', {}).get(scene['id'])
     key = hashlib.sha256(json.dumps({'text': scene['narration'],
-        'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE), 'supplied': supplied, 'speech_style_version': 3,
+        'narrator': scene_voice_metadata(scene, entry), 'supplied': supplied,
         'source_hash': digest(local_file(supplied)) if supplied else None}, sort_keys=True).encode()).hexdigest()
     cached = load(meta_path, {})
-    if path.exists() and cached.get('key') != key:
+    if path.exists() and (cached.get('key') != key or cached.get('audio_sha256') != digest(path)):
         path.unlink()
-    if supplied:
+    if supplied and not path.exists():
         original = local_file(supplied)
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(original), '-vn', '-ar', '48000', '-ac', '1', str(path)])
     elif not path.exists():
-        temp = path.with_name(scene['id'] + '.partial.mp3')
-        asyncio.run(speech(scene['narration'], temp, os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE)))
-        duration(temp)
-        temp.replace(path)
+        temp = path.with_name(scene['id'] + '.partial.wav')
+        try:
+            asyncio.run(speech(scene['narration'], temp, DEFAULT_NARRATOR_VOICE, budget))
+            duration(temp)
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
     raw_seconds = duration(path)
+    # Cache valid but overlong provider audio too: retrying identical words would
+    # otherwise waste the free allowance before the script is revised.
+    atomic_json(meta_path, {'key': key, 'audio_sha256': digest(path),
+                           'narrator': scene_voice_metadata(scene, entry)})
     if raw_seconds < 1 or raw_seconds > 8:
         raise Hold('Scene narration must last 1-8 seconds; revise scene or supplied audio')
-    atomic_json(meta_path, {'key': key})
     if os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1' and raw_seconds > NARRATION_TARGET_SECONDS * 1.08:
         raise Hold('Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene before footage review')
-    padded = path.with_name(scene['id'] + '.protected-v1.wav')
+    padded = path.with_name(scene['id'] + '.protected-v4.wav')
     if not padded.exists() or padded.stat().st_mtime < path.stat().st_mtime:
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(path), '-af',
              'adelay=120:all=1,apad=pad_dur=0.10', '-ar', '48000', '-ac', '1',
@@ -1820,7 +1874,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE),
+                                              'narrator': scene_voice_metadata(scene, entry),
                                               'layout_version': FRAMING_VERSION, 'scene_match_version': 3}, sort_keys=True).encode()).hexdigest()
         prior_asset = prior.get('asset', {})
         if ((prior_asset.get('provider') != 'Pixabay photo' or prior_asset.get('scene_reviewed'))
@@ -1832,7 +1886,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             entry['_used_stock'].extend(x['id'] for x in prior_asset.get('additional_photos', []))
             scene_spans[scene['id']] = duration(out)
             continue
-        audio_preflight[scene['id']] = narration(scene, folder, entry)
+        audio_preflight[scene['id']] = narration(scene, folder, entry, budget)
         scene_spans[scene['id']] = audio_preflight[scene['id']][1]
         pending.append((scene, scene_key))
     # Allow only the small codec rounding uncertainty here; the final output
@@ -1869,7 +1923,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
                                               'audio': entry.get('audio', {}),
                                               'audio_sha256': digest(local_file(entry['audio'][scene['id']]))
                                               if entry.get('audio', {}).get(scene['id']) else None,
-                                              'voice': os.getenv('PULSE_NARRATOR_VOICE', DEFAULT_NARRATOR_VOICE),
+                                              'narrator': scene_voice_metadata(scene, entry),
                                               'layout_version': FRAMING_VERSION, 'scene_match_version': 3}, sort_keys=True).encode()).hexdigest()
         prior = load(meta_path, {})
         prior_asset = prior.get('asset', {})
@@ -1990,6 +2044,7 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
     if coverage is not None:
         quality['narration_coverage'] = coverage
         quality['narration_style'] = 'scene-specific editorial narration; visual-only stock audio muted'
+    quality['scene_narrator'] = [scene_voice_metadata(scene, entry) for scene in plan['scenes']]
     quality['brand_watermark'] = 'ZENTR Pulse supplied logo, 112px, 30% opacity'
     quality['scene_framing'] = [asset.get('framing', {}) for asset in asset_log]
     quality['scene_seconds'] = [duration(part) for part in parts]
@@ -2327,6 +2382,7 @@ def report(state, warnings):
         lines.append('| ' + ' | '.join(clean(x) for x in (job['id'], job['status'], job.get('blocker', job['title']))) + ' |')
     run = state.get('last_run', {})
     lines += ['', 'Gemini request attempts this run: ' + str(run.get('gemini_request_attempts', 0)),
+              'Gemini Puck TTS request attempts this run: ' + str(run.get('gemini_tts_request_attempts', 0)),
               'Daily request counters: ' + json.dumps(state.get('budget', {}))]
     if 'viral_radar' in state or 'trend_source_queries' in state:
         lines.append('Viral Radar: ' + json.dumps({
@@ -2845,6 +2901,9 @@ def local_editorial_category(query='', media=None):
         import public_media
         if (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media) or public_media.verified_editorial_exchange(media)) and media.get('curated_category') in LOCAL_FALLBACK_QUERY_GROUPS:
             return media['curated_category']
+    import press_story
+    if media and media.get('provider')==press_story.PROVIDER and press_story.eligible(media):
+        return media['curated_category']
     trend_family = (media or {}).get('trend_editorial_category')
     if trend_family in LOCAL_FALLBACK_QUERY_GROUPS:
         return trend_family
@@ -2907,7 +2966,7 @@ def automatic_story(entry):
 
 def production_freshness_blocker(entry):
     import public_media
-    if entry.get('category') == 'local_fallback' or (automatic_story(entry) and entry.get('content_type') in ('clipper','verified_action_story','verified_exchange')):
+    if entry.get('category') == 'local_fallback' or (automatic_story(entry) and entry.get('content_type') in ('clipper','verified_action_story','verified_exchange','verified_press_story')):
         return None if public_media.fresh_source(entry.get('media', {})) else STALE_FOOTAGE
     if automatic_story(entry):
         age = public_media.date_age(entry.get('source_published_at'))
@@ -2935,6 +2994,9 @@ def local_fallback_rejection_reason(media, query=''):
     if media.get('trend_editorial_category') and public_media.source_age(media) > public_media.PREFERRED_CONTENT_AGE_DAYS:
         return 'trend_source_not_current'
     provider = media.get('provider')
+    import press_story
+    if provider == press_story.PROVIDER and not press_story.eligible(media):
+        return 'unverified_press_story'
     seconds = public_media.media_seconds(media.get('duration_seconds'))
     duration_ok = seconds is None or 20 <= seconds <= 1200
     # For an exact verified staged range, the upstream event duration is
@@ -2973,6 +3035,9 @@ def local_fallback_rejection_reason(media, query=''):
     elif provider in (public_media.COMMONS_EXCHANGE_PROVIDER,public_media.NASA_HLS_PROVIDER):
         if not public_media.verified_editorial_exchange(media):
             return 'unverified_commons_exchange'
+    elif provider == press_story.PROVIDER:
+        if not press_story.eligible(media):
+            return 'unverified_press_story'
     elif provider == public_media.DVIDS_PROVIDER:
         if not public_media.verified_dvids_source(media):
             return 'unverified_dvids_source'
@@ -3206,6 +3271,7 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     stats['categories_searched'] = {}
     stats['categories_deferred'] = sorted(excluded_categories)
     import action_story
+    import press_story
     # Retire stale pending sources before any recovery can spend an attempt.
     retire_stale_sources(state)
     import official_range
@@ -3295,8 +3361,9 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                 pass
         action = media.get('format') == 'action_story' and (public_media.verified_dvids_source(media) or public_media.verified_commons_film(media))
         exchange = public_media.verified_editorial_exchange(media)
+        press = media.get('provider')==press_story.PROVIDER and press_story.eligible(media)
         job = {**previous, 'id': job_id, 'title': media['title'], 'category': 'local_fallback',
-               'content_type': 'verified_action_story' if action else 'verified_exchange' if exchange else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
+               'content_type': press_story.CONTENT_TYPE if press else 'verified_action_story' if action else 'verified_exchange' if exchange else 'clipper', 'editorial_category': family, 'discovery_query': query or previous.get('discovery_query', ''),
                'status': 'PRODUCING', 'attempts': previous.get('attempts', 0) + 1,
                'last_attempt_at': now(), 'created_at': previous.get('created_at', now()), 'media': {**media,
                    'rights_confirmed': True, 'rights_note': 'Provider item-level reuse license; human review required'}}
@@ -3315,9 +3382,11 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
         stats['categories_attempted'] = dict(family_attempts)
         atomic_json(STATE / 'queue.json', state)
         try:
-            if action:
+            if press:
+                press_story.render(job,target,api=api,budget=budget)
+            elif action:
                 import action_story
-                action_story.render(job, target, api=api)
+                action_story.render(job, target, api=api, budget=budget)
             elif exchange:
                 import exchange_story
                 exchange_story.render(job, target, api=api)
@@ -3359,7 +3428,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
     # repeat. This never changes candidate, render, or Telegram quality gates.
     catalog_seen = {j.get('media', {}).get('source_url') for j in state['jobs'].values()}
     stats['catalog_verification'] = []
-    for verified in public_media.verified_dvids_candidates(api, excluded_urls=catalog_seen, diagnostics=stats['catalog_verification'], recent_only=True):
+    import itertools
+    for verified in itertools.chain(press_story.candidates(api,excluded_urls=catalog_seen,diagnostics=stats['catalog_verification']), public_media.verified_dvids_candidates(api, excluded_urls=catalog_seen, diagnostics=stats['catalog_verification'], recent_only=True)):
         if remaining <= 0 or time.monotonic() >= deadline:
             break
         if local_editorial_category('', verified) not in excluded_categories:
@@ -3674,10 +3744,12 @@ def main():
     if args.doctor:
         print(json.dumps({'ffmpeg': bool(shutil.which('ffmpeg')), 'ffprobe': bool(shutil.which('ffprobe')),
                           'gemini_key_present': bool(os.getenv('GEMINI_API_KEY')),
+                          'gemini_tts_key_present': bool(os.getenv('GEMINI_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')),
                           'youtube_key_present': bool(os.getenv('YOUTUBE_API_KEY')),
                           'pexels_key_present': bool(os.getenv('PEXELS_API_KEY')),
                           'pixabay_key_present': bool(os.getenv('PIXABAY_API_KEY')),
                           'free_tier_confirmed': os.getenv('FREE_TIER_CONFIRMED') == '1',
+                          'narrator': narrator_settings(),
                           'publishing': 'disabled'}, indent=2))
         return 0
     import fcntl
@@ -3705,6 +3777,7 @@ def main():
                 raise Hold('Gameplay intake requires a title and reuse confirmation, with retry_job empty')
             warnings = produce_supplied_gameplay(state, budget, title, footage)
             state['last_run']['gemini_request_attempts'] = budget.run_counts['ai']
+            state['last_run']['gemini_tts_request_attempts'] = budget.run_counts['tts']
             atomic_json(STATE / 'queue.json', state)
             report(state, warnings)
             return 0 if state['last_run']['completed'] else 2
@@ -3831,6 +3904,7 @@ def main():
                 warnings.append(f'Current rotation: {batch["category"]} needs {BATCH_SIZE} distinct review-ready videos.')
         finally:
             state.setdefault('last_run', {})['gemini_request_attempts'] = budget.run_counts['ai']
+            state['last_run']['gemini_tts_request_attempts'] = budget.run_counts['tts']
             atomic_json(STATE / 'queue.json', state)
             report(state, warnings)
             prune_resumable_media(state)
