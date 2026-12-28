@@ -46,16 +46,24 @@ def requeue_opaque_failure(state,api):
     for job in state.get('jobs',{}).values():
         media=job.get('media',{})
         if (job.get('status')!='HOLD' or job.get('content_type')!='verified_exchange'
-                or media.get('bounded_source') is not True
-                or job.get('blocker')!='Local media command failed; check dependencies or asset integrity'
-                or job.get('official_range_diagnostic_retry') or job.get('attempts',0)>=5
+                or media.get('bounded_source') is not True or job.get('attempts',0)>=5
                 or not public_media.fresh_source(media)):
+            continue
+        blocker=job.get('blocker')
+        marker=(
+            'official_range_diagnostic_retry'
+            if blocker=='Local media command failed; check dependencies or asset integrity'
+            else 'official_range_capture_repair'
+            if blocker=='Official range source duration probe: Local media command failed: ffprobe: invalid input'
+            else None)
+        if not marker or job.get(marker):
             continue
         try:
             validate(media,api)
         except api.Hold:
             continue
-        job.update(status='WAITING',official_range_diagnostic_retry=True,editorial_recheck_pending=True)
+        job.update(status='WAITING',editorial_recheck_pending=True)
+        job[marker]=True
         count+=1
     return count
 
@@ -107,21 +115,56 @@ def reverify(r,api):
                for x in official_media.discover(api))
 
 
+def capture_preflight(r,path,api):
+    """A successful FFmpeg exit does not prove that the capture has media."""
+    if not path.is_file() or path.stat().st_size<32_768:
+        raise api.Wait('Official range transfer yielded an empty or incomplete media file')
+    try:
+        data=api.probe(path)
+        streams=data.get('streams',[])
+        v=next((x for x in streams if x.get('codec_type')=='video'),{})
+        duration=float(data['format']['duration'])
+        if ((v.get('width'),v.get('height'))!=(1920,1080)
+                or not any(x.get('codec_type')=='audio' for x in streams)
+                or abs(duration-r['source_range']['end'])>.25):
+            raise api.Wait('Official range capture has incomplete streams or wrong duration')
+        api.run(['ffmpeg','-v','error','-xerror','-i',str(path),'-map','0:v:0','-map','0:a:0','-f','null','-'])
+    except (api.Hold,OSError,KeyError,ValueError,TypeError):
+        raise api.Wait('Official range transfer did not produce a fully decodable media file') from None
+
+
 def fetch(r,path,api):
     if not reverify(r,api):
         raise api.Wait('Official range rights or exact original file identity no longer verified')
     api.public_url(r['source_url'])
-    # Only a known speech-only reviewed excerpt; the rest of the lengthy
-    # recording is not retrieved or used as a source. No retry on HTTP 429.
     start=r['absolute_source_range']['start']
+    temporary=path.with_name(path.stem+'.partial.mkv')
+    temporary.unlink(missing_ok=True)
     try:
-        subprocess.run(['ffmpeg','-v','error','-rw_timeout','20000000','-ss',str(start),'-i',r['source_url'],
+        # Abort on a zero-frame or partial source instead of caching it. Limit
+        # transfer to the already reviewed speech interval, never the full file.
+        subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-abort_on','empty_output+empty_output_stream',
+                        '-rw_timeout','20000000','-ss',str(start),'-i',r['source_url'],
                         '-t',str(r['source_range']['end']),'-map','0:v:0','-map','0:a:0','-c:v','libx264','-threads:v','2',
-                        '-preset','veryfast','-crf','18','-c:a','pcm_s16le','-y',str(path)],
+                        '-preset','veryfast','-crf','18','-c:a','pcm_s16le','-y',str(temporary)],
                        check=True,capture_output=True,timeout=180)
+        capture_preflight(r,temporary,api)
+        frame_proof(r,temporary,api)
+        temporary.replace(path)
     except (OSError,subprocess.SubprocessError) as exc:
-        path.unlink(missing_ok=True)
-        raise api.Wait('Approved official speech range temporarily unavailable; no bypass or rapid retry') from exc
+        detail=(getattr(exc,'stderr',b'') or b'')
+        if isinstance(detail,bytes):
+            detail=detail.decode(errors='replace')
+        reason=next((label for label,pat in (
+            ('HTTP 429 rate limited',r'429|too many requests'),
+            ('HTTP 403 access refused',r'403|forbidden'),
+            ('empty media response',r'empty output|nothing was encoded|no filtered frames'),
+            ('incomplete media response',r'end of file|file ended prematurely|invalid data'),
+            ('resource exhaustion',r'no space left|cannot allocate memory|resource temporarily unavailable'))
+            if re.search(pat,detail,re.I)), 'source transport or encoder unavailable')
+        raise api.Wait('Approved official speech range: '+reason+'; no bypass or rapid retry') from None
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def frame_proof(r,source,api):
@@ -142,9 +185,22 @@ def render(entry,target,*,api):
     r=validate(entry['media'],api)
     folder=api.WORK/entry['id'];folder.mkdir(parents=True,exist_ok=True)
     source=folder/'official-range.mkv'
+    if source.is_file():
+        try:
+            with stage(api,'cached source capture preflight'):
+                capture_preflight(r,source,api)
+        except api.Wait:
+            # Repair the concrete production failure: an invalid MKV was
+            # retained from the first capture and skipped on subsequent runs.
+            source.unlink(missing_ok=True)
+            print('Official range: discarded an invalid cached source capture',flush=True)
     if not source.is_file():
         with stage(api,'bounded source retrieval'):
             fetch(r,source,api)
+    else:
+        with stage(api,'cached source provenance'):
+            if not reverify(r,api):
+                raise api.Wait('Official range rights or original file identity changed')
     return render_local(entry,r,source,folder,target,api=api)
 
 

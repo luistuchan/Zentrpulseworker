@@ -1,6 +1,8 @@
 import copy
 import os
 import subprocess
+import tempfile
+from pathlib import Path
 from unittest.mock import patch
 import unittest
 import official_range as o
@@ -67,6 +69,41 @@ class ApprovedRange(unittest.TestCase):
         self.assertIn('encoder thread initialization',str(caught.exception))
         self.assertNotIn('SECRET',str(caught.exception))
         self.assertEqual(os.environ.get('PULSE_RANGE_DIAGNOSTICS'),old)
+
+    def test_invalid_cached_capture_is_rejected_and_recovery_is_bounded(self):
+        with tempfile.TemporaryDirectory() as t:
+            path=Path(t)/'official-range.mkv';path.write_bytes(b'not video'*4000)
+            with self.assertRaises(w.Wait):o.capture_preflight(self.r,path,w)
+        job={'media':self.r,'status':'HOLD','content_type':'verified_exchange','attempts':2,
+             'blocker':'Official range source duration probe: Local media command failed: ffprobe: invalid input',
+             'official_range_diagnostic_retry':True}
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),1)
+        self.assertTrue(job['official_range_capture_repair'])
+        job['status']='HOLD'
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),0)
+
+    def test_zero_frame_capture_never_promoted_even_when_process_succeeds(self):
+        with tempfile.TemporaryDirectory() as t:
+            path=Path(t)/'official-range.mkv'
+            def fake_run(command,**kwargs):
+                Path(command[-1]).write_bytes(b'')
+                return subprocess.CompletedProcess(command,0)
+            with patch.object(o,'reverify',return_value=True),patch.object(w,'public_url'),patch.object(o.subprocess,'run',side_effect=fake_run):
+                with self.assertRaises(w.Wait):o.fetch(self.r,path,w)
+            self.assertFalse(path.exists())
+            self.assertFalse(path.with_name('official-range.partial.mkv').exists())
+
+    def test_invalid_cache_is_deleted_before_one_refetch(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder=Path(t)/'x';folder.mkdir()
+            path=folder/'official-range.mkv';path.write_bytes(b'bad')
+            entry={'id':'x','media':self.r}
+            def fake_fetch(r,p,api):
+                self.assertFalse(p.exists())
+                p.write_bytes(b'valid')
+            with patch.object(w,'WORK',Path(t)),patch.object(o,'fetch',side_effect=fake_fetch) as fetch,patch.object(o,'render_local',return_value='review'):
+                self.assertEqual(o.render(entry,30,api=w),'review')
+                fetch.assert_called_once()
 
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
