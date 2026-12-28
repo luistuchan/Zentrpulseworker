@@ -44593,9 +44593,9 @@
       "content_type": "verified_exchange",
       "editorial_category": "president",
       "discovery_query": "",
-      "status": "HOLD",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-28T00:12:32.207671+00:00",
+      "status": "WAITING",
+      "attempts": 3,
+      "last_attempt_at": "2026-12-28T00:18:53.775768+00:00",
       "created_at": "2026-12-28T00:02:01.317985+00:00",
       "media": {
         "provider": "White House verified Commons editorial",
@@ -45051,8 +45051,9 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "editorial_checked_version": 7,
-      "blocker": "Official range source duration probe: Local media command failed: ffprobe: invalid input",
-      "official_range_diagnostic_retry": true
+      "blocker": "Approved official speech range: empty media response; no bypass or rapid retry",
+      "official_range_diagnostic_retry": true,
+      "official_range_capture_repair": true
     },
     "c318a55b87c40e64": {
       "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
@@ -45085,6 +45086,22 @@
       "created_at": "2026-12-28T00:07:16.946762+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "4204d0c8ecf822b5": {
+      "title": "Trump says chips export control bill can become law, but he won't sign it - CBC",
+      "category": "president",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWc3bHZBSEtLUmxRT2Jkd3QwVTNpX25xNmd6akVaTXE1SUY3QTFwRDU0N3U1QjU2UnhHdW0tM0x2QnZTWkhPVjRoczI1ZUJ2cGJMcnhGZFNrMEJzbzAzLUJ5bzBmb0l3ckVwSGVXemZEUW9sS0prOGxlSzRFbmt5Uw?oc=5"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-27T22:40:33+00:00",
+      "headline_score": 0,
+      "discovered_at": "2026-12-28T00:18:48.983571+00:00",
+      "id": "4204d0c8ecf822b5",
+      "status": "SOURCE_PENDING",
+      "created_at": "2026-12-28T00:18:53.703278+00:00",
+      "attempts": 0,
+      "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
     }
   },
   "budget": {
@@ -45096,7 +45113,7 @@
   "content_batch": null,
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T00:12:32.196238+00:00",
+    "started_at": "2026-12-28T00:18:53.768306+00:00",
     "attempted_ids": [
       "1b4da4f85044176f"
     ],
@@ -45113,49 +45130,46 @@
       "attempted": 1,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 11,
-      "search_filtered": 11,
+      "search_records": 12,
+      "search_filtered": 12,
       "search_rejection_reasons": {
-        "query_metadata_mismatch": 11
+        "query_metadata_mismatch": 12
       },
       "providers": {
         "peertube": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
-          "empty": 18,
-          "records": 11,
-          "consecutive_service_failures": 0
+          "empty": 20,
+          "records": 12
         },
         "archive": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
           "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         },
         "nasa": {
-          "calls": 1,
-          "cached": 26,
+          "calls": 0,
+          "cached": 27,
           "errors": 0,
           "empty": 27,
-          "records": 0,
-          "consecutive_service_failures": 0
+          "records": 0
         }
       },
       "categories_attempted": {
         "president": 1
       },
       "categories_searched": {
-        "creators": 4,
-        "president": 4,
-        "world_news": 4,
-        "sports": 3,
+        "culture": 4,
+        "movies": 4,
+        "sports": 4,
+        "president": 3,
         "music": 3,
-        "science": 3,
-        "movies": 3,
-        "culture": 3
+        "world_news": 3,
+        "creators": 3,
+        "science": 3
       },
       "categories_deferred": [],
       "official_range_diagnostic_reopened": 1,
@@ -45170,7 +45184,11 @@
       "trend_records": 0,
       "trend_eligible": 0
     },
-    "finished_at": "2026-12-28T00:12:36.340780+00:00",
+    "finished_at": "2026-12-28T00:18:55.949294+00:00",
+    "missing_primary_footage": 1,
+    "categories_deferred": [
+      "president"
+    ],
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -45622,7 +45640,7 @@
       ]
     }
   },
-  "local_query_cursor": 45,
+  "local_query_cursor": 21,
   "local_source_bank": [],
   "viral_radar": {
     "checked_at": 1798416118.5856607,
@@ -46179,11 +46197,11 @@
       "radar": true
     },
     {
-      "query": "reversal trump says not sign",
+      "query": "trump says chips export control",
       "category": "president",
-      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
-      "published_at": "2026-12-27T22:03:34+00:00",
-      "research_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2JSOS1sOFlmMDJwaG80cmtZWWJueHZZc3BDX3Z0VS1VQjQ4WTQ2Wm1Pdjd1ZGJodGQ2QXl4aUpEcWpJZkNTYmZ4STJPQVpYd1d6S3RrTzRXdlRxRFkzQktncjdRemxfWkdESXBJQ0xEWHEta2p0Y1IzYWtnYjJLYlViWVlmVExMUEtJTlpaUElpYjQ2ZDVvVm11RmM1Skl5SVZuVWMtb2FmZDdqQlRfZXlnMU1Wdw?oc=5",
+      "title": "Trump says chips export control bill can become law, but he won't sign it",
+      "published_at": "2026-12-27T22:40:33+00:00",
+      "research_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWc3bHZBSEtLUmxRT2Jkd3QwVTNpX25xNmd6akVaTXE1SUY3QTFwRDU0N3U1QjU2UnhHdW0tM0x2QnZTWkhPVjRoczI1ZUJ2cGJMcnhGZFNrMEJzbzAzLUJ5bzBmb0l3ckVwSGVXemZEUW9sS0prOGxlSzRFbmt5Uw?oc=5",
       "priority": 0,
       "radar": false
     },
@@ -46215,7 +46233,7 @@
       "radar": false
     }
   ],
-  "trend_query_cursor": 4,
+  "trend_query_cursor": 7,
   "radar_generic_rejections": 5,
   "official_media_inventory": {
     "version": 1,
