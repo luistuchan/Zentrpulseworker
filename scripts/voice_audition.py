@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import shutil
 import tempfile
 import urllib.error
 import urllib.request
@@ -74,8 +75,12 @@ async def andrew_audio():
         raw, wav = Path(temp) / "andrew.mp3", Path(temp) / "andrew.wav"
         # Match the existing worker's voice, rate, and pitch.
         await edge_tts.Communicate(TEXT, ANDREW, rate="+0%", pitch="+0Hz").save(str(raw))
+        binary=shutil.which("ffmpeg")
+        if not binary:
+            import imageio_ffmpeg
+            binary=imageio_ffmpeg.get_ffmpeg_exe()
         subprocess.run(
-            ["ffmpeg", "-v", "error", "-nostdin", "-i", str(raw), "-c:a", "pcm_s16le", str(wav)],
+            [binary, "-v", "error", "-nostdin", "-i", str(raw), "-c:a", "pcm_s16le", str(wav)],
             check=True, capture_output=True, timeout=45,
         )
         return wav.read_bytes()
