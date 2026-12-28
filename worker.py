@@ -2367,14 +2367,21 @@ def story_key(job):
     return normalized(job.get('story_id') or job['title'].rsplit(' - ', 1)[0])
 
 
+def presidential_title(title):
+    return bool(re.search(r'\b(?:trump|u[.]s[.] president|us president|white house press briefing)\b',str(title or ''),re.I))
+
+
 def current_batch(state, excluded=()):
-    excluded = set(excluded) | {'gaming', 'true_events', 'clipper'}
+    excluded = set(excluded) | editorial_cooldown(state) | {'gaming', 'true_events', 'clipper'}
     batch = state.get('content_batch')
     if batch and batch.get('completed', 0) < BATCH_SIZE and batch.get('category') not in excluded:
         return batch
+    if batch and batch.get('completed',0)<BATCH_SIZE and batch.get('category') in excluded:
+        state.setdefault('deferred_content_batches',{})[batch['category']]=batch
     cursor = state.get('content_cycle_index', 0) % len(CONTENT_CYCLE)
     eligible = {job_category(j) for j in state['jobs'].values()
-                if j['status'] in ('QUEUED', 'PRODUCING', 'WAITING')}
+                if j['status'] in ('QUEUED', 'PRODUCING', 'WAITING')
+                and not ('president' in excluded and presidential_title(j.get('title')))}
     for offset in range(len(CONTENT_CYCLE)):
         index = (cursor + offset) % len(CONTENT_CYCLE)
         if CONTENT_CYCLE[index] in eligible and CONTENT_CYCLE[index] not in excluded:
@@ -2482,7 +2489,7 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                       or budget.run_counts.get('ai', 0) >= int(os.getenv('MAX_AI_CALLS_PER_RUN', '32')))
     # Try other categories in this same run when the current category has
     # no usable candidate. Never break an in-progress three-video rotation.
-    deferred = set()
+    deferred = editorial_cooldown(state)
     blocked_clip_hosts = set()
     clip_download_failures = Counter()
     for category_hop in range(len(CONTENT_CYCLE) + 1):
@@ -2510,6 +2517,8 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                                 for other in pending)):
                     break
                 if job['id'] in attempted or job_category(job) != batch['category'] or job['status'] not in ('QUEUED', 'PRODUCING', 'WAITING'):
+                    continue
+                if 'president' in deferred and presidential_title(job.get('title')):
                     continue
                 if job.get('attempts', 0) >= 5:
                     job.update(status='HOLD', blocker='Candidate retry limit reached; replace with a fresh story')
@@ -2562,6 +2571,8 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                         if not (folder / 'video.mp4').is_file() or review.get('video_sha256') != digest(folder / 'video.mp4'):
                             raise Hold('Completion record has no matching review-ready MP4')
                         completed.append(job['id'])
+                        if presidential_title(job.get('title')):
+                            job['editorial_category']='president'
                         batch['completed'] += 1
                         batch['story_keys'].append(key)
                         batch.setdefault('source_urls', []).extend(job.get('source_story_urls', []))
@@ -2569,6 +2580,8 @@ def produce_batch(state, budget, target, reserve_local=False, *, reuse_run=False
                             batch['media_hashes'].append(job['source_media_sha256'])
                         if batch['completed'] == BATCH_SIZE:
                             state['content_cycle_index'] = (state.get('content_cycle_index', 0) + 1) % len(CONTENT_CYCLE)
+                        if (job.get('editorial_category') or batch['category']) in ('president','science'):
+                            break
                 except Wait as exc:
                     job.update(status='WAITING', blocker=str(exc))
                     # Skip further Gemini-dependent jobs after a provider error.
@@ -2801,6 +2814,10 @@ def local_editorial_category(query='', media=None):
     query = str(query or '').lower().strip()
     actual_title = str((media or {}).get('title', ''))
     actual_description = str((media or {}).get('description', ''))[:500]
+    # A Trump-centered title must count as presidential content even if a
+    # creator, culture or world-news query returned it.
+    if presidential_title(actual_title):
+        return 'president'
     # An explicitly biology/science-led result from a different search still
     # counts as science. A query label cannot evade the cooldown.
     if re.search(r'\b(?:edna|dna|genetics|biologist|biology|biological|noaa ocean exploration|neuroscience|bacteria|microalgae|cellular|physicist|astronaut|science experiment|el ni[nñ]o|la ni[nñ]a)\b',
@@ -2850,6 +2867,12 @@ def recent_editorial_categories(state, count=2):
         if len(result) >= count:
             break
     return result
+
+
+def editorial_cooldown(state):
+    # Enforce category variety on actual delivered drafts, not test results.
+    # Science and presidential content each wait until two other deliveries.
+    return {'science','president'} & set(recent_editorial_categories(state))
 
 
 STALE_FOOTAGE = 'Editorial gate: original footage is older than 90 days, archival, or undated; find a recent moment'
@@ -3154,9 +3177,8 @@ def produce_local_fallback(state, target, deadline, *, api=None, max_attempts=No
                                                 'already_tried': 0, 'metadata_rejected': 0,
                                                 'search_records': 0, 'search_filtered': 0, 'search_rejection_reasons': {}, 'providers': {}}
     recent_categories = recent_editorial_categories(state)
-    # A science fallback must not become the default channel. Wait until two
-    # other outputs have been produced before another science fallback.
-    excluded_categories = {'science'} if 'science' in recent_categories else set()
+    # No presidential/science dominance across either production route.
+    excluded_categories = editorial_cooldown(state)
     family_attempts = Counter()
     stats['categories_attempted'] = {}
     stats['categories_searched'] = {}

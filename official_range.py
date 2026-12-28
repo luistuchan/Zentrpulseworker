@@ -19,6 +19,7 @@ import exchange_story
 import official_media
 import public_media
 import speech_integrity
+from caption_policy import public_text
 
 
 @contextmanager
@@ -344,7 +345,7 @@ def render_local(entry,r,source,folder,target,*,api):
     if not verify(review,api):
         raise api.Hold('Bounded official source delivery proof failed')
     api.atomic_json(out.parent/'review.json',review)
-    (out.parent/'caption.txt').write_text(r['title']+'\n\n'+r['description']+'\n\nSource: '+r['official_url']+'\nContext: '+r['facts_source']+'\nCredit: '+r['creator'])
+    (out.parent/'caption.txt').write_text(public_text(r['title'])+'\n\n'+public_text(r['description'])+'\n\nSource: '+r['official_url']+'\nContext: '+r['facts_source']+'\nCredit: '+r['creator'])
     entry.update(status='REVIEW_REQUIRED',video_sha256=review['video_sha256'],completed_at=api.now());entry.pop('blocker',None)
     return out
 

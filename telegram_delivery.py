@@ -23,30 +23,7 @@ def fit_text(text, limit):
     return text.rstrip() + '…'
 
 
-def topic_hashtags(title, description=''):
-    # Free, deterministic and grounded in the actual story, never a paid model call.
-    keywords = (title + ' ' + description).lower()
-    categories = [
-        (r'\b(brain|neurology|cognitive)\b', 'BrainHealth'),
-        (r'\b(dna|genetic|genetics|mitochondrial|inheritance)\b', 'Genetics'),
-        (r'\b(science|research|researchers|scientists|protein|lipid|dna)\b', 'Science'),
-        (r'\b(meta|facebook|instagram|whatsapp|technology|outage|software)\b', 'TechNews'),
-        (r'\b(film|movie|cinema|director|actor)\b', 'Film'),
-        (r'\b(writer|writing|novel|author|literature|poems)\b', 'Writing'),
-        (r'\b(sports|football|basketball|soccer|athlete)\b', 'Sports'),
-        (r'\b(president|government|election|politics|congress)\b', 'News'),
-        (r'\b(music|musician|song|singer|concert)\b', 'Music'),
-        (r'\b(podcast|interview|comedian|comedy)\b', 'Interview'),
-    ]
-    tags = [tag for pattern, tag in categories if re.search(pattern, keywords)]
-    stop = set('about after before being could first from goes going have how into just like more most new original over part says short shows some than that their them then there these they this through today under very watch what when where which while will with would your unlock unlocking solving mystery video clip highlight interview explained explainer dark'.split())
-    for word in re.findall(r'[^\W_]+', title, re.UNICODE):
-        if len(word) >= 3 and word.lower() not in stop and not word.isdecimal():
-            if word.lower() not in {tag.lower() for tag in tags}:
-                tags.append(word[:28])
-        if len(tags) >= 5:
-            break
-    return ' '.join('#' + tag for tag in (tags[:5] + ['ZENTRPulse']))
+from caption_policy import public_text, topic_hashtags
 
 
 def post_caption(review, caption_path):
@@ -54,9 +31,9 @@ def post_caption(review, caption_path):
     raw = caption_path.read_text(encoding='utf-8').strip() if caption_path.is_file() else ''
     # Generated draft artifacts are the authoritative source for credit lines.
     # Keep their provenance intact, but omit internal review reminders from copy-ready text.
-    raw = raw.replace('Verify creator permission and any third-party music before publishing.', '').strip()
-    title = str(plan.get('title') or (raw.splitlines()[0] if raw else '') or 'ZENTR Pulse video').strip()
-    description = str(plan.get('description') or '').strip()
+    raw = public_text(raw)
+    title = public_text(plan.get('title') or (raw.splitlines()[0] if raw else '') or 'ZENTR Pulse video')
+    description = public_text(plan.get('description'))
     attribution = review.get('attribution') or {}
     if not raw:
         raw = '\n\n'.join(x for x in (title, description) if x)
@@ -79,8 +56,21 @@ def post_caption(review, caption_path):
                 raw = raw.replace(title, title + '\n\n' + description, 1)
                 break
     body = title + ('\n\n' + description if description and description != title else '')
-    tags = topic_hashtags(title, description)
+    tags = topic_hashtags(title, description, review.get('editorial_category',''))
     full = raw + '\n\n' + tags
+    # Government public-domain original clips have no CC-BY license link
+    # requirement. Keep a short factual social caption plus visible credit,
+    # and send the full source/context URLs separately for review.
+    if (review.get('content_type')=='verified_exchange'
+            and str(attribution.get('license','')).startswith('Public domain')
+            and attribution.get('creator') and attribution.get('official_url')):
+        credit='Credit: '+str(attribution['creator'])
+        # NASA's published media guidance recommends the source page link.
+        if 'NASA' in credit:
+            credit+='\nSource: '+str(attribution['official_url'])
+        short=fit_text(body,360)+'\n\n'+credit+'\n'+tags
+        details='Source and context for your review (not the public caption):\n'+raw
+        return fit_text(short,1024), [details]
     if text_units(full) <= 1024:
         return full, []
     # The attached video caption stays short; the complete copy-ready post,

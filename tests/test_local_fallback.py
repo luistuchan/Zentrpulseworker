@@ -483,7 +483,7 @@ class LocalFallbackTests(unittest.TestCase):
         source = next(r for r in public_media.dvids_catalog() if r.get('official_video_id')=='OM8uxnfCqwo')
         previous = next(r for r in public_media.dvids_catalog() if r.get('official_video_id')=='9YoC172HTyA')
         s=state()
-        s['jobs']['prior']={'category':'local_fallback','editorial_category':'president',
+        s['jobs']['prior']={'category':'local_fallback','editorial_category':'world_news',
                             'status':'REVIEW_REQUIRED','media':previous,'video_sha256':'prior-hash',
                             'completed_at':datetime.now(timezone.utc).isoformat()}
         s['telegram_deliveries']={'prior':{'status':'DELIVERED','message_id':223,'video_sha256':'prior-hash'}}
@@ -496,3 +496,21 @@ class LocalFallbackTests(unittest.TestCase):
             render.assert_called_once()
             self.assertEqual(len(s['last_run']['attempted_ids']),1)
             self.assertEqual(s['last_run']['local_fallback_diagnostics']['metadata_rejected'],0)
+
+    def test_president_cooldown_uses_actual_deliveries_and_blocks_query_alias(self):
+        s=state()
+        s['jobs']['trump1']={'category':'local_fallback','editorial_category':'president','status':'REVIEW_REQUIRED',
+                             'completed_at':'2026-12-27T01:00:00Z','video_sha256':'trump'}
+        s['telegram_deliveries']={'trump':{'status':'DELIVERED','message_id':1,'video_sha256':'trump'}}
+        self.assertIn('president',w.editorial_cooldown(s))
+        self.assertEqual(w.local_editorial_category('creator funny moment',media(title='Trump jokes about a bill')),'president')
+        s['jobs']['sports']={'category':'sports','status':'QUEUED','id':'sports','title':'A sports moment'}
+        s['jobs']['politics']={'category':'president','status':'QUEUED','id':'politics','title':'President news'}
+        s['jobs']['mislabel']={'category':'world_news','status':'QUEUED','id':'mislabel','title':'Trump jokes again'}
+        s['content_batch']={'category':'president','completed':1}
+        self.assertEqual(w.current_batch(s)['category'],'sports')
+        self.assertEqual(s['deferred_content_batches']['president']['completed'],1)
+        for i,family in enumerate(('sports','creators'),2):
+            s['jobs'][family].update(status='REVIEW_REQUIRED',completed_at=f'2026-12-27T0{i}:00:00Z',video_sha256=family) if family in s['jobs'] else s['jobs'].update({family:{'category':family,'status':'REVIEW_REQUIRED','completed_at':f'2026-12-27T0{i}:00:00Z','video_sha256':family}})
+            s['telegram_deliveries'][family]={'status':'DELIVERED','message_id':i,'video_sha256':family}
+        self.assertNotIn('president',w.editorial_cooldown(s))

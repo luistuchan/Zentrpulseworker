@@ -168,3 +168,30 @@ class TelegramDeliveryTests(unittest.TestCase):
             self.assertIn('Credit: Original creator', caption)
             self.assertIn('#Interview', caption)
             self.assertEqual(replies, [])
+
+    def test_official_caption_has_no_editing_notes_or_filler_tags(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/'caption.txt'
+            desc='Trump says Israel no longer needs U.S. aid. No AI voice, no music.'
+            path.write_text('Trump says Israel no longer needs U.S. aid\n\n'+desc+'\n\nSource: https://www.whitehouse.gov/videos/meeting/\nContext: https://example.com/context\nCredit: The White House')
+            review={'content_type':'verified_exchange','editorial_category':'president','plan':{'title':'Trump says Israel no longer needs U.S. aid','description':desc},'attribution':{'creator':'The White House','official_url':'https://www.whitehouse.gov/videos/meeting/','license':'Public domain (official government)'}}
+            caption,replies=tg.post_caption(review,path)
+            self.assertNotIn('No AI voice',caption)
+            self.assertNotIn('music',caption.lower())
+            self.assertNotIn('#longer',caption)
+            self.assertNotIn('#needs',caption)
+            self.assertIn('#Trump',caption)
+            self.assertIn('#Israel',caption)
+            self.assertIn('#USAid',caption)
+            self.assertIn('Credit: The White House',caption)
+            self.assertNotIn('https://example.com/context',caption)
+            self.assertIn('https://example.com/context',replies[0])
+            self.assertNotIn('No AI voice',replies[0])
+
+    def test_music_topic_is_not_removed_by_caption_cleanup(self):
+        from caption_policy import public_text
+        message='A musician talks about music and AI in her new interview. No music or AI narration.'
+        self.assertIn('talks about music and AI',public_text(message))
+        self.assertNotIn('No music or AI narration',public_text(message))
+        self.assertIn('#Music',tg.topic_hashtags('Musician interview',message))
+        self.assertEqual(public_text('No music was allowed at the event.'),'No music was allowed at the event.')
