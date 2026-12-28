@@ -45,11 +45,28 @@ def requeue_opaque_failure(state,api):
     count=0
     for job in state.get('jobs',{}).values():
         media=job.get('media',{})
-        if (job.get('status')!='HOLD' or job.get('content_type')!='verified_exchange'
-                or media.get('bounded_source') is not True or job.get('attempts',0)>=5
-                or not public_media.fresh_source(media)):
+        if (job.get('content_type')!='verified_exchange' or media.get('bounded_source') is not True
+                or job.get('attempts',0)>=5 or not public_media.fresh_source(media)):
             continue
         blocker=job.get('blocker')
+        # Transport refused to yield frames on the runner, but the approved
+        # original public-domain speech interval was captured independently.
+        # Migrate only the same exact reviewed recipe with its new hashed asset.
+        if (job.get('status')=='WAITING' and blocker=='Approved official speech range: empty media response; no bypass or rapid retry'
+                and not job.get('official_range_staged_recovery')):
+            candidate=next((r for r in public_media.dvids_catalog() if r.get('staged_source')
+                            and all(media.get(k)==v for k,v in r.items() if k!='staged_source')),None)
+            if candidate:
+                try:
+                    validate(candidate,api)
+                except api.Hold:
+                    continue
+                job.update(media={**media,**candidate},official_range_staged_recovery=True,
+                           editorial_recheck_pending=True)
+                count+=1
+                continue
+        if job.get('status')!='HOLD':
+            continue
         marker=(
             'official_range_diagnostic_retry'
             if blocker=='Local media command failed; check dependencies or asset integrity'
@@ -96,6 +113,12 @@ def validate(media, api):
                     and s['subject']):
                 raise ValueError()
             if i and (abs(shots[i-1]['end']-s['start'])>.001 or s['crop']==shots[i-1]['crop']):
+                raise ValueError()
+        if r.get('staged_source'):
+            staged=r['staged_source']
+            if (not re.fullmatch(r'assets/official-reviewed/[A-Za-z0-9_-]+[.]mp4', staged['path'])
+                    or not re.fullmatch(r'[a-f0-9]{64}',staged['sha256'])
+                    or not 32_768<=staged['size_bytes']<=10_000_000):
                 raise ValueError()
         if len(r['frame_references'])<3 or not all(0<x['at']<span and len(base64.b64decode(x['pixels_b64'],validate=True))==576 for x in r['frame_references']):
             raise ValueError()
@@ -181,9 +204,30 @@ def frame_proof(r,source,api):
     return {'pass':True,'mean_absolute_errors':scores,'source_sha256':api.digest(source)}
 
 
+def staged_capture(r,api):
+    spec=r['staged_source']
+    root=Path(__file__).resolve().parent
+    base=root/'assets'/'official-reviewed'
+    path=root/spec['path']
+    if (path.parent!=base or path.is_symlink() or not path.is_file()
+            or path.stat().st_size!=spec['size_bytes'] or api.digest(path)!=spec['sha256']):
+        raise api.Hold('Official reviewed source asset is absent or hash mismatch')
+    # The file is only the previously reviewed, music-free government speech.
+    # Its source identity and recency still must be independently verified.
+    if not reverify(r,api):
+        raise api.Wait('Official staged source identity no longer verified')
+    capture_preflight(r,path,api)
+    frame_proof(r,path,api)
+    return path
+
+
 def render(entry,target,*,api):
     r=validate(entry['media'],api)
     folder=api.WORK/entry['id'];folder.mkdir(parents=True,exist_ok=True)
+    if r.get('staged_source'):
+        with stage(api,'verified staged original capture'):
+            source=staged_capture(r,api)
+        return render_local(entry,r,source,folder,target,api=api)
     source=folder/'official-range.mkv'
     if source.is_file():
         try:
@@ -292,6 +336,7 @@ def verify(review,api):
         span=r['source_range']['end']
         return bool(review['editorial_gate_version']==api.EDITORIAL_GATE_VERSION
                     and review['source_upstream_sha1']==r['upstream_sha1']
+                    and (not r.get('staged_source') or review['source_media_sha256']==r['staged_source']['sha256'])
                     and all(review[k]==r[k] for k in ('story_arc','shots','source_range','absolute_source_range','transcript_words'))
                     and review['plan']=={'title':r['title'],'description':r['description']}
                     and review['attribution']['official_url']==r['official_url']

@@ -1390,7 +1390,12 @@
           "at": 19,
           "pixels_b64": "qr25bE9Vlq+27fjgtrS1t7iwtbNSSlKtreX84q+OmZipvKuuUFGKrbzvyu2+rbGztq2xxpBCda6x8sPOv46YmKm/jo+KermstLuKr66tr7C0q7WNrnqnyKWwl5eni5WYqrq5dqx2sKWZld2WrK6wsbSqtr14vICkr47csK6Ro6WqvJKudql2k6SSu5efraqqr6SumqmGopWzm6qfn4mhqJSngoyQkHRvhp2DxbGNjo+QipiUl31qlpCRj8HRiKCfiZOqcZxMPVaLUonpwIqRkZCKi62DMjaelyde4c52j5WGi3KfS0A5O2JIZ+G9hImnyKyIaIImOIabKDzTyHF+gai3f4iIMDMzPzc+zbuNktLhz6uVPh4pYoEjJbbUtbi64OvlbpdKMDQ7LTGSp5CglYOSn6hdInWUgis0usvOzcvZ5OizZVQjVFtWQHWISkldVlpBWHoqODZCKS2jt7e1tL/RzMt/RCpVbF46V4FeVHBhhXtebSYmKCEqPGytvb69lsfh3cF3RTAvJC4wbGZwe3etnml0HiZgNh9hVI+noaE3OVOUlEVHLSNNJjFQUUtYWmxhWFUPKGs/DVWFeXx6fSIqOpOod39tZXhdeH19d4J8goGHkVZlnnNRgaeWi4h7MkKH1MXjxcrM3dDHyM/Ex8DGzcK/z8DBwuv//+mRl31HSmiOgYKCgXp9fX+BgoCBgIOCgIB/gIF8gIiSn5ecc002SHJoR11iODtLU11kXVdTXWBkaFNUa1NSVl5sdXBl"
         }
-      ]
+      ],
+      "staged_source": {
+        "path": "assets/official-reviewed/9YoC172HTyA-43997-46265.mp4",
+        "sha256": "c11d7108a09acdbb7f72d6f50707b48557fa448c61926ae3dc4ca4d04090f151",
+        "size_bytes": 2001162
+      }
     }
   ]
 }

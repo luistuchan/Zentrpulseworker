@@ -97,13 +97,40 @@ class ApprovedRange(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             folder=Path(t)/'x';folder.mkdir()
             path=folder/'official-range.mkv';path.write_bytes(b'bad')
-            entry={'id':'x','media':self.r}
+            record={k:v for k,v in self.r.items() if k!='staged_source'}
+            entry={'id':'x','media':record}
             def fake_fetch(r,p,api):
                 self.assertFalse(p.exists())
                 p.write_bytes(b'valid')
-            with patch.object(w,'WORK',Path(t)),patch.object(o,'fetch',side_effect=fake_fetch) as fetch,patch.object(o,'render_local',return_value='review'):
+            with patch.object(p,'dvids_catalog',return_value=[record]),patch.object(w,'WORK',Path(t)),patch.object(o,'fetch',side_effect=fake_fetch) as fetch,patch.object(o,'render_local',return_value='review'):
                 self.assertEqual(o.render(entry,30,api=w),'review')
                 fetch.assert_called_once()
+
+    def test_staged_recovery_migrates_only_same_reviewed_original_once(self):
+        old={k:v for k,v in self.r.items() if k!='staged_source'}
+        job={'status':'WAITING','content_type':'verified_exchange','attempts':3,'media':old,
+             'blocker':'Approved official speech range: empty media response; no bypass or rapid retry'}
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),1)
+        self.assertEqual(job['media']['staged_source'],self.r['staged_source'])
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'x':job}},w),0)
+        bad={**job,'media':{**old,'recorded_on':'2026-12-23'},'official_range_staged_recovery':False}
+        self.assertEqual(o.requeue_opaque_failure({'jobs':{'bad':bad}},w),0)
+
+    def test_staged_asset_checksum_and_source_identity_required(self):
+        with patch.object(o,'reverify',return_value=True),patch.object(o,'capture_preflight') as preflight,patch.object(o,'frame_proof'):
+            path=o.staged_capture(self.r,w)
+            self.assertTrue(path.is_file())
+            preflight.assert_called_once()
+        with patch.object(o,'reverify',return_value=False):
+            with self.assertRaises(w.Wait):o.staged_capture(self.r,w)
+        tampered={**self.r,'staged_source':{**self.r['staged_source'],'sha256':'0'*64}}
+        with self.assertRaises(w.Hold):o.staged_capture(tampered,w)
+
+    def test_staged_route_does_not_refetch_media(self):
+        job={'id':'x','media':self.r}
+        with tempfile.TemporaryDirectory() as d,patch.object(w,'WORK',Path(d)),patch.object(o,'staged_capture',return_value=Path('reviewed.mp4')),patch.object(o,'fetch') as fetch,patch.object(o,'render_local',return_value='review'):
+            self.assertEqual(o.render(job,30,api=w),'review')
+            fetch.assert_not_called()
 
     def test_frame_proof_rejects_unrelated_pixels(self):
         class API:
