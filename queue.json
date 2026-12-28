@@ -46108,6 +46108,165 @@
       "created_at": "2026-12-28T01:53:47.537518+00:00",
       "attempts": 0,
       "blocker": "Editorial gate: actual subject footage required; awaiting scene-matched source media"
+    },
+    "ddb6be9710c0a4bf": {
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "category": "world_news",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+      ],
+      "content_type": "news_update",
+      "source_published_at": "2026-12-28T01:52:16+00:00",
+      "headline_score": 10,
+      "discovered_at": "2026-12-28T02:08:23.760570+00:00",
+      "discovery_quality": "publisher_feed_v1",
+      "id": "ddb6be9710c0a4bf",
+      "status": "QUEUED",
+      "created_at": "2026-12-28T02:09:14.285728+00:00",
+      "attempts": 0
+    },
+    "6ba3fa4d035435e0": {
+      "id": "6ba3fa4d035435e0",
+      "title": "Coast Guard lifts fisherman to safety 70 miles offshore",
+      "category": "local_fallback",
+      "content_type": "verified_action_story",
+      "editorial_category": "world_news",
+      "discovery_query": "",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-28T02:09:14.629113+00:00",
+      "created_at": "2026-12-28T02:09:14.629124+00:00",
+      "media": {
+        "provider": "DVIDS verified editorial",
+        "format": "action_story",
+        "title": "Coast Guard lifts fisherman to safety 70 miles offshore",
+        "description": "On December 12, 2026, a Coast Guard helicopter crew airlifted an unconscious crew member from a fishing vessel about 70 miles west of Sand Key, Florida. The original video shows the basket rising toward the helicopter. The man was transferred to a Tampa hospital.",
+        "creator": "U.S. Coast Guard Southeast, via DVIDS",
+        "attribution_url": "https://www.dvidshub.net/video/1033056/coast-guard-air-station-clearwater-aircrew-conducts-medical-evacuation-crew-member-aboard-fishing-vessel-approximately-70-miles-west",
+        "embed_url": "https://www.dvidshub.net/video/embed/1033056",
+        "source_url": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112214232/DOD_112214232-1920x1080-9000k.mp4",
+        "license": "Public domain (DVIDS item rights notice; editorial review required)",
+        "license_url": "https://www.dvidshub.net/about/copyright",
+        "rights_checked_on": "2026-12-27",
+        "recorded_on": "2026-12-12",
+        "size_bytes": 58230020,
+        "duration_seconds": 52.126667,
+        "source_sha256": "4535db55e59cab449d474884d9522455daa6ddc9701193e1be543541521beecd",
+        "curated_category": "world_news",
+        "source_group": "dvids:coast-guard-southeast",
+        "source_audio_verified": "effectively silent (-91 dB peak; decoded original audio has no audible speech or music)",
+        "opening_title": "70 MILES OFFSHORE: RESCUE",
+        "facts": {
+          "f1": "An unconscious crew member was on a fishing vessel around 70 miles west of Sand Key, Florida.",
+          "f2": "A Clearwater Coast Guard helicopter crew conducted the evacuation on December 12, 2026.",
+          "f3": "The footage shows the rescue basket rising from below the helicopter toward the open door.",
+          "f4": "The actual crew guide the basket to the helicopter.",
+          "f5": "The man was transferred to a Tampa hospital for further care."
+        },
+        "story_arc": {
+          "setup": [
+            "s01"
+          ],
+          "development": [
+            "s02",
+            "s03"
+          ],
+          "resolution": [
+            "s04",
+            "s05"
+          ],
+          "visible_setup": "The actual fishing vessel seen from the rescue aircraft.",
+          "visible_development": "The rescue basket rises out over the sea and approaches the aircraft door.",
+          "visible_resolution": "The crew physically guide the basket into the aircraft; the hospital transfer is attributed."
+        },
+        "duration_window": [
+          16,
+          25
+        ],
+        "scenes": [
+          {
+            "id": "s01",
+            "start": 0.2,
+            "end": 5.4,
+            "focus": [
+              0.5,
+              0.49
+            ],
+            "claim_id": "f1",
+            "narration": "Seventy miles offshore, a fisherman was found unconscious.",
+            "visual": "Original thermal view of the actual fishing vessel."
+          },
+          {
+            "id": "s02",
+            "start": 9.0,
+            "end": 14.5,
+            "focus": [
+              0.53,
+              0.56
+            ],
+            "claim_id": "f2",
+            "narration": "A Coast Guard helicopter responded off the Florida coast.",
+            "visual": "Original view of the rescue crew looking down to the water."
+          },
+          {
+            "id": "s03",
+            "start": 19.8,
+            "end": 25.3,
+            "focus": [
+              0.53,
+              0.55
+            ],
+            "claim_id": "f3",
+            "narration": "Watch the rescue basket rise toward the hovering helicopter.",
+            "visual": "Original basket clearly ascending toward the aircraft."
+          },
+          {
+            "id": "s04",
+            "start": 30.4,
+            "end": 35.9,
+            "focus": [
+              0.48,
+              0.57
+            ],
+            "claim_id": "f4",
+            "narration": "The crew reaches out and guides the basket inside.",
+            "visual": "Actual crew receives the approaching basket."
+          },
+          {
+            "id": "s05",
+            "start": 41.5,
+            "end": 47.0,
+            "focus": [
+              0.42,
+              0.55
+            ],
+            "claim_id": "f5",
+            "narration": "He was then taken to a hospital in Tampa.",
+            "visual": "Basket at door, crew handles it; no invented hospital shot."
+          }
+        ],
+        "rights_confirmed": true,
+        "rights_note": "Provider item-level reuse license; human review required"
+      },
+      "editorial_checked_version": 7,
+      "action_timing": {
+        "scene_seconds": [
+          3.988,
+          3.652,
+          3.82,
+          3.388,
+          2.812
+        ],
+        "natural_narration_seconds": 17.66,
+        "accepted_seconds": [
+          16,
+          25
+        ],
+        "recipe_sha256": "d0aa20fa93360b1e687b5fbf9e7a54fd5f0854bb2f43f07ac3cc241f1f7259c2"
+      },
+      "video_sha256": "4a961fb508e04a609243ffca397dc052c6b1609a894cdd778d645aff343687f7",
+      "source_media_sha256": "4535db55e59cab449d474884d9522455daa6ddc9701193e1be543541521beecd",
+      "completed_at": "2026-12-28T02:09:57.571901+00:00"
     }
   },
   "budget": {
@@ -46115,65 +46274,43 @@
     "reset_timezone": "America/Los_Angeles",
     "youtube": 12
   },
-  "content_cycle_index": 1,
-  "content_batch": null,
+  "content_cycle_index": 0,
+  "content_batch": {
+    "category": "world_news",
+    "completed": 0,
+    "story_keys": [],
+    "media_hashes": [],
+    "source_urls": []
+  },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T01:53:47.618979+00:00",
-    "attempted_ids": [],
-    "completed_ids": [],
+    "started_at": "2026-12-28T02:09:14.382035+00:00",
+    "attempted_ids": [
+      "6ba3fa4d035435e0"
+    ],
+    "completed_ids": [
+      "6ba3fa4d035435e0"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 0,
-    "completed": 0,
-    "local_fallback": "no_review_ready_source",
+    "attempted": 1,
+    "completed": 1,
+    "local_fallback": "review_ready",
     "local_fallback_diagnostics": {
-      "queries": 27,
-      "discovered": 0,
-      "eligible": 0,
-      "attempted": 0,
+      "queries": 0,
+      "discovered": 1,
+      "eligible": 1,
+      "attempted": 1,
       "already_tried": 0,
       "metadata_rejected": 0,
-      "search_records": 10,
-      "search_filtered": 10,
-      "search_rejection_reasons": {
-        "query_metadata_mismatch": 10
+      "search_records": 0,
+      "search_filtered": 0,
+      "search_rejection_reasons": {},
+      "providers": {},
+      "categories_attempted": {
+        "world_news": 1
       },
-      "providers": {
-        "peertube": {
-          "calls": 12,
-          "cached": 9,
-          "errors": 0,
-          "empty": 13,
-          "records": 10,
-          "consecutive_service_failures": 0
-        },
-        "archive": {
-          "calls": 20,
-          "cached": 1,
-          "errors": 0,
-          "empty": 21,
-          "records": 0,
-          "consecutive_service_failures": 0
-        },
-        "nasa": {
-          "calls": 20,
-          "cached": 1,
-          "errors": 0,
-          "empty": 21,
-          "records": 0,
-          "consecutive_service_failures": 0
-        }
-      },
-      "categories_attempted": {},
-      "categories_searched": {
-        "movies": 4,
-        "sports": 4,
-        "culture": 4,
-        "music": 3,
-        "world_news": 3,
-        "creators": 3
-      },
+      "categories_searched": {},
       "categories_deferred": [
         "president",
         "science"
@@ -46185,16 +46322,16 @@
       "undelivered_reopened": 0,
       "editorial_rechecks": 0,
       "editorial_reopened": 0,
-      "catalog_verification": [],
-      "trend_queries": 3,
-      "trend_records": 0,
-      "trend_eligible": 0
+      "catalog_verification": [
+        {
+          "provider": "DVIDS verified editorial",
+          "title": "Coast Guard lifts fisherman to safety 70 miles offshore",
+          "result": "verified"
+        }
+      ]
     },
-    "missing_primary_footage": 1,
-    "categories_deferred": [
-      "world_news"
-    ],
-    "finished_at": "2026-12-28T01:54:18.855774+00:00",
+    "local_editorial_category": "world_news",
+    "finished_at": "2026-12-28T02:09:57.587060+00:00",
     "gemini_request_attempts": 0
   },
   "telegram_deliveries": {
@@ -46644,6 +46781,17 @@
           "message_id": 234
         }
       ]
+    },
+    "d37161bd5ef13cd315ad31ca457368a5b67fc4a3776a433ec83fe3c6ca3cd01f": {
+      "status": "DELIVERED",
+      "video_sha256": "4a961fb508e04a609243ffca397dc052c6b1609a894cdd778d645aff343687f7",
+      "started_at": "2026-12-28T02:10:00.634691+00:00",
+      "message_id": 239,
+      "completed_at": "2026-12-28T02:10:04.361246+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
     }
   },
   "deferred_content_batches": {
@@ -47251,11 +47399,11 @@
       "radar": true
     },
     {
-      "query": "third christmas stampede nigeria kills",
+      "query": "three blasts destroy buildings lebanon",
       "category": "world_news",
-      "title": "Third Christmas stampede in Nigeria kills 12",
-      "published_at": "2026-12-28T01:29:16+00:00",
-      "research_url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "published_at": "2026-12-28T01:52:16+00:00",
+      "research_url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
       "priority": 0,
       "radar": false
     },
