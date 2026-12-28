@@ -2,6 +2,9 @@ import copy
 import unittest
 from unittest.mock import patch
 from datetime import date
+import tempfile
+import time
+from pathlib import Path
 import press_story as p
 import public_media
 from test_worker import w
@@ -30,6 +33,41 @@ class PressStoryTests(unittest.TestCase):
             with self.assertRaises(w.Hold):p.confirm(self.r,w)
             md=md.replace('https://evil.example/a.mp4',self.r['assets'][0]['url']).replace(e['policy'],'No editing allowed')
             with self.assertRaises(w.Hold):p.confirm(self.r,w)
+
+    def test_verified_publisher_enters_production_once_and_uses_shared_attempt(self):
+        # Real catalog, real confirmation logic; the successful publisher HTTP
+        # response is deterministic input, never a network dependency.
+        e=self.r['rights_evidence']
+        md='\n'.join([e['metadata_title'],e['publisher'],e['release'],e['policy'],e['broll_heading']]+['- '+a['asset_title']+' (1920): '+a['url'] for a in self.r['assets']])
+        page=e['policy']+' the game’s own sound, no music bed. '+e['recording_statement']
+        def handler(url, **_):
+            self.assertIn(url,(self.r['metadata_url'],self.r['attribution_url']))
+            return (md.encode() if url.endswith('.md') else page.encode(),url,'text/plain')
+        # Fix only the date reference for this historical fixture; execute the
+        # production freshness rules, rather than replacing them with True.
+        age = public_media.date_age
+        def dated(value, *, today=None):
+            return age(value,today=today or date(2026,12,27))
+        s={'jobs':{},'last_run':{'attempted_ids':[],'completed_ids':[],'completed':0}}
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(w,'STATE',Path(tmp)), \
+                patch.object(public_media,'date_age',side_effect=dated), \
+                patch.object(w,'http',side_effect=handler) as http, \
+                patch.object(public_media,'verified_dvids_candidates',return_value=iter([])), \
+                patch.object(public_media,'discover',return_value=iter([])) as search, \
+                patch.object(p,'render',side_effect=w.Hold('Fixture keeps video undelivered')) as render:
+            w.produce_local_fallback(s,30,time.monotonic()+60,api=w,max_attempts=1)
+            self.assertEqual(http.call_count,2)
+            render.assert_called_once()
+            search.assert_not_called()
+            self.assertEqual(len(s['last_run']['attempted_ids']),1)
+            self.assertEqual(s['last_run']['completed_ids'],[])
+            job=s['jobs'][s['last_run']['attempted_ids'][0]]
+            self.assertEqual(job['content_type'],p.CONTENT_TYPE)
+            self.assertEqual(job['media']['source_url'],self.r['source_url'])
+            self.assertEqual(job['status'],'HOLD')
+            self.assertEqual(job['attempts'],1)
+            self.assertEqual(s['last_run']['local_fallback_diagnostics']['catalog_verification'][0]['result'],'verified')
 
     def test_malformed_source_response_is_held_not_crashed(self):
         with patch.object(w,'http',return_value=()):

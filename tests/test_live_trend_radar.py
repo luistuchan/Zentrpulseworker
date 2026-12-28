@@ -96,6 +96,7 @@ class LiveRadarTests(unittest.TestCase):
             return iter([unrelated, protected, youtube, matching]) if query.startswith('alex rivera') else iter([])
         with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), \
              patch.object(public_media, 'verified_dvids_candidates', return_value=iter([])), \
+             patch('press_story.catalog', return_value=[]), \
              patch.object(public_media, 'discover', side_effect=discover) as searches, \
              patch.object(clipper, 'process', side_effect=w.Hold('No worthwhile moment')) as process:
             w.produce_local_fallback(s, 30, time.monotonic()+60, api=w)

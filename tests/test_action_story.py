@@ -18,6 +18,9 @@ class VerifiedActionStoryTests(unittest.TestCase):
         self.record=copy.deepcopy(next(x for x in p.dvids_catalog() if x.get('format')=='action_story'))
         self.record['rights_checked_on']=datetime.now(timezone.utc).date().isoformat()
         self.catalog=patch.object(p,'dvids_catalog',return_value=[self.record]);self.catalog.start();self.addCleanup(self.catalog.stop)
+        press_catalog = patch('press_story.catalog', return_value=[])
+        press_catalog.start()
+        self.addCleanup(press_catalog.stop)
 
     def test_exact_source_and_scene_mapping_only(self):
         self.assertEqual(action.validate_recipe(self.record,w),self.record)

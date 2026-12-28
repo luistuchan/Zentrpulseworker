@@ -33,6 +33,12 @@ class LocalFallbackTests(unittest.TestCase):
         catalog = patch.object(public_media, "verified_dvids_candidates", return_value=iter([]))
         catalog.start()
         self.addCleanup(catalog.stop)
+        # Press candidates now precede DVIDS. Isolate unrelated routes from
+        # that independent publisher so a successful live response cannot
+        # consume these fixtures' bounded attempt.
+        press_catalog = patch("press_story.catalog", return_value=[])
+        press_catalog.start()
+        self.addCleanup(press_catalog.stop)
 
     def test_metadata_and_rights(self):
         self.assertTrue(w.local_fallback_eligible(media(), 'science interview'))
