@@ -1,6 +1,77 @@
 {
-  "note": "Text-only trend candidates, verified Dec 28 using dated public secondary sources (Tokchart US TikTok, Sourcevine worldwide TikTok chart, FypSpy sampled Reels, Full Playlist and Chartex US Shorts chart reporting). Fit labels are editorial suggestions, not licensing, popularity guarantees or proof of commercial availability. Prior still-current candidates retain original expiry. No audio downloaded.",
+  "note": "Text-only trend candidates checked Dec 29 (Endless sampled US TikTok feed at 06:48 UTC, FypSpy sampled Reels at 04:30 UTC, Chartex reported US YouTube Shorts chart dated Dec 27; prior current candidates retain original dates/expiry). Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify the platform's legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
   "tracks": [
+    {
+      "platform": "tiktok",
+      "title": "Ve y Dile",
+      "artist": "Estilo Real",
+      "fits": [
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-29",
+      "expires_on": "2027-01-01",
+      "source_url": "https://endless.app/radar/tiktok/united-states/songs"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Numbers",
+      "artist": "TEMPOREX",
+      "fits": [
+        "comedy",
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-29",
+      "expires_on": "2027-01-01",
+      "source_url": "https://endless.app/radar/tiktok/united-states/songs"
+    },
+    {
+      "platform": "instagram",
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline, rusowsky",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-29",
+      "expires_on": "2027-01-01",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "Love Me",
+      "artist": "JMSN",
+      "fits": [
+        "nostalgia",
+        "city_night"
+      ],
+      "observed_on": "2026-12-29",
+      "expires_on": "2027-01-01",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "COMFORT FUNK VIBES",
+      "artist": "DJ NÁUTICO",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-27",
+      "expires_on": "2026-12-30",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "Baby I",
+      "artist": "Ariana Grande",
+      "fits": [
+        "energy",
+        "celebration"
+      ],
+      "observed_on": "2026-12-27",
+      "expires_on": "2026-12-30",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
     {
       "platform": "tiktok",
       "title": "Be My Lover",
