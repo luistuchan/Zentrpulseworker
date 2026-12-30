@@ -1,6 +1,77 @@
 {
-  "note": "Text-only trend candidates checked Dec 29 (Endless sampled US TikTok feed at 06:48 UTC, FypSpy sampled Reels at 04:30 UTC, Chartex reported US YouTube Shorts chart dated Dec 27; prior current candidates retain original dates/expiry). Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify the platform's legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
+  "note": "Text-only trend candidates checked Dec 30 (Tokchart worldwide TikTok chart dated Dec 30; FypSpy sampled Reels Dec 30 04:47 UTC; Chartex reported US YouTube Shorts chart dated Dec 28). Endless US TikTok sample Dec 30 06:48 UTC rechecked; still-current prior candidates retain original observation/expiry, expired entries removed. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
   "tracks": [
+    {
+      "platform": "tiktok",
+      "title": "Impostor Syndrome",
+      "artist": "Sidney Gish",
+      "fits": [
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://tokchart.com/"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Do What You Gotta (feat. Sunset Rollercoaster)",
+      "artist": "PREP, Sunset Rollercoaster",
+      "fits": [
+        "city_night",
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://tokchart.com/"
+    },
+    {
+      "platform": "instagram",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "Awe Yeah Yeah Yeah",
+      "artist": "Lexx Nova",
+      "fits": [
+        "energy",
+        "comedy"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "ECLIPSER",
+      "artist": "PINKY SMASH",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "Trumpets",
+      "artist": "Jason Derulo",
+      "fits": [
+        "energy",
+        "celebration"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
     {
       "platform": "tiktok",
       "title": "Ve y Dile",
@@ -132,17 +203,6 @@
       "source_url": "https://fullplaylist.com/en/youtube/charts/shorts-semana/us"
     },
     {
-      "platform": "youtube",
-      "title": "Come & Go",
-      "artist": "Juice WRLD, Marshmello",
-      "fits": [
-        "energy"
-      ],
-      "observed_on": "2026-12-25",
-      "expires_on": "2026-12-29",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
       "platform": "tiktok",
       "title": "Jenny - Instrumental",
       "artist": "Studio Killers",
@@ -165,120 +225,6 @@
       "observed_on": "2026-12-27",
       "expires_on": "2026-12-30",
       "source_url": "https://virlo.ai/data/trending-songs-on-instagram"
-    },
-    {
-      "platform": "youtube",
-      "title": "Boom Clap",
-      "artist": "Charli xcx",
-      "fits": [
-        "celebration",
-        "reveal"
-      ],
-      "observed_on": "2026-12-24",
-      "expires_on": "2026-12-29",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
-      "platform": "youtube",
-      "title": "My Ordinary Life",
-      "artist": "The Living Tombstone",
-      "fits": [
-        "energy"
-      ],
-      "observed_on": "2026-12-24",
-      "expires_on": "2026-12-29",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Boom Clap (sped up)",
-      "artist": "Charli xcx",
-      "fits": [
-        "celebration",
-        "reveal",
-        "energy"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Famous",
-      "artist": "Mozzy and Iamsu!",
-      "fits": [
-        "comedy"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
-    },
-    {
-      "platform": "tiktok",
-      "title": "My Starlight Angel",
-      "artist": "Martina Beckley",
-      "fits": [
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
-    },
-    {
-      "platform": "tiktok",
-      "title": "VOGUE",
-      "artist": "Don Toliver",
-      "fits": [
-        "reveal"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://theinfluencerprogram.com/news/tiktok-songs/"
-    },
-    {
-      "platform": "instagram",
-      "title": "Time",
-      "artist": "Pink Floyd",
-      "fits": [
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
-    },
-    {
-      "platform": "instagram",
-      "title": "Human Nature",
-      "artist": "Michael Jackson",
-      "fits": [
-        "city_night"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
-    },
-    {
-      "platform": "instagram",
-      "title": "Let Me Think About It (Club Mix)",
-      "artist": "Ida Corr & Fedde Le Grand",
-      "fits": [
-        "comedy",
-        "energy"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
-    },
-    {
-      "platform": "instagram",
-      "title": "Underneath the Tree",
-      "artist": "Kelly Clarkson",
-      "fits": [
-        "holiday"
-      ],
-      "observed_on": "2026-12-26",
-      "expires_on": "2026-12-29",
-      "source_url": "https://buffer.com/resources/trending-audio-instagram/"
     },
     {
       "platform": "youtube",
