@@ -1,6 +1,75 @@
 {
-  "note": "Text-only trend candidates checked Dec 30 (Tokchart worldwide TikTok chart dated Dec 30; FypSpy sampled Reels Dec 30 04:47 UTC; Chartex reported US YouTube Shorts chart dated Dec 28). Endless US TikTok sample Dec 30 06:48 UTC rechecked; still-current prior candidates retain original observation/expiry, expired entries removed. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
+  "note": "Text-only trend candidates checked Dec 31 (Tokchart US chart dated Dec 31; Endless US TikTok sample Dec 31 06:48 UTC; FypSpy sampled Reels Dec 31 04:49 UTC; Chartex reported US YouTube Shorts chart dated Dec 28). Still-current prior candidates retain original observation/expiry, expired entries removed; New Year seasonal suggestion expires Jan 1. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
   "tracks": [
+    {
+      "platform": "tiktok",
+      "title": "German Flow",
+      "artist": "biz",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-31",
+      "expires_on": "2027-01-03",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Marina",
+      "artist": "FASSounds",
+      "fits": [
+        "city_night"
+      ],
+      "observed_on": "2026-12-31",
+      "expires_on": "2027-01-03",
+      "source_url": "https://endless.app/radar/tiktok/united-states/songs"
+    },
+    {
+      "platform": "instagram",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "fits": [
+        "energy"
+      ],
+      "observed_on": "2026-12-31",
+      "expires_on": "2027-01-03",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "is it new years yet?",
+      "artist": "Sabrina Carpenter",
+      "fits": [
+        "holiday",
+        "celebration"
+      ],
+      "observed_on": "2026-12-31",
+      "expires_on": "2027-01-01",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "Come & Go",
+      "artist": "Juice WRLD, Marshmello",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "Zip Up My Fly",
+      "artist": "Malcolm Todd",
+      "fits": [
+        "nostalgia"
+      ],
+      "observed_on": "2026-12-28",
+      "expires_on": "2026-12-31",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
     {
       "platform": "tiktok",
       "title": "Impostor Syndrome",
@@ -120,30 +189,6 @@
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
     },
     {
-      "platform": "youtube",
-      "title": "COMFORT FUNK VIBES",
-      "artist": "DJ NÁUTICO",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-27",
-      "expires_on": "2026-12-30",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
-      "platform": "youtube",
-      "title": "Baby I",
-      "artist": "Ariana Grande",
-      "fits": [
-        "energy",
-        "celebration"
-      ],
-      "observed_on": "2026-12-27",
-      "expires_on": "2026-12-30",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
       "platform": "tiktok",
       "title": "Be My Lover",
       "artist": "La Bouche",
@@ -189,42 +234,6 @@
       "observed_on": "2026-12-28",
       "expires_on": "2026-12-31",
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "youtube",
-      "title": "No Scrubs",
-      "artist": "TLC",
-      "fits": [
-        "comedy",
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-27",
-      "expires_on": "2026-12-30",
-      "source_url": "https://fullplaylist.com/en/youtube/charts/shorts-semana/us"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Jenny - Instrumental",
-      "artist": "Studio Killers",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-27",
-      "expires_on": "2026-12-30",
-      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
-    },
-    {
-      "platform": "instagram",
-      "title": "Turn The Lights Off (Album Version)",
-      "artist": "KATO, Jon",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-27",
-      "expires_on": "2026-12-30",
-      "source_url": "https://virlo.ai/data/trending-songs-on-instagram"
     },
     {
       "platform": "youtube",
