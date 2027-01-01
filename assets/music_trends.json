@@ -1,6 +1,78 @@
 {
-  "note": "Text-only trend candidates checked Dec 31 (Tokchart US chart dated Dec 31; Endless US TikTok sample Dec 31 06:48 UTC; FypSpy sampled Reels Dec 31 04:49 UTC; Chartex reported US YouTube Shorts chart dated Dec 28). Still-current prior candidates retain original observation/expiry, expired entries removed; New Year seasonal suggestion expires Jan 1. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
+  "note": "Text-only trend candidates checked Jan 1 (Tokchart US songs chart dated Jan 1; Endless US TikTok sample Jan 1 00:48 UTC; FypSpy sampled Reels Jan 1 01:14 UTC, region not specified; Chartex reported US YouTube Shorts chart dated Dec 30). Prior still-current candidates retain original observation/expiry; expired entries removed; seasonal New Year candidate expires Jan 1. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
   "tracks": [
+    {
+      "platform": "tiktok",
+      "title": "SIETE",
+      "artist": "Clave Especial",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "A Sprinkle of Happiness",
+      "artist": "asa palette cafe",
+      "fits": [
+        "comedy",
+        "celebration"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "instagram",
+      "title": "Close Up (Sollos Relax Mix)",
+      "artist": "Olivia Dean",
+      "fits": [
+        "city_night",
+        "nostalgia"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "Aura Farming",
+      "artist": "Mustafa Saboori",
+      "fits": [
+        "energy",
+        "comedy"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "No Scrubs",
+      "artist": "TLC",
+      "fits": [
+        "nostalgia",
+        "comedy"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "Circle Bug Dance (Hardtekk)",
+      "artist": "PANDEMXNIUM",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
     {
       "platform": "tiktok",
       "title": "German Flow",
@@ -46,29 +118,6 @@
       "observed_on": "2026-12-31",
       "expires_on": "2027-01-01",
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "youtube",
-      "title": "Come & Go",
-      "artist": "Juice WRLD, Marshmello",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
-      "platform": "youtube",
-      "title": "Zip Up My Fly",
-      "artist": "Malcolm Todd",
-      "fits": [
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
     },
     {
       "platform": "tiktok",
@@ -118,30 +167,6 @@
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
     },
     {
-      "platform": "youtube",
-      "title": "ECLIPSER",
-      "artist": "PINKY SMASH",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
-      "platform": "youtube",
-      "title": "Trumpets",
-      "artist": "Jason Derulo",
-      "fits": [
-        "energy",
-        "celebration"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
-    },
-    {
       "platform": "tiktok",
       "title": "Ve y Dile",
       "artist": "Estilo Real",
@@ -187,64 +212,6 @@
       "observed_on": "2026-12-29",
       "expires_on": "2027-01-01",
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Be My Lover",
-      "artist": "La Bouche",
-      "fits": [
-        "energy"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
-    },
-    {
-      "platform": "tiktok",
-      "title": "I'm with You",
-      "artist": "Avril Lavigne",
-      "fits": [
-        "comedy",
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://sourcevine.io/tools/tiktok-trending-songs/"
-    },
-    {
-      "platform": "instagram",
-      "title": "Back In Black",
-      "artist": "AC/DC",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "instagram",
-      "title": "December, 1963 (Oh, What a Night)",
-      "artist": "Frankie Valli & The Four Seasons",
-      "fits": [
-        "celebration",
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-28",
-      "expires_on": "2026-12-31",
-      "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "youtube",
-      "title": "Jingle Bell x Brazzilian",
-      "artist": "Monkippu",
-      "fits": [
-        "holiday"
-      ],
-      "observed_on": "2026-12-17",
-      "expires_on": "2026-12-31",
-      "source_url": "https://chartex.com/charts/youtube-shorts/weekly/united-states"
     }
   ]
 }
