@@ -16,7 +16,7 @@ SIZE=587523889
 ETAG='"83e760dcd3f61d5502b31b6f659abd40"'
 DATE='2026-12-28'
 TITLE='Good Riddance Day'
-EVENTS='https://www.timessquarenyc.org/nye/nye-media-and-press'
+EVENTS='https://timessquarenyc.org/nye/nye-media-and-press'
 LAST_MODIFIED='Mon, 28 Dec 2026 20:12:45 GMT'
 
 def exact_source(press,index,events):
