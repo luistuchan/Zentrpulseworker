@@ -46854,9 +46854,9 @@
       "content_type": "verified_press_story",
       "editorial_category": "music",
       "status": "HOLD",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-28T04:23:53.727616+00:00",
-      "recovery_reason": "Framing gate: persistent black matte; rerender or replace footage",
+      "attempts": 3,
+      "last_attempt_at": "2027-01-02T08:48:16.621182+00:00",
+      "recovery_reason": "Press narration waveform: Service HTTP 429; no paid fallback attempted",
       "created_at": "2026-12-28T04:11:01.400407+00:00",
       "media": {
         "provider": "Verified first-party press kit",
@@ -47011,12 +47011,12 @@
               0.5,
               0.5
             ],
-            "narration": "This December it reached iPhones, where its microphone turns sound into moving art.",
+            "narration": "In December it reached iPhones, where its microphone turns sound into moving art.",
             "visual": "Actual Corona mode shifts luminous rings and arcs driven by live sound; official software demo, not concert footage.",
             "claim_id": "corona",
             "required_visible_through": 5.2,
             "timing_variants": {
-              "short": "It reached iPhones this December, turning microphone sound into moving art."
+              "short": "It reached iPhones in December, turning microphone sound into moving art."
             }
           }
         ],
@@ -47051,14 +47051,13 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "editorial_checked_version": 7,
-      "blocker": "Press narration waveform: Service HTTP 429; no paid fallback attempted"
+      "blocker": "Final speech integrity: missing or mismatched words at 4.66s; reject draft rather than deliver"
     }
   },
   "budget": {
-    "day": "2026-12-27",
+    "day": "2027-01-02",
     "reset_timezone": "America/Los_Angeles",
-    "youtube": 12,
-    "tts": 9
+    "tts": 5
   },
   "content_cycle_index": 0,
   "content_batch": {
@@ -47070,17 +47069,16 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2026-12-28T04:23:30.551340+00:00",
+    "started_at": "2027-01-02T08:48:16.621164+00:00",
     "attempted_ids": [
-      "58984034d26d9cef",
       "662c1cf51981da14"
     ],
     "completed_ids": [],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
-    "attempted": 2,
+    "attempted": 1,
     "completed": 0,
-    "finished_at": "2026-12-28T04:24:06.235577+00:00"
+    "finished_at": "2027-01-02T08:49:33.376884+00:00"
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
