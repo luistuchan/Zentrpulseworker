@@ -28,3 +28,18 @@ class SpeechIntegrityTests(unittest.TestCase):
             r=s.compare(expected,heard,partial=True,strict_edges=True)
             self.assertEqual(r['matched_fraction'],1.)
             self.assertFalse(r['pass'])
+
+    def test_verified_compound_spelling_preserves_exact_speech(self):
+        expected='Kate Snyder studied birdsong by turning sound frequencies into pictures.'
+        self.assertTrue(s.compare(expected,'Kate Snyder studied bird song by turning sound frequencies into pictures.')['pass'])
+        self.assertTrue(s.compare('Bird song is visible.','Birdsong is visible.')['pass'])
+        for heard in (
+            'Kate Snyder studied bird by turning sound frequencies into pictures.',
+            'Kate Snyder studied song by turning sound frequencies into pictures.',
+            'Kate Snyder studied bird beautiful song by turning sound frequencies into pictures.',
+            'Snyder studied bird song by turning sound frequencies into pictures.',
+            'Kate Snyder studied bird song by turning sound frequencies into',
+        ):
+            self.assertFalse(s.compare(expected,heard)['pass'])
+        self.assertFalse(s.compare('In December it reached iPhones, where its microphone turns sound into moving art.',
+                                   'In December it reached iPhones, where its microphone turned sound into moving art.')['pass'])

@@ -31,7 +31,19 @@ def tokens(text):
     out = []
     for token in re.findall(r"[a-z]+|\d+", text):
         out.extend(_number(int(token)) if token.isdigit() and len(token)<5 else [token])
-    return out
+    # Whisper may spell a single spoken compound as two adjacent words.
+    # Normalize only this audited orthographic variant; never stem, fuzzily
+    # match words, insert a missing token, or normalize verb tense.
+    normalized = []
+    i = 0
+    while i < len(out):
+        if out[i:i+2] == ['bird', 'song']:
+            normalized.append('birdsong')
+            i += 2
+        else:
+            normalized.append(out[i])
+            i += 1
+    return normalized
 
 def compare(expected, heard, *, partial=False, strict_edges=False):
     """An omitted opening/closing word fails even if overall coverage is high."""

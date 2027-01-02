@@ -1,8 +1,8 @@
-name: ZENTR Pulse Michael Review (one-time)
+name: ZENTR Pulse Corrected Speech Review (one-time)
 
 on:
   push:
-    branches: [pulse-michael-review-20270102]
+    branches: [pulse-speech-review-20270102]
 # Never run this secret-bearing workflow on pull_request or untrusted code.
 permissions:
   contents: write
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   process-videos:
     # Owner authorized a single bounded retry on this branch only; later pushes/reruns cannot run.
-    if: ${{ github.ref == 'refs/heads/pulse-michael-review-20270102' && github.event.before == '95121d6a86bfbbe50809ad65cd470d7b303c28f5' && github.run_attempt == 1 }}
+    if: ${{ github.ref == 'refs/heads/pulse-speech-review-20270102' && github.event.before == '36488b12defa326814f6ede4f366a1968fe738c8' && github.run_attempt == 1 }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -130,7 +130,7 @@ jobs:
         run: |
           mkdir -p state
           date -u +%Y-%m-%dT%H:%M:%S%z > state/production-start.txt
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-michael-review-20270102 | cut -f1)" || { echo 'Stale production revision; refusing the isolated test.'; exit 1; }
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-speech-review-20270102 | cut -f1)" || { echo 'Stale production revision; refusing the isolated test.'; exit 1; }
           python scripts/michael_review_once.py
       - name: Send playable MP4 through Telegram review bot
         id: delivery
@@ -140,7 +140,7 @@ jobs:
           PULSE_FINAL_EDITOR_REQUIRED: '1'
         if: ${{ !cancelled() }}
         run: |
-          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-michael-review-20270102 | cut -f1)" || { echo 'Stale production revision; refusing delivery.'; exit 1; }
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/pulse-speech-review-20270102 | cut -f1)" || { echo 'Stale production revision; refusing delivery.'; exit 1; }
           if ! compgen -G 'output/*/review.json' > /dev/null; then
             echo 'No finished drafts to deliver.'
             exit 0

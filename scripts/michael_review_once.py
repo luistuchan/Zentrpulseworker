@@ -1,4 +1,4 @@
-"""One owner-authorized bounded music test, retrying the prior TTS quota failure only."""
+"""One owner-authorized bounded music test, retrying the exact speech-integrity hold only."""
 import hashlib
 import os
 from pathlib import Path
@@ -13,11 +13,11 @@ import public_media
 CATEGORY = 'music'
 GROUP = 'vibralizer-current-release-dec2026'
 JOB_ID = '662c1cf51981da14'
-PRIOR_BLOCKER = 'Press narration waveform: Service HTTP 429; no paid fallback attempted'
+PRIOR_BLOCKER = 'Final speech integrity: missing or mismatched words at 4.66s; reject draft rather than deliver'
 
 def eligible(prior, previous, media):
     return (prior.get('id') == JOB_ID and prior.get('editorial_category') == CATEGORY
-            and prior.get('status') == 'HOLD' and prior.get('attempts') == 2
+            and prior.get('status') == 'HOLD' and prior.get('attempts') == 3
             and prior.get('blocker') == PRIOR_BLOCKER
             and not prior.get('video_sha256') and not prior.get('completed_at')
             and prior.get('media', {}).get('source_group') == GROUP
@@ -52,7 +52,7 @@ def main():
     state['last_run']=w.new_run()
     info=state['last_run']
     job={'id':JOB_ID,'title':media['title'],'category':'local_fallback','content_type':press_story.CONTENT_TYPE,
-         'editorial_category':CATEGORY,'status':'PRODUCING','attempts':3,'last_attempt_at':w.now(),
+         'editorial_category':CATEGORY,'status':'PRODUCING','attempts':4,'last_attempt_at':w.now(),
          'recovery_reason':PRIOR_BLOCKER,'created_at':prior.get('created_at',w.now()),
          'media':{**media,'rights_confirmed':True,'rights_note':'Provider item-level reuse license; human review required'},
          'editorial_checked_version':clipper.EDITORIAL_GATE_VERSION}
