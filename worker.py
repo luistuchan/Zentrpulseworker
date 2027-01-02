@@ -8,6 +8,7 @@ import argparse
 import asyncio
 import base64
 from collections import Counter
+from contextvars import ContextVar
 from datetime import datetime, timezone, timedelta
 from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
@@ -24,6 +25,7 @@ import re
 import shutil
 import socket
 import subprocess
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -51,6 +53,9 @@ NARRATOR_SPEECH_STYLE = ("Natural conversational short-form narrator, grounded a
                         "Speak like a real person telling a friend what happened. Subtle tension before "
                         "the payoff, clear diction, relaxed pacing, no announcer voice.")
 NARRATOR_AUDIO_VERSION = 4
+EDGE_NARRATOR = "en-US-AndrewNeural"
+LOCAL_VOICES = frozenset(("am_michael", "am_puck", "am_fenrir"))
+_NARRATOR = ContextVar("pulse_narrator", default=DEFAULT_NARRATOR_VOICE)
 VISUAL_ONLY_SECONDS = 2.0
 EXACT_FOOTAGE_REPLAN_VERSION = 2
 CATEGORIES = {
@@ -97,6 +102,10 @@ class TimingHold(Hold):
 
 class Wait(Hold):
     """Temporary service or daily budget blocker; safe to retry next run."""
+
+
+class NarrationQuota(Wait):
+    """Confirmed free narration quota/cap; eligible for same-draft free restart."""
 
 
 def now():
@@ -517,15 +526,22 @@ class Budget:
         self.run_counts = Counter()
         self.candidate_ai_start = None
 
+    def suppress_puck(self):
+        self.counts['tts_429_until'] = time.time() + 1800
+        atomic_json(STATE / 'queue.json', self.state)
+
+    def puck_suppressed(self):
+        return self.counts.get('tts_429_until', 0) > time.time()
+
     def take(self, name, amount=1):
         cap = int(os.getenv({'ai': 'MAX_AI_CALLS', 'youtube': 'MAX_YOUTUBE_SEARCHES',
                              'pexels': 'MAX_PEXELS_SEARCHES', 'pixabay': 'MAX_PIXABAY_SEARCHES',
-                             'tts': 'MAX_TTS_CALLS'}[name],
-                            {'ai': '96', 'youtube': '18', 'pexels': '96', 'pixabay': '72', 'tts': '20'}[name]))
-        if name == 'tts':
+                             'tts': 'MAX_TTS_CALLS', 'edge_tts': 'MAX_EDGE_TTS_CALLS', 'local_tts': 'MAX_LOCAL_TTS_CALLS'}[name],
+                            {'ai': '96', 'youtube': '18', 'pexels': '96', 'pixabay': '72', 'tts': '20', 'edge_tts': '20', 'local_tts': '20'}[name]))
+        if name in ('tts', 'edge_tts', 'local_tts'):
             # Hard ceiling even if an environment setting is accidentally increased.
             cap = max(0, min(cap, 20))
-            if self.run_counts[name] + amount > max(0, min(10, int(os.getenv('MAX_TTS_CALLS_PER_RUN', '10')))):
+            if self.run_counts[name] + amount > max(0, min(10, int(os.getenv({'edge_tts':'MAX_EDGE_TTS_CALLS_PER_RUN', 'local_tts':'MAX_LOCAL_TTS_CALLS_PER_RUN', 'tts':'MAX_TTS_CALLS_PER_RUN'}[name], '10')))):
                 return False
         if self.counts.get(name, 0) + amount > cap:
             return False
@@ -990,6 +1006,14 @@ def duration(path):
 
 
 def narrator_settings():
+    if _NARRATOR.get() in LOCAL_VOICES:
+        import local_voice
+        return {'provider':'Kokoro offline','model':'Kokoro v1.0 INT8',
+                'voice':_NARRATOR.get(),'speed':1.0,'model_sha256':local_voice.MODEL_SHA256,
+                'voices_sha256':local_voice.VOICES_SHA256,'audio_version':NARRATOR_AUDIO_VERSION}
+    if _NARRATOR.get() == EDGE_NARRATOR:
+        return {'provider':'Microsoft Edge TTS','model':'Neural','voice':EDGE_NARRATOR,
+                'rate':'+0%','pitch':'+0Hz','audio_version':NARRATOR_AUDIO_VERSION}
     return {'provider': NARRATOR_PROVIDER, 'model': NARRATOR_MODEL,
             'voice': DEFAULT_NARRATOR_VOICE, 'style': NARRATOR_SPEECH_STYLE,
             'audio_version': NARRATOR_AUDIO_VERSION}
@@ -1003,9 +1027,94 @@ def scene_voice_metadata(scene, entry):
     return narrator_settings()
 
 
+def with_consistent_narrator(callback):
+    # Only a typed quota error inside the selected provider can restart the
+    # entire candidate. The ContextVar restores the preferred Puck afterward.
+    token = _NARRATOR.set(DEFAULT_NARRATOR_VOICE)
+    try:
+        try:
+            return callback()
+        except NarrationQuota:
+            # Unset means the existing approved Andrew fallback; a local voice
+            # is deliberately opt-in only after the owner auditions and approves it.
+            selected = os.getenv('PULSE_OFFLINE_TTS_VOICE', '').strip()
+            if selected and selected not in LOCAL_VOICES:
+                raise Hold('Unapproved offline narrator selection')
+            _NARRATOR.set(selected or EDGE_NARRATOR)
+            return callback()
+    finally:
+        _NARRATOR.reset(token)
+
+
+async def edge_speech(text, path, budget):
+    if _NARRATOR.get() != EDGE_NARRATOR or os.getenv('FREE_TIER_CONFIRMED') != '1':
+        raise Hold('Free fallback requires a confirmed Gemini narration quota hold')
+    # Keep the approved short narration in one provider text chunk.
+    if len(html.escape(text, quote=False).encode('utf-8')) > 4096:
+        raise Hold('Andrew narration exceeds one bounded provider request; revise the scene')
+    if budget is None or not budget.take('edge_tts'):
+        raise Wait('Free Andrew narration allowance reached; saved progress')
+    mp3 = path.with_suffix('.edge-partial.mp3')
+    stage = 'provider_import'
+    try:
+        import edge_tts
+        stage = 'provider_construct'
+        # Version 7.4.3 exposes a connection-close retry cap (default two).
+        # Disable those retries. The library itself may still do one protocol
+        # 403 clock/DRM refresh, bounded by the 40-second outer deadline.
+        provider = edge_tts.Communicate(text, EDGE_NARRATOR, rate='+0%', pitch='+0Hz', max_retries=0)
+        stage = 'provider_stream'
+        await asyncio.wait_for(provider.save(str(mp3)), timeout=40)
+        stage = 'decode_wav'
+        run(['ffmpeg','-v','error','-y','-i',str(mp3),'-ar','24000','-ac','1','-c:a','pcm_s16le',str(path)])
+        stage = 'validate_pcm'
+        with wave.open(str(path),'rb') as wav:
+            if not .5 <= wav.getnframes()/wav.getframerate() <= 30 or not wav.readframes(wav.getnframes()).strip(b'\x00'):
+                raise Wait('Free Andrew narration returned invalid or silent WAV')
+    except Hold:
+        raise
+    except Exception as exc:
+        # Never include remote exception text (may contain transport tokens).
+        kind = type(exc).__name__
+        detail = stage + ': ' + kind
+        for attr in ('status', 'errno'):
+            try:
+                value = getattr(exc, attr, None)
+            except Exception:
+                continue
+            if type(value) is int and -10000 <= value <= 10000:
+                detail += f'; {attr}={value}'
+        if kind in ('ClientConnectorCertificateError','SSLCertVerificationError','ClientConnectorSSLError'):
+            raise Wait('Free Andrew narration TLS certificate verification failed (' + detail + '); no insecure retry or paid substitute') from None
+        raise Wait('Free Andrew narration unavailable (' + detail + '); no paid substitute attempted') from None
+    finally:
+        mp3.unlink(missing_ok=True)
+
+
+def offline_speech(text, path, voice, budget):
+    if voice not in LOCAL_VOICES or _NARRATOR.get() != voice or os.getenv('PULSE_OFFLINE_TTS_VOICE') != voice:
+        raise Hold('Offline narrator not selected and approved')
+    model_dir = os.getenv('PULSE_OFFLINE_TTS_MODEL_DIR', '').strip()
+    if not model_dir:
+        raise Wait('Offline voice model not provisioned; no unapproved substitute')
+    if budget is None or not budget.take('local_tts'):
+        raise Wait('Offline narration allowance reached; saved progress')
+    try:
+        subprocess.run([sys.executable, str(ROOT/'local_voice.py'), '--model-dir', model_dir,
+                        '--voice', voice, '--output', str(path)], input=text.encode('utf-8'),
+                       capture_output=True, check=True, timeout=90)
+        with wave.open(str(path),'rb') as wav:
+            if wav.getframerate()!=24000 or wav.getnchannels()!=1 or not .5 <= wav.getnframes()/wav.getframerate() <= 30 or not wav.readframes(wav.getnframes()).strip(b'\x00'):
+                raise ValueError('Invalid WAV')
+    except (OSError, subprocess.SubprocessError, ValueError, wave.Error, EOFError) as exc:
+        raise Wait('Offline narrator unavailable (' + type(exc).__name__ + '); no other substitute') from None
+
 async def speech(text, path, voice, budget):
-    # Production uses the exact selected audition provider, model and voice.
-    # No automatic provider/model/voice fallback, no paid fallback and no retry.
+    # Puck is preferred; Andrew is only reachable inside a confirmed quota restart.
+    if voice in LOCAL_VOICES and _NARRATOR.get() == voice:
+        return offline_speech(text, path, voice, budget)
+    if voice == EDGE_NARRATOR and _NARRATOR.get() == EDGE_NARRATOR:
+        return await edge_speech(text, path, budget)
     if voice != DEFAULT_NARRATOR_VOICE:
         raise Hold('Unapproved narrator voice; no substitute attempted')
     if os.getenv('FREE_TIER_CONFIRMED') != '1':
@@ -1015,8 +1124,10 @@ async def speech(text, path, voice, budget):
     key = (os.getenv('GEMINI_TTS_API_KEY') or os.getenv('GEMINI_API_KEY', '')).strip()
     if not key:
         raise Hold('Narration Gemini API key missing')
-    if budget is None or not budget.take('tts'):
-        raise Wait('Free narration request allowance reached or unavailable; saved progress for a later run')
+    if budget is None:
+        raise Wait('Free narration budget unavailable; no substitute attempted')
+    if budget.puck_suppressed() or not budget.take('tts'):
+        raise NarrationQuota('Free Gemini narration quota/cap reached; bounded Andrew fallback eligible')
     payload = {
         'model': NARRATOR_MODEL,
         'input': [{'type': 'user_input', 'content': [{
@@ -1026,8 +1137,14 @@ async def speech(text, path, voice, budget):
         'response_format': {'type': 'audio'},
         'generation_config': {'speech_config': [{'voice': voice}]},
     }
-    response = json_http('https://generativelanguage.googleapis.com/v1beta/interactions',
-                         payload=payload, headers={'x-goog-api-key': key}, retries=0)
+    try:
+        response = json_http('https://generativelanguage.googleapis.com/v1beta/interactions',
+                             payload=payload, headers={'x-goog-api-key': key}, retries=0)
+    except Wait as exc:
+        if re.search(r'\bHTTP 429\b', str(exc)):
+            budget.suppress_puck()
+            raise NarrationQuota('Free Gemini narration HTTP 429; bounded Andrew fallback eligible') from None
+        raise
     try:
         audio = [item for step in response.get('steps', []) if step.get('type') == 'model_output'
                  for item in step.get('content', []) if item.get('type') == 'audio']
@@ -1043,7 +1160,7 @@ async def speech(text, path, voice, budget):
     path.write_bytes(raw)
 
 
-def narration(scene, folder, entry, budget=None):
+def narration(scene, folder, entry, budget=None, *, natural_timing=False):
     # A visual-only beat intentionally contains no generated speech or invented captions.
     # Stock audio is not assumed cleared; original source audio remains in the clipper path.
     if not scene['narration'].strip():
@@ -1053,8 +1170,10 @@ def narration(scene, folder, entry, budget=None):
                  'anullsrc=r=48000:cl=stereo', '-t', str(VISUAL_ONLY_SECONDS),
                  '-c:a', 'pcm_s16le', str(path)])
         return path, duration(path)
-    path = folder / (scene['id'] + '.narrator-v4.wav')
-    meta_path = folder / (scene['id'] + '.audio.json')
+    selected = _NARRATOR.get() if not entry.get('audio', {}).get(scene['id']) else DEFAULT_NARRATOR_VOICE
+    suffix = '-edge' if selected == EDGE_NARRATOR else ('-offline-' + selected if selected in LOCAL_VOICES else '')
+    path = folder / (scene['id'] + '.narrator-v4' + suffix + '.wav')
+    meta_path = folder / (scene['id'] + suffix + '.audio.json')
     supplied = entry.get('audio', {}).get(scene['id'])
     key = hashlib.sha256(json.dumps({'text': scene['narration'],
         'narrator': scene_voice_metadata(scene, entry), 'supplied': supplied,
@@ -1066,9 +1185,9 @@ def narration(scene, folder, entry, budget=None):
         original = local_file(supplied)
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(original), '-vn', '-ar', '48000', '-ac', '1', str(path)])
     elif not path.exists():
-        temp = path.with_name(scene['id'] + '.partial.wav')
+        temp = path.with_name(scene['id'] + suffix + '.partial.wav')
         try:
-            asyncio.run(speech(scene['narration'], temp, DEFAULT_NARRATOR_VOICE, budget))
+            asyncio.run(speech(scene['narration'], temp, selected, budget))
             duration(temp)
             temp.replace(path)
         finally:
@@ -1079,21 +1198,22 @@ def narration(scene, folder, entry, budget=None):
     atomic_json(meta_path, {'key': key, 'audio_sha256': digest(path),
                            'narrator': scene_voice_metadata(scene, entry)})
     if raw_seconds < 1 or raw_seconds > 8:
-        raise Hold('Scene narration must last 1-8 seconds; revise scene or supplied audio')
-    if os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1' and raw_seconds > NARRATION_TARGET_SECONDS * 1.08:
+        raise Hold(f'Scene narration must last 1-8 seconds; measured {raw_seconds:.3f}s; revise scene or supplied audio')
+    if not natural_timing and os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1' and raw_seconds > NARRATION_TARGET_SECONDS * 1.08:
         raise Hold('Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene before footage review')
-    padded = path.with_name(scene['id'] + '.protected-v4.wav')
-    if not padded.exists() or padded.stat().st_mtime < path.stat().st_mtime:
+    padded = path.with_name(scene['id'] + '.protected-v4' + suffix + '.wav')
+    if not padded.exists() or cached.get('protected_sha256') != digest(padded) or cached.get('audio_sha256') != digest(path):
         run(['ffmpeg', '-v', 'error', '-y', '-i', str(path), '-af',
              'adelay=120:all=1,apad=pad_dur=0.10', '-ar', '48000', '-ac', '1',
              '-c:a', 'pcm_s16le', str(padded)])
+    atomic_json(meta_path, {'key':key,'audio_sha256':digest(path),'protected_sha256':digest(padded),'narrator':scene_voice_metadata(scene,entry)})
     path = padded
     seconds = duration(path)
-    if os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1':
+    if not natural_timing and os.getenv('ZENTR_VISUAL_QUALITY_GATE', '1') == '1':
         if seconds > NARRATION_TARGET_SECONDS * 1.08:
             raise Hold('Visual quality gate: a shot exceeds 5.5 seconds; shorten the scene before footage review')
         if seconds > NARRATION_TARGET_SECONDS:
-            paced = path.with_name(scene['id'] + '.paced.mp3')
+            paced = path.with_name(scene['id'] + suffix + '.paced.mp3')
             run(['ffmpeg', '-v', 'error', '-y', '-i', str(path), '-af',
                  f'atempo={seconds / NARRATION_TARGET_SECONDS:.6f}', str(paced)])
             seconds = duration(paced)
@@ -1730,7 +1850,7 @@ def face_crop_focus(asset, sample_seconds=0):
     return ((x + w / 2) / gray.shape[1], (y + h * .75) / gray.shape[0])
 
 
-FRAMING_VERSION = 13
+FRAMING_VERSION = 14
 MAX_FOREGROUND_ZOOM = 1.25
 
 
@@ -1749,7 +1869,7 @@ def picture_geometry(video):
     return w, h, sar
 
 
-def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, label='framed', subject_focus=False, illustrative=False):
+def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, label='framed', subject_focus=False, illustrative=False, full_frame_backdrop=False):
     """Cap foreground zoom relative to aspect-fit. Background alone may cover/crop."""
     w, h, sar = picture_geometry(video)
     if crop:
@@ -1776,18 +1896,51 @@ def adaptive_framing(video, focus=(.5, .5), crop=None, *, conservative=False, la
     if mode == 'full_portrait':
         graph = prefix + ',' + fg_crop + f'[{label}]'
     else:
-        # A low-resolution blur is faster and avoids displaying distracting detail.
+        # Retry with all source pixels in the blurred backdrop rather than the
+        # center-cover crop. The foreground is not altered by this recovery.
+        backdrop = ('scale=270:480,boxblur=24:3,' if full_frame_backdrop else
+                    'scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=12:3,')
         graph = (prefix + ',split=2[back][frontsource];'
-                 '[back]scale=270:480:force_original_aspect_ratio=increase,'
-                 'crop=270:480,boxblur=12:3,scale=1080:1920,setsar=1[blur];'
+                 '[back]' + backdrop + 'scale=1080:1920,setsar=1[blur];'
                  '[frontsource]' + fg_crop + '[front];'
                  f'[blur][front]overlay=(W-w)/2:(H-h)/2:shortest=1,setsar=1[{label}]')
     meta = {'version': FRAMING_VERSION, 'mode': mode, 'foreground_width': fw,
             'foreground_height': fh, 'foreground_height_fraction': round(fh / 1920, 4),
             'zoom_relative_to_fit': round(zoom, 4),
             'visible_source_fraction': round(min(fw/sw, fh/sh), 4),
-            'source_active_dimensions': [w, h]}
+            'source_active_dimensions': [w, h],
+            'background_strategy': ('full_source_blur' if full_frame_backdrop else 'center_cover_blur') if mode=='adaptive_blurred_fill' else 'none'}
     return graph, meta
+
+
+def framing_candidates(video, focus=(.5,.5), crop=None, *, label='framed', subject_focus=False, illustrative=False):
+    """Bounded source-derived choices; never alter the pixel-level delivery gate."""
+    seen=set()
+    for conservative, full_frame_backdrop in ((False,False),(False,True),(True,False),(True,True)):
+        graph,meta=adaptive_framing(video,focus,crop,conservative=conservative,label=label,subject_focus=subject_focus,illustrative=illustrative,full_frame_backdrop=full_frame_backdrop)
+        if graph not in seen:
+            seen.add(graph); yield graph,meta
+
+
+def check_framing_samples(raw):
+    size=90*160
+    if len(raw)<size:
+        raise FramingHold('Framing gate: no decoded sample frames')
+    previous=set()
+    for offset in range(0,len(raw)-size+1,size):
+        current=set(matte_axes(raw[offset:offset+size]))
+        if previous & current:
+            raise FramingHold('Framing gate: persistent black matte; rerender or replace footage')
+        previous=current
+    return len(raw)//size
+
+
+def framing_preview(source, graph, seconds, offset=0., *, label='framed', extra_inputs=()):
+    """Check the proposed real-frame composition at 2 Hz before full encode."""
+    raw=run(['ffmpeg','-v','error','-ss',str(offset),'-i',str(source),*extra_inputs,'-t',str(seconds),
+             '-filter_complex_threads','2','-filter_complex',graph+f';[{label}]fps=2,scale=90:160,format=gray[preview]',
+             '-map','[preview]','-an','-f','rawvideo','-'],timeout=90)
+    return check_framing_samples(raw)
 
 
 def matte_axes(frame, width=90, height=160):
@@ -1829,16 +1982,8 @@ def framing_quality(path):
         raise FramingHold('Framing gate: non-square pixels or rotated display')
     raw = run(['ffmpeg', '-v', 'error', '-i', str(path), '-an', '-vf',
                'fps=2,scale=90:160,format=gray', '-f', 'rawvideo', '-'], timeout=120)
-    size = 90 * 160
-    if len(raw) < size:
-        raise FramingHold('Framing gate: no decoded sample frames')
-    previous = set()
-    for offset in range(0, len(raw)-size+1, size):
-        current = set(matte_axes(raw[offset:offset+size]))
-        if previous & current:
-            raise FramingHold('Framing gate: persistent black matte; rerender or replace footage')
-        previous = current
-    return {'version': FRAMING_VERSION, 'sampled_frames': len(raw)//size,
+    sampled_frames=check_framing_samples(raw)
+    return {'version': FRAMING_VERSION, 'sampled_frames': sampled_frames,
             'square_pixels': True, 'display_aspect_ratio': '9:16', 'matte_check': 'passed'}
 
 
@@ -1994,12 +2139,17 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             focus = (max(0, min(1, (focus[0]*vw-bx)/bw)), max(0, min(1, (focus[1]*vh-by)/bh)))
         # Photos already composed into portrait clips must not be reframed again.
         visual_input = (['-loop', '1', '-framerate', '30'] if is_photo else ['-ss', str(offset)])
-        for conservative in (False, True):
-            frame_graph, frame_meta = adaptive_framing(video_info, focus, border, conservative=conservative, illustrative=bool(metadata.get('illustrative')))
+        framing_error=None
+        for frame_graph, frame_meta in framing_candidates(video_info, focus, border, illustrative=bool(metadata.get('illustrative'))):
             graph = (frame_graph +
                      ';[2:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                      '[framed][brand]overlay=72:130:repeatlast=1[marked];'
                      f'[marked]fps=30,setsar=1,subtitles={sub.as_posix()},format=yuv420p[v]')
+            if not is_photo:
+                try:
+                    framing_preview(asset,graph.replace('[2:v]','[1:v]'),seconds,offset,label='v',extra_inputs=('-i',str(watermark)))
+                except FramingHold as exc:
+                    framing_error=exc; continue
             run(['ffmpeg', '-v', 'error', '-y', *visual_input, '-i', str(asset), '-i', str(audio), '-i', str(watermark),
                  '-filter_complex_threads', '2', '-filter_complex', graph, '-map', '[v]', '-map', '1:a:0', '-t', f'{seconds:.3f}',
                  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-ar', '48000',
@@ -2007,10 +2157,10 @@ def render(plan, entry, folder, budget, target, *, sparse=False):
             try:
                 framing_quality(out)
                 break
-            except FramingHold:
-                out.unlink(missing_ok=True)
-                if conservative:
-                    raise
+            except FramingHold as exc:
+                out.unlink(missing_ok=True); framing_error=exc
+        else:
+            raise framing_error or FramingHold('No viable real-source composition')
         metadata['framing'] = frame_meta
         meta = {'scene_key': scene_key, 'duration': seconds, 'asset': metadata, 'render_sha256': digest(out)}
         atomic_json(meta_path, meta)
@@ -2297,7 +2447,7 @@ def process(entry, budget, target):
         atomic_json(critique_path, critique)
     require_primary_footage(plan, entry)
     try:
-        result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
+        result, quality, assets = with_consistent_narrator(lambda: render(plan, entry, folder, budget, target, sparse=True))
     except TimingHold as exc:
         timing_path = folder / 'timing-repair-v1.json'
         timing = load(timing_path, {})
@@ -2333,7 +2483,7 @@ def process(entry, budget, target):
         atomic_json(critique_path, critique)
         timing['applied'] = True
         atomic_json(timing_path, timing)
-        result, quality, assets = render(plan, entry, folder, budget, target, sparse=True)
+        result, quality, assets = with_consistent_narrator(lambda: render(plan, entry, folder, budget, target, sparse=True))
     import soundtrack
     music = soundtrack.decision(entry, api=__import__(__name__), description=plan.get('title', '') + ' ' + plan.get('description', ''))
     music = soundtrack.mix_if_authorized(result, entry, music, api=__import__(__name__), target=target)
@@ -2387,6 +2537,8 @@ def report(state, warnings):
     run = state.get('last_run', {})
     lines += ['', 'Gemini request attempts this run: ' + str(run.get('gemini_request_attempts', 0)),
               'Gemini Puck TTS request attempts this run: ' + str(run.get('gemini_tts_request_attempts', 0)),
+              'Free Andrew TTS request attempts this run: ' + str(run.get('edge_tts_request_attempts', 0)),
+              'Offline TTS synthesis attempts this run: ' + str(run.get('local_tts_attempts', 0)),
               'Daily request counters: ' + json.dumps(state.get('budget', {}))]
     if 'viral_radar' in state or 'trend_source_queries' in state:
         lines.append('Viral Radar: ' + json.dumps({
@@ -3763,7 +3915,12 @@ def main():
     parser.add_argument('--record-approval', nargs=3, metavar=('JOB_ID', 'SHA256', 'ARTIFACT_DIR'))
     args = parser.parse_args()
     if args.doctor:
-        print(json.dumps({'ffmpeg': bool(shutil.which('ffmpeg')), 'ffprobe': bool(shutil.which('ffprobe')),
+        import importlib.util
+        import ssl
+        tls = ssl.create_default_context()
+        print(json.dumps({'edge_tts_module_present': importlib.util.find_spec('edge_tts') is not None,
+                          'tls_certificate_verification': tls.verify_mode == ssl.CERT_REQUIRED and tls.check_hostname,
+                          'ffmpeg': bool(shutil.which('ffmpeg')), 'ffprobe': bool(shutil.which('ffprobe')),
                           'gemini_key_present': bool(os.getenv('GEMINI_API_KEY')),
                           'gemini_tts_key_present': bool(os.getenv('GEMINI_TTS_API_KEY') or os.getenv('GEMINI_API_KEY')),
                           'youtube_key_present': bool(os.getenv('YOUTUBE_API_KEY')),
@@ -3799,6 +3956,8 @@ def main():
             warnings = produce_supplied_gameplay(state, budget, title, footage)
             state['last_run']['gemini_request_attempts'] = budget.run_counts['ai']
             state['last_run']['gemini_tts_request_attempts'] = budget.run_counts['tts']
+            state['last_run']['edge_tts_request_attempts'] = budget.run_counts['edge_tts']
+            state['last_run']['local_tts_attempts'] = budget.run_counts['local_tts']
             atomic_json(STATE / 'queue.json', state)
             report(state, warnings)
             return 0 if state['last_run']['completed'] else 2
@@ -3818,6 +3977,16 @@ def main():
             official_media.refresh(state, __import__(__name__), warnings)
             import publisher_press
             publisher_press.refresh(state, __import__(__name__), warnings)
+            import film_press_inventory
+            try:
+                film_press_inventory.refresh(state, __import__(__name__), warnings)
+            except (Hold, Wait, ValueError, TypeError, OSError):
+                warnings.append('Film press research inventory unavailable')
+            import peertube_inventory
+            try:
+                peertube_inventory.refresh(state, __import__(__name__), warnings)
+            except (Hold, Wait, ValueError, TypeError, OSError):
+                warnings.append('PeerTube creator/movie research inventory unavailable')
             import nasa_hls
             cache=state.get('nasa_hls_inventory',{})
             if time.time()-cache.get('checked_at',0)>=1800:
@@ -3928,6 +4097,8 @@ def main():
         finally:
             state.setdefault('last_run', {})['gemini_request_attempts'] = budget.run_counts['ai']
             state['last_run']['gemini_tts_request_attempts'] = budget.run_counts['tts']
+            state['last_run']['edge_tts_request_attempts'] = budget.run_counts['edge_tts']
+            state['last_run']['local_tts_attempts'] = budget.run_counts['local_tts']
             atomic_json(STATE / 'queue.json', state)
             report(state, warnings)
             prune_resumable_media(state)

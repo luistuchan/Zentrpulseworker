@@ -1,5 +1,5 @@
 # Bounded major version; online voice service can change independently.
-edge-tts>=7.2.3,<8
+edge-tts>=7.4.3,<8
 # Explicit API pin: older releases use a different decoder entry point.
 googlenewsdecoder==0.2.2
 yt-dlp>=2026.1.1,<2027

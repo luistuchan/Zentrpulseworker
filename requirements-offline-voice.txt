@@ -1,0 +1,4 @@
+# Optional only when a selected offline fallback voice is approved.
+# No provider credentials, inference API, or paid fallback.
+kokoro-onnx==0.6.1
+soundfile==0.14.0

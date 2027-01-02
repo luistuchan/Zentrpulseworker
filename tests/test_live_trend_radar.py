@@ -135,6 +135,8 @@ class LiveRadarTests(unittest.TestCase):
                  patch.object(w, 'discover', return_value=([], [])), \
                  patch.object(official_media, 'discover', return_value=[]) as official, \
                  patch('publisher_press.discover', return_value={'sources':[],'blockers':[],'research_only':True,'render_eligible_count':0}), \
+                 patch('peertube_inventory.discover', return_value={'sources':[],'rejected':[],'research_only':True,'render_eligible_count':0}) as pt, \
+                 patch('film_press_inventory.discover', return_value={'sources':[],'checks':[],'research_only':True,'render_eligible_count':0}) as fp, \
                  patch.object(clipper, 'youtube_trend_leads', return_value=[current]) as radar, \
                  patch.object(w, 'run_production_routes', side_effect=production), \
                  patch.dict(sys.modules, {w.__name__: w}), \
@@ -143,6 +145,10 @@ class LiveRadarTests(unittest.TestCase):
                 self.assertEqual(w.main(), 2)
             radar.assert_called_once()
             official.assert_called_once()
+            pt.assert_called_once()
+            fp.assert_called_once()
+            self.assertTrue((root/'output'/'research'/'film-press-inventory.json').is_file())
+            self.assertTrue((root/'output'/'research'/'peertube-inventory.json').is_file())
             self.assertTrue((root/'output'/'research'/'official-media-inventory.json').is_file())
             report = json.loads((root/'output'/'research'/'viral-radar.json').read_text())
             self.assertTrue(report['research_only'])

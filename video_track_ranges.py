@@ -16,9 +16,10 @@ from fractions import Fraction
 from bisect import bisect_left
 from concurrent.futures import ThreadPoolExecutor
 
-MAX_FILE=600_000_000
+MAX_FILE=1_000_000_000
 MAX_METADATA=4_000_000
 MAX_RANGES=180
+SPORT_MAX_RANGES=384
 MAX_BYTES=100_000_000
 
 class RangeError(ValueError): pass
@@ -36,14 +37,46 @@ def sha(b):return hashlib.sha256(b).hexdigest()
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):raise RangeError('Range redirect not permitted')
 
+def safe_sports_mp4(url):
+    return re.fullmatch(r'https://d34w7g4gy10iej\.cloudfront\.net/video/2612/(?:DOD_112219090/DOD_112219090|DOD_112187038/DOD_112187038)\.mp4',url) is not None
+
 class HttpRange:
     """Exact 206 identity response, stable strong ETag and total size."""
     def __init__(self,url,api):
         import publisher_press
-        require(publisher_press.safe_direct_mov(url),'Unapproved publisher MOV URL')
+        require(publisher_press.safe_direct_mov(url) or safe_sports_mp4(url),'Unapproved publisher MOV URL')
         api.public_url(url)
         self.url=url;self.etag=None;self.total=None
         self.opener=urllib.request.build_opener(NoRedirect())
+    def multi(self, groups):
+        require(safe_sports_mp4(self.url) and self.etag and self.total and 1<=len(groups)<=32)
+        require(all(0<=a<b<=self.total for a,b in groups) and all(b<=c for (a,b),(c,d) in zip(groups,groups[1:])))
+        headers={'Range':'bytes='+','.join(f'{a}-{b-1}' for a,b in groups),'Accept-Encoding':'identity','If-Match':self.etag,'User-Agent':'ZENTR Pulse verified source provenance'}
+        req=urllib.request.Request(self.url,headers=headers)
+        if len(groups)==1:
+            a,b=groups[0];return [(a,b,self(a,b-1))]
+        with self.opener.open(req,timeout=35) as res:
+            require(res.status==206 and res.geturl()==self.url and res.headers.get('ETag')==self.etag and res.headers.get('Content-Encoding','identity')=='identity')
+            m=re.fullmatch(r'multipart/byteranges;\s*boundary="?([A-Za-z0-9._:-]{1,100})"?',res.headers.get('Content-Type',''),re.I)
+            require(m is not None,'No strict multipart response')
+            boundary=b'--'+m.group(1).encode()
+            out=[];line=res.readline(256)
+            if line==b'\r\n': line=res.readline(256)
+            for a,b in groups:
+                require(line.rstrip(b'\r\n')==boundary,'Missing exact multipart delimiter')
+                h={}
+                for _ in range(12):
+                    line=res.readline(512)
+                    if line==b'\r\n':break
+                    require(b':' in line and line.endswith(b'\r\n'))
+                    k,val=line.decode('ascii').strip().split(':',1);require(k.lower() not in h);h[k.lower()]=val.strip()
+                else:raise RangeError('Multipart headers exceeded bound')
+                require(h.get('content-range')==f'bytes {a}-{b-1}/{self.total}' and h.get('content-type','').split(';')[0] in ('video/mp4','application/octet-stream','binary/octet-stream') and h.get('content-encoding','identity')=='identity','Unexpected multipart range')
+                raw=res.read(b-a);require(len(raw)==b-a)
+                out.append((a,b,raw));require(res.read(2)==b'\r\n')
+                line=res.readline(256)
+            require(line.rstrip(b'\r\n')==boundary+b'--','Unexpected multipart tail')
+            return out
     def __call__(self,start,end):
         require(0<=start<=end<MAX_FILE and end-start+1<=MAX_BYTES)
         h={'Range':f'bytes={start}-{end}','Accept-Encoding':'identity','User-Agent':'ZENTR Pulse source provenance check'}
@@ -125,8 +158,11 @@ def sample_map(trak,mdat_start,mdat_end):
         require(codec==b'avc1','Only unencrypted AVC video supported')
         require(len(description)>=78 and u32(description,4)&65535==1)
         extensions=description[78:]
-        if extensions.endswith(b'\x00'*4): extensions=extensions[:-4]  # QuickTime zero terminator
-        require(len(one(extensions,b'avcC'))>=7)
+        try: extensions_parsed=boxes(extensions)
+        except RangeError:
+            require(extensions.endswith(b'\x00'*4));extensions_parsed=boxes(extensions[:-4])
+        configs=[p for t,p in extensions_parsed if t==b'avcC']
+        require(len(configs)==1 and len(configs[0])>=7)
     out=[];i=0;definition=0
     for k,offset in enumerate(offsets,1):
         if definition+1<len(defs) and defs[definition+1][0]==k:definition+=1
@@ -159,11 +195,15 @@ def inspect(fetch,*,expected_sha=None,expected_etag=None,expected_size=None):
             require(moov is None and n<=MAX_METADATA)
             moov=fetch(pos,pos+n-1);metadata_offset=pos
         else:
-            require(t in (b'wide',b'free',b'skip'))
+            require(t in (b'wide',b'free',b'skip',b'uuid'))
+            if t==b'uuid':
+                require(hlen==8 and n>=24);h=struct.pack('>I4s',n,b'free')
             header_blobs.append((pos,h))
         pos+=n
         if pos==fetch.total:break
-    require(pos==fetch.total and mdat and moov and metadata_offset>=mdat[1],'Unsupported MOV layout; require single mdat followed by moov')
+    require(pos==fetch.total and mdat and moov and (metadata_offset>=mdat[1] or metadata_offset+len(moov)<=mdat[0]),'Unsupported MP4 layout')
+    sports=bool(isinstance(fetch,HttpRange) and safe_sports_mp4(fetch.url))
+    require(fetch.total<= (MAX_FILE if sports else 600_000_000),'Source exceeds publisher bound')
     if expected_sha:require(sha(moov)==expected_sha,'Source metadata changed')
     if expected_etag:require(fetch.etag==expected_etag,'Source ETag changed')
     if expected_size:require(fetch.total==expected_size,'Source length changed')
@@ -184,8 +224,8 @@ def inspect(fetch,*,expected_sha=None,expected_etag=None,expected_size=None):
     keys=[k[0] for k in table(one(v[2],b'stss'),4)]
     require(keys[0]==1 and all(1<=x<=len(v[1]) for x in keys) and keys==sorted(set(keys)))
     return {'moov_sha256':sha(moov),'etag':fetch.etag,'total':fetch.total,'headers':header_blobs,
-            'moov_offset':metadata_offset,'video_only_moov':clean_moov,'samples':v[1],'keys':keys,'fps':fps,
-            'duration':len(v[1])/float(fps),'video_packets_only':True,'original_tracks':[x[0].decode() for x in mapped]}
+            'moov_offset':metadata_offset,'moov_size':len(moov),'video_only_moov':clean_moov,'samples':v[1],'keys':keys,'fps':fps,
+            'duration':len(v[1])/float(fps),'max_ranges':SPORT_MAX_RANGES if sports else MAX_RANGES,'video_packets_only':True,'original_tracks':[x[0].decode() for x in mapped]}
 
 def planned_ranges(source,start,end):
     require(0<=start<end<=source['duration'] and 1.5<=end-start<=8)
@@ -200,7 +240,7 @@ def planned_ranges(source,start,end):
     for a,b in sorted(selected):
         if groups and a==groups[-1][1]:groups[-1]=(groups[-1][0],b)
         else:groups.append((a,b))
-    require(len(groups)<=MAX_RANGES and sum(b-a for a,b in groups)<=MAX_BYTES)
+    require(len(groups)<=source.get('max_ranges',MAX_RANGES) and sum(b-a for a,b in groups)<=MAX_BYTES)
     return groups
 
 def stage(source,fetch,start,end,dest,api):
@@ -212,13 +252,23 @@ def stage(source,fetch,start,end,dest,api):
             for offset,blob in source['headers']:
                 f.seek(offset);f.write(blob)
             f.seek(source['moov_offset']);f.write(source['video_only_moov'])
+            if source['moov_offset']<source['samples'][0][0]:
+                padding=source['moov_size']-len(source['video_only_moov'])
+                require(padding>=8);f.write(struct.pack('>I4s',padding,b'free'))
             def receive(ab):
                 a,b=ab;raw=fetch(a,b-1)
                 require(len(raw)==b-a)
                 return a,b,raw
-            with ThreadPoolExecutor(max_workers=4) as pool:
-                for a,b,raw in pool.map(receive,groups):
-                    f.seek(a);f.write(raw);proof.append({'start':a,'end_exclusive':b,'sha256':sha(raw)})
+            if isinstance(fetch,HttpRange) and safe_sports_mp4(fetch.url):
+                require(len(groups)<=SPORT_MAX_RANGES)
+                for i in range(0,len(groups),32):
+                    for a,b,raw in fetch.multi(groups[i:i+32]):
+                        f.seek(a);f.write(raw);proof.append({'start':a,'end_exclusive':b,'sha256':sha(raw)})
+            else:
+                with ThreadPoolExecutor(max_workers=4) as pool:
+                    for a,b,raw in pool.map(receive,groups):
+                        f.seek(a);f.write(raw);proof.append({'start':a,'end_exclusive':b,'sha256':sha(raw)})
+            if source['moov_offset']<source['samples'][0][0]: f.truncate(source['total'])
         require(fetch.etag==source['etag'] and fetch.total==source['total'],'Source changed mid-extraction')
         # Frame-accurate seek using the original MOV's timing, no audio track.
         api.run(['ffmpeg','-v','error','-xerror','-y','-ss',f'{start:.6f}','-i',str(sparse),

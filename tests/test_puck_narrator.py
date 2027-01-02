@@ -84,7 +84,8 @@ class PuckNarratorTests(unittest.TestCase):
             final_budget = w.Budget(persisted)
             with self.assertRaises(w.Wait):
                 asyncio.run(w.speech('Hi',out,'Puck',final_budget))
-            self.assertEqual(request.call_count,2)
+            self.assertEqual(request.call_count,1)
+            self.assertGreater(persisted["budget"]["tts_429_until"],0)
             self.assertFalse(out.exists())
 
     def test_cache_reuses_valid_puck_and_replaces_legacy_or_tampered(self):

@@ -1386,7 +1386,7 @@ def prepend_editorial_intro(source, start, end, intro, folder, output, api, targ
     verified = api.media_quality(partial, target)
     partial.replace(output)
     return verified, {**intro, 'seconds': seconds, 'source_audio_starts_at': seconds,
-                      'framing': framing, 'voice': api.DEFAULT_NARRATOR_VOICE, 'narrator': api.narrator_settings(), 'status': 'passed'}
+                      'framing': framing, 'voice': api.narrator_settings()['voice'], 'narrator': api.narrator_settings(), 'status': 'passed'}
 
 
 def editorial_highlight(words, target, api, feedback, budget, folder, source_hash, *, entertainment_first=False):
@@ -1506,7 +1506,7 @@ def process(entry, target, *, api, feedback=(), budget=None):
             # No repeated TTS setup: the actual voice already hooks the viewer.
             final_quality = api.media_quality(output, target)
         else:
-            final_quality, editorial = prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer, budget=budget)
+            final_quality, editorial = api.with_consistent_narrator(lambda: prepend_editorial_intro(source, start, end, intro, folder, output, api, target, opening_shot=shots[0], disclaimer=disclaimer, budget=budget))
     except Exception:
         output.unlink(missing_ok=True)
         raise

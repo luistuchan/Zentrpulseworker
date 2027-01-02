@@ -304,6 +304,9 @@ def scene_audio_filter(mode):
 
 
 def render_verified(entry, record, source, folder, target, *, api, budget=None):
+    return api.with_consistent_narrator(lambda: _render_verified(entry,record,source,folder,target,api=api,budget=budget))
+
+def _render_verified(entry, record, source, folder, target, *, api, budget=None):
     """Common renderer, usable for an offline smoke test of the exact source."""
     record = validate_recipe(record,api)
     if api.digest(source) != record['source_sha256']:
@@ -442,7 +445,7 @@ def render_verified(entry, record, source, folder, target, *, api, budget=None):
     quality.update(opening_title=record.get('opening_title'),scene_framing=framing,scene_seconds=[round(n,3) for _,n in timings],source_pixel_differences=pixel_differences,
                    natural_narration_seconds=round(target_duration,3),duration_window=record['duration_window'],
                    audio_modes=modes,original_audio_seconds=round(sum(n for (_,n),mode in zip(timings,modes) if mode=='original'),3),
-                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual setup and intentionally silent original film action; no soundtrack' if silent_film else 'factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=api.DEFAULT_NARRATOR_VOICE if 'narration' in modes else None,
+                   exact_source_footage=True,brand_watermark='ZENTR Pulse supplied logo, 112px, 30% opacity',caption_timing='scene narration estimated; source speech timestamped and corroborated' if 'original' in modes else 'scene narration; estimated word timing',audio_edit='factual setup and intentionally silent original film action; no soundtrack' if silent_film else 'factual short setup then original source speech; no music' if 'original' in modes else 'silent original source; factual narration; no music',narrator_voice=api.narrator_settings()['voice'] if 'narration' in modes else None,
                    narrator=api.narrator_settings() if 'narration' in modes else {'provider':'none','voice':None})
     partial.replace(out)
     review={'schema_version':3,'job_id':entry['id'],'status':'REVIEW_REQUIRED','content_type':CONTENT_TYPE,'editorial_category':record['curated_category'],
