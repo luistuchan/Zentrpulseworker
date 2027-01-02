@@ -9,7 +9,7 @@ import os
 import re
 from pathlib import Path
 
-VERSION=1
+VERSION=2
 CHECKS=('hook','subject_and_framing','story_progression','ending_payoff','pacing','audio_delivery','viewer_interest')
 GUIDANCE={
     'hook':'Open on the real event and explain its stake in the first two seconds.',
@@ -58,7 +58,26 @@ def verdict_valid(result, seconds):
     return keys=={key for key in CHECKS if result[key] is False}
 
 
+def rejected_package(review):
+    # The owner rejected the exact delivered music app demo and Michael voice.
+    # Keep a deterministic veto; the model previously gave this clip a false pass.
+    if not isinstance(review,dict):
+        return True
+    q=review.get('quality',{})
+    if not isinstance(q,dict):
+        return True
+    narrator=q.get('narrator') or {}
+    assets=q.get('assets') or []
+    if not isinstance(narrator,dict) or not isinstance(assets,list):
+        return True
+    if review.get('job_id')=='662c1cf51981da14' or narrator.get('voice')=='am_michael':
+        return True
+    return any('vibralizer.com/assets/loops/' in str(a.get('url') or '')
+               for a in assets if isinstance(a,dict))
+
 def verified(review):
+    if rejected_package(review):
+        return False
     try:
         p=review['final_editor_review']
         return (p.get('version')==VERSION and p.get('video_sha256')==review['video_sha256']
@@ -75,6 +94,8 @@ def review_export(job,review_path,video,budget,api):
     if os.getenv('PULSE_FINAL_EDITOR_REQUIRED','0')!='1':
         return
     review=api.load(review_path,{})
+    if rejected_package(review):
+        raise api.Hold('Owner rejected this source or narrator; no further review or delivery')
     sha=api.digest(video)
     if sha!=review.get('video_sha256'):
         raise api.Hold('Final editor review requires matching encoded MP4')
@@ -86,7 +107,7 @@ def review_export(job,review_path,video,budget,api):
     if not 10<=secs<=45:
         raise api.Hold('Final editor requires a complete short-form export')
     folder=api.WORK/job['id'];folder.mkdir(parents=True,exist_ok=True)
-    cache=folder/('final-editor-v1-'+sha+'.json')
+    cache=folder/(f'final-editor-v{VERSION}-'+sha+'.json')
     prior=api.load(cache,{})
     if prior.get('video_sha256')==sha and prior.get('version')==VERSION and verdict_valid(prior.get('result'),secs):
         proof=prior
@@ -113,7 +134,11 @@ def review_export(job,review_path,video,budget,api):
                 'audio_delivery (intelligible, natural and complete delivery; narration should not sound mechanical, clipped or rushed; original speech stays audible); '
                 'viewer_interest (something surprising, funny, important or emotionally interesting to a short-form viewer rather than routine or trivia). '
                 'Require depth: the next beat reveals the reason, what changed, or an unexpected consequence and the ending answers the opening. '
-                'For music a story about a creative choice, process or relevant industry issue is meaningful; merely replaying a song is not. '
+                'Reject a music clip that is only a waveform, spectrogram, abstract animation, visualizer, product/app demo or generic graphics under narrated facts. '
+                'The real performer, creator, interview, meaningful creative action, or concrete event must visibly carry the story; do not mistake changing patterns for a story. '
+                'Reject any cut-off or unreadable headline or caption (subject_and_framing=false). A headline extending off-screen is not acceptable even if narration is clear. '
+                'Judge whether an unfamiliar Gen Z viewer would actually stop and watch; reject promotional or routine explanatory footage without a compelling real moment. '
+                'For music a story about a creative choice, process or relevant industry issue is meaningful only with corresponding visible source evidence; merely replaying a song is not. '
                 'Apply this same depth and payoff test across sports, creators, movies, culture, news and science. '
                 'For each false check include a specific observed timestamp, problem and concrete repair. If unsure mark false rather than claiming proof. '
                 'Do not demand fast cuts when a funny or compelling continuous speaker moment works. Do not change a working caption design. '

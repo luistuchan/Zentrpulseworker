@@ -1,0 +1,32 @@
+name: Pulse Editorial Source Research
+on:
+  push:
+    branches: [pulse-editorial-repair-20270102]
+permissions:
+  contents: read
+jobs:
+  source-research:
+    if: ${{ github.ref == 'refs/heads/pulse-editorial-repair-20270102' && github.event.before == '09d58a4216f24446c3bd82c9659c041a6b0468fd' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify free public repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" = PUBLIC
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Ensure free media tools
+        run: bash scripts/ensure-media-tools.sh
+      - name: Check exact press rights and sample video-only footage
+        run: python scripts/review_good_riddance_source.py
+      - name: Save source research for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: culture-good-riddance-source-research
+          path: source-research/
+          if-no-files-found: warn
+          retention-days: 7

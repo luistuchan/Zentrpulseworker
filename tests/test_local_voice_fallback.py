@@ -12,12 +12,12 @@ import local_voice
 
 class LocalVoiceFallbackTests(unittest.TestCase):
     def test_explicit_local_selection_restarts_whole_candidate_and_preserves_puck(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), patch.dict(os.environ, {'PULSE_OFFLINE_TTS_VOICE':'am_michael','PULSE_OFFLINE_TTS_MODEL_DIR':tmp,'FREE_TIER_CONFIRMED':'1','GEMINI_API_KEY':'x','GEMINI_TTS_API_KEY':''}), patch.object(w, 'json_http', side_effect=w.Wait('HTTP 429')):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(w, 'STATE', Path(tmp)), patch.dict(os.environ, {'PULSE_OFFLINE_TTS_VOICE':'am_puck','PULSE_OFFLINE_TTS_MODEL_DIR':tmp,'FREE_TIER_CONFIRMED':'1','GEMINI_API_KEY':'x','GEMINI_TTS_API_KEY':''}), patch.object(w, 'json_http', side_effect=w.Wait('HTTP 429')):
             folder=Path(tmp)
             budget=w.Budget({})
             attempts=[]
             def offline(text, path, voice, b):
-                self.assertEqual(voice,'am_michael')
+                self.assertEqual(voice,'am_puck')
                 self.assertTrue(b.take('local_tts'))
                 path.write_bytes(wav_fixture())
             def draft():
@@ -25,17 +25,27 @@ class LocalVoiceFallbackTests(unittest.TestCase):
                 return [w.narration({'id':i,'narration':'Exact spoken words.'},folder,{},budget)[0] for i in ('one','two')]
             with patch.object(w,'offline_speech',side_effect=offline),patch.object(w,'edge_speech') as edge:
                 paths=w.with_consistent_narrator(draft)
-                self.assertEqual(attempts,['Puck','am_michael'])
+                self.assertEqual(attempts,['Puck','am_puck'])
                 self.assertEqual(w.narrator_settings()['voice'],'Puck')
-                self.assertTrue(all('-offline-am_michael' in p.name for p in paths))
+                self.assertTrue(all('-offline-am_puck' in p.name for p in paths))
                 self.assertEqual(budget.counts['local_tts'],2)
-                meta=json.loads((folder/'one-offline-am_michael.audio.json').read_text())
+                meta=json.loads((folder/'one-offline-am_puck.audio.json').read_text())
                 self.assertEqual(meta['narrator']['provider'],'Kokoro offline')
                 self.assertEqual(meta['narrator']['model_sha256'],local_voice.MODEL_SHA256)
                 self.assertEqual(meta['protected_sha256'],w.digest(paths[0]))
                 edge.assert_not_called()
                 w.with_consistent_narrator(draft)
                 self.assertEqual(budget.counts['local_tts'],2)
+
+    def test_owner_rejected_michael_fails_closed(self):
+        with patch.dict(os.environ, {'PULSE_OFFLINE_TTS_VOICE':'am_michael'}):
+            def quota(): raise w.NarrationQuota('confirmed quota')
+            with patch.object(w,'offline_speech') as local, patch.object(w,'edge_speech') as edge:
+                with self.assertRaisesRegex(w.Hold,'Owner rejected Michael'):
+                    w.with_consistent_narrator(quota)
+                local.assert_not_called()
+                edge.assert_not_called()
+            self.assertEqual(w.narrator_settings()['voice'],'Puck')
 
     def test_unknown_voice_or_missing_artifacts_fail_closed(self):
         with patch.dict(os.environ, {'PULSE_OFFLINE_TTS_VOICE':'unknown'}):

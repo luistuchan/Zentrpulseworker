@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 import action_story
+import safe_overlay
 
 PROVIDER = 'Verified first-party press kit'
 CONTENT_TYPE = 'verified_press_story'
@@ -81,6 +82,8 @@ def verify_recipe(media, api):
     r=record_for(media)
     if not r or r['provider']!=PROVIDER or r.get('editorial_veto'):
         raise api.Hold('Press story requires exact independently reviewed publisher recipe')
+    if r.get('visualizer_source') is True or r.get('source_group') == 'vibralizer-current-release-dec2026':
+        raise api.Hold('Editorial veto: owner rejected demo-only abstract visualizer story; do not render or fetch it again')
     assets=r['assets']; by_id={a['id']:a for a in assets}
     try:
         require(r['source_sha256']==bundle_hash(assets) and len(assets)==len(by_id)==len(r['scenes']))
@@ -363,11 +366,12 @@ def _render_verified(entry,r,files,folder,target,*,api,budget=None,proofs=None):
         samples=[action_story.signature(source,scene['start']+t,api) for t in (.1,span/2,span-.1)]
         frames.append(samples[1]); source_motion[sid]=[round(sum(abs(a-b) for a,b in zip(x,y))/len(x),2) for x,y in zip(samples,samples[1:])]
         subs=folder/(sid+'.ass');api.captions(scene['narration'],spoken,subs)
-        # Permanent simulation label; factual hook from first frame.
+        # Place source context below a fitted opening title; never clip text.
         with subs.open('a') as f:
-            f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(span)},Default,,0,0,0,,'+r'{\an8\pos(540,315)\fs39\bord3}'+r['context_label']+'\n')
             if sid==r['scenes'][0]['id']:
-                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3,span))},Default,,0,0,0,,'+r'{\an8\pos(540,240)\fs50\bord4}'+r['opening_title']+'\n')
+                f.write(safe_overlay.title_and_context(r['opening_title'],r['context_label'],api.ass_time(min(3,span)),api.ass_time(span),preferred=50))
+            else:
+                f.write(safe_overlay.event(r['context_label'],api.ass_time(span),y=315,preferred=39,border=3,max_lines=2)[0])
         video=source_video[scene['asset_id']]; focus=scene['focus']
         border=api.detect_letterbox(source,span,scene['start'])
         if border:

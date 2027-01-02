@@ -54,7 +54,7 @@ NARRATOR_SPEECH_STYLE = ("Natural conversational short-form narrator, grounded a
                         "the payoff, clear diction, relaxed pacing, no announcer voice.")
 NARRATOR_AUDIO_VERSION = 4
 EDGE_NARRATOR = "en-US-AndrewNeural"
-LOCAL_VOICES = frozenset(("am_michael", "am_puck", "am_fenrir"))
+LOCAL_VOICES = frozenset(("am_puck", "am_fenrir"))  # Michael explicitly rejected by owner Jan 2.
 _NARRATOR = ContextVar("pulse_narrator", default=DEFAULT_NARRATOR_VOICE)
 VISUAL_ONLY_SECONDS = 2.0
 EXACT_FOOTAGE_REPLAN_VERSION = 2
@@ -1038,6 +1038,8 @@ def with_consistent_narrator(callback):
             # Unset means the existing approved Andrew fallback; a local voice
             # is deliberately opt-in only after the owner auditions and approves it.
             selected = os.getenv('PULSE_OFFLINE_TTS_VOICE', '').strip()
+            if selected == 'am_michael':
+                raise Hold('Owner rejected Michael; no rejected voice or unapproved substitute')
             if selected and selected not in LOCAL_VOICES:
                 raise Hold('Unapproved offline narrator selection')
             _NARRATOR.set(selected or EDGE_NARRATOR)

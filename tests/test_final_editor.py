@@ -37,6 +37,15 @@ class FinalEditorTests(unittest.TestCase):
         proof['video_sha256']='a'*64;proof['result']=result(ending_payoff=False)
         self.assertFalse(f.verified(review))
 
+    def test_owner_rejected_package_never_delivered_even_with_model_pass(self):
+        for review in ({'job_id':'662c1cf51981da14','quality':{'duration_seconds':20}},
+                       {'job_id':'new','quality':{'duration_seconds':20,'narrator':{'voice':'am_michael'}}},
+                       {'job_id':'new','quality':{'duration_seconds':20,'assets':[{'url':'https://vibralizer.com/assets/loops/example.mp4'}]}}):
+            review['video_sha256']='a'*64
+            review['final_editor_review']={'version':f.VERSION,'method':'complete encoded video and audio proxy',
+                'video_sha256':'a'*64,'proxy_sha256':'b'*64,'pass':True,'result':result()}
+            self.assertFalse(f.verified(review))
+
     def test_actual_review_call_attaches_full_video_and_records_rejection(self):
         with TemporaryDirectory() as tmp, patch.dict(os.environ,{'PULSE_FINAL_EDITOR_REQUIRED':'1'}):
             root=Path(tmp);video=root/'video.mp4';video.write_bytes(b'video-fixture')

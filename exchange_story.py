@@ -3,6 +3,7 @@ import base64
 import hashlib
 import json
 import math
+import safe_overlay
 from pathlib import Path
 
 import clipper
@@ -111,7 +112,7 @@ def render_verified(entry,record,source,folder,target,*,api):
         clipper.caption_file(record['transcript_words'],s['start'],s['end'],subs,api,margin_v=420)
         if i==0:
             with subs.open('a') as f:
-                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,seconds))},Default,,0,0,0,,{{\\an8\\pos(540,285)\\fs48\\bord3}}{record["context"]}\n')
+                f.write(safe_overlay.event(record['context'],api.ass_time(min(3.,seconds)),y=240,preferred=48,border=3)[0])
         graph,meta=api.adaptive_framing(video,s['focus'],tuple(s['crop']),label='v',illustrative=True)
         graph+=(';[1:v]scale=112:-1,format=rgba,colorchannelmixer=aa=0.30[brand];'
                 '[v][brand]overlay=72:130:repeatlast=1[marked];'

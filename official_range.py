@@ -8,6 +8,7 @@ import base64
 import hashlib
 import json
 import math
+import safe_overlay
 import os
 from contextlib import contextmanager
 from pathlib import Path
@@ -392,10 +393,8 @@ def render_local(entry,r,source,folder,target,*,api):
     subs=folder/'range.ass'
     clipper.caption_file(r['transcript_words'],0,span,subs,api,margin_v=340)
     with subs.open('a') as f:
-        f.write(r'Dialogue: 1,0:00:00.00,0:00:04.25,Default,,0,0,0,,{\an8\pos(540,240)\fs56\bord4}'+r['context']+'\n')
-        f.write(r'Dialogue: 1,0:00:00.00,0:00:04.25,Default,,0,0,0,,{\an8\pos(540,315)\fs42\bord3}'+r['date_context']+'\n')
-        f.write(f'Dialogue: 1,{api.ass_time(span-4.18)},{api.ass_time(span)},Default,,0,0,0,,'
-                +r'{\an8\pos(540,240)\fs42\bord3}'+r['end_context']+'\n')
+        f.write(safe_overlay.title_and_context(r['context'],r['date_context'],'0:00:04.25',context_preferred=42))
+        f.write(safe_overlay.event(r['end_context'],api.ass_time(span),start=api.ass_time(span-4.18),preferred=42,border=3)[0])
     parts=[];pixel=[]
     for i,s in enumerate(r['shots']):
         w,h,x,y=s['crop'];part=folder/f'range-{i}.mp4'

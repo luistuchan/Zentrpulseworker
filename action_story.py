@@ -8,6 +8,7 @@ import base64
 import hashlib
 import json
 import math
+import safe_overlay
 import os
 from pathlib import Path
 
@@ -393,11 +394,10 @@ def _render_verified(entry, record, source, folder, target, *, api, budget=None)
             if not 4<=len(title.split())<=10 or len(title)>60 or any(c in title for c in '{}\n\r'):
                 raise api.Hold('Action opening needs a short, specific factual context title')
             with subs.open('a') as f:
-                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,'+r'{\an8\pos(540,240)\fs56\bord4}'+title+'\n')
-                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,'+r'{\an8\pos(540,315)\fs39\bord3}'+record['recorded_on']+' • ORIGINAL FOOTAGE\n')
+                f.write(safe_overlay.title_and_context(title,record['recorded_on']+' • ORIGINAL FOOTAGE',api.ass_time(min(3.,secs))))
         if silent_film and scene['id']==scenes[0]['id']:
             with subs.open('a') as f:
-                f.write(f'Dialogue: 1,0:00:00.00,{api.ass_time(min(3.,secs))},Default,,0,0,0,,{{\\an8\\pos(540,285)\\fs48\\bord3}}{record["context_title"]}\n')
+                f.write(safe_overlay.event(record['context_title'],api.ass_time(min(3.,secs)),y=240,preferred=48,border=3)[0])
         # These narrow A/B source ranges have been checked to show the exact
         # rescue. Preserve the actual subject with a modest tracking-free crop.
         border=tuple(scene['editorial_crop']) if archival and 'editorial_crop' in scene else api.detect_letterbox(source,secs,scene['start'])

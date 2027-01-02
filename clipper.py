@@ -23,6 +23,13 @@ GAMEPLAY = re.compile(r'\b(gameplay|gaming|speedruns?|esports?|walkthrough|let.s
 
 def editorial_allowed(entry):
     media = entry.get('media', {})
+    # Owner rejected this abstract music-demo route despite technical success.
+    # Do not let another discovery query, catalogue revision, or title disguise it.
+    if (media.get('editorial_veto') or media.get('visualizer_source') is True
+            or media.get('source_group') == 'vibralizer-current-release-dec2026'
+            or 'vibralizer.com/assets/loops/' in str(media.get('source_url') or '')
+            or entry.get('id') == '662c1cf51981da14'):
+        return False
     return not GAMEPLAY.search(' '.join(str(v or '') for v in (entry.get('title'), entry.get('discovery_query'), media.get('title'), media.get('description'))))
 
 

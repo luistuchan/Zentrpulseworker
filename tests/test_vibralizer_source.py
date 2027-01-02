@@ -70,28 +70,22 @@ class TestVibralizer(unittest.TestCase):
 if __name__=='__main__':unittest.main()
 
 class TestMusicWorkerIntegration(unittest.TestCase):
-    def test_reviewed_music_route_enters_correct_category(self):
+    def test_owner_rejected_visualizer_never_enters_music_production(self):
         import press_story as p
+        import clipper
         from test_worker import w
-        self.assertTrue(p.eligible(RECIPE))
-        self.assertTrue(p.staged(RECIPE))
-        self.assertEqual(w.local_editorial_category('',RECIPE),'music')
-        self.assertIsNone(w.local_fallback_rejection_reason(RECIPE))
+        self.assertFalse(p.eligible(RECIPE))
+        self.assertTrue(p.staged(RECIPE))  # Source proof is retained, not permission to render.
+        self.assertEqual(w.local_fallback_rejection_reason(RECIPE),'unverified_press_story')
+        self.assertFalse(clipper.editorial_allowed({'title':'Fresh music clip','media':RECIPE}))
+        self.assertFalse(clipper.editorial_allowed({'title':'Fresh music clip','media':{'source_url':RECIPE['source_url']}}))
 
-    def test_confirm_and_stage_use_verified_silent_source(self):
+    def test_rejected_story_does_not_fetch_or_stage_any_media(self):
         import press_story as p
-        from types import SimpleNamespace
         from test_worker import w
-        import tempfile
-        with tempfile.TemporaryDirectory() as tmp:
-            with mock.patch.object(w,'WORK',Path(tmp)), mock.patch.object(s,'confirm',return_value=RECIPE) as confirm, \
-                 mock.patch.object(s,'stage',side_effect=lambda a,path,api: {
-                     'video_only':True,'audio_bytes_fetched':False,'source_etag':a['etag'],
-                     'source_total_bytes':a['size_bytes'],'source_metadata_sha256':a['metadata_sha256'],
-                     'source_last_modified':a['last_modified'],'output_sha256':a['sha256']}) as stage, \
-                 mock.patch.object(p,'render_verified',return_value='verified') as render, \
-                 mock.patch.object(w,'http',side_effect=AssertionError('No generic full-media download')):
-                self.assertEqual(p.render({'media':RECIPE,'id':'music-fixture'},30,api=w),'verified')
-                confirm.assert_called_once()
-                self.assertEqual(stage.call_count,len(RECIPE['assets']))
-                self.assertEqual(len(render.call_args.kwargs['proofs']),len(RECIPE['assets']))
+        with mock.patch.object(s,'confirm') as confirm, mock.patch.object(s,'stage') as stage, mock.patch.object(w,'http') as http:
+            with self.assertRaises(w.Hold):
+                p.render({'media':RECIPE,'id':'music-fixture'},30,api=w)
+            confirm.assert_not_called()
+            stage.assert_not_called()
+            http.assert_not_called()
