@@ -1,6 +1,78 @@
 {
-  "note": "Text-only trend candidates checked Jan 1 (Tokchart US songs chart dated Jan 1; Endless US TikTok sample Jan 1 00:48 UTC; FypSpy sampled Reels Jan 1 01:14 UTC, region not specified; Chartex reported US YouTube Shorts chart dated Dec 30). Prior still-current candidates retain original observation/expiry; expired entries removed; seasonal New Year candidate expires Jan 1. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
+  "note": "Text-only trend candidates checked Jan 2 (Tokchart US songs chart dated Jan 2; Endless US TikTok sample Jan 2 06:48 UTC; FypSpy Reels Jan 1 21:34 UTC, region unspecified; latest Chartex US YouTube Shorts chart still Dec 30, no date advancement). New snapshot entries use actual chart dates; prior still-current candidates retain original observation/expiry; expired entries removed. Secondary sources, not platform approval. Fit labels are tentative editorial suggestions; verify legal account/region/placement music library availability before any use. No audio downloaded or embedded.",
   "tracks": [
+    {
+      "platform": "tiktok",
+      "title": "oh yeah?",
+      "artist": "Steve Lacy",
+      "fits": [
+        "comedy",
+        "city_night"
+      ],
+      "observed_on": "2027-01-02",
+      "expires_on": "2027-01-05",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Set Adrift On Memory Bliss",
+      "artist": "P.M. Dawn",
+      "fits": [
+        "nostalgia",
+        "city_night"
+      ],
+      "observed_on": "2027-01-02",
+      "expires_on": "2027-01-05",
+      "source_url": "https://tokchart.com/tiktok-trending-songs/united-states"
+    },
+    {
+      "platform": "instagram",
+      "title": "Back In Black",
+      "artist": "AC/DC",
+      "fits": [
+        "energy",
+        "reveal"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "instagram",
+      "title": "La Isla Bonita",
+      "artist": "Madonna",
+      "fits": [
+        "nostalgia",
+        "celebration"
+      ],
+      "observed_on": "2027-01-01",
+      "expires_on": "2027-01-04",
+      "source_url": "https://fypspy.com/en/trending-instagram-audio"
+    },
+    {
+      "platform": "youtube",
+      "title": "it’s like i’m not even here",
+      "artist": "mthu",
+      "fits": [
+        "suspense",
+        "reveal"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
+    {
+      "platform": "youtube",
+      "title": "Trumpets",
+      "artist": "Jason Derulo",
+      "fits": [
+        "comedy",
+        "celebration"
+      ],
+      "observed_on": "2026-12-30",
+      "expires_on": "2027-01-02",
+      "source_url": "https://chartex.com/charts/youtube-shorts/daily/united-states"
+    },
     {
       "platform": "tiktok",
       "title": "SIETE",
@@ -108,18 +180,6 @@
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
     },
     {
-      "platform": "instagram",
-      "title": "is it new years yet?",
-      "artist": "Sabrina Carpenter",
-      "fits": [
-        "holiday",
-        "celebration"
-      ],
-      "observed_on": "2026-12-31",
-      "expires_on": "2027-01-01",
-      "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
       "platform": "tiktok",
       "title": "Impostor Syndrome",
       "artist": "Sidney Gish",
@@ -164,53 +224,6 @@
       ],
       "observed_on": "2026-12-30",
       "expires_on": "2027-01-02",
-      "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Ve y Dile",
-      "artist": "Estilo Real",
-      "fits": [
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-29",
-      "expires_on": "2027-01-01",
-      "source_url": "https://endless.app/radar/tiktok/united-states/songs"
-    },
-    {
-      "platform": "tiktok",
-      "title": "Numbers",
-      "artist": "TEMPOREX",
-      "fits": [
-        "comedy",
-        "nostalgia"
-      ],
-      "observed_on": "2026-12-29",
-      "expires_on": "2027-01-01",
-      "source_url": "https://endless.app/radar/tiktok/united-states/songs"
-    },
-    {
-      "platform": "instagram",
-      "title": "BbY WOW",
-      "artist": "KAROL G, Judeline, rusowsky",
-      "fits": [
-        "energy",
-        "reveal"
-      ],
-      "observed_on": "2026-12-29",
-      "expires_on": "2027-01-01",
-      "source_url": "https://fypspy.com/en/trending-instagram-audio"
-    },
-    {
-      "platform": "instagram",
-      "title": "Love Me",
-      "artist": "JMSN",
-      "fits": [
-        "nostalgia",
-        "city_night"
-      ],
-      "observed_on": "2026-12-29",
-      "expires_on": "2027-01-01",
       "source_url": "https://fypspy.com/en/trending-instagram-audio"
     }
   ]
