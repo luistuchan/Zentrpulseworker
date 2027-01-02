@@ -1,12 +1,12 @@
 name: Pulse Editorial Source Research
 on:
   push:
-    branches: [pulse-culture-source-action-20270102]
+    branches: [pulse-boxing-source-20270102]
 permissions:
   contents: read
 jobs:
   source-research:
-    if: ${{ github.ref == 'refs/heads/pulse-culture-source-action-20270102' && github.event.before == 'cde983f3e6dd2e41d9e150c5844d8edc1dc7830d' && github.run_attempt == 1 }}
+    if: ${{ github.ref == 'refs/heads/pulse-boxing-source-20270102' && github.event.before == '30170dbda6ac829c6fba3b8f9f9c067875b572c3' && github.run_attempt == 1 }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -21,12 +21,12 @@ jobs:
       - name: Ensure free media tools
         run: bash scripts/ensure-media-tools.sh
       - name: Check exact press rights and sample video-only footage
-        run: python scripts/review_good_riddance_source.py
+        run: python scripts/review_boxing_source.py
       - name: Save source research for review
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: culture-good-riddance-source-research
+          name: sports-boxing-source-research
           path: source-research/
           if-no-files-found: warn
           retention-days: 7
