@@ -46853,10 +46853,10 @@
       "category": "local_fallback",
       "content_type": "verified_press_story",
       "editorial_category": "music",
-      "status": "HOLD",
-      "attempts": 3,
-      "last_attempt_at": "2027-01-02T08:48:16.621182+00:00",
-      "recovery_reason": "Press narration waveform: Service HTTP 429; no paid fallback attempted",
+      "status": "REVIEW_REQUIRED",
+      "attempts": 4,
+      "last_attempt_at": "2027-01-02T08:58:16.014480+00:00",
+      "recovery_reason": "Final speech integrity: missing or mismatched words at 4.66s; reject draft rather than deliver",
       "created_at": "2026-12-28T04:11:01.400407+00:00",
       "media": {
         "provider": "Verified first-party press kit",
@@ -47011,7 +47011,7 @@
               0.5,
               0.5
             ],
-            "narration": "In December it reached iPhones, where its microphone turns sound into moving art.",
+            "narration": "In December it reached iPhones, where its microphone turned sound into moving art.",
             "visual": "Actual Corona mode shifts luminous rings and arcs driven by live sound; official software demo, not concert footage.",
             "claim_id": "corona",
             "required_visible_through": 5.2,
@@ -47051,13 +47051,24 @@
         "rights_note": "Provider item-level reuse license; human review required"
       },
       "editorial_checked_version": 7,
-      "blocker": "Final speech integrity: missing or mismatched words at 4.66s; reject draft rather than deliver"
+      "video_sha256": "f309bd8ef6a613bbff3d6f30d12dca0963218c7e2394f132d9045044aff766ec",
+      "source_media_sha256": "0df938f6a8cd9520a2d067eea21162a839a19b61afbfd3467b3c98ccb4f88592",
+      "completed_at": "2027-01-02T09:00:27.687180+00:00",
+      "final_editor_feedback": {
+        "version": 1,
+        "video_sha256": "f309bd8ef6a613bbff3d6f30d12dca0963218c7e2394f132d9045044aff766ec",
+        "failed_checks": [],
+        "improvement": "Keep the concise explanatory style and vibrant abstract visual pacing, but ensure clearer introductory branding for the app creator early on."
+      }
     }
   },
   "budget": {
     "day": "2027-01-02",
     "reset_timezone": "America/Los_Angeles",
-    "tts": 5
+    "tts": 11,
+    "tts_429_until": 1798882119.8605118,
+    "local_tts": 7,
+    "ai": 1
   },
   "content_cycle_index": 0,
   "content_batch": {
@@ -47069,16 +47080,18 @@
   },
   "production_runs": 5,
   "last_run": {
-    "started_at": "2027-01-02T08:48:16.621164+00:00",
+    "started_at": "2027-01-02T08:58:16.014464+00:00",
     "attempted_ids": [
       "662c1cf51981da14"
     ],
-    "completed_ids": [],
+    "completed_ids": [
+      "662c1cf51981da14"
+    ],
     "model": "gemini-3.5-flash-lite",
     "ai_requests_by_candidate": {},
     "attempted": 1,
-    "completed": 0,
-    "finished_at": "2027-01-02T08:49:33.376884+00:00"
+    "completed": 1,
+    "finished_at": "2027-01-02T09:00:34.866184+00:00"
   },
   "telegram_deliveries": {
     "2d869bc60f3da658c9197b934c45dfddb3c797a7bc940732029e92f431cf90f2": {
@@ -47534,6 +47547,17 @@
       "started_at": "2026-12-28T02:10:00.634691+00:00",
       "message_id": 239,
       "completed_at": "2026-12-28T02:10:04.361246+00:00",
+      "telegram_width": 1080,
+      "telegram_height": 1920,
+      "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
+      "caption_replies": []
+    },
+    "03d088ad15d39fcb6609975e4e836d7eca8f2b441bd71f6180994caa4831134b": {
+      "status": "DELIVERED",
+      "video_sha256": "f309bd8ef6a613bbff3d6f30d12dca0963218c7e2394f132d9045044aff766ec",
+      "started_at": "2027-01-02T09:00:37.590614+00:00",
+      "message_id": 249,
+      "completed_at": "2027-01-02T09:00:40.871003+00:00",
       "telegram_width": 1080,
       "telegram_height": 1920,
       "caption_destination": "a84e99d1216491ee5a7a8bbf4388eeb8bbe3d939cd86c0169d25e09a2906d33d",
