@@ -2,6 +2,8 @@
 No credentials, narration, queue changes, delivery, or production.
 """
 import json
+import urllib.request
+import re
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -14,6 +16,50 @@ SIZE=587523889
 ETAG='"83e760dcd3f61d5502b31b6f659abd40"'
 DATE='2026-12-28'
 TITLE='Good Riddance Day'
+EVENTS='https://www.timessquarenyc.org/nye/nye-media-and-press'
+LAST_MODIFIED='Mon, 28 Dec 2026 20:12:45 GMT'
+
+def exact_source(press,index,events):
+    # This specific asset has no date scalar in the B-roll directory.
+    # Corroborate the same event using the official 2027 press schedule.
+    # Do not relax the general inventory's missing-date rejection.
+    words=p.parse(press).words()
+    if p.RIGHTS not in words or p.OWNER not in words:
+        raise w.Hold('Official press usage permission absent')
+    schedule=p.parse(events).words()
+    if 'NYE 2027 Press Events' not in schedule or 'Dec 28 Good Riddance Day' not in schedule:
+        raise w.Hold('Independent official date evidence missing')
+    page=p.parse(index)
+    if URL not in page.exact_links or not p.safe_direct_mov(URL):
+        raise w.Hold('Exact press asset link missing')
+    data=json.loads(''.join(page.payload))
+    if not isinstance(data,list) or len(data)>12000:
+        raise w.Hold('Unexpected official directory metadata')
+    def get(item,key):
+        i=item.get(key)
+        return data[i] if type(i) is int and 0<=i<len(data) and isinstance(data[i],str) else ''
+    for item in data:
+        if not isinstance(item,dict) or not {'title','description','date','url','format','size'}<=item.keys():
+            continue
+        if (get(item,'title')==TITLE and get(item,'url')==URL and get(item,'format')=='MOV'
+                and get(item,'size')=='588 MB' and get(item,'date') in ('',DATE)
+                and 'annual Good Riddance Day' in get(item,'description')
+                and 'discard their unpleasant memories' in get(item,'description')):
+            return {'title':TITLE,'publisher_item_date':DATE,'direct_asset_url':URL,
+                    'source_date_basis':'official NYE 2027 press schedule December 28 plus source Last-Modified',
+                    'rights_url':p.PRESS,'rights_scope':'NYE news coverage only','date_evidence':EVENTS,
+                    'official_index':p.BROLL,'reported_size':'588 MB'}
+    raise w.Hold('Exact reviewed Good Riddance asset descriptor mismatch')
+
+def verify_head():
+    w.public_url(URL)
+    opener=urllib.request.build_opener(ranges.NoRedirect())
+    req=urllib.request.Request(URL,method='HEAD',headers={'Accept-Encoding':'identity','User-Agent':'ZENTR Pulse verified source provenance'})
+    with opener.open(req,timeout=20) as res:
+        if (res.status!=200 or res.geturl()!=URL or res.headers.get('ETag')!=ETAG
+            or res.headers.get('Content-Length')!=str(SIZE) or res.headers.get('Last-Modified')!=LAST_MODIFIED
+            or res.headers.get('Content-Encoding','identity')!='identity'):
+            raise w.Hold('Exact source identity or date changed')
 
 def main():
     out=Path('source-research');out.mkdir(exist_ok=True)
@@ -21,9 +67,8 @@ def main():
         raw,end,mime=w.http(url,limit=1_000_000,retries=0)
         if end!=url or 'text/html' not in mime.lower():raise w.Hold('Press metadata changed')
         return raw
-    matches=p.times_square(get(p.PRESS),get(p.BROLL))
-    record=next((r for r in matches if r['direct_asset_url']==URL and r['publisher_item_date']==DATE and r['title']==TITLE),None)
-    if record is None:raise w.Hold('Exact verified current news coverage permission or source metadata absent')
+    record=exact_source(get(p.PRESS),get(p.BROLL),get(EVENTS))
+    verify_head()
     fetch=ranges.HttpRange(URL,w)
     source=ranges.inspect(fetch,expected_etag=ETAG,expected_size=SIZE)
     info={'publisher':record,'metadata_sha256':source['moov_sha256'],'duration':source['duration'],

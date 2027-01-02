@@ -1,12 +1,12 @@
 name: Pulse Editorial Source Research
 on:
   push:
-    branches: [pulse-editorial-repair-20270102]
+    branches: [pulse-culture-source-20270102]
 permissions:
   contents: read
 jobs:
   source-research:
-    if: ${{ github.ref == 'refs/heads/pulse-editorial-repair-20270102' && github.event.before == '09d58a4216f24446c3bd82c9659c041a6b0468fd' && github.run_attempt == 1 }}
+    if: ${{ github.ref == 'refs/heads/pulse-culture-source-20270102' && github.event.before == '670c37c9bbf6ee8d4aa7fd89499bc93138e4dd27' && github.run_attempt == 1 }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
